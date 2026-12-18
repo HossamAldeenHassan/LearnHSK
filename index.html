@@ -5481,5 +5481,449 @@ new MutationObserver(micCard).observe(document.getElementById('mainContent'),{ch
 micCard();
 })();
 </script>
+<script>
+/* LearnHSK stroke-order trainer, listening bank, mnemonics, reminder notifications.
+   Stroke data: Make Me a Hanzi via hanzi-writer-data 2.0.1, Arphic Public License
+   (see ARPHICPL.txt). Subset files data/strokes1..3.json load lazily and are
+   cached by the service worker for offline reuse after first load. */
+(function(){
+'use strict';
+function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+/* ---------- 1) Stroke-order trainer ---------- */
+var strokeCache={}, strokeLoading={};
+function loadStrokes(level){
+  var jobs=[];
+  for(var l=1;l<=level;l++){
+    if(strokeCache[l])continue;
+    if(!strokeLoading[l]){
+      (function(lv){
+        strokeLoading[lv]=fetch('data/strokes'+lv+'.json').then(function(r){
+          if(!r.ok)throw new Error('http '+r.status);return r.json();
+        }).then(function(j){strokeCache[lv]=j;return j;});
+      })(l);
+    }
+    jobs.push(strokeLoading[l]);
+  }
+  return Promise.all(jobs);
+}
+function strokeDataFor(ch,level){
+  for(var l=1;l<=3;l++){if(strokeCache[l]&&strokeCache[l][ch])return strokeCache[l][ch];}
+  return null;
+}
+var ST={item:null,chars:[],idx:0,data:null,mode:'idle',step:0,mistakes:0,totalMistakes:0,hint:false,anim:0,drawn:[]};
+function strokeBox(){
+  var host=document.getElementById('strokeTrainer');
+  if(host)return host;
+  var canvas=document.getElementById('strokeCanvas');
+  if(!canvas)return null;
+  var section=canvas.closest('.study-section');
+  host=document.createElement('div');
+  host.id='strokeTrainer';
+  host.innerHTML=
+   '<div class="study-section-title" style="justify-content:center;margin-top:14px">ترتيب خطوات الكتابة خطوة بخطوة</div>'+
+   '<div id="strokeChars" class="tab-row" style="justify-content:center" role="group" aria-label="اختر رمزًا"></div>'+
+   '<div class="stroke-stage"><svg id="strokeSvg" viewBox="0 0 1024 1024" role="img" aria-label="لوحة ترتيب خطوات الرمز" touch-action="none"></svg></div>'+
+   '<p id="strokeStatus" role="status" style="min-height:1.5em"></p>'+
+   '<div class="tab-row" style="justify-content:center">'+
+   '<button type="button" class="btn btn-secondary" id="strokeAnimate">شاهد ترتيب الخطوات</button>'+
+   '<button type="button" class="btn btn-primary" id="strokeQuiz">تدرّب خطوة بخطوة</button>'+
+   '<button type="button" class="btn btn-ghost" id="strokeHint">تلميح الخطوة</button></div>'+
+   '<p class="honest">بيانات الخطوات من Make Me a Hanzi عبر hanzi-writer-data بترخيص Arphic Public License (ملف ARPHICPL.txt في المشروع). تُحمَّل عند أول استخدام ثم تُحفظ على جهازك للعمل دون اتصال.</p>';
+  section.appendChild(host);
+  host.querySelector('#strokeAnimate').onclick=animateStrokes;
+  host.querySelector('#strokeQuiz').onclick=startStrokeQuiz;
+  host.querySelector('#strokeHint').onclick=function(){ST.hint=true;drawStrokeScene();};
+  bindStrokePointer(host.querySelector('#strokeSvg'));
+  return host;
+}
+function setStrokeStatus(t){var el=document.getElementById('strokeStatus');if(el)el.textContent=t;}
+function medianPath(m){return m.map(function(p,i){return (i?'L':'M')+p[0]+' '+p[1];}).join(' ');}
+function drawStrokeScene(progress){
+  var svg=document.getElementById('strokeSvg');if(!svg||!ST.data)return;
+  var d=ST.data,rad=d.r||[],html='<g transform="translate(0,900) scale(1,-1)">';
+  /* grid */
+  html+='<rect x="12" y="-112" width="1000" height="1000" fill="none" stroke="var(--border)" stroke-width="4"/>'+
+        '<line x1="512" y1="-112" x2="512" y2="888" stroke="var(--border)" stroke-width="2" stroke-dasharray="14 14"/>'+
+        '<line x1="12" y1="388" x2="1012" y2="388" stroke="var(--border)" stroke-width="2" stroke-dasharray="14 14"/>';
+  d.s.forEach(function(p,i){
+    var done=ST.mode==='quiz'?i<ST.step:(ST.mode==='anim-done'||i<ST.step);
+    var isRad=rad.indexOf(i)>=0;
+    html+='<path d="'+p+'" fill="'+(done?(isRad?'var(--gold)':'var(--text)'):'var(--border)')+'" opacity="'+(done?'0.95':'0.45')+'"/>';
+  });
+  if(ST.mode==='quiz'&&ST.hint&&d.m[ST.step]){
+    html+='<path d="'+medianPath(d.m[ST.step])+'" fill="none" stroke="var(--red-light)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 34" opacity="0.85"/>';
+  }
+  if(progress&&progress.median){
+    html+='<path d="'+medianPath(progress.median)+'" fill="none" stroke="var(--red-light)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" stroke-dasharray="'+progress.len+'" stroke-dashoffset="'+progress.off+'"/>';
+  }
+  if(ST.drawn.length>1){
+    html+='<path d="'+medianPath(ST.drawn)+'" fill="none" stroke="var(--red-light)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>';
+  }
+  html+='</g>';
+  svg.innerHTML=html;
+}
+function polyLen(m){var L=0;for(var i=1;i<m.length;i++){var dx=m[i][0]-m[i-1][0],dy=m[i][1]-m[i-1][1];L+=Math.sqrt(dx*dx+dy*dy);}return L;}
+function animateStrokes(){
+  if(!ST.data)return;
+  cancelAnimationFrame(ST.anim);
+  ST.mode='anim';ST.step=0;ST.drawn=[];
+  var d=ST.data;
+  function runStroke(i){
+    if(ST.mode!=='anim')return;
+    if(i>=d.s.length){ST.mode='anim-done';ST.step=d.s.length;drawStrokeScene();
+      setStrokeStatus('انتهى العرض: '+d.s.length+' خطوات. جرّب الآن «تدرّب خطوة بخطوة».');return;}
+    ST.step=i;
+    setStrokeStatus('الخطوة '+(i+1)+' من '+d.s.length+( (d.r||[]).indexOf(i)>=0?' — هذه من خطوات الجذر (بالذهبي عند اكتمالها)':''));
+    var len=polyLen(d.m[i]),dur=Math.max(280,Math.min(900,len*0.9)),t0=performance.now();
+    function frame(t){
+      if(ST.mode!=='anim')return;
+      var p=Math.min(1,(t-t0)/dur);
+      drawStrokeScene({median:d.m[i],len:len,off:len*(1-p)});
+      if(p<1)ST.anim=requestAnimationFrame(frame);
+      else{ST.step=i+1;drawStrokeScene();setTimeout(function(){runStroke(i+1);},180);}
+    }
+    ST.anim=requestAnimationFrame(frame);
+  }
+  runStroke(0);
+}
+function startStrokeQuiz(){
+  if(!ST.data)return;
+  cancelAnimationFrame(ST.anim);
+  ST.mode='quiz';ST.step=0;ST.mistakes=0;ST.totalMistakes=0;ST.hint=false;ST.drawn=[];
+  drawStrokeScene();
+  setStrokeStatus('ارسم الخطوة 1 من '+ST.data.s.length+' بإصبعك أو الفأرة فوق اللوحة، بنفس الاتجاه.');
+}
+function resample(pts,n){
+  if(pts.length<2)return pts.slice();
+  var total=polyLen(pts),out=[pts[0]],acc=0,next=total/(n-1);
+  for(var i=1;i<pts.length;i++){
+    var a=pts[i-1],b=pts[i],seg=Math.hypot(b[0]-a[0],b[1]-a[1]);
+    while(acc+seg>=next&&out.length<n){
+      var t=seg?(next-acc)/seg:0;
+      out.push([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]);
+      next+=total/(n-1);
+    }
+    acc+=seg;
+  }
+  while(out.length<n)out.push(pts[pts.length-1]);
+  return out;
+}
+function judgeStroke(drawn,median){
+  var a=resample(drawn,16),b=resample(median,16),sum=0;
+  for(var i=0;i<16;i++)sum+=Math.hypot(a[i][0]-b[i][0],a[i][1]-b[i][1]);
+  var avg=sum/16;
+  var startD=Math.hypot(a[0][0]-b[0][0],a[0][1]-b[0][1]);
+  var endD=Math.hypot(a[15][0]-b[15][0],a[15][1]-b[15][1]);
+  return {ok:avg<150&&startD<260&&endD<300,avg:Math.round(avg)};
+}
+function bindStrokePointer(svg){
+  var drawing=false;
+  function pos(e){
+    var r=svg.getBoundingClientRect();
+    var x=(e.clientX-r.left)/r.width*1024;
+    var y=900-((e.clientY-r.top)/r.height*1024);
+    return [Math.round(x),Math.round(y)];
+  }
+  svg.addEventListener('pointerdown',function(e){
+    if(ST.mode!=='quiz')return;
+    e.preventDefault();drawing=true;ST.drawn=[pos(e)];
+    try{svg.setPointerCapture(e.pointerId);}catch(err){}
+    drawStrokeScene();
+  });
+  svg.addEventListener('pointermove',function(e){
+    if(!drawing||ST.mode!=='quiz')return;
+    e.preventDefault();ST.drawn.push(pos(e));drawStrokeScene();
+  });
+  function end(e){
+    if(!drawing)return;drawing=false;
+    if(ST.mode!=='quiz'||!ST.data)return;
+    var drawn=ST.drawn;ST.drawn=[];
+    if(drawn.length<3||polyLen(drawn)<40){drawStrokeScene();setStrokeStatus('خط قصير جدًا؛ ارسم الخطوة كاملة من بدايتها لنهايتها.');return;}
+    var verdict=judgeStroke(drawn,ST.data.m[ST.step]);
+    if(verdict.ok){
+      ST.step++;ST.mistakes=0;ST.hint=false;
+      if(ST.step>=ST.data.s.length){
+        ST.mode='anim-done';drawStrokeScene();
+        setStrokeStatus('أحسنت! كتبت الرمز بترتيب خطوات صحيح. عدد الخطوات '+ST.data.s.length+'، والأخطاء أثناء المحاولة '+ST.totalMistakes+'.');
+        if(ST.item&&typeof recordItemProgress==='function')recordItemProgress(ST.item,ST.totalMistakes===0);
+      }else{
+        drawStrokeScene();
+        setStrokeStatus('صح. الآن الخطوة '+(ST.step+1)+' من '+ST.data.s.length+'.');
+      }
+    }else{
+      ST.mistakes++;ST.totalMistakes++;
+      if(ST.mistakes>=2)ST.hint=true;
+      drawStrokeScene();
+      setStrokeStatus('ليست هذه الخطوة أو اتجاهها غير صحيح. '+(ST.hint?'اتبع النقاط الحمراء من البداية للنهاية.':'حاول مرة أخرى، أو اضغط «تلميح الخطوة».'));
+    }
+  }
+  svg.addEventListener('pointerup',end);
+  svg.addEventListener('pointercancel',end);
+}
+function selectStrokeChar(i){
+  ST.idx=i;ST.mode='idle';ST.step=0;ST.drawn=[];ST.hint=false;
+  cancelAnimationFrame(ST.anim);
+  var ch=ST.chars[i];
+  document.querySelectorAll('#strokeChars button').forEach(function(b,j){
+    b.classList.toggle('btn-primary',j===i);b.classList.toggle('btn-secondary',j!==i);
+    b.setAttribute('aria-pressed',String(j===i));
+  });
+  ST.data=strokeDataFor(ch,ST.item?ST.item.hsk:3);
+  if(!ST.data){setStrokeStatus('لا توجد بيانات خطوات لهذا الرمز بعد؛ الفحص الشكلي فوق متاح.');var s=document.getElementById('strokeSvg');if(s)s.innerHTML='';return;}
+  ST.step=ST.data.s.length;ST.mode='anim-done';drawStrokeScene();
+  setStrokeStatus('«'+ch+'» له '+ST.data.s.length+' خطوات'+((ST.data.r&&ST.data.r.length)?'، خطوات الجذر بالذهبي':'')+'. شاهد الترتيب أو تدرّب بنفسك.');
+}
+var _openStudy=openStudyModal;
+openStudyModal=function(item){
+  _openStudy(item);
+  var host=strokeBox();if(!host||!item)return;
+  ST.item=item;
+  ST.chars=Array.from(String(item.hanzi||'')).filter(function(c){return /[\u4e00-\u9fff]/.test(c);});
+  if(!ST.chars.length){host.style.display='none';return;}
+  host.style.display='';
+  var row=document.getElementById('strokeChars');
+  row.innerHTML=ST.chars.map(function(c,i){
+    return '<button type="button" class="btn btn-secondary" aria-pressed="false" onclick="selectStrokeChar('+i+')">'+esc2(c)+'</button>';
+  }).join('');
+  setStrokeStatus('جارٍ تحميل بيانات الخطوات…');
+  loadStrokes(item.hsk||3).then(function(){selectStrokeChar(0);})
+   .catch(function(){setStrokeStatus('تعذر تحميل بيانات الخطوات الآن (أول مرة تحتاج اتصالًا). الفحص الشكلي فوق متاح، وستعمل الخطوات دون اتصال بعد أول تحميل ناجح.');});
+};
+window.selectStrokeChar=selectStrokeChar;
+window.loadStrokeData=loadStrokes;
+
+/* ---------- 2) Component meanings + honest mnemonics ---------- */
+var COMPONENTS={
+ '人':'إنسان','亻':'إنسان','女':'امرأة','子':'طفل','口':'فم','日':'شمس/يوم','月':'قمر/شهر','木':'شجرة/خشب','水':'ماء','氵':'ماء','火':'نار','灬':'نار','土':'تراب/أرض','山':'جبل','川':'نهر','田':'حقل','力':'قوة','心':'قلب','忄':'قلب','手':'يد','扌':'يد','足':'قدم','⻊':'قدم','目':'عين','耳':'أذن','言':'كلام','讠':'كلام','食':'طعام','饣':'طعام','马':'حصان','鸟':'طائر','鱼':'سمك','虫':'حشرة','犬':'كلب','犭':'حيوان','门':'باب','宀':'سقف/بيت','广':'مبنى واسع','厂':'مصنع/جرف','车':'عربة/سيارة','金':'ذهب/معدن','钅':'معدن','王':'ملك','玉':'يشم','石':'حجر','衣':'ملابس','衤':'ملابس','糸':'خيط/حرير','纟':'خيط','竹':'خيزران','⺮':'خيزران','雨':'مطر','风':'ريح','气':'هواء/طاقة','贝':'صدفة/مال','见':'يرى','页':'صفحة/رأس','刀':'سكين','刂':'سكين','弓':'قوس','矢':'سهم','牛':'بقرة','羊':'خروف','米':'أرز','禾':'حبوب','草':'عشب','艹':'عشب','花':'زهرة','病':'مرض','疒':'مرض','行':'يمشي/صف','彳':'خطوة','走':'يمشي','辶':'حركة/طريق','止':'يقف','大':'كبير','小':'صغير','天':'سماء/يوم','生':'يولد/حياة','老':'عجوز/قديم','学':'يتعلم','字':'رمز/حرف','书':'كتاب','话':'كلام','语':'لغة','听':'يسمع','说':'يتكلم','读':'يقرأ','写':'يكتب','买':'يشتري','卖':'يبيع','钱':'مال','店':'محل','站':'محطة/يقف','路':'طريق','家':'بيت/عائلة','国':'بلد','中':'وسط/الصين','上':'فوق','下':'تحت','左':'يسار','右':'يمين','前':'أمام','后':'خلف','里':'داخل','外':'خارج','高':'عالٍ','低':'منخفض','长':'طويل','短':'قصير','新':'جديد','旧':'قديم','快':'سريع','慢':'بطيء','冷':'بارد','热':'حار','忙':'مشغول','累':'متعب','爱':'يحب','想':'يفكر/يريد','知':'يعرف','道':'طريق/مبدأ','朋':'صديق','友':'صديق','师':'معلم','生':'طالب/حياة','医':'طب','院':'مؤسسة/فناء','校':'مدرسة','饭':'طعام/أرز مطبوخ','茶':'شاي','酒':'خمر','菜':'خضار/طبق','果':'ثمرة','苹':'تفاح','蕉':'موز','瓜':'بطيخ/قرع','蛋':'بيض','肉':'لحم','鸡':'دجاج','鸭':'بط','猫':'قط','狗':'كلب','熊':'دب','象':'فيل','龙':'تنين','虎':'نمر','兔':'أرنب','蛇':'ثعبان','猴':'قرد','猪':'خنزير'
+};
+function charMeaning(ch){
+  if(COMPONENTS[ch])return COMPONENTS[ch];
+  var all=[].concat(dataByLevel[1].vocab,dataByLevel[2].vocab,dataByLevel[3].vocab);
+  var hit=all.find(function(w){return w.hanzi===ch;});
+  return hit?hit.arabic:null;
+}
+var _getStudyInfo=getStudyInfo;
+getStudyInfo=function(item){
+  var base=_getStudyInfo(item);
+  if(!item||CHARACTER_STUDY_DB[item.hanzi])return base;
+  var chars=Array.from(String(item.hanzi||'')).filter(function(c){return /[\u4e00-\u9fff]/.test(c);});
+  if(!chars.length)return base;
+  var parts=chars.map(function(c){
+    var m=charMeaning(c);
+    return c+(m?' ('+m+')':'');
+  });
+  var known=chars.filter(function(c){return charMeaning(c);});
+  var radicals='مكونات الكلمة: '+parts.join(' + ')+'.'+
+    (known.length<chars.length?' بعض الرموز لا معنى مستقلًا واضحًا لها في بياناتنا، فلا نخترع لها أصلًا.':'')+
+    ' خطوات الجذر تظهر بالذهبي في مدرب الخطوات أسفل.';
+  var mnemonic;
+  if(chars.length>1&&known.length>=2){
+    mnemonic='وسيلة تذكّر من عندنا (مساعدة حفظ، ليست أصلًا لغويًا مؤكدًا): اربط '+known.map(function(c){return '«'+c+'» '+charMeaning(c);}).join(' و')+' بصورة واحدة توصلك لمعنى «'+item.arabic+'»، وانطق '+item.pinyin+' وأنت تتخيلها.';
+  }else if(known.length===1){
+    mnemonic='وسيلة تذكّر من عندنا (مساعدة حفظ، ليست أصلًا لغويًا مؤكدًا): ركّز على مكوّن «'+known[0]+'» بمعنى '+charMeaning(known[0])+' واربطه بمعنى «'+item.arabic+'» ونطق '+item.pinyin+'، ثم اكتبه بترتيب خطواته.';
+  }else{
+    mnemonic='وسيلة تذكّر عملية: اكتب «'+item.hanzi+'» بترتيب خطواته في المدرب أسفل، وانطق '+item.pinyin+' بصوت عالٍ، ثم ضع الكلمة في جملة من عندك بمعنى «'+item.arabic+'».';
+  }
+  return {radicals:radicals,mnemonic:mnemonic,grammar:base?base.grammar:''};
+};
+
+/* ---------- 3) Bigger original listening bank ---------- */
+var LB=null;
+function listeningPool(level,domainId){
+  var pool=[];
+  [1,2,3].forEach(function(l){
+    if(level&&l!==level)return;
+    var d=dataByLevel[l];
+    d.sentences.forEach(function(s){pool.push({hanzi:s.hanzi,pinyin:s.pinyin,arabic:s.arabic,level:l,src:'جملة · درس '+s.lesson,uid:s.uid,item:s});});
+    d.dialogues.forEach(function(s){pool.push({hanzi:s.hanzi,pinyin:s.pinyin,arabic:s.arabic,level:l,src:'حوار · درس '+s.lesson,uid:s.uid,item:s});});
+  });
+  (window.__TOPICS||[]).forEach(function(t){
+    if(domainId&&t.id!==domainId)return;
+    (t.phrases||[]).forEach(function(p){pool.push({hanzi:p.hanzi,pinyin:p.pinyin,arabic:p.arabic,level:0,src:'مجال '+t.title,domain:t.id});});
+    (t.dialogue||[]).forEach(function(dd){var p=dd[1];pool.push({hanzi:p.hanzi,pinyin:p.pinyin,arabic:p.arabic,level:0,src:'حوار مجال '+t.title,domain:t.id});});
+    (t.story||[]).forEach(function(p){pool.push({hanzi:p.hanzi,pinyin:p.pinyin,arabic:p.arabic,level:0,src:'قصة مجال '+t.title,domain:t.id});});
+  });
+  if(domainId)pool=pool.filter(function(q){return q.domain===domainId;});
+  var seen={},out=[];
+  pool.forEach(function(q){if(!seen[q.hanzi]){seen[q.hanzi]=1;out.push(q);}});
+  return out;
+}
+window.showListeningBank=function(){
+  var topics=window.__TOPICS||[];
+  document.getElementById('extraTitle').textContent='بنك الاستماع';
+  var b=document.getElementById('extraBody');
+  var total=listeningPool(0,null).length;
+  b.innerHTML='<p class="honest">بنك أصلي من جمل وحوارات وقصص LearnHSK: <strong>'+total+' عنصر استماع</strong> في HSK1-3 والمجالات. اختر المستوى والمجال والعدد، وكل سؤال يُشغَّل مرتين كحد أقصى بصوت جهازك.</p>'+
+  '<label for="lbLevel">المستوى</label><select class="field" id="lbLevel" onchange="lbCount()">'+
+  '<option value="0">الكل HSK1-3</option><option value="1">HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option></select>'+
+  '<label for="lbDomain">المجال</label><select class="field" id="lbDomain" onchange="lbCount()"><option value="">كل المجالات والدروس</option>'+
+  topics.map(function(t){return '<option value="'+t.id+'">'+esc2(t.title)+'</option>';}).join('')+'</select>'+
+  '<label for="lbNum">عدد الأسئلة</label><select class="field" id="lbNum"><option>10</option><option>20</option><option>30</option></select>'+
+  '<p id="lbPool" role="status"></p>'+
+  '<div class="tab-row"><button type="button" class="btn btn-primary btn-lg" onclick="startListeningBank()">ابدأ الامتحان</button></div>'+
+  '<div id="lbBest"></div>';
+  showView('extraView');window.scrollTo(0,0);window.lbCount();
+};
+window.lbCount=function(){
+  var level=parseInt(document.getElementById('lbLevel').value,10);
+  var domain=document.getElementById('lbDomain').value||null;
+  var n=listeningPool(level,domain).length;
+  document.getElementById('lbPool').textContent='المتاح بهذا الاختيار: '+n+' عنصر استماع.';
+  var key='learnhsk_lb_best_'+level+'_'+(domain||'all');
+  var best=null;try{best=JSON.parse(localStorage.getItem(key)||'null');}catch(e){}
+  document.getElementById('lbBest').innerHTML=best?'<p class="honest">أفضل نتيجة محفوظة لهذا الاختيار: '+best.score+' من '+best.total+'.</p>':'';
+};
+window.startListeningBank=function(){
+  var level=parseInt(document.getElementById('lbLevel').value,10);
+  var domain=document.getElementById('lbDomain').value||null;
+  var num=parseInt(document.getElementById('lbNum').value,10);
+  var pool=shuffleArray(listeningPool(level,domain).slice());
+  if(pool.length<4){showToast('عناصر الاستماع غير كافية بهذا الاختيار');return;}
+  var qs=pool.slice(0,Math.min(num,pool.length)).map(function(q,i){
+    var distract=shuffleArray(pool.filter(function(x){return x.hanzi!==q.hanzi;})).slice(0,3);
+    return {q:q,type:i%3,choices:shuffleArray([q].concat(distract)),plays:0,answer:null};
+  });
+  LB={qs:qs,idx:0,left:qs.length*30,done:false,level:level,domain:domain,pool:pool};
+  stopExtraTimer();
+  extraTimer=setInterval(function(){
+    if(!LB||LB.done){stopExtraTimer();return;}
+    LB.left--;var el=document.getElementById('lbTimer');if(el)el.textContent=lbTime();
+    if(LB.left<=0)finishListeningBank();
+  },1000);
+  renderListeningBank();
+};
+function lbTime(){var m=Math.floor(Math.max(0,LB.left)/60),s=Math.max(0,LB.left)%60;return m+':'+String(s).padStart(2,'0');}
+window.lbPlay=function(){
+  var cur=LB.qs[LB.idx];
+  if(cur.plays>=2){showToast('انتهت مرتا التشغيل لهذا السؤال');return;}
+  cur.plays++;speakText(cur.q.hanzi,0.85);renderListeningBank();
+};
+window.lbAnswer=function(hanzi){LB.qs[LB.idx].answer=hanzi;renderListeningBank();};
+window.lbGo=function(i){LB.idx=Math.max(0,Math.min(LB.qs.length-1,i));renderListeningBank();};
+function renderListeningBank(){
+  var b=document.getElementById('extraBody');
+  if(LB.done){
+    var score=LB.qs.filter(function(x){return x.answer===x.q.hanzi;}).length;
+    b.innerHTML='<h3>نتيجتك: '+score+' / '+LB.qs.length+'</h3>'+
+     LB.qs.map(function(x,i){
+      var ok=x.answer===x.q.hanzi;
+      return '<div style="border-top:1px solid var(--border);padding:12px 0"><strong>'+(ok?'صح':'خطأ')+' — سؤال '+(i+1)+'</strong>'+
+      '<div class="hz">'+esc2(x.q.hanzi)+'</div><div class="py">'+esc2(x.q.pinyin||'')+'</div><div>'+esc2(x.q.arabic)+'</div>'+
+      '<p class="honest">المصدر: '+esc2(x.q.src)+(x.q.level?' · HSK '+x.q.level:'')+'. '+(ok?'أحسنت.':'استمع مرة أخرى وقارن المعنى بالهانزي.')+'</p>'+
+      '<button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(x.q.hanzi).replace(/"/g,'&quot;')+')">استمع للمراجعة</button></div>';
+     }).join('')+
+     '<div class="tab-row"><button type="button" class="btn btn-primary" onclick="showListeningBank()">امتحان جديد من البنك</button></div>';
+    return;
+  }
+  var cur=LB.qs[LB.idx];
+  var prompt=cur.type===0?'ما معنى ما سمعته؟':(cur.type===1?'اختر الهانزي الذي سمعته:':'أي ترجمة تطابق الصوت؟');
+  b.innerHTML='<p>الوقت المتبقي: <strong id="lbTimer">'+lbTime()+'</strong> · سؤال '+(LB.idx+1)+' من '+LB.qs.length+' · أجبت عن '+LB.qs.filter(function(x){return x.answer;}).length+'</p>'+
+   '<div class="tab-row" role="group" aria-label="التنقل بين الأسئلة">'+LB.qs.map(function(x,i){
+     return '<button type="button" class="btn '+(i===LB.idx?'btn-primary':'btn-ghost')+' btn-sm" aria-label="سؤال '+(i+1)+(x.answer?' مجاب':'')+'" onclick="lbGo('+i+')">'+(i+1)+(x.answer?' ✓':'')+'</button>';
+   }).join('')+'</div>'+
+   '<fieldset style="border:1px solid var(--border);border-radius:12px;padding:12px;margin:12px 0"><legend>'+prompt+'</legend>'+
+   '<button type="button" class="btn btn-secondary" onclick="lbPlay()">تشغيل الصوت ('+cur.plays+'/2)</button>'+
+   cur.choices.map(function(c){
+     var label=cur.type===1?('<span class="hz">'+esc2(c.hanzi)+'</span>'):esc2(c.arabic);
+     return '<label style="display:block;padding:10px;cursor:pointer;min-height:44px"><input type="radio" name="lbq" '+(cur.answer===c.hanzi?'checked':'')+' onchange="lbAnswer('+JSON.stringify(c.hanzi).replace(/"/g,'&quot;')+')"> '+label+'</label>';
+   }).join('')+'</fieldset>'+
+   '<div class="tab-row"><button type="button" class="btn btn-ghost" onclick="lbGo('+(LB.idx-1)+')" '+(LB.idx===0?'disabled':'')+'>السابق</button>'+
+   '<button type="button" class="btn btn-secondary" onclick="lbGo('+(LB.idx+1)+')" '+(LB.idx>=LB.qs.length-1?'disabled':'')+'>التالي</button>'+
+   '<button type="button" class="btn btn-primary" onclick="finishListeningBank()">إنهاء وعرض النتيجة والمراجعة</button></div>';
+}
+window.finishListeningBank=function(){
+  if(!LB||LB.done)return;
+  LB.done=true;stopExtraTimer();
+  var score=LB.qs.filter(function(x){return x.answer===x.q.hanzi;}).length;
+  LB.qs.forEach(function(x){if(x.q.item&&typeof recordItemProgress==='function')recordItemProgress(x.q.item,x.answer===x.q.hanzi);});
+  var key='learnhsk_lb_best_'+LB.level+'_'+(LB.domain||'all');
+  try{
+    var prev=JSON.parse(localStorage.getItem(key)||'null');
+    if(!prev||score/ LB.qs.length>prev.score/prev.total)
+      localStorage.setItem(key,JSON.stringify({score:score,total:LB.qs.length,ts:Date.now()}));
+  }catch(e){}
+  renderListeningBank();
+};
+/* Route old mini-exam entry points to the bank setup */
+startListeningExam=function(){window.showListeningBank();};
+
+/* ---------- 4) Reminder with explicit notification permission ---------- */
+function reminderNotify(){
+  showToast('وقت مذاكرة الصيني اليوم — افتح مستواك وأكمل درسًا أو مجالًا');
+  if(!('Notification' in window)||Notification.permission!=='granted')return;
+  var opts={body:'وقت مذاكرة الصيني اليوم في LearnHSK',tag:'learnhsk-daily',icon:'icon.svg'};
+  if('serviceWorker' in navigator&&navigator.serviceWorker.ready){
+    navigator.serviceWorker.ready.then(function(reg){
+      if(reg.showNotification)return reg.showNotification('LearnHSK',opts);
+      try{new Notification('LearnHSK',opts);}catch(e){}
+    }).catch(function(){try{new Notification('LearnHSK',opts);}catch(e){}});
+  }else{try{new Notification('LearnHSK',opts);}catch(e){}}
+}
+function checkReminder2(){
+  try{
+    if(localStorage.getItem('learnhsk_reminder_on')!=='1')return;
+    var target=localStorage.getItem('learnhsk_reminder_time')||'20:00';
+    var now=new Date(),today=now.toDateString();
+    if(localStorage.getItem('learnhsk_reminder_last')===today)return;
+    var parts=target.split(':'),due=new Date(now);due.setHours(+parts[0],+parts[1],0,0);
+    var diff=now-due;
+    if(diff>=0&&diff<3*60*60*1000){
+      localStorage.setItem('learnhsk_reminder_last',today);
+      reminderNotify();
+    }
+  }catch(e){}
+}
+setInterval(checkReminder2,30000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)checkReminder2();});
+checkReminder2();
+window.enableReminderNotifications=async function(){
+  if(!('Notification' in window)){showToast('هذا المتصفح لا يدعم إشعارات النظام؛ التذكير داخل الموقع يعمل أثناء فتحه');return;}
+  var perm=Notification.permission;
+  if(perm==='default'){try{perm=await Notification.requestPermission();}catch(e){}}
+  if(perm==='granted'){
+    try{localStorage.setItem('learnhsk_reminder_on','1');}catch(e){}
+    reminderNotify();
+    showToast('إشعارات التذكير مفعّلة على هذا الجهاز');
+  }else{
+    showToast('لم يُمنح إذن الإشعارات؛ فعّله من إعدادات المتصفح إن أردت، والتذكير داخل الموقع ما زال يعمل أثناء فتحه');
+  }
+  if(window.renderSettings)window.renderSettings();
+};
+/* Append honest reminder status + test to settings whenever it renders */
+new MutationObserver(function(){
+  var v=document.getElementById('settingsView');
+  if(!v||v.querySelector('#reminderNote'))return;
+  if(!v.textContent.includes('تذكير يومي'))return;
+  var perm=('Notification' in window)?Notification.permission:'unsupported';
+  var d=document.createElement('div');d.id='reminderNote';d.className='set-row';
+  d.innerHTML='<div class="grow"><strong>إشعارات نظام الجهاز</strong><small>الحالة: '+
+    (perm==='granted'?'مسموحة على هذا الجهاز':perm==='denied'?'مرفوضة في إعدادات المتصفح':perm==='default'?'لم تُطلب بعد':'غير مدعومة في هذا المتصفح')+
+    '. بصراحة: بلا خادم دفع لا نضمن إشعارًا بعد إغلاق المتصفح تمامًا؛ يعمل التذكير عند فتح الموقع أو بقائه في الخلفية، ويلتقط الموعد إن فتحته خلال 3 ساعات بعده.</small></div>'+
+    '<button type="button" class="btn btn-secondary" onclick="enableReminderNotifications()">تفعيل واختبار الإشعار</button>';
+  v.appendChild(d);
+}).observe(document.getElementById('mainContent'),{childList:true,subtree:true});
+
+/* Practice hub entry text refresh */
+new MutationObserver(function(){
+  document.querySelectorAll('#practiceView .sec-btn').forEach(function(b){
+    if(b.dataset.lhsDone)return;
+    if(b.textContent.includes('امتحان استماع مصغر')){
+      b.dataset.lhsDone='1';
+      b.innerHTML='<strong>بنك الاستماع</strong><span>مستوى ومجال وعدد أسئلة، مؤقت ومراجعة وشرح</span>';
+    }
+    if(b.textContent.includes('الرموز والكتابة')){
+      b.dataset.lhsDone='1';
+      b.innerHTML='<strong>الرموز والكتابة</strong><span>ترتيب خطوات متحرك وتدريب خطوة بخطوة وفحص شكلي</span>';
+    }
+  });
+}).observe(document.getElementById('mainContent'),{childList:true,subtree:true});
+})();
+</script>
+<style>
+.stroke-stage{max-width:320px;margin:10px auto;background:var(--card,#fff);border:1px solid var(--border);border-radius:16px;padding:8px}
+.stroke-stage svg{width:100%;height:auto;display:block;touch-action:none;cursor:crosshair}
+#strokeChars button{min-width:52px;min-height:48px;font-size:1.3rem}
+</style>
 </body>
 </html>

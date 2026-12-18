@@ -83,3 +83,23 @@ test('data search instead of AI teacher; no native-video/OCR promises', () => {
   }
   assert.doesNotMatch(html, /اسأل المعلم|كلام المعلم|حوارات المعلم|أدوات المعلم|ناطقين|OCR|HSK4/);
 });
+
+test('stroke order data subset, listening bank, mnemonics, reminder', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['strokeTrainer','animateStrokes','startStrokeQuiz','judgeStroke','Arphic Public License','showListeningBank','listeningPool','وسيلة تذكّر من عندنا','enableReminderNotifications','بنك الاستماع']) {
+    assert.match(html, new RegExp(marker), marker);
+  }
+  let total = 0;
+  for (const lv of [1, 2, 3]) {
+    const data = readJson(`strokes${lv}.json`);
+    const chars = Object.keys(data);
+    assert.ok(chars.length > 100, `strokes${lv} subset`);
+    total += chars.length;
+    for (const ch of chars.slice(0, 20)) {
+      assert.equal(data[ch].s.length, data[ch].m.length, `${ch} strokes/medians`);
+      assert.ok(data[ch].s.length >= 1);
+    }
+  }
+  assert.equal(total, 655, 'all HSK1-3 data characters covered');
+  assert.ok(fs.statSync(path.join(root, 'ARPHICPL.txt')).size > 1000, 'license text shipped');
+});
