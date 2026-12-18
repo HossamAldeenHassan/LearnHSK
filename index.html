@@ -3761,8 +3761,8 @@ window.openLesson=function(n){curLesson=n;lessonTab='words';renderLesson();showV
 function itemRows(items){
  if(!items.length)return '<p class="honest">لا عناصر هنا بعد في بيانات هذا الدرس.</p>';
  return items.map(function(x,i){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(x.hanzi)+' <span class="lvl-badge">'+(x.source==='addition'?'إضافة LearnHSK':'أساسي · Seny Amr El-nagar')+'</span></div><div class="py">'+esc(x.pinyin)+'</div><div class="ar">'+esc(x.arabic)+'</div></div>'+
- '<button type="button" class="btn btn-secondary btn-sm" aria-label="استمع" onclick="speakText('+JSON.stringify(x.hanzi).replace(/"/g,'&quot;')+')">استمع</button>'+
- '<button type="button" class="btn btn-ghost btn-sm" onclick="openStudyModalByUid(\''+x.uid+'\')">شرح ورسم</button></div>';}).join('');
+ '<div class="actions"><button type="button" class="btn btn-secondary" aria-label="استمع" onclick="speakText('+JSON.stringify(x.hanzi).replace(/"/g,'&quot;')+')">استمع</button>'+
+ '<button type="button" class="btn btn-ghost" onclick="openStudyModalByUid(\''+x.uid+'\')">شرح ورسم</button></div></div>';}).join('');
 }
 window.openStudyModalByUid=function(uid){
  var all=[].concat(dataByLevel[1].vocab,dataByLevel[1].sentences,dataByLevel[1].dialogues,dataByLevel[2].vocab,dataByLevel[2].sentences,dataByLevel[2].dialogues,dataByLevel[3].vocab,dataByLevel[3].sentences,dataByLevel[3].dialogues);
@@ -9389,6 +9389,13 @@ details.audit-fold>summary{cursor:pointer;font-weight:800;min-height:44px;displa
 .story-line{font-size:1.35rem;line-height:2}
 .story-hard-row{display:flex;gap:10px;align-items:center;width:100%;min-height:48px;padding:8px 10px;border:0;border-bottom:1px solid var(--border);background:transparent;color:var(--text);font-family:inherit;text-align:right;cursor:pointer;flex-wrap:wrap}
 .word-sheet{position:fixed;inset-inline:12px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:950;background:var(--bg2);border:2px solid var(--gold);border-radius:20px;padding:16px;box-shadow:var(--shadow);max-width:520px;margin:0 auto}
+.item-row{flex-direction:column;align-items:stretch;gap:10px}
+.item-row .grow{width:100%;min-width:0}
+.item-row .hz,.item-row .py{direction:ltr;text-align:right;unicode-bidi:plaintext;overflow-wrap:break-word}
+.item-row .ar{text-align:right;overflow-wrap:break-word}
+.item-row>button,.item-row .btn{flex:1 1 0;min-width:0;min-height:48px}
+.item-row .actions,.item-row .row-actions{display:flex;gap:8px;flex-wrap:wrap;width:100%}
+@media(min-width:641px){.item-row{flex-direction:row;align-items:center}.item-row .grow{flex:1}}
 .toast{max-width:min(92vw,420px);text-align:center;line-height:1.7}
 .canvas-result{display:block;width:100%;max-width:420px;margin:12px auto 0;padding:14px 16px;border:1.5px solid var(--gold);border-radius:16px;background:var(--bg2);color:var(--text);font-size:.98rem;line-height:1.8;text-align:center;overflow-wrap:break-word}
 @media(max-width:340px){.v2-node{padding:8px}.v2-node-orb{width:42px;height:42px}.v2-dom-ico{width:48px!important;height:48px!important}}
