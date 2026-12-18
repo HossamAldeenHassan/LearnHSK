@@ -137,7 +137,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-18-redesign1/);
+  assert.match(sw, /learnhsk-v2026-12-18-grammar1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -150,4 +150,36 @@ test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji ic
     assert.match(html, new RegExp(`\\b${id}\\s*:\\s*\\{\\s*c:'#[0-9A-Fa-f]{6}'`), `missing domain design for ${id}`);
   }
   assert.doesNotMatch(html, /[\u{1F000}-\u{1FAFF}]/u);
+});
+
+test('grammar v3: all 45 HSK1-3 lessons and 17 domains have visual formula, rules, pinyin examples, and watch-out notes', async () => {
+  const vm = await import('node:vm');
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /id="learnhsk-grammar-v3"/);
+  assert.match(html, /id="learnhsk-grammar-data-v3"/);
+  const m = html.match(/<script id="learnhsk-grammar-data-v3">([\s\S]*?)<\/script>/);
+  assert.ok(m, 'grammar data script missing');
+  const ctx = { window: {} };
+  vm.default.runInNewContext(m[1], ctx);
+  const gr = ctx.window.GRAMMAR_RICH;
+  const df = ctx.window.DOMAIN_GRAMMAR_FORMULAS;
+  assert.equal(Object.keys(gr).length, 45, 'expected 45 grammar lessons');
+  for (let lv = 1; lv <= 3; lv++) {
+    for (let n = 1; n <= 15; n++) {
+      const e = gr[`${lv}-${n}`];
+      assert.ok(e && e.title, `missing title ${lv}-${n}`);
+      assert.ok(Array.isArray(e.formula) && e.formula.length >= 2, `missing formula ${lv}-${n}`);
+      assert.ok(Array.isArray(e.rules) && e.rules.length >= 2, `missing rules ${lv}-${n}`);
+      assert.ok(Array.isArray(e.examples) && e.examples.length >= 2, `missing examples ${lv}-${n}`);
+      for (const ex of e.examples) {
+        assert.ok(ex.hanzi && ex.pinyin && ex.arabic, `incomplete example ${lv}-${n}`);
+      }
+      assert.ok(e.watchOut && e.watchOut.wrong && e.watchOut.right && e.watchOut.note, `missing watchOut ${lv}-${n}`);
+    }
+  }
+  const domainIds = ['greetings','family','travel','daily','sport','weather','food','shopping','time','study','health','places','feelings','everyday','workplace','culture','relationships'];
+  assert.equal(Object.keys(df).length, 17, 'expected 17 domain formulas');
+  for (const id of domainIds) {
+    assert.ok(df[id] && df[id].formula.length >= 2 && df[id].rules.length >= 2 && df[id].watchOut, `incomplete domain grammar ${id}`);
+  }
 });

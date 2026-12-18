@@ -7532,5 +7532,1644 @@ setTimeout(function(){
 })();
 
 </script>
+
+<style id="learnhsk-grammar-v3">
+/* =========================================================================
+   LearnHSK Grammar System v3 — Visual Formulas, Numbered Rule Cards,
+   Interactive Example Stage, Calm Watch-Out Card, Compact 1-15 Station Rail
+   Coherent Light & Dark Parity · Responsive 320px / 390px / 1280px
+   ========================================================================= */
+
+#guideView { padding-bottom: 24px !important; }
+#guideView .card.gr-legacy-card { display: none !important; }
+#guideView .session-title { color: var(--v2-ink) !important; font-weight: 800 !important; }
+#guideView .btn-ghost,
+body.dark-mode #guideView .btn-ghost,
+body.dark-mode .btn-ghost {
+  background: var(--v2-soft) !important;
+  color: var(--v2-ink) !important;
+  border: 1px solid var(--v2-line-strong) !important;
+  box-shadow: none !important;
+  transition: none !important;
+}
+body.dark-mode .btn-secondary,
+body.dark-mode .gr-actions .btn-secondary {
+  background: var(--v2-surface) !important;
+  color: var(--v2-ink) !important;
+  border: 1.5px solid var(--v2-line-strong) !important;
+  box-shadow: 0 2px 0 var(--v2-line) !important;
+  transition: none !important;
+}
+.gr-actions .btn-secondary { flex: 1 1 150px; }
+
+/* Shell: 2-Column Balanced on Desktop, Clean Vertical Flow on Mobile */
+.gr-shell {
+  display: grid;
+  gap: 16px;
+}
+.gr-shell > * { min-width: 0; }
+@media (min-width: 960px) {
+  .gr-shell {
+    grid-template-columns: 310px minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+  }
+  .gr-rail-col { position: sticky; top: 70px; }
+}
+
+/* Rail Card */
+.gr-rail-card {
+  background: var(--v2-surface);
+  border: 1px solid var(--v2-line);
+  border-radius: var(--v2-r-lg);
+  padding: 16px;
+  box-shadow: var(--v2-shadow-sm);
+}
+.gr-lvl-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  background: var(--v2-soft);
+  border: 1px solid var(--v2-line);
+  border-radius: 13px;
+  padding: 4px;
+  margin-bottom: 12px;
+}
+.gr-lvl-tab {
+  min-height: 40px;
+  border-radius: 9px;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: .82rem;
+  color: var(--v2-ink2);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.gr-lvl-tab.active[data-gl="1"] { background: var(--v2-coral); color: #fff; }
+.gr-lvl-tab.active[data-gl="2"] { background: var(--v2-jade); color: #fff; }
+.gr-lvl-tab.active[data-gl="3"] { background: var(--v2-amber); color: #fff; }
+
+.gr-rail-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: .78rem;
+  font-weight: 700;
+  color: var(--v2-ink2);
+  margin-bottom: 8px;
+}
+.gr-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--v2-soft);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+.gr-progress-track > i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--v2-jade);
+}
+
+/* Compact 5×3 Numbered Lesson Stations (1–15) */
+.gr-stations {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 7px;
+}
+.gr-station {
+  position: relative;
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1.5px solid var(--v2-line);
+  background: var(--v2-surface);
+  color: var(--v2-ink2);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: .9rem;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: border-color .14s ease, background .14s ease, transform .12s ease;
+}
+.gr-station:hover { border-color: var(--v2-line-strong); transform: translateY(-1px); }
+.gr-station.is-done {
+  border-color: var(--v2-jade);
+  background: var(--v2-jade-soft);
+  color: var(--v2-jade);
+}
+.gr-station.is-next::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  inset-inline-end: 5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gl-c, var(--v2-coral));
+}
+.gr-station.is-active {
+  background: var(--gl-c, var(--v2-coral));
+  border-color: var(--gl-c, var(--v2-coral));
+  color: #fff;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--gl-c, var(--v2-coral)) 70%, #000);
+}
+.gr-station.is-active::after { display: none; }
+
+.gr-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--v2-line);
+  font-size: .72rem;
+  color: var(--v2-ink2);
+  font-weight: 600;
+}
+.gr-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.gr-legend i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+.gr-rail-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+.gr-rail-nav button {
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--v2-line);
+  background: var(--v2-soft);
+  color: var(--v2-ink);
+  font-family: inherit;
+  font-weight: 700;
+  font-size: .82rem;
+  cursor: pointer;
+}
+.gr-rail-nav button:disabled { opacity: .42; cursor: not-allowed; }
+
+/* ========== Shared Interactive Grammar Deck (All 3 Surfaces) ========== */
+.gr-deck {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+/* Header Card */
+.gr-head {
+  background: var(--v2-surface);
+  border: 1.5px solid color-mix(in srgb, var(--gr-c, var(--v2-coral)) 26%, var(--v2-line));
+  border-radius: var(--v2-r-lg);
+  padding: 16px 18px;
+  box-shadow: var(--v2-shadow-sm);
+}
+.gr-head-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.gr-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.gr-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: .74rem;
+  font-weight: 800;
+  background: var(--gr-bg, var(--v2-coral-soft));
+  color: var(--gr-c, var(--v2-coral));
+}
+.gr-mastery {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: .74rem;
+  font-weight: 700;
+  background: var(--v2-soft);
+  color: var(--v2-ink2);
+}
+.gr-mastery.ok { background: var(--v2-jade-soft); color: var(--v2-jade); }
+.gr-fav-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--v2-line);
+  background: var(--v2-soft);
+  color: var(--v2-ink2);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.gr-fav-btn[aria-pressed="true"] {
+  background: var(--v2-amber-soft);
+  border-color: var(--v2-amber);
+  color: var(--v2-amber);
+}
+.gr-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--v2-ink);
+}
+
+/* Visual Formula Card */
+.gr-formula-card {
+  background: var(--v2-surface);
+  border: 1px solid var(--v2-line);
+  border-radius: var(--v2-r-md);
+  padding: 14px 16px;
+  box-shadow: var(--v2-shadow-sm);
+}
+.gr-kicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: .76rem;
+  font-weight: 800;
+  color: var(--v2-plum);
+  margin-bottom: 10px;
+}
+.gr-kicker-l { display: inline-flex; align-items: center; gap: 6px; }
+.gr-kicker-hint { font-weight: 600; color: var(--v2-ink3); font-size: .7rem; }
+.gr-formula-track {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px 10px;
+  border-radius: 14px;
+  background: var(--v2-soft);
+  border: 1px dashed var(--v2-line-strong);
+}
+.gr-tok {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 11px;
+  font-weight: 800;
+  font-size: .86rem;
+  line-height: 1.25;
+}
+.gr-tok.key {
+  background: var(--v2-plum-soft);
+  border: 1.5px solid color-mix(in srgb, var(--v2-plum) 42%, transparent);
+  color: var(--v2-plum);
+  font-family: var(--v2-font-zh);
+  font-size: 1.05rem;
+}
+.gr-tok.key small {
+  font-family: var(--v2-font-ar);
+  font-size: .68rem;
+  font-weight: 700;
+  opacity: .9;
+}
+.gr-tok.slot {
+  background: var(--v2-sky-soft);
+  border: 1px solid color-mix(in srgb, var(--v2-sky) 30%, transparent);
+  color: var(--v2-sky);
+  direction: rtl;
+}
+.gr-tok.opt {
+  background: var(--v2-surface);
+  border: 1.5px dashed var(--v2-line-strong);
+  color: var(--v2-ink2);
+  font-weight: 700;
+  font-size: .8rem;
+}
+.gr-tok.op {
+  padding: 0 2px;
+  color: var(--v2-ink3);
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+/* Numbered Focused Rule Cards */
+.gr-rules { display: grid; gap: 10px; }
+.gr-rule {
+  background: var(--v2-surface);
+  border: 1px solid var(--v2-line);
+  border-radius: var(--v2-r-md);
+  padding: 13px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  box-shadow: var(--v2-shadow-sm);
+}
+.gr-rule-num {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: var(--v2-sky-soft);
+  color: var(--v2-sky);
+  font-weight: 800;
+  font-size: .85rem;
+}
+.gr-rule-body { flex: 1; min-width: 0; }
+.gr-rule-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 800;
+  font-size: .92rem;
+  color: var(--v2-ink);
+  margin-bottom: 3px;
+}
+.gr-rule-head svg { width: 16px; height: 16px; color: var(--v2-sky); flex-shrink: 0; }
+.gr-rule-txt { font-size: .84rem; color: var(--v2-ink2); line-height: 1.6; margin: 0; }
+.gr-chip {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 5px 11px;
+  border-radius: 10px;
+  background: var(--v2-soft);
+  border: 1px solid var(--v2-line);
+}
+.gr-chip .zh { font-family: var(--v2-font-zh); font-weight: 700; font-size: 1rem; color: var(--v2-ink); }
+.gr-chip .py { font-size: .78rem; color: var(--v2-amber); font-weight: 700; }
+
+/* Interactive Example Stage */
+.gr-stage {
+  background: var(--v2-surface);
+  border: 1.5px solid color-mix(in srgb, var(--v2-sky) 28%, var(--v2-line));
+  border-radius: var(--v2-r-lg);
+  padding: 16px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--v2-shadow-sm);
+}
+.gr-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--v2-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--v2-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+  opacity: .14;
+  pointer-events: none;
+}
+.gr-stage > * { position: relative; z-index: 1; }
+.gr-stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.gr-stage-lbl {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .76rem;
+  font-weight: 800;
+  color: var(--v2-sky);
+}
+.gr-ex-tabs { display: inline-flex; gap: 4px; flex-wrap: wrap; }
+.gr-ex-tab {
+  min-height: 36px;
+  min-width: 44px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--v2-line);
+  background: var(--v2-soft);
+  color: var(--v2-ink2);
+  font-family: inherit;
+  font-size: .74rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.gr-ex-tab.active {
+  background: var(--v2-sky);
+  border-color: var(--v2-sky);
+  color: #fff;
+}
+.gr-ex-hz {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: center;
+  font-family: var(--v2-font-zh-serif);
+  font-size: clamp(1.55rem, 6.2vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--v2-ink);
+  margin: 6px 0 4px;
+}
+.gr-ex-py {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: center;
+  font-size: .96rem;
+  font-weight: 700;
+  color: var(--v2-amber);
+  margin: 0 0 6px;
+}
+.gr-ex-ar {
+  font-size: .98rem;
+  font-weight: 700;
+  color: var(--v2-ink);
+  margin: 0 0 14px;
+}
+.gr-listen-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--v2-sky) 35%, var(--v2-line));
+  background: var(--v2-sky-soft);
+  color: var(--v2-sky);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: .88rem;
+  cursor: pointer;
+}
+.gr-listen-btn:hover { background: var(--v2-sky); color: #fff; }
+
+/* Calm Watch-Out Card */
+.gr-watchout {
+  background: var(--v2-amber-soft);
+  border: 1px solid color-mix(in srgb, var(--v2-amber) 34%, var(--v2-line));
+  border-radius: var(--v2-r-md);
+  padding: 13px 15px;
+}
+.gr-watch-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .8rem;
+  font-weight: 800;
+  color: var(--v2-amber);
+  margin-bottom: 8px;
+}
+.gr-compare {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  direction: ltr;
+  unicode-bidi: isolate;
+  justify-content: flex-start;
+  margin-bottom: 6px;
+}
+.gr-bad, .gr-good {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 9px;
+  font-family: var(--v2-font-zh);
+  font-weight: 700;
+  font-size: .95rem;
+}
+.gr-bad {
+  background: color-mix(in srgb, var(--v2-err) 12%, var(--v2-surface));
+  color: var(--v2-err);
+  text-decoration: line-through;
+}
+.gr-good {
+  background: var(--v2-jade-soft);
+  color: var(--v2-jade);
+}
+.gr-watch-note {
+  margin: 0;
+  font-size: .82rem;
+  color: var(--v2-ink);
+  line-height: 1.55;
+}
+
+/* Primary Practice Action Footer */
+.gr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.gr-actions .v2-cta { flex: 1 1 200px; min-height: 48px !important; }
+.gr-actions .btn-secondary { min-height: 48px !important; padding: 0 16px !important; }
+
+/* Respect Global Pinyin Toggle inside Grammar */
+body.hide-pinyin .gr-ex-py,
+body.hide-pinyin .gr-chip .py,
+body.hide-pinyin .gr-tok.key small { display: none !important; }
+body.hide-pinyin .gr-ex-py.reveal-temp { display: block !important; }
+
+@media (max-width: 350px) {
+  .gr-stations { gap: 5px; }
+  .gr-station { min-height: 44px; font-size: .84rem; border-radius: 10px; }
+  .gr-formula-track { padding: 10px 6px; gap: 5px; }
+  .gr-tok { padding: 5px 8px; font-size: .78rem; }
+  .gr-tok.key { font-size: .92rem; }
+  .gr-head, .gr-formula-card, .gr-stage { padding: 12px; }
+  .gr-kicker-hint { display: none; }
+}
+
+</style>
+<script id="learnhsk-grammar-data-v3">
+/* LearnHSK Structured Grammar Dataset — 45 Lessons (HSK 1–3) + 17 Domains.
+   Original explanations, accurate Hanzi & Pinyin tone marks, isolated formula slots,
+   switchable examples, and calm watch-out comparisons. */
+(function(){
+'use strict';
+
+const S = (t, k, py) => ({ t, k, py: py || '' });
+const K = (t, py) => S(t, 'key', py);
+const L = (t) => S(t, 'slot');
+const O = (t) => S(t, 'op');
+const P = (t, py) => S(t, 'opt', py);
+const R = (head, body, zh, py) => ({ head, body, zh: zh || '', py: py || '' });
+const E = (hanzi, pinyin, arabic) => ({ hanzi, pinyin, arabic });
+const W = (wrong, right, py, note) => ({ wrong, right, py, note });
+
+const GRAMMAR_RICH = {
+  /* ==================== HSK 1 (1–15) ==================== */
+  '1-1': {
+    title: 'ترتيب الجملة والتحيات الأساسية',
+    formula: [L('الفاعل'), O('+'), L('الفعل'), O('+'), L('المفعول')],
+    rules: [
+      R('ترتيب ثابت وواضح', 'تأتي الجملة الصينية عادة بترتيب فاعل ثم فعل ثم مفعول، فلا يسبق الفعل الفاعل في الجملة الخبرية.', '你是学生。', 'nǐ shì xuéshēng'),
+      R('الفرق بين المخاطب العادي والاحترام', 'تُستخدم للمقربين والأصدقاء، أما صيغة الاحترام فتُستخدم مع الأساتذة وكبار السن أو في المواقف الرسمية.', '你好 / 您好', 'nǐ hǎo / nín hǎo'),
+      R('الجمع بإضافة لاحقة الضمائر', 'تُجمع ضمائر الأشخاص بإضافة اللاحقة مباشرة بعد الضمير المفرد.', '你 → 你们 · 我 → 我们', 'nǐmen · wǒmen')
+    ],
+    examples: [
+      E('你好！我是学生。', 'nǐ hǎo! wǒ shì xuéshēng.', 'مرحبًا! أنا طالب.'),
+      E('您好！欢迎你们。', 'nín hǎo! huānyíng nǐmen.', 'مرحبًا بحضرتك! أهلًا بكم.')
+    ],
+    watchOut: W('您们', '你们 / 各位', 'nǐmen / gèwèi', 'في الاستعمال القياسي لا تُجمع صيغة الاحترام بـ 们؛ استخدم 你们 أو 各位 للجمع.')
+  },
+  '1-2': {
+    title: 'الشكر والاعتذار والنفي بـ 不',
+    formula: [L('الفاعل'), O('+'), K('不', 'bù'), O('+'), L('فعل أو صفة')],
+    rules: [
+      R('أداة النفي للحاضر والمستقبل', 'توضع قبل الفعل أو الصفة مباشرة لنفي الفعل المعتاد أو الصفة أو الرغبة.', '不忙 · 不去', 'bù máng · bú qù'),
+      R('تغير نغمة 不', 'تتحول نغمتها من الرابعة إلى الثانية قبل مقطع يحمل النغمة الرابعة لتسهيل النطق.', '不是 → bú shì', 'bú shì'),
+      R('ثنائيات المجاملة اليومية', 'ردود ثابتة تُحفظ كوحدات كاملة في المحادثة اليومية.', '谢谢 ↔ 不客气 · 对不起 ↔ 没关系', 'xièxie · bú kèqi')
+    ],
+    examples: [
+      E('对不起，我今天不去。', 'duìbuqǐ, wǒ jīntiān bú qù.', 'آسف، لن أذهب اليوم.'),
+      E('谢谢你！—— 不客气。', 'xièxie nǐ! — bú kèqi.', 'شكرًا لك! — عفوًا.')
+    ],
+    watchOut: W('我没学生。', '我不是学生。', 'wǒ bú shì xuéshēng', 'الفعل 是 يُنفى دائمًا بـ 不 وليس بـ 没.')
+  },
+  '1-3': {
+    title: 'السؤال بـ 吗 و 什么',
+    formula: [L('جملة خبرية'), O('+'), K('吗', 'ma'), O('？')],
+    rules: [
+      R('سؤال نعم / لا', 'أضف الأداة في نهاية الجملة الخبرية دون تغيير ترتيب كلماتها.', '你是老师吗？', 'nǐ shì lǎoshī ma?'),
+      R('السؤال عن الشيء بـ 什么', 'توضع في نفس موضع الإجابة داخل الجملة، دون إعادة تقديمها أول الكلام.', '你叫什么名字？', 'nǐ jiào shénme míngzi?'),
+      R('الاسم بـ 叫', 'تُستخدم مع الاسم الأول أو الاسم الكامل، وغالبًا مع الأشخاص.', '我叫王明。', 'wǒ jiào Wáng Míng')
+    ],
+    examples: [
+      E('你叫什么名字？', 'nǐ jiào shénme míngzi?', 'ما اسمك؟'),
+      E('你是中国学生吗？', 'nǐ shì Zhōngguó xuéshēng ma?', 'هل أنت طالب صيني؟')
+    ],
+    watchOut: W('你叫什么名字吗？', '你叫什么名字？', 'nǐ jiào shénme míngzi?', 'لا تجمع أداة الاستفهام 什么 مع 吗 في نفس السؤال.')
+  },
+  '1-4': {
+    title: 'الملكية بـ 的 والسؤال بـ 谁 / 哪',
+    formula: [L('المالك'), O('+'), K('的', 'de'), O('+'), L('المملوك')],
+    rules: [
+      R('الربط بين المالك والمملوك', 'يأتي المالك أولًا ثم الأداة ثم الاسم المملوك.', '我的书 · 老师的杯子', 'wǒ de shū'),
+      R('السؤال عن الشخص بـ 谁', 'توضع مكان الشخص الذي نسأل عنه مباشرة.', '他是谁？', 'tā shì shéi?'),
+      R('الاختيار بـ 哪 + كلمة عد', 'للسؤال عن أي بلد أو أي شخص مع كلمة قياس عند الحاجة.', '哪国人？', 'nǎ guó rén?')
+    ],
+    examples: [
+      E('她是我的中文老师。', 'tā shì wǒ de Zhōngwén lǎoshī.', 'هي معلمتي للغة الصينية.'),
+      E('你是哪国人？', 'nǐ shì nǎ guó rén?', 'من أي بلد أنت؟')
+    ],
+    watchOut: W('书的我', '我的书', 'wǒ de shū', 'على عكس العربية، يأتي المالك قبل المملوك في الصينية.')
+  },
+  '1-5': {
+    title: 'الوجود والعدد بـ 有 / 几 / 岁',
+    formula: [L('المكان أو الشخص'), O('+'), K('有', 'yǒu'), O('+'), L('العدد'), O('+'), L('كلمة قياس'), O('+'), L('الاسم')],
+    rules: [
+      R('التعبير عن الملكية أو الوجود', 'يأتي قبلها الشخص أو المكان ويدل على أن الشيء موجود لديه أو فيه.', '我家有四口人。', 'wǒ jiā yǒu sì kǒu rén'),
+      R('السؤال عن عدد صغير بـ 几', 'تُستخدم غالبًا للأعداد القليلة (أقل من 10) وتحتاج كلمة قياس بعدها.', '几口人？ · 几本书？', 'jǐ kǒu rén'),
+      R('ذكر العمر بـ 岁', 'تأتي بعد الرقم مباشرة دون فعل 是 في الجملة.', '我今年二十岁。', 'wǒ jīnnián èrshí suì')
+    ],
+    examples: [
+      E('你家有几口人？', 'nǐ jiā yǒu jǐ kǒu rén?', 'كم فردًا في أسرتك؟'),
+      E('我今年二十岁。', 'wǒ jīnnián èrshí suì.', 'عمري عشرون سنة هذا العام.')
+    ],
+    watchOut: W('我是二十岁。', '我二十岁。', 'wǒ èrshí suì', 'لا يُستخدم الفعل 是 مع العمر في الصينية.')
+  },
+  '1-6': {
+    title: 'القدرة المكتسبة بـ 会 والسؤال بـ 怎么',
+    formula: [L('الفاعل'), O('+'), K('会', 'huì'), O('+'), L('الفعل'), O('+'), P('المفعول')],
+    rules: [
+      R('مهارة متعلمة بالتدريب', 'تعبر عن قدرة اكتسبتها بالتعلم مثل القيادة أو القراءة أو التحدث بالصينية.', '我会写汉字。', 'wǒ huì xiě Hànzì'),
+      R('النفي بـ 不会', 'تُنفى دائمًا بالأداة 不 للدلالة على عدم تعلم المهارة بعد.', '我不会做中国菜。', 'wǒ bú huì zuò Zhōngguó cài'),
+      R('السؤال عن الطريقة بـ 怎么', 'توضع قبل الفعل لتسأل كيف يتم نطقه أو كتابته أو تنفيذه.', '这个字怎么读？', 'zhège zì zěnme dú?')
+    ],
+    examples: [
+      E('你会说汉语吗？', 'nǐ huì shuō Hànyǔ ma?', 'هل تجيد التحدث بالصينية؟'),
+      E('请问，这个字怎么写？', 'qǐngwèn, zhège zì zěnme xiě?', 'من فضلك، كيف يُكتب هذا الرمز؟')
+    ],
+    watchOut: W('这个字读怎么？', '这个字怎么读？', 'zhège zì zěnme dú?', 'تأتي 怎么 قبل الفعل لا بعده.')
+  },
+  '1-7': {
+    title: 'التاريخ واليوم بـ 月 / 号 / 星期',
+    formula: [L('السنة 年'), O('+'), K('月', 'yuè'), O('+'), K('号', 'hào'), O('+'), P('星期 + رقم', 'xīngqī')],
+    rules: [
+      R('من الأكبر إلى الأصغر', 'تبدأ التواريخ الصينية بالسنة ثم الشهر ثم اليوم ثم يوم الأسبوع.', '2026年12月19日', 'èr líng èr liù nián'),
+      R('أيام الأسبوع بالأرقام', 'تُبنى الأيام بالرقم من 1 إلى 6، ويوم الأحد بـ 日 أو 天.', '星期一 · 星期天', 'xīngqīyī · xīngqītiān'),
+      R('حذف فعل الربط', 'تُقال الجمل الزمنية غالبًا دون فعل 是.', '今天星期五。', 'jīntiān xīngqīwǔ')
+    ],
+    examples: [
+      E('今天几月几号？', 'jīntiān jǐ yuè jǐ hào?', 'ما تاريخ اليوم؟'),
+      E('明天是星期六，我去学校。', 'míngtiān shì xīngqīliù, wǒ qù xuéxiào.', 'غدًا السبت، سأذهب إلى المدرسة.')
+    ],
+    watchOut: W('星期七', '星期天 / 星期日', 'xīngqītiān / xīngqīrì', 'لا يُقال 星期七 ليوم الأحد؛ الصحيح هو 星期天 أو 星期日.')
+  },
+  '1-8': {
+    title: 'الرغبة بـ 想 والسعر بـ 多少 / 块',
+    formula: [L('الفاعل'), O('+'), K('想', 'xiǎng'), O('+'), L('الفعل'), O('+'), L('الشيء')],
+    rules: [
+      R('التعبير اللطيف عن الرغبة', 'توضع قبل الفعل وتعني أرغب في أو أود أن.', '我想买茶。', 'wǒ xiǎng mǎi chá'),
+      R('السؤال عن السعر والكمية الكبيرة', 'تُستخدم للسؤال عن الأثمان أو الأرقام الأكبر من 10.', '这个多少钱？', 'zhège duōshao qián?'),
+      R('وحدة العملة في الحديث', 'تُستعمل في الكلام اليومي بدل 元 الرسمية.', '二十五块', 'èrshíwǔ kuài')
+    ],
+    examples: [
+      E('你想喝什么？我想喝水。', 'nǐ xiǎng hē shénme? wǒ xiǎng hē shuǐ.', 'ماذا ترغب أن تشرب؟ أريد شرب الماء.'),
+      E('这个杯子多少钱？十块。', 'zhège bēizi duōshao qián? shí kuài.', 'كم سعر هذا الكوب؟ عشرة يوان.')
+    ],
+    watchOut: W('我买想书。', '我想买书。', 'wǒ xiǎng mǎi shū', 'فعل الرغبة 想 يسبق الفعل الأساسي مباشرة.')
+  },
+  '1-9': {
+    title: 'المكان بـ 在 واتجاهات الموضع',
+    formula: [L('الشخص / الشيء'), O('+'), K('在', 'zài'), O('+'), L('المرجع'), O('+'), L('الجهة')],
+    rules: [
+      R('الوجود في مكان', 'تعمل كفعل بمعنى يوجد في، ويأتي بعدها المكان مباشرة.', '小猫在椅子下面。', 'xiǎo māo zài yǐzi xiàmiàn'),
+      R('اتجاه الموضع بعد الاسم', 'على عكس العربية، كلمات فوق وتحت وداخل تأتي بعد الاسم.', '桌子上 · 房间里', 'zhuōzi shàng · fángjiān lǐ'),
+      R('السؤال عن المكان بـ 哪儿', 'توضع في موضع المكان الذي نسأل عنه.', '他在哪儿？', 'tā zài nǎr?')
+    ],
+    examples: [
+      E('我的手机在哪儿？', 'wǒ de shǒujī zài nǎr?', 'أين هاتفي؟'),
+      E('它在桌子上面。', 'tā zài zhuōzi shàngmiàn.', 'إنه فوق الطاولة.')
+    ],
+    watchOut: W('在上面桌子', '在桌子上面', 'zài zhuōzi shàngmiàn', 'اتجاه المكان (上面/下面/里面) يأتي بعد الاسم لا قبله.')
+  },
+  '1-10': {
+    title: 'النفي بـ 没 والإذن والقدرة بـ 能',
+    formula: [L('الفاعل'), O('+'), K('没(有)', 'méi yǒu'), O('+'), L('فعل ماضٍ أو اسم')],
+    rules: [
+      R('نفي الملكية والحدث الماضي', 'تُستخدم دائمًا لنفي 有 ولنفي وقوع فعل في الماضي.', '我没去 · 没有钱', 'wǒ méi qù · méiyǒu qián'),
+      R('طلب الإذن والقدرة الظرفية بـ 能', 'تُسأل بها عن السماح أو إمكانية القيام بالفعل حسب الظرف.', '我能坐这儿吗？', 'wǒ néng zuò zhèr ma?'),
+      R('التمييز بين 不 و 没', '不 للعادات والحاضر والرغبات، و没 لـ 有 وللأفعال التي لم تحصل بعد.', '不喝 ≠ 没喝', 'bù hē ≠ méi hē')
+    ],
+    examples: [
+      E('我今天没买水果。', 'wǒ jīntiān méi mǎi shuǐguǒ.', 'لم أشترِ فاكهة اليوم.'),
+      E('请问，我能坐这儿吗？', 'qǐngwèn, wǒ néng zuò zhèr ma?', 'من فضلك، هل أستطيع الجلوس هنا؟')
+    ],
+    watchOut: W('我不有电脑。', '我没有电脑。', 'wǒ méiyǒu diànnǎo', 'الفعل 有 يُنفى دائمًا بـ 没 وليس بـ 不.')
+  },
+  '1-11': {
+    title: 'الوقت بـ 点 / 分 ووقت الحدث بـ 时候',
+    formula: [L('الفاعل'), O('+'), L('الوقت'), O('+'), L('الفعل'), O('+'), P('المفعول')],
+    rules: [
+      R('الساعة والدقيقة', 'تأتي الساعة أولًا ثم الدقيقة أو 半 للنصف.', '三点半 · 八点十五分', 'sān diǎn bàn'),
+      R('توقيت الفعل قبل الفعل', 'الزمن المحدد يسبق الفعل دائمًا (بعد الفاعل أو أول الجملة).', '我们中午吃饭。', 'wǒmen zhōngwǔ chī fàn'),
+      R('عبارة عندما بـ ……的时候', 'تُختم الجملة الزمنية بـ 的时候 لتعني في وقت حدوث كذا.', '下雨的时候', 'xià yǔ de shíhou')
+    ],
+    examples: [
+      E('现在几点？现在九点半。', 'xiànzài jǐ diǎn? xiànzài jiǔ diǎn bàn.', 'كم الساعة الآن؟ الآن التاسعة والنصف.'),
+      E('你什么时候回家？', 'nǐ shénme shíhou huí jiā?', 'متى تعود إلى البيت؟')
+    ],
+    watchOut: W('我们吃饭中午。', '我们中午吃饭。', 'wǒmen zhōngwǔ chī fàn', 'الوقت يأتي قبل الفعل لا في آخر الجملة.')
+  },
+  '1-12': {
+    title: 'الطقس والمبالغة بـ 太……了',
+    formula: [K('太', 'tài'), O('+'), L('الصفة'), O('+'), K('了', 'le'), O('！')],
+    rules: [
+      R('التعجب والمبالغة', 'تحيط بالصفة لتعطي معنى جدًا أو أكثر من اللازم.', '太冷了！ · 太好了！', 'tài lěng le · tài hǎo le'),
+      R('السؤال عن الحال والطقس بـ 怎么样', 'تأتي في نهاية الجملة للسؤال عن رأيك أو حالة الطقس.', '今天天气怎么样？', 'jīntiān tiānqì zěnmeyàng?'),
+      R('نفي 太 دون 了', 'عند النفي بـ 不太 لا تُضاف 了 في النهاية.', '不太热', 'bú tài rè')
+    ],
+    examples: [
+      E('今天天气怎么样？太冷了！', 'jīntiān tiānqì zěnmeyàng? tài lěng le!', 'كيف الطقس اليوم؟ بارد جدًا!'),
+      E('这个菜不太辣。', 'zhège cài bú tài là.', 'هذا الطبق ليس حارًا جدًا.')
+    ],
+    watchOut: W('不太冷了。', '不太冷。', 'bú tài lěng', 'في صيغة النفي 不太 تُحذف 了 في نهاية الجملة.')
+  },
+  '1-13': {
+    title: 'الأفعال المتسلسلة والاقتراح بـ 吧',
+    formula: [L('الفاعل'), O('+'), L('فعل 1'), O('+'), L('فعل 2'), O('+'), P('吧', 'ba')],
+    rules: [
+      R('فعلان متتاليان بنفس الفاعل', 'يُرتَّبان حسب التسلسل الزمني أو الغاية دون أداة عطف.', '去学校学习', 'qù xuéxiào xuéxí'),
+      R('تلطيف الاقتراح بـ 吧', 'تُضاف في نهاية الجملة لجعل الطلب أو الاقتراح أكثر ودًا.', '我们走吧！', 'wǒmen zǒu ba'),
+      R('الاتصال بشخص بـ 给……打电话', 'يأتي الشخص بعد 给 ثم عبارة الاتصال.', '给我打电话', 'gěi wǒ dǎ diànhuà')
+    ],
+    examples: [
+      E('下午我去商店买东西。', 'xiàwǔ wǒ qù shāngdiàn mǎi dōngxi.', 'مساءً أذهب إلى المتجر لشراء أشياء.'),
+      E('晚上给我打电话吧。', 'wǎnshang gěi wǒ dǎ diànhuà ba.', 'اتصل بي في المساء من فضلك.')
+    ],
+    watchOut: W('打电话给我', '给我打电话', 'gěi wǒ dǎ diànhuà', 'المستقبل بعد 给 يأتي قبل الفعل 打电话 في التركيب القياسي.')
+  },
+  '1-14': {
+    title: 'الكمية بـ 一点儿 / 不少 / 都',
+    formula: [L('الفاعل (جمع)'), O('+'), K('都', 'dōu'), O('+'), L('الفعل أو الصفة')],
+    rules: [
+      R('الشمول بـ 都', 'تأتي بعد الفاعل الجمعي وقبل الفعل أو الصفة مباشرة.', '他们都是学生。', 'tāmen dōu shì xuéshēng'),
+      R('القليل مع الأسماء غير المعدودة', 'تأتي قبل الاسم لتفيد قدرًا قليلًا أو مع الصفة للمقارنة.', '一点儿水 · 一点儿水果', 'yìdiǎnr shuǐ'),
+      R('الكمية الكافية بـ 不少', 'تفيد عددًا لا بأس به أو كثيرًا قبل الاسم.', '不少朋友', 'bùshǎo péngyou')
+    ],
+    examples: [
+      E('这些衣服都很漂亮。', 'zhèxiē yīfu dōu hěn piàoliang.', 'كل هذه الملابس جميلة جدًا.'),
+      E('我买了一点儿水果。', 'wǒ mǎi le yìdiǎnr shuǐguǒ.', 'اشتريت قليلًا من الفاكهة.')
+    ],
+    watchOut: W('都他们是学生。', '他们都是学生。', 'tāmen dōu shì xuéshēng', 'الأداة 都 تأتي دائمًا بعد الاسم/الضمير لا قبله.')
+  },
+  '1-15': {
+    title: 'إتمام الحدث بـ 了 والمصاحبة بـ 一起',
+    formula: [L('الفاعل'), O('+'), K('一起', 'yìqǐ'), O('+'), L('الفعل'), O('+'), P('了', 'le')],
+    rules: [
+      R('علامة الإتمام والتغير بـ 了', 'بعد الفعل تدل على إتمام الحدث، وفي آخر الجملة تدل على وضع جديد.', '我认识他了。', 'wǒ rènshi tā le'),
+      R('العمل المشترك بـ 一起', 'توضع قبل الفعل مباشرة مع فاعل جمعي.', '我们一起吃饭吧。', 'wǒmen yìqǐ chī fàn ba'),
+      R('سماع شيء بـ 听', 'يتبعها الشيء المسموع مباشرة مثل الموسيقى أو الدرس.', '听音乐', 'tīng yīnyuè')
+    ],
+    examples: [
+      E('我们一起去饭店吧。', 'wǒmen yìqǐ qù fàndiàn ba.', 'لنذهب معًا إلى المطعم.'),
+      E('我看了那个电影了。', 'wǒ kàn le nàge diànyǐng le.', 'لقد شاهدت ذلك الفيلم.')
+    ],
+    watchOut: W('我没看了书。', '我没看书。', 'wǒ méi kàn shū', 'عند النفي بـ 没 تُحذف 了 من بعد الفعل.')
+  },
+
+  /* ==================== HSK 2 (1–15) ==================== */
+  '2-1': {
+    title: 'الرغبة والتفضيل والرأي (要 / 最 / 觉得)',
+    formula: [L('الفاعل'), O('+'), K('要 / 最 / 觉得', 'yào / zuì / juéde'), O('+'), L('فعل أو صفة')],
+    rules: [
+      R('النية والمستقبل بـ 要', 'قبل الفعل تعني يريد بحزم أو ينوي أن يفعل قريبًا.', '我明天要去北京。', 'wǒ míngtiān yào qù Běijīng'),
+      R('التفضيل المطلق بـ 最', 'توضع قبل الصفة أو فعل الشعور لتعطيه معنى الأكثر.', '最好 · 最喜欢', 'zuì hǎo · zuì xǐhuan'),
+      R('إبداء الرأي بـ 觉得', 'يتبعها وصف أو جملة كاملة تعبّر عن انطباعك.', '我觉得这个不错。', 'wǒ juéde zhège búcuò')
+    ],
+    examples: [
+      E('我明天要去北京旅游。', 'wǒ míngtiān yào qù Běijīng lǚyóu.', 'سأذهب إلى بكين للسياحة غدًا.'),
+      E('我觉得她是最好的老师。', 'wǒ juéde tā shì zuì hǎo de lǎoshī.', 'أرى أنها أفضل معلمة.')
+    ],
+    watchOut: W('很最好', '最好', 'zuì hǎo', 'لا تُجمع أداة التفضيل 最 مع 很 قبل نفس الصفة.')
+  },
+  '2-2': {
+    title: 'التكرار والعادة بـ 每',
+    formula: [K('每', 'měi'), O('+'), L('فترة زمنية'), O('+'), P('都', 'dōu'), O('+'), L('الفعل')],
+    rules: [
+      R('معنى كلّ متكرر', 'تربط مع كلمات الزمن مثل يوم أو أسبوع أو سنة لتفيد التكرار.', '每天 · 每年', 'měitiān · měinián'),
+      R('التقوية الاختيارية بـ 都', 'غالبًا ما تأتي 都 بعد العبارة الزمنية لتأكيد انتظام العادة.', '每天都跑步', 'měitiān dōu pǎobù'),
+      R('الفترة الزمنية مع كلمة قياس', 'تحتاج كلمات مثل 个 مع 星期 أو 月.', '每个月 · 每个星期', 'měi gè yuè')
+    ],
+    examples: [
+      E('我每天早上都跑步。', 'wǒ měitiān zǎoshang dōu pǎobù.', 'أجري كل صباح.'),
+      E('他每个月去一次上海。', 'tā měi gè yuè qù yí cì Shànghǎi.', 'يذهب إلى شنغهاي مرة كل شهر.')
+    ],
+    watchOut: W('每星期都', '每个星期都', 'měi gè xīngqī dōu', 'الأشهر والأسابيع تحتاج كلمة القياس 个 بعد 每 بخلاف 天 و年.')
+  },
+  '2-3': {
+    title: 'الاتجاه واللون بـ 左边 / 颜色',
+    formula: [L('الاسم'), O('+'), K('在', 'zài'), O('+'), L('الجهة / اللون')],
+    rules: [
+      R('يمين ويسار المكان', 'تُستعمل لتحديد موضع الغرفة أو الشخص بالنسبة لشيء آخر.', '左边 · 右边', 'zuǒbiān · yòubiān'),
+      R('السؤال عن اللون', 'يُستخدم التركيب الثابت للسؤال عن لون أي غرض.', '这是什么颜色？', 'zhè shì shénme yánsè?'),
+      R('وصف الشيء باللون', 'يأتي اللون قبل الاسم مباشرة (مع أو بدون 的).', '白色的衣服', 'báisè de yīfu')
+    ],
+    examples: [
+      E('你的房间在左边。', 'nǐ de fángjiān zài zuǒbiān.', 'غرفتك على اليسار.'),
+      E('这件红色的衣服很好看。', 'zhè jiàn hóngsè de yīfu hěn hǎokàn.', 'هذا الثوب الأحمر جميل جدًا.')
+    ],
+    watchOut: W('衣服红色', '红色的衣服', 'hóngsè de yīfu', 'الصفة واللون يسبقان الاسم الموصوف في الصينية.')
+  },
+  '2-4': {
+    title: 'الإتمام المؤكد بـ 已经 والمساعدة بـ 帮',
+    formula: [L('الفاعل'), O('+'), K('已经', 'yǐjīng'), O('+'), L('الفعل'), O('+'), K('了', 'le')],
+    rules: [
+      R('حدث تم بالفعل', 'تقترن الأداة غالبًا بـ 了 لتؤكد أن الشيء انتهى أو بدأ فعلًا.', '我已经吃饭了。', 'wǒ yǐjīng chī fàn le'),
+      R('مساعدة شخص بـ 帮', 'يأتي الشخص المستفيد بعد الفعل مباشرة ثم الفعل المساعد له.', '帮我拿一下', 'bāng wǒ ná yíxià'),
+      R('تلطيف الطلب بـ 一下', 'بعد الفعل تفيد القيام بالعمل قليلًا أو بلطف.', '请帮我一下。', 'qǐng bāng wǒ yíxià')
+    ],
+    examples: [
+      E('我已经开始学习中文了。', 'wǒ yǐjīng kāishǐ xuéxí Zhōngwén le.', 'لقد بدأت تعلّم الصينية بالفعل.'),
+      E('你能帮我买一瓶水吗？', 'nǐ néng bāng wǒ mǎi yì píng shuǐ ma?', 'هل يمكنك مساعدتي في شراء زجاجة ماء؟')
+    ],
+    watchOut: W('我没已经去。', '我还没去。', 'wǒ hái méi qù', 'لا تُنفى 已经 بـ 没؛ الصحيح في النفي هو 还没.')
+  },
+  '2-5': {
+    title: 'الإمكان والسماح بـ 可以 والتأجيل بـ 吧',
+    formula: [L('الفاعل'), O('+'), K('可以', 'kěyǐ'), O('+'), L('الفعل'), O('+'), P('吗 / 吧', 'ma / ba')],
+    rules: [
+      R('القدرة والسماح الودود', 'تفيد الإمكانية أو أن الأمر مسموح به ومناسب.', '我可以进来吗？', 'wǒ kěyǐ jìnlái ma?'),
+      R('الموافقة القصيرة أو الرفض', 'يُرد على السؤال بـ 可以 أو 不可以.', '可以 / 不可以', 'kěyǐ / bù kěyǐ'),
+      R('ترتيب الحدث لاحقًا بـ 以后', 'تأتي أول الجملة أو بعد الفاعل لتفيد فيما بعد.', '以后再说吧。', 'yǐhòu zài shuō ba')
+    ],
+    examples: [
+      E('我可以问一个问题吗？', 'wǒ kěyǐ wèn yígè wèntí ma?', 'هل يمكنني طرح سؤال؟'),
+      E('今天很晚了，明天再说吧。', 'jīntiān hěn wǎn le, míngtiān zài shuō ba.', 'الوقت متأخر اليوم، لنتحدث غدًا.')
+    ],
+    watchOut: W('我不可以会写', '我不会写', 'wǒ bú huì xiě', 'للمهارات المتعلَّمة استعمل 会 وليس 可以.')
+  },
+  '2-6': {
+    title: 'السبب والنتيجة والعادة بـ 经常',
+    formula: [K('因为', 'yīnwèi'), O('+'), L('السبب'), O('，'), K('所以', 'suǒyǐ'), O('+'), L('النتيجة')],
+    rules: [
+      R('ربط السبب بالنتيجة', 'يأتي السبب بعد 因为 والنتيجة بعد 所以، ويمكن الاكتفاء بواحدة منهما.', '因为下雨，所以我没去。', 'yīnwèi xiàyǔ, suǒyǐ wǒ méi qù'),
+      R('التكرار المعتاد بـ 经常', 'توضع قبل الفعل لتفيد كثيرًا أو عادة.', '我经常游泳。', 'wǒ jīngcháng yóuyǒng'),
+      R('نفي العادة بـ 不经常', 'تسبق 不 الظرف مباشرة لنفي التكرار.', '我不经常看电视。', 'wǒ bù jīngcháng kàn diànshì')
+    ],
+    examples: [
+      E('因为太忙，所以我没去。', 'yīnwèi tài máng, suǒyǐ wǒ méi qù.', 'لأنني مشغول جدًا لم أذهب.'),
+      E('他经常和朋友一起打篮球。', 'tā jīngcháng hé péngyou yìqǐ dǎ lánqiú.', 'هو يلعب كرة السلة مع أصدقائه كثيرًا.')
+    ],
+    watchOut: W('我游泳经常。', '我经常游泳。', 'wǒ jīngcháng yóuyǒng', 'الظرف 经常 يأتي قبل الفعل لا بعده.')
+  },
+  '2-7': {
+    title: 'التعبير عن المسافة بـ 离',
+    formula: [L('المكان A'), O('+'), K('离', 'lí'), O('+'), L('المكان B'), O('+'), L('قريب/بعيد أو مسافة')],
+    rules: [
+      R('الربط بين نقطتين', 'توضع بين المكانين لقياس البعد أو القرب بينهما.', '学校离我家', 'xuéxiào lí wǒ jiā'),
+      R('إضافة صفة البعد', 'تُختم الجملة بـ 很近 أو 很远 أو مسافة محددة.', '很近 · 五公里', 'hěn jìn · wǔ gōnglǐ'),
+      R('السؤال عن القرب والبعد', 'استبدل الصفة بـ 远不远؟ أو 近吗؟.', '机场离这儿远吗？', 'jīchǎng lí zhèr yuǎn ma?')
+    ],
+    examples: [
+      E('学校离我家很近。', 'xuéxiào lí wǒ jiā hěn jìn.', 'المدرسة قريبة من بيتي جدًا.'),
+      E('车站离这里远不远？', 'chēzhàn lí zhèlǐ yuǎn bù yuǎn?', 'هل المحطة بعيدة من هنا؟')
+    ],
+    watchOut: W('学校从我家很近。', '学校离我家很近。', 'xuéxiào lí wǒ jiā hěn jìn', 'للمسافة بين مكانين استخدم 离 وليس 从.')
+  },
+  '2-8': {
+    title: 'الطلب بـ 让 والتكرار المستقبلي بـ 再',
+    formula: [L('الفاعل'), O('+'), K('让', 'ràng'), O('+'), L('الشخص'), O('+'), L('الفعل')],
+    rules: [
+      R('الطلب أو السماح', 'تأتي بين الفاعل والشخص المطلوب منه تنفيذ الفعل.', '他让我等一下。', 'tā ràng wǒ děng yíxià'),
+      R('الإعادة في المستقبل بـ 再', 'تسبق الفعل وتعني مرة أخرى مستقبلًا.', '请再说一次。', 'qǐng zài shuō yí cì'),
+      R('الفرق بين 再 و 又', '再 لتكرار لم يحدث بعد، و又 لتكرار حدث بالفعل.', '再买 ≠ 又买了', 'zài mǎi ≠ yòu mǎi le')
+    ],
+    examples: [
+      E('请再说一遍，我没听懂。', 'qǐng zài shuō yí biàn, wǒ méi tīng dǒng.', 'من فضلك أعدها مرة أخرى، لم أفهم جيدًا.'),
+      E('老师让我们多读课文。', 'lǎoshī ràng wǒmen duō dú kèwén.', 'طلب منا المعلم أن نقرأ النص كثيرًا.')
+    ],
+    watchOut: W('请又说一次。', '请再说一次。', 'qǐng zài shuō yí cì', 'للطلب المستقبلي تُستخدم 再 وليس 又.')
+  },
+  '2-9': {
+    title: 'الترتيب بـ 第一 والإتمام بـ 完',
+    formula: [L('الفعل'), O('+'), K('完', 'wán'), O('+'), P('了', 'le')],
+    rules: [
+      R('الأرقام الترتيبية بـ 第', 'تسبق الرقم لتعني الأول، الثاني، الثالث...', '第一 · 第二', 'dì yī · dì èr'),
+      R('مكمل الإتمام بـ 完', 'يلتصق بعد الفعل مباشرة ليفيد أن الفعل انتهى بالكامل.', '做完 · 看完', 'zuò wán · kàn wán'),
+      R('النفي بـ 没……完', 'لبيان أنك لم تنهِ العمل بعد.', '我还没写完。', 'wǒ hái méi xiě wán')
+    ],
+    examples: [
+      E('这是我的第一本中文书。', 'zhè shì wǒ de dì yī běn Zhōngwén shū.', 'هذا أول كتاب لي باللغة الصينية.'),
+      E('我已经把作业做完了。', 'wǒ yǐjīng bǎ zuòyè zuò wán le.', 'لقد أنهيت الواجب بالفعل.')
+    ],
+    watchOut: W('我没完做。', '我没做完。', 'wǒ méi zuò wán', 'مكمل الإتمام 完 يأتي مباشرة بعد الفعل لا قبله.')
+  },
+  '2-10': {
+    title: 'الاستمرار بـ 正在 والنهي بـ 别',
+    formula: [L('الفاعل'), O('+'), K('正在', 'zhèngzài'), O('+'), L('الفعل'), O('+'), P('呢', 'ne')],
+    rules: [
+      R('فعل يحدث الآن', 'توضع قبل الفعل لتؤكد أنه مستمر في لحظة الكلام.', '我正在洗手。', 'wǒ zhèngzài xǐ shǒu'),
+      R('النهي عن فعل بـ 别', 'تأتي قبل الفعل وتعني لا تفعل! في الأمر المباشر.', '别说话！', 'bié shuōhuà!'),
+      R('تخفيف الجملة المستمرة بـ 呢', 'يمكن ختم الجملة بـ 呢 لجعلها أكثر طبيعية.', '她在看书呢。', 'tā zài kàn shū ne')
+    ],
+    examples: [
+      E('我正在准备明天的课呢。', 'wǒ zhèngzài zhǔnbèi míngtiān de kè ne.', 'أنا أحضّر درس الغد الآن.'),
+      E('别着急，我们还有时间。', 'bié zháojí, wǒmen hái yǒu shíjiān.', 'لا تتوتر، ما زال لدينا وقت.')
+    ],
+    watchOut: W('别去没。', '别去。', 'bié qù', 'لا يُجمع 别 مع 没 أو 不 في نفس النهي.')
+  },
+  '2-11': {
+    title: 'أسلوب المقارنة بـ 比',
+    formula: [L('A'), O('+'), K('比', 'bǐ'), O('+'), L('B'), O('+'), L('الصفة'), O('+'), P('مقدار الفرق')],
+    rules: [
+      R('صيغة المقارنة الأساسية', 'الشيء الأكبر/الأكثر صفة يأتي قبل 比 ثم المقارن به ثم الصفة.', '今天比昨天热。', 'jīntiān bǐ zuótiān rè'),
+      R('منع 很 قبل الصفة', 'لا توضع 很 أو 非常 بين B والصفة؛ استخدم 更 أو 多了 عند التقوية.', '比昨天更冷', 'bǐ zuótiān gèng lěng'),
+      R('النفي بـ 没有', 'لنفي المقارنة يُستخدم A 没有 B + صفة.', '今天没有昨天冷。', 'jīntiān méiyǒu zuótiān lěng')
+    ],
+    examples: [
+      E('今天比昨天热得多。', 'jīntiān bǐ zuótiān rè de duō.', 'اليوم أحرّ من أمس بكثير.'),
+      E('火车比飞机便宜。', 'huǒchē bǐ fēijī piányi.', 'القطار أرخص من الطائرة.')
+    ],
+    watchOut: W('今天比昨天很热。', '今天比昨天热。', 'jīntiān bǐ zuótiān rè', 'لا تُستخدم 很 أو 非常 في جملة المقارنة بـ 比.')
+  },
+  '2-12': {
+    title: 'مكمل الدرجة بـ 得',
+    formula: [L('الفاعل'), O('+'), L('الفعل'), O('+'), K('得', 'de'), O('+'), L('الصفة / التقييم')],
+    rules: [
+      R('وصف كيف أُدّي الفعل', 'توضع مباشرة بعد الفعل ليأتي بعدها وصف لدرجته أو جودته.', '他说得很好。', 'tā shuō de hěn hǎo'),
+      R('تكرار الفعل مع مفعول به', 'إذا كان للفعل مفعول به يُكرَّر الفعل قبل 得.', '说汉语说得很好', 'shuō Hànyǔ shuō de hěn hǎo'),
+      R('النفي بعد 得', 'يوضع النفي قبل الصفة في الجزء الثاني.', '他写得不快。', 'tā xiě de bú kuài')
+    ],
+    examples: [
+      E('她说汉语说得很流利。', 'tā shuō Hànyǔ shuō de hěn liúlì.', 'هي تتحدث الصينية بطلاقة كبيرة.'),
+      E('今天早上我起得很早。', 'jīntiān zǎoshang wǒ qǐ de hěn zǎo.', 'استيقظت باكرًا جدًا هذا الصباح.')
+    ],
+    watchOut: W('他说汉语得很好。', '他说汉语说得很好。', 'tā shuō Hànyǔ shuō de hěn hǎo', 'لا تضع 得 بعد المفعول؛ كرّر الفعل أو قدّم المفعول.')
+  },
+  '2-13': {
+    title: 'الحالة المستمرة بـ 着 والاتجاه بـ 往',
+    formula: [L('الفعل'), O('+'), K('着', 'zhe'), O('+'), P('المفعول / فعل ثانٍ')],
+    rules: [
+      R('استمرار حالة لا حدث', 'بعد الفعل تدل على بقاء الحالة ثابتة مثل الإمساك أو الارتداء.', '手里拿着书', 'shǒu lǐ ná zhe shū'),
+      R('تحديد اتجاه الحركة بـ 往', 'يوضع الاتجاه بين 往 والفعل.', '往前走', 'wǎng qián zǒu'),
+      R('الاستمرار دون انقطاع بـ 一直', 'تسبق عبارة الاتجاه أو الفعل.', '一直往前走。', 'yìzhí wǎng qián zǒu')
+    ],
+    examples: [
+      E('门开着，请进吧。', 'mén kāi zhe, qǐng jìn ba.', 'الباب مفتوح، تفضل بالدخول.'),
+      E('一直往前走，银行在右边。', 'yìzhí wǎng qián zǒu, yínháng zài yòubiān.', 'امشِ مستقيمًا للأمام، البنك على اليمين.')
+    ],
+    watchOut: W('走往前。', '往前走。', 'wǎng qián zǒu', 'تركيب 往 + اتجاه يأتي قبل الفعل لا بعده.')
+  },
+  '2-14': {
+    title: 'أدوات الربط (虽然……但是……)',
+    formula: [K('虽然', 'suīrán'), O('+'), L('جملة 1'), O('，'), K('但是', 'dànshì'), O('+'), L('جملة 2')],
+    rules: [
+      R('الاستدراك والتباين', 'تُستخدمان معًا لبيان التناقض بين الجملتين مثل رغم أن... لكن...', '虽然很冷，但是我去了。', 'suīrán hěn lěng, dànshì wǒ qù le'),
+      R('إمكانية الاستعمال مع 还是', 'يمكن استبدال 但是 بـ 还是 للتأكيد على الإصرار.', '虽然下雨，他还是跑步。', 'tā háishì pǎobù'),
+      R('موضع الفاعل', 'يأتي الفاعل قبل 虽然 إن كان مشتركًا، أو بعده إن اختلف.', '她虽然累，但是很高兴。', 'tā suīrán lèi, dànshì hěn gāoxìng')
+    ],
+    examples: [
+      E('虽然天气很冷，但是他还是去跑步。', 'suīrán tiānqì hěn lěng, dànshì tā háishì qù pǎobù.', 'رغم أن الجو بارد جدًا، إلا أنه خرج للجري.'),
+      E('这本书虽然贵，但是很有意思。', 'zhè běn shū suīrán guì, dànshì hěn yǒuyìsi.', 'هذا الكتاب رغم أنه غالٍ، إلا أنه ممتع جدًا.')
+    ],
+    watchOut: W('虽然……，但是……所以……', '虽然……，但是……', 'suīrán... dànshì...', 'لا تخلط أداة الاستدراك 但是 مع أداة النتيجة 所以 في نفس الربط.')
+  },
+  '2-15': {
+    title: 'الزيادة بـ 更 والشمول بـ 大家',
+    formula: [L('الفاعل'), O('+'), K('更', 'gèng'), O('+'), L('الصفة')],
+    rules: [
+      R('زيادة الدرجة بـ 更', 'تأتي قبل الصفة لتفيد أكثر من قبل أو من غيره.', '更便宜 · 更冷', 'gèng piányi · gèng lěng'),
+      R('الضمير الجمعي الشامل 大家', 'تعني الجميع وتشير لكل الحاضرين، وغالبًا تتبعها 都.', '大家都来了。', 'dàjiā dōu lái le'),
+      R('تركيب أسماء التذاكر', 'يُضاف نوع الوسيلة قبل 票.', '火车票 · 飞机票', 'huǒchēpiào · fēijīpiào')
+    ],
+    examples: [
+      E('这个商店的水果更便宜。', 'zhège shāngdiàn de shuǐguǒ gèng piányi.', 'الفاكهة في هذا المتجر أرخص.'),
+      E('大家都买好火车票了。', 'dàjiā dōu mǎi hǎo huǒchēpiào le.', 'الجميع اشتروا تذاكر القطار بالفعل.')
+    ],
+    watchOut: W('很更冷', '更冷', 'gèng lěng', 'لا تُستخدم 很 مع 更 قبل الصفة في نفس الوقت.')
+  },
+
+  /* ==================== HSK 3 (1–15) — Enriched Complete ==================== */
+  '3-1': {
+    title: 'تركيب 把 للتأثير على المفعول',
+    formula: [L('الفاعل'), O('+'), K('把', 'bǎ'), O('+'), L('المفعول المحدد'), O('+'), L('الفعل'), O('+'), L('نتيجة/موضع')],
+    rules: [
+      R('تقديم المفعول قبل الفعل', 'تُستخدم عندما يقع فعل يغيّر مكان المفعول أو حالته أو نتيجته.', '把书放在桌子上', 'bǎ shū fàng zài zhuōzi shàng'),
+      R('ضرورة وجود نتيجة بعد الفعل', 'لا يكتمل الفعل مجردًا؛ يجب أن يتبعه موضع أو مكمل مثل 完 أو 给 أو 了.', '把门打开', 'bǎ mén dǎkāi'),
+      R('المفعول يجب أن يكون معرفًا', 'يدل على شيء محدد يعرفه المتكلم والسامع.', '把那个杯子给我', 'bǎ nàge bēizi gěi wǒ')
+    ],
+    examples: [
+      E('请把笔记本放在办公室里。', 'qǐng bǎ bǐjìběn fàng zài bàngōngshì lǐ.', 'من فضلك ضع الدفتر داخل المكتب.'),
+      E('我把昨天的作业写完了。', 'wǒ bǎ zuótiān de zuòyè xiě wán le.', 'أنهيت واجب أمس بالكامل.')
+    ],
+    watchOut: W('请把书看。', '请把书看完。', 'qǐng bǎ shū kàn wán', 'الفعل في جملة 把 يحتاج نتيجة أو مكملًا بعده ولا يُترك وحده.')
+  },
+  '3-2': {
+    title: 'التدرج بالإضافة بـ 不但……而且……',
+    formula: [K('不但', 'búdàn'), O('+'), L('صفة/فعل 1'), O('，'), K('而且', 'érqiě'), O('+'), L('صفة/فعل 2')],
+    rules: [
+      R('إثبات أمرين مع ترقٍ', 'تعني ليس فقط... بل أيضًا...، ويكون الجزء الثاني أقوى أو أوسع.', '不但会唱歌，而且会跳舞', 'búdàn huì chànggē, érqiě huì tiàowǔ'),
+      R('موضع الفاعل الواحد', 'يأتي الفاعل المشترك قبل 不但؛ وإذا اختلف الفاعلان يأتي بعد 不但.', '她不但聪明，而且努力。', 'tā búdàn cōngmíng, érqiě nǔlì'),
+      R('دعم الربط بـ 还 أو 也', 'يمكن إضافة 也 أو 还 في الجزء الثاني للتأكيد.', '而且也很好吃', 'érqiě yě hěn hǎochī')
+    ],
+    examples: [
+      E('她不但会唱歌，而且会跳舞。', 'tā búdàn huì chànggē, érqiě huì tiàowǔ.', 'هي لا تجيد الغناء فحسب، بل الرقص أيضًا.'),
+      E('这个饭店不但便宜，而且菜很好吃。', 'zhège fàndiàn búdàn piányi, érqiě cài hěn hǎochī.', 'هذا المطعم ليس رخيصًا فقط، بل طعامه لذيذ جدًا أيضًا.')
+    ],
+    watchOut: W('不但她喜欢，而且我喜欢。', '不但她喜欢，而且我也喜欢。', 'búdàn tā xǐhuan, érqiě wǒ yě xǐhuan', 'عند وجود فاعلين مختلفين، يوضع الفاعل الأول بعد 不但 ويُستحسن 也 في الثاني.')
+  },
+  '3-3': {
+    title: 'التخطيط بـ 打算 والتأكيد بـ 当然',
+    formula: [L('الفاعل'), O('+'), K('打算', 'dǎsuàn'), O('+'), L('فعل مستقبلي')],
+    rules: [
+      R('التعبير عن خطة أو نية', 'تعمل كفعل بمعنى يخطط لـ، وكاسم بمعنى خطة.', '我的打算', 'wǒ de dǎsuàn'),
+      R('النفي بـ 没打算 أو 不打算', 'تفيد عدم وجود خطة لهذا الأمر.', '我不打算搬家。', 'wǒ bù dǎsuàn bānjiā'),
+      R('الموافقة البديهية بـ 当然', 'تعني بالطبع وتُستخدم ردًا على سؤال واضح الإجابة.', '当然可以！', 'dāngrán kěyǐ!')
+    ],
+    examples: [
+      E('我们打算明天去公园散步。', 'wǒmen dǎsuàn míngtiān qù gōngyuán sànbù.', 'نخطط للذهاب للتنزه في الحديقة غدًا.'),
+      E('周末你休息吗？当然！', 'zhōumò nǐ xiūxi ma? dāngrán!', 'هل ترتاح في نهاية الأسبوع؟ بالطبع!')
+    ],
+    watchOut: W('我打算了去。', '我打算去。', 'wǒ dǎsuàn qù', 'لا تُضاف 了 مباشرة بعد فعل النية 打算 عند الحديث عن خطة مستقبلية.')
+  },
+  '3-4': {
+    title: 'الاهتمام بـ 对……感兴趣',
+    formula: [L('الفاعل'), O('+'), K('对', 'duì'), O('+'), L('الموضوع'), O('+'), P('很', 'hěn'), O('+'), K('感兴趣', 'gǎn xìngqù')],
+    rules: [
+      R('إظهار الاهتمام بشيء', 'يأتي الموضوع الذي نهتم به بين 对 و感兴趣.', '对中文感兴趣', 'duì Zhōngwén gǎn xìngqù'),
+      R('تعديل الدرجة قبل 感', 'تُوضع 很 أو 非常 أو 不太 قبل 感兴趣 وليس داخلها.', '非常感兴趣', 'fēicháng gǎn xìngqù'),
+      R('أثر عام لـ 对', 'تُستخدم أيضًا في تراكيب أخرى مثل 对身体好 (مفيد للجسم).', '对健康很重要', 'duì jiànkāng hěn zhòngyào')
+    ],
+    examples: [
+      E('我对中国文化很感兴趣。', 'wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.', 'أنا مهتم جدًا بالثقافة الصينية.'),
+      E('弟弟对画画不太感兴趣。', 'dìdi duì huàhuà bú tài gǎn xìngqù.', 'أخي الصغير ليس مهتمًا جدًا بالرسم.')
+    ],
+    watchOut: W('我感兴趣很中文。', '我对中文很感兴趣。', 'wǒ duì Zhōngwén hěn gǎn xìngqù', 'لا يأتي الموضوع بعد 感兴趣؛ بل يُقدَّم مع 对.')
+  },
+  '3-5': {
+    title: 'الاستناد بـ 根据 والموضوع بـ 关于',
+    formula: [K('根据', 'gēnjù'), O('+'), L('المصدر/الدليل'), O('，'), L('الجملة')],
+    rules: [
+      R('الاعتماد على مصدر بـ 根据', 'تأتي غالبًا في بداية الجملة بمعنى وفقًا لـ أو بناءً على.', '根据天气预报', 'gēnjù tiānqì yùbào'),
+      R('تحديد موضوع الحديث بـ 关于', 'تفيد بخصوص أو عن موضوع كذا، وتسبق الاسم.', '关于这个计划', 'guānyú zhège jìhuà'),
+      R('وظيفة الوصف', 'يمكن استخدام 关于……的 كصفة قبل اسم مثل كتاب عن التاريخ.', '关于历史的书', 'guānyú lìshǐ de shū')
+    ],
+    examples: [
+      E('根据天气预报，明天有雨。', 'gēnjù tiānqì yùbào, míngtiān yǒu yǔ.', 'وفقًا لنشرة الطقس، ستمطر غدًا.'),
+      E('关于这件事，我们明天再讨论。', 'guānyú zhè jiàn shì, wǒmen míngtiān zài tǎolùn.', 'بخصوص هذا الأمر، سنناقشه غدًا.')
+    ],
+    watchOut: W('根据我说', '我觉得 / 在我看来', 'wǒ juéde / zài wǒ kànlái', 'لا تُستخدم 根据 مع ضمير المتكلم المفرد في الرأي الشخصي.')
+  },
+  '3-6': {
+    title: 'التقريب بـ 几乎 والفرصة بـ 机会',
+    formula: [L('الفاعل'), O('+'), K('几乎', 'jīhū'), O('+'), L('كل/نفي/فعل')],
+    rules: [
+      R('القرب من الكل بـ 几乎', 'تعني تقريبًا أو يكاد يكون، وتسبق 都 أو 没有 أو رقمًا.', '几乎每天都学', 'jīhū měitiān dōu xué'),
+      R('اسم الفرصة بـ 机会', 'تقترن بأفعال مثل 有 أو 没有 أو 给.', '有机会去中国', 'yǒu jīhuì qù Zhōngguó'),
+      R('جملة النية بعد 机会', 'يأتي الفعل الذي تمثّله الفرصة مباشرة بعد 机会.', '复习的机会', 'fùxí de jīhuì')
+    ],
+    examples: [
+      E('我几乎每天都学习半小时中文。', 'wǒ jīhū měitiān dōu xuéxí bàn xiǎoshí Zhōngwén.', 'أدرس الصينية نصف ساعة تقريبًا كل يوم.'),
+      E('希望以后有机会去中国旅游。', 'xīwàng yǐhòu yǒu jīhuì qù Zhōngguó lǚyóu.', 'آمل أن تتاح لي فرصة السفر للسياحة في الصين لاحقًا.')
+    ],
+    watchOut: W('我有机会几乎', '我几乎没有机会', 'wǒ jīhū méiyǒu jīhuì', 'الظرف 几乎 يأتي قبل الفعل أو الكمية لا في آخر الجملة.')
+  },
+  '3-7': {
+    title: 'القرار بـ 决定 والحل بـ 解决',
+    formula: [L('الفاعل'), O('+'), K('决定', 'juédìng'), O('+'), L('خطة أو فعل')],
+    rules: [
+      R('اتخاذ القرار', 'تعمل كفعل بمعنى يقرر، وكاسم بمعنى قرار (一个决定).', '决定明天见面', 'juédìng míngtiān jiànmiàn'),
+      R('إيجاد حل للمشكلة بـ 解决', 'ترتبط غالبًا بمفاعيل مثل 问题 أو 办法.', '解决这个问题', 'jiějué zhège wèntí'),
+      R('الفرق الزمني مع 了', 'تُضاف 了 بعد 决定 للإشارة إلى قرار اتُّخذ وانتهى.', '我决定了。', 'wǒ juédìng le')
+    ],
+    examples: [
+      E('我们决定明天上午一起见面。', 'wǒmen juédìng míngtiān shàngwǔ yìqǐ jiànmiàn.', 'قررنا أن نلتقي معًا صباح الغد.'),
+      E('别担心，我们会解决这个问题的。', 'bié dānxīn, wǒmen huì jiějué zhège wèntí de.', 'لا تقلق، سنحل هذه المشكلة.')
+    ],
+    watchOut: W('解决他', '解决他的问题', 'jiějué tā de wèntí', 'الفعل 解决 يُستخدم مع المشاكل والصعوبات لا مع الأشخاص مباشرة.')
+  },
+  '3-8': {
+    title: 'الفهم العميق بـ 了解 والمغادرة بـ 离开',
+    formula: [L('الفاعل'), O('+'), K('了解 / 离开', 'liǎojiě / líkāi'), O('+'), L('موضوع أو مكان')],
+    rules: [
+      R('المعرفة المتعمقة بـ 了解', 'أعمق من 认识؛ تُستخدم لفهم ثقافة أو وضع أو تفاصيل شخص.', '了解中国文化', 'liǎojiě Zhōngguó wénhuà'),
+      R('مغادرة مكان بـ 离开', 'تأخذ المكان أو الشخص كمفعول مباشر دون حرف جر.', '离开北京', 'líkāi Běijīng'),
+      R('التمييز الدقيق', '知道 لمعرفة معلومة، 认识 للتعارف، 了解 للفهم العميق.', '知道 / 认识 / 了解', 'zhīdào / rènshi / liǎojiě')
+    ],
+    examples: [
+      E('我想更多地了解中国文化。', 'wǒ xiǎng gèng duō de liǎojiě Zhōngguó wénhuà.', 'أرغب في التعرّف بعمق أكبر على الثقافة الصينية.'),
+      E('他昨天已经离开公司了。', 'tā zuótiān yǐjīng líkāi gōngsī le.', 'لقد غادر الشركة أمس بالفعل.')
+    ],
+    watchOut: W('从北京离开', '离开北京', 'líkāi Běijīng', 'الفعل 离开 لا يحتاج 从 قبل المكان؛ يتبعه المكان مباشرة.')
+  },
+  '3-9': {
+    title: 'السرعة بـ 马上 والرضا بـ 满意',
+    formula: [L('الفاعل'), O('+'), K('马上', 'mǎshàng'), O('+'), P('就', 'jiù'), O('+'), L('الفعل')],
+    rules: [
+      R('حدوث الشيء فورًا بـ 马上', 'تسبق الفعل وغالبًا تقترن بـ 就 للتأكيد على السرعة.', '我马上就到。', 'wǒ mǎshàng jiù dào'),
+      R('التعبير عن الرضا بـ 对……满意', 'يتوسط الشخص أو العمل بين 对 و满意.', '对结果很满意', 'duì jiéguǒ hěn mǎnyì'),
+      R('السؤال عن الرضا', 'يُستخدم السؤال القصير في نهاية التقييم.', '你满意吗？', 'nǐ mǎnyì ma?')
+    ],
+    examples: [
+      E('请稍等，我马上就出来。', 'qǐng shāoděng, wǒ mǎshàng jiù chūlái.', 'انتظر قليلًا، سأخرج فورًا.'),
+      E('老师对我们的成绩很满意。', 'lǎoshī duì wǒmen de chéngjì hěn mǎnyì.', 'المعلم راضٍ جدًا عن درجاتنا.')
+    ],
+    watchOut: W('我满意这个', '我对这个很满意', 'wǒ duì zhège hěn mǎnyì', 'الصفة 满意 لا تأخذ مفعولًا مباشرًا؛ اربط الموضوع بـ 对.')
+  },
+  '3-10': {
+    title: 'الشرط والنتيجة بـ 如果……就……',
+    formula: [K('如果', 'rúguǒ'), O('+'), L('الشرط'), O('，'), K('就', 'jiù'), O('+'), L('النتيجة')],
+    rules: [
+      R('بناء الجملة الشرطية', 'يأتي الشرط بعد 如果 وتأتي النتيجة بعد 就.', '如果你累了，就休息吧。', 'rúguǒ nǐ lèi le, jiù xiūxi ba'),
+      R('موضع 就 بعد الفاعل', 'في الجملة الثانية تُوضع 就 بعد الفاعل لا قبله.', '我就去', 'wǒ jiù qù'),
+      R('النفي في جملة الشرط', 'يمكن نفي الشرط بـ 如果不 / 如果没.', '如果明天不下雨', 'rúguǒ míngtiān bú xià yǔ')
+    ],
+    examples: [
+      E('如果你累了，就先休息吧。', 'rúguǒ nǐ lèi le, jiù xiān xiūxi ba.', 'إذا تعبت، فاسترح أولًا.'),
+      E('如果明天天晴，我们就去爬山。', 'rúguǒ míngtiān tiānqíng, wǒmen jiù qù páshān.', 'إذا كان الجو صحوًا غدًا، فسنذهب لتسلق الجبل.')
+    ],
+    watchOut: W('就我去。', '我就去。', 'wǒ jiù qù', 'الظرف 就 يأتي دائمًا بعد الفاعل وقبل الفعل.')
+  },
+  '3-11': {
+    title: 'التطوير بـ 提高 والمستوى بـ 水平',
+    formula: [L('الفاعل'), O('+'), K('提高', 'tígāo'), O('+'), L('المهارة + 水平')],
+    rules: [
+      R('رفع المستوى أو الجودة', 'تُستخدم مع المهارات والدرجات والوعي والكفاءة.', '提高汉语水平', 'tígāo Hànyǔ shuǐpíng'),
+      R('كلمة المستوى 水平', 'تأتي بعد اللغة أو المهارة لتعني مستوى الإتقان.', '中文水平', 'Zhōngwén shuǐpíng'),
+      R('توصيف المستوى', 'يمكن وصفها بـ 高 (عالٍ) أو 低 (منخفض) أو 一般 (متوسط).', '水平提高了', 'shuǐpíng tígāo le')
+    ],
+    examples: [
+      E('我想每天练习，提高中文水平。', 'wǒ xiǎng měitiān liànxí, tígāo Zhōngwén shuǐpíng.', 'أريد التدرب كل يوم لأرفع مستواي في الصينية.'),
+      E('最近你的口语水平提高得很快。', 'zuìjìn nǐ de kǒuyǔ shuǐpíng tígāo de hěn kuài.', 'مستوى محادثتك تحسن بسرعة كبيرة مؤخرًا.')
+    ],
+    watchOut: W('提高身高', '提高水平 / 提高成绩', 'tígāo shuǐpíng', 'تُستخدم 提高 للصفات والمهارات المعنوية أو المعايير لا لطول القامة.')
+  },
+  '3-12': {
+    title: 'المفاجأة بـ 突然 والإنجاز بـ 完成',
+    formula: [L('الفاعل'), O('+'), K('突然', 'tūrán'), O('+'), L('فعل غير متوقع')],
+    rules: [
+      R('حدوث أمر فجأة بـ 突然', 'توضع قبل الفعل لتصف تغيّرًا سريعًا وغير متوقع.', '他突然笑了。', 'tā tūrán xiào le'),
+      R('إتمام مهمة محددة بـ 完成', 'أرسم وأشمل من 完؛ تُستعمل مع المهام والمشاريع.', '完成任务', 'wánchéng rènwu'),
+      R('الفرق مع 终于', '突然 للمفاجأة السريعة، أما 终于 فلنتيجة بعد انتظار طويل.', '突然 ≠ 终于', 'tūrán ≠ zhōngyú')
+    ],
+    examples: [
+      E('听到这个消息，他突然笑了。', 'tīngdào zhège xiāoxi, tā tūrán xiào le.', 'عندما سمع الخبر، ضحك فجأة.'),
+      E('我们按时完成了这个工作。', 'wǒmen ànshí wánchéng le zhège gōngzuò.', 'أنجزنا هذا العمل في موعده.')
+    ],
+    watchOut: W('完成吃饭', '吃完饭', 'chī wán fàn', 'للأفعال اليومية البسيطة كالأكل يُستخدم 完 وليس 完成.')
+  },
+  '3-13': {
+    title: 'الترتيب الزمني بـ 先……然后……',
+    formula: [K('先', 'xiān'), O('+'), L('الخطوة 1'), O('，'), K('然后', 'ránhòu'), O('+'), L('الخطوة 2')],
+    rules: [
+      R('توضيح تسلسل الخطوات', 'تبدأ الخطوة الأولى بـ 先 والثانية بـ 然后 لتوجيه المستمع بوضوح.', '先洗手，然后吃饭', 'xiān xǐ shǒu, ránhòu chī fàn'),
+      R('موضع 先 قبل الفعل', 'توضع قبل الفعل مباشرة داخل الجملة الأولى.', '你先走吧。', 'nǐ xiān zǒu ba'),
+      R('دمجها مع 再 أو 最后', 'يمكن مواصلة التسلسل بـ 再 أو 最后 للخطوة الأخيرة.', '最后复习', 'zuìhòu fùxí')
+    ],
+    examples: [
+      E('请先洗手，然后再吃饭。', 'qǐng xiān xǐ shǒu, ránhòu zài chī fàn.', 'من فضلك اغسل يديك أولًا، ثم تناول الطعام.'),
+      E('我先复习生词，然后练习听力。', 'wǒ xiān fùxí shēngcí, ránhòu liànxí tīnglì.', 'أراجع الكلمات الجديدة أولًا، ثم أتدرّب على الاستماع.')
+    ],
+    watchOut: W('然后先……', '先……，然后……', 'xiān... ránhòu...', 'تأتي 先 دائمًا في الخطوة الأولى و然后 في الخطوة الثانية.')
+  },
+  '3-14': {
+    title: 'التزامن بـ 一边……一边……',
+    formula: [L('الفاعل'), O('+'), K('一边', 'yìbiān'), O('+'), L('فعل 1'), O('，'), K('一边', 'yìbiān'), O('+'), L('فعل 2')],
+    rules: [
+      R('فعلان في نفس اللحظة', 'تفيد قيام نفس الشخص بفعلين متزامنين في وقت واحد.', '一边做饭一边唱歌', 'yìbiān zuò fàn yìbiān chànggē'),
+      R('أفعال قابلة للاستمرار', 'تُستعمل مع أفعال تمتد زمنيًا مثل المشي والأكل والاستماع.', '一边走一边聊天', 'yìbiān zǒu yìbiān liáotiān'),
+      R('التخفيف إلى 边……边……', 'يجوز في الكلام السريع اختصارها إلى 边...边... مع الأفعال القصيرة.', '边喝边说', 'biān hē biān shuō')
+    ],
+    examples: [
+      E('她一边做饭，一边唱歌。', 'tā yìbiān zuò fàn, yìbiān chànggē.', 'هي تطبخ وتغني في الوقت نفسه.'),
+      E('不要一边走路一边看手机。', 'búyào yìbiān zǒulù yìbiān kàn shǒujī.', 'لا تنظر إلى الهاتف أثناء المشي.')
+    ],
+    watchOut: W('我一边吃饭，他一边看书。', '我吃饭的时候，他在看书。', 'wǒ chī fàn de shíhou, tā zài kàn shū', 'تركيب 一边……一边…… يُستعمل لفاعل واحد فقط لا لشخصين مختلفين.')
+  },
+  '3-15': {
+    title: 'الانتباه بـ 注意 والقلق بـ 着急',
+    formula: [K('请 / 要', 'qǐng / yào'), O('+'), K('注意', 'zhùyì'), O('+'), L('الموضوع أو التحذير')],
+    rules: [
+      R('التنبيه لما يجب مراعاته', 'يتبعها اسم أو جملة كاملة لتحذير أو تذكير لطيف.', '注意安全', 'zhùyì ānquán'),
+      R('وصف القلق أو الاستعجال بـ 着急', 'تُستخدم مع 别 للطمأنة أو مع 很 لوصف الحالة.', '别着急！', 'bié zháojí!'),
+      R('نطق 着 في 着急', 'هنا تُنطق zháojí وليس zhe.', '着急 (zháojí)', 'zháojí')
+    ],
+    examples: [
+      E('请注意安全，车来了。', 'qǐng zhùyì ānquán, chē lái le.', 'يرجى الانتباه للسلامة، السيارة قادمة.'),
+      E('别着急，我们慢慢解决。', 'bié zháojí, wǒmen mànmàn jiějué.', 'لا تقلق/لا تستعجل، سنحل الأمر بهدوء.')
+    ],
+    watchOut: W('着急了车来了', '别着急，车来了。', 'bié zháojí, chē lái le', 'انتبه لنطق 着急 (zháojí) واستعملها صفة مع 别 أو 很 لا كفعل يأخذ مفعولًا.')
+  }
+};
+
+/* ==================== 17 Domain Grammar Formulas ==================== */
+const DOMAIN_GRAMMAR_FORMULAS = {
+  greetings:     { formula:[L('الشخص'),O('+'),K('好', 'hǎo'),O(' / '),K('叫什么', 'jiào shénme')], rules:[R('التحية حسب الموقف','استعمل صيغة ودودة للأصدقاء، وصيغة الاحترام للأكبر سنًا أو الرسميين.','你好 / 您好','nǐ hǎo / nín hǎo'),R('التعريف بالاسم','ابدأ الجملة بالضمير ثم الفعل ثم الاسم مباشرة.','我叫……','wǒ jiào ...')], watchOut:W('你叫什么名字吗？','你叫什么名字？','nǐ jiào shénme míngzi?','لا تضع 吗 مع أداة استفهام مثل 什么.') },
+  family:        { formula:[L('我家'),O('+'),K('有', 'yǒu'),O('+'),L('العدد + كلمة قياس'),O('+'),L('أفراد')], rules:[R('تعداد أفراد الأسرة','يأتي المكان أولًا ثم فعل الوجود والعدد مع كلمة القياس المناسبة.','四口人','sì kǒu rén'),R('الربط الملكي بـ 的','يجوز حذف 的 مع الأقارب المقربين مثل أمي وأبي.','我妈妈 · 我家','wǒ māma · wǒ jiā')], watchOut:W('我家四个人','我家有四口人','wǒ jiā yǒu sì kǒu rén','الأدق في عدّ أفراد الأسرة استخدام 口 مع الفعل 有.') },
+  travel:        { formula:[L('الفاعل'),O('+'),K('怎么', 'zěnme'),O('+'),L('وسيلة'),O('+'),K('去', 'qù'),O('+'),L('المكان')], rules:[R('السؤال عن طريقة الذهاب','توضع 怎么 قبل فعل الحركة للسؤال عن الوسيلة.','你怎么去机场？','nǐ zěnme qù jīchǎng?'),R('تحديد الوسيلة بـ 坐','تسبق 坐 وسيلة المواصلات ثم الفعل 去.','坐火车去','zuò huǒchē qù')], watchOut:W('我去北京坐飞机。','我坐飞机去北京。','wǒ zuò fēijī qù Běijīng','الوسيلة تأتي قبل فعل الوجهة 去 في الترتيب القياسي.') },
+  daily:         { formula:[L('الفاعل'),O('+'),L('الوقت'),O('+'),K('每天', 'měitiān'),O('+'),L('الفعل اليومي')], rules:[R('ترتيب الروتين','تبدأ العبارة بالزمن قبل الفعل دائمًا لوصف اليوم المعتاد.','早上七点起床','zǎoshang qī diǎn qǐchuáng'),R('الانتظام بـ 都','تؤكد استمرار العادة كل يوم.','每天都学习','měitiān dōu xuéxí')], watchOut:W('我起床七点。','我七点起床。','wǒ qī diǎn qǐchuáng','ضع الساعة دائمًا قبل الفعل لا بعده.') },
+  sport:         { formula:[L('الفاعل'),O('+'),K('喜欢 / 会', 'xǐhuan / huì'),O('+'),L('فعل الرياضة')], rules:[R('أفعال الرياضة المختلفة','الرياضات باليد تستخدم 打، وبالقدم 踢، والسباحة/الجري أفعال مستقلة.','打篮球 · 踢足球','dǎ lánqiú · tī zúqiú'),R('الحديث عن التكرار','استخدم 经常 قبل فعل الرياضة لبيان المداومة.','经常跑步','jīngcháng pǎobù')], watchOut:W('打足球','踢足球','tī zúqiú','كرة القدم تُقال بـ 踢 لا بـ 打.') },
+  weather:       { formula:[L('الوقت / المكان'),O('+'),L('الطقس'),O('+'),K('怎么样', 'zěnmeyàng'),O(' / '),K('太…了', 'tài…le')], rules:[R('السؤال عن حالة الجو','تأتي 怎么样 في نهاية الجملة للسؤال عن وصف الطقس.','天气怎么样？','tiānqì zěnmeyàng?'),R('وصف التطرف في الجو','تُحاط الصفة بـ 太……了 للتعبير عن شدة الحر أو البرد.','太热了！','tài rè le!')], watchOut:W('不太冷了。','不太冷。','bú tài lěng','لا تُضاف 了 في آخر الجملة المنفية بـ 不太.') },
+  food:          { formula:[L('الفاعل'),O('+'),K('想吃 / 要', 'xiǎng chī / yào'),O('+'),L('العدد + القياس + الطبق')], rules:[R('طلب الطعام بلطف','استخدم 想 أو 要 عند الطلب، مع تحديد الكمية بكلمة القياس.','一碗米饭 · 一杯茶','yì wǎn mǐfàn · yì bēi chá'),R('وصف المذاق','تسبق 很 الصفة في الجملة الوصفية.','很好吃','hěn hǎochī')], watchOut:W('一个茶','一杯茶','yì bēi chá','استعمل كلمة القياس المناسبة للسوائل مثل 杯 للكأس أو 瓶 للزجاجة.') },
+  shopping:      { formula:[L('الشيء'),O('+'),K('多少钱', 'duōshao qián'),O('？ / '),K('太贵了', 'tài guì le')], rules:[R('السؤال عن السعر','تُختم الجملة دائمًا بعبارة 多少钱 دون فعل 是.','这个多少钱？','zhège duōshao qián?'),R('العملة اليومية','استعمل 块 في الحديث اليومي و元 في الكتابة الرسمية.','五十块','wǔshí kuài')], watchOut:W('这个是多少钱？','这个多少钱？','zhège duōshao qián?','لا يُشترط وجود 是 في سؤال السعر الطبيعي.') },
+  time:          { formula:[L('اليوم'),O('+'),L('الساعة 点'),O('+'),L('الدقيقة 分'),O('+'),L('الفعل')], rules:[R('الساعة ثم الدقيقة','يُرتب الزمن من الوحدة الأكبر إلى الأصغر دائمًا.','明天下午三点','míngtiān xiàwǔ sān diǎn'),R('السؤال بـ 几点','توضع 几点 في نفس موضع الإجابة داخل الجملة.','你几点上班？','nǐ jǐ diǎn shàngbān?')], watchOut:W('八点三十点','八点半 / 八点三十分','bā diǎn bàn','تُقال الدقيقة بـ 分 أو النصف بـ 半 وليس بتكرار 点.') },
+  study:         { formula:[L('الفاعل'),O('+'),K('学(习)', 'xuéxí'),O('+'),L('المادة'),O('+'),K('提高', 'tígāo')], rules:[R('فعل التعلم والمهارة','يأتي بعد 学习 اسم المادة أو المهارة مباشرة.','学习汉语','xuéxí Hànyǔ'),R('التعبير عن الفهم','يُقال 听懂 أو 看懂 كـمكمل نتيجة بعد الفعل.','听懂了','tīng dǒng le')], watchOut:W('我学很认真。','我学得很认真。','wǒ xué de hěn rènzhēn','لوصف كيفية أداء الفعل استخدم 得 بعد الفعل.') },
+  health:        { formula:[L('العضو / الشخص'),O('+'),K('疼 / 舒服', 'téng / shūfu'),O(' / '),K('多喝水', 'duō hē shuǐ')], rules:[R('وصف الألم والراحة','يأتي عضو الجسم أولًا ثم الصفة مباشرة.','头很疼','tóu hěn téng'),R('تقديم نصيحة صحية','تُوضع 多 قبل الفعل لتفيد أكثر من المعتاد.','多休息','duō xiūxi')], watchOut:W('喝多水','多喝水','duō hē shuǐ','تأتي 多 قبل الفعل في النصائح لا قبل الاسم.') },
+  places:        { formula:[L('المكان'),O('+'),K('在', 'zài'),O('+'),L('المرجع'),O('+'),L('الاتجاه')], rules:[R('تحديد الموقع','يأتي المرجع ثم الجهة (左/右/前/后/上/下).','在银行右边','zài yínháng yòubiān'),R('إرشاد الطريق','استعمل 一直往前走 ثم انعطف بـ 往左/往右.','往左拐','wǎng zuǒ guǎi')], watchOut:W('在右边银行','在银行右边','zài yínháng yòubiān','كلمة الاتجاه تأتي بعد اسم المكان المرجعي.') },
+  feelings:      { formula:[L('الشخص'),O('+'),K('很 / 觉得', 'hěn / juéde'),O('+'),L('الصفة الشعورية')], rules:[R('الصفة بدل فعل الكينونة','في الوصف الصيني تحل 很 غالبًا محل 是 قبل الصفات.','我很高兴','wǒ hěn gāoxìng'),R('إظهار سبب الشعور','يمكن ربط الشعور بـ 因为 قبل السبب.','因为见到你，很高兴','yīnwèi jiàndào nǐ')], watchOut:W('我是高兴。','我很高兴。','wǒ hěn gāoxìng','لا تُستخدم 是 مع الصفات البسيطة مثل 高兴 أو 累.') },
+  everyday:      { formula:[K('请', 'qǐng'),O('+'),L('الفعل'),O('+'),P('一下 / 吧', 'yíxià / ba')], rules:[R('الطلب المهذب','ابدأ بـ 请 وألحق الفعل بـ 一下 لتلطيف الصيغة.','请等一下','qǐng děng yíxià'),R('الموافقة اليومية','ردود قصيرة متكررة تسهّل سير الحوار.','好的 · 没问题','hǎo de · méi wèntí')], watchOut:W('等我一下请','请等我一下','qǐng děng wǒ yíxià','كلمة 请 تأتي في بداية الطلب المهذب.') },
+  workplace:     { formula:[L('الفاعل'),O('+'),K('开会 / 准备', 'kāihuì / zhǔnbèi'),O('+'),L('المهمة أو الموعد')], rules:[R('تحديد موعد العمل','يوضع الوقت قبل الفعل لتوضيح موعد الاجتماع أو التسليم.','下午三点开会','xiàwǔ sān diǎn kāihuì'),R('الحديث عن الإنجاز','يُستعمل 完成 مع المهام والتقارير الرسمية.','完成工作','wánchéng gōngzuò')], watchOut:W('我们开会明天。','我们明天开会。','wǒmen míngtiān kāihuì','الوقت في جملة العمل يسبق الفعل دائمًا.') },
+  culture:       { formula:[L('الموضوع'),O('+'),K('是', 'shì'),O('+'),L('عادة / مناسبة'),O(' · '),K('对…感兴趣', 'duì…')], rules:[R('الحديث عن العادات','استعمل 对……感兴趣 للتعبير عن الاهتمام بالثقافة والفنون.','对中国历史很感兴趣','duì Zhōngguó lìshǐ'),R('عبارات التهنئة الثابتة','للأعياد والمناسبات عبارات قصيرة مألوفة.','新年快乐！','xīnnián kuàilè!')], watchOut:W('我对感兴趣茶文化','我对茶文化很感兴趣','wǒ duì chá wénhuà hěn gǎn xìngqù','الموضوع يأتي دائمًا قبل 感兴趣 مباشرة.') },
+  relationships: { formula:[L('A'),O('+'),K('和 / 帮 / 关心', 'hé / bāng / guānxīn'),O('+'),L('B')], rules:[R('الاشتراك والدعوة','استخدم 一起 + فعل + 吧 لدعوة صديق بلطف.','我们一起喝茶吧','wǒmen yìqǐ hē chá ba'),R('التعبير عن الاشتياق والاهتمام','تُستخدم 想 مع الأشخاص للتعبير عن الاشتياق.','我很想你','wǒ hěn xiǎng nǐ')], watchOut:W('我关心你很','我很关心你','wǒ hěn guānxīn nǐ','الظرف 很 يسبق الفعل الشعوري 关心 لا يأتي في الآخر.') }
+};
+
+window.GRAMMAR_RICH = GRAMMAR_RICH;
+window.DOMAIN_GRAMMAR_FORMULAS = DOMAIN_GRAMMAR_FORMULAS;
+})();
+
+</script>
+<script id="learnhsk-grammar-v3">
+/* =========================================================================
+   LearnHSK Unified Grammar Engine v3
+   Powers: 1) General Grammar Guide (#guideView)
+           2) Lesson Grammar Tab (#lessonView)
+           3) Domain Grammar Tab (#topicView)
+   Zero changes to data/*.json, progress logic, or backup format.
+   ========================================================================= */
+(function(){
+'use strict';
+
+function esc(s){
+  return String(s==null?'':s).replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+
+const ICONS = {
+  formula: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="7" height="6" rx="2"/><rect x="14" y="13" width="7" height="6" rx="2"/><path d="M10 8h4a2 2 0 0 1 2 2v3"/></svg>',
+  rule:    '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 4.5 5 .7-3.6 3.5.9 5L12 14.3 7.5 16.7l.9-5L4.8 8.2l5-.7z"/></svg>',
+  speaker: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+  alert:   '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>',
+  ex:      '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/></svg>',
+  star:    function(on){ return '<svg viewBox="0 0 24 24" width="20" height="20" fill="'+(on?'currentColor':'none')+'" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9-4.3-4.1 5.9-.9z"/></svg>'; },
+  check:   '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>',
+  play:    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg>'
+};
+
+function lvlColor(lv){
+  if (lv === 1) return { c:'#E04F44', bg:'rgba(224,79,68,.12)', name:'HSK 1' };
+  if (lv === 2) return { c:'#11947C', bg:'rgba(17,148,124,.12)', name:'HSK 2' };
+  return { c:'#D9821E', bg:'rgba(217,130,30,.13)', name:'HSK 3' };
+}
+
+function loadFavs(){
+  try { return JSON.parse(localStorage.getItem('learnhsk_favorites')||'{}'); } catch(e){ return {}; }
+}
+
+function syncToLegacyGuides(){
+  if (typeof GRAMMAR_GUIDES === 'undefined' || !window.GRAMMAR_RICH) return;
+  GRAMMAR_GUIDES.forEach(function(g){
+    const r = window.GRAMMAR_RICH[g.level+'-'+g.lesson];
+    if (!r) return;
+    g.title = r.title;
+    g.rules = r.rules.map(function(x){ return x.head+': '+x.body+(x.zh?' ('+x.zh+')':''); });
+    g.example = r.examples.map(function(e){ return e.hanzi+' ('+e.arabic+')'; }).join(' ');
+  });
+}
+
+/* ---------- Unified Grammar Deck Renderer ---------- */
+window.renderGrammarDeck = function(cfg){
+  const deck = document.createElement('div');
+  deck.className = 'gr-deck';
+  deck.style.setProperty('--gr-c', cfg.color);
+  deck.style.setProperty('--gr-bg', cfg.bg);
+
+  const favKey = cfg.favKey;
+  let isFav = !!loadFavs()[favKey];
+  let exIdx = 0;
+
+  const formulaHtml = (cfg.formula && cfg.formula.length)
+    ? '<section class="gr-formula-card">'+
+        '<div class="gr-kicker"><span class="gr-kicker-l">'+ICONS.formula+'التركيب البصري</span><span class="gr-kicker-hint">ترتيب من اليسار لليمين</span></div>'+
+        '<div class="gr-formula-track">'+
+          cfg.formula.map(function(tok){
+            if (tok.k === 'op') return '<span class="gr-tok op" aria-hidden="true">'+esc(tok.t)+'</span>';
+            return '<span class="gr-tok '+esc(tok.k)+'">'+esc(tok.t)+(tok.py?'<small>'+esc(tok.py)+'</small>':'')+'</span>';
+          }).join('')+
+        '</div>'+
+      '</section>'
+    : '';
+
+  const rulesHtml = (cfg.rules && cfg.rules.length)
+    ? '<section class="gr-rules" aria-label="شرح القاعدة">'+
+        cfg.rules.map(function(r, i){
+          return '<article class="gr-rule">'+
+            '<span class="gr-rule-num">'+(i+1)+'</span>'+
+            '<div class="gr-rule-body">'+
+              '<div class="gr-rule-head">'+ICONS.rule+'<span>'+esc(r.head)+'</span></div>'+
+              '<p class="gr-rule-txt">'+esc(r.body)+'</p>'+
+              (r.zh ? '<div class="gr-chip"><span class="zh">'+esc(r.zh)+'</span>'+(r.py?'<span class="py">'+esc(r.py)+'</span>':'')+'</div>' : '')+
+            '</div>'+
+          '</article>';
+        }).join('')+
+      '</section>'
+    : '';
+
+  const watchHtml = cfg.watchOut
+    ? '<section class="gr-watchout" aria-label="انتبه للخطأ الشائع">'+
+        '<div class="gr-watch-head">'+ICONS.alert+'انتبه للخطأ الشائع</div>'+
+        '<div class="gr-compare">'+
+          '<span class="gr-bad">× '+esc(cfg.watchOut.wrong)+'</span>'+
+          '<span aria-hidden="true" style="color:var(--v2-ink3);font-weight:900">→</span>'+
+          '<span class="gr-good">✓ '+esc(cfg.watchOut.right)+'</span>'+
+        '</div>'+
+        '<p class="gr-watch-note">'+esc(cfg.watchOut.note)+'</p>'+
+      '</section>'
+    : '';
+
+  const examples = (cfg.examples && cfg.examples.length) ? cfg.examples : [];
+
+  deck.innerHTML =
+    '<section class="gr-head">'+
+      '<div class="gr-head-top">'+
+        '<div class="gr-badges">'+
+          '<span class="gr-badge">'+esc(cfg.badge)+'</span>'+
+          '<span class="gr-mastery'+(cfg.mastered?' ok':'')+'">'+esc(cfg.masteryText)+'</span>'+
+        '</div>'+
+        '<button type="button" class="gr-fav-btn" data-fav="1" aria-pressed="'+isFav+'" aria-label="حفظ القاعدة في المفضلة">'+ICONS.star(isFav)+'</button>'+
+      '</div>'+
+      '<h3 class="gr-title">'+esc(cfg.title)+'</h3>'+
+    '</section>'+
+    formulaHtml+
+    rulesHtml+
+    (examples.length ? '<section class="gr-stage" data-stage="1"></section>' : '')+
+    watchHtml+
+    '<div class="gr-actions">'+
+      '<button type="button" class="v2-cta" data-prac="1">'+ICONS.play+esc(cfg.practiceLabel || 'تدرّب على هذه القاعدة')+'</button>'+
+      (cfg.secondaryLabel ? '<button type="button" class="btn btn-secondary" data-sec="1">'+esc(cfg.secondaryLabel)+'</button>' : '')+
+    '</div>';
+
+  /* Favourite button */
+  const favBtn = deck.querySelector('[data-fav="1"]');
+  favBtn.onclick = function(){
+    if (typeof window.toggleFavorite === 'function') window.toggleFavorite(favKey);
+    isFav = !!loadFavs()[favKey];
+    favBtn.setAttribute('aria-pressed', String(isFav));
+    favBtn.innerHTML = ICONS.star(isFav);
+  };
+
+  /* Primary & secondary actions */
+  deck.querySelector('[data-prac="1"]').onclick = cfg.onPractice;
+  const secBtn = deck.querySelector('[data-sec="1"]');
+  if (secBtn && cfg.onSecondary) secBtn.onclick = cfg.onSecondary;
+
+  /* Interactive Example Stage */
+  const stage = deck.querySelector('[data-stage="1"]');
+  function drawExample(){
+    if (!stage || !examples.length) return;
+    const ex = examples[exIdx];
+    stage.innerHTML =
+      '<div class="gr-stage-top">'+
+        '<span class="gr-stage-lbl">'+ICONS.ex+'مثال تطبيقي</span>'+
+        (examples.length > 1
+          ? '<div class="gr-ex-tabs" role="tablist" aria-label="اختر مثالًا">'+
+              examples.map(function(_, i){
+                return '<button type="button" class="gr-ex-tab'+(i===exIdx?' active':'')+'" data-ex="'+i+'">مثال '+(i+1)+'</button>';
+              }).join('')+
+            '</div>'
+          : '')+
+      '</div>'+
+      '<div class="gr-ex-hz">'+esc(ex.hanzi)+'</div>'+
+      '<div class="gr-ex-py py">'+esc(ex.pinyin || '')+'</div>'+
+      '<div class="gr-ex-ar">'+esc(ex.arabic)+'</div>'+
+      '<button type="button" class="gr-listen-btn" data-listen="1">'+ICONS.speaker+'استمع للمثال</button>';
+    stage.querySelectorAll('[data-ex]').forEach(function(b){
+      b.onclick = function(){ exIdx = +b.dataset.ex; drawExample(); };
+    });
+    stage.querySelector('[data-listen="1"]').onclick = function(){
+      if (typeof speakText === 'function') speakText(ex.hanzi);
+    };
+  }
+  drawExample();
+  return deck;
+};
+
+/* ---------- Helper to build lesson config ---------- */
+function lessonMastery(lv, n){
+  const st = typeof window.lessonState === 'function' ? window.lessonState(lv, n) : null;
+  if (!st) return { text:'لم تبدأ', done:false };
+  if (st.state === 'proven') return { text:'أُثبتت '+(st.score!=null?st.score+'%':''), done:true };
+  if (st.state === 'completed') return { text:'مكتمل', done:true };
+  return { text:'قيد التعلم'+(st.score!=null?' · '+st.score+'%':''), done:false };
+}
+
+function buildLessonDeckCfg(lv, n, fromGuide){
+  const r = (window.GRAMMAR_RICH || {})[lv+'-'+n];
+  const lm = lvlColor(lv);
+  const mst = lessonMastery(lv, n);
+  return {
+    color: lm.c,
+    bg: lm.bg,
+    badge: 'HSK '+lv+' · الدرس '+n,
+    title: r ? r.title : 'قاعدة الدرس '+n,
+    masteryText: mst.text,
+    mastered: mst.done,
+    favKey: 'grammar_hsk'+lv+'_l'+n,
+    formula: r ? r.formula : [],
+    rules: r ? r.rules : [],
+    examples: r ? r.examples : [],
+    watchOut: r ? r.watchOut : null,
+    practiceLabel: 'تدرّب على هذه القاعدة',
+    onPractice: function(){
+      if (typeof window.selectHSKLevel === 'function') window.selectHSKLevel(String(lv));
+      if (typeof window.startRetention === 'function') window.startRetention(lv, n);
+    },
+    secondaryLabel: fromGuide ? 'افتح الدرس الكامل' : '',
+    onSecondary: fromGuide ? function(){
+      if (typeof window.enterLevel === 'function') window.enterLevel(lv);
+      if (typeof window.openLesson === 'function') window.openLesson(n);
+    } : null
+  };
+}
+
+/* ---------- 1) General Grammar Guide (#guideView) ---------- */
+let guideLevel = 1, guideLesson = 1;
+window.setGuideLevel = function(lv){
+  guideLevel = lv;
+  guideLesson = 1;
+  window.renderGuideView();
+};
+window.selectGuideLesson = function(n){
+  guideLesson = n;
+  window.renderGuideView();
+};
+
+function ensureGuideShell(){
+  const gv = document.getElementById('guideView');
+  if (!gv) return null;
+  const legacyCard = gv.querySelector(':scope > .card');
+  if (legacyCard) legacyCard.classList.add('gr-legacy-card');
+  let shell = gv.querySelector('#grShell');
+  if (!shell) {
+    shell = document.createElement('div');
+    shell.id = 'grShell';
+    shell.className = 'gr-shell';
+    shell.innerHTML = '<div class="gr-rail-col" id="grRailCol"></div><div id="grDeckCol"></div>';
+    const area = document.getElementById('guideContentArea');
+    if (area) area.before(shell);
+    else gv.appendChild(shell);
+    if (area) area.style.display = 'none';
+  }
+  return shell;
+}
+
+window.renderGuideView = function(){
+  syncToLegacyGuides();
+  const shell = ensureGuideShell();
+  if (!shell) return;
+  const lm = lvlColor(guideLevel);
+
+  let doneCount = 0, firstUnfinished = 1, foundNext = false;
+  for (let i = 1; i <= 15; i++) {
+    const st = typeof window.lessonState === 'function' ? window.lessonState(guideLevel, i) : null;
+    if (st && (st.state === 'completed' || st.state === 'proven')) doneCount++;
+    else if (!foundNext) { firstUnfinished = i; foundNext = true; }
+  }
+  const pct = Math.round(doneCount / 15 * 100);
+
+  let stations = '';
+  for (let i = 1; i <= 15; i++) {
+    const st = typeof window.lessonState === 'function' ? window.lessonState(guideLevel, i) : null;
+    const isDone = st && (st.state === 'completed' || st.state === 'proven');
+    const isNext = i === firstUnfinished && !isDone;
+    const isAct = i === guideLesson;
+    const cls = 'gr-station'+(isDone?' is-done':'')+(isNext?' is-next':'')+(isAct?' is-active':'');
+    stations += '<button type="button" class="'+cls+'" style="--gl-c:'+lm.c+'" aria-pressed="'+isAct+'" aria-label="HSK '+guideLevel+' درس '+i+(isDone?' مكتمل':'')+'" onclick="selectGuideLesson('+i+')">'+
+      (isDone && !isAct ? ICONS.check : i)+'</button>';
+  }
+
+  document.getElementById('grRailCol').innerHTML =
+    '<div class="gr-rail-card">'+
+      '<div class="gr-lvl-tabs" role="tablist" aria-label="مستوى القواعد">'+
+        [1,2,3].map(function(l){
+          return '<button type="button" class="gr-lvl-tab'+(l===guideLevel?' active':'')+'" data-gl="'+l+'" onclick="setGuideLevel('+l+')">HSK '+l+'</button>';
+        }).join('')+
+      '</div>'+
+      '<div class="gr-rail-meta"><span>دروس HSK '+guideLevel+'</span><span>'+(doneCount?doneCount+'/15 مكتمل':'لم تبدأ')+'</span></div>'+
+      '<div class="gr-progress-track"><i style="width:'+pct+'%"></i></div>'+
+      '<div class="gr-stations" role="group" aria-label="اختر رقم الدرس">'+stations+'</div>'+
+      '<div class="gr-legend">'+
+        '<span><i style="background:'+lm.c+'"></i>التالي</span>'+
+        '<span><i style="background:var(--v2-jade)"></i>مكتمل</span>'+
+        '<span><i style="background:var(--v2-line-strong)"></i>لم يبدأ</span>'+
+      '</div>'+
+      '<div class="gr-rail-nav">'+
+        '<button type="button" '+(guideLesson<=1?'disabled':'')+' onclick="selectGuideLesson('+(guideLesson-1)+')">السابق</button>'+
+        '<button type="button" '+(guideLesson>=15?'disabled':'')+' onclick="selectGuideLesson('+(guideLesson+1)+')">التالي</button>'+
+      '</div>'+
+    '</div>';
+
+  const col = document.getElementById('grDeckCol');
+  col.innerHTML = '';
+  col.appendChild(window.renderGrammarDeck(buildLessonDeckCfg(guideLevel, guideLesson, true)));
+};
+
+window.showGuide = function(){
+  const cur = parseInt(typeof selectedHSKLevel !== 'undefined' ? selectedHSKLevel : '1', 10);
+  if (cur === 1 || cur === 2 || cur === 3) guideLevel = cur;
+  guideLesson = 1;
+  window.renderGuideView();
+  showView('guideView');
+  window.scrollTo(0, 0);
+};
+window.showGuideItem = function(idx){
+  guideLesson = Math.max(1, Math.min(15, (idx|0) + 1));
+  window.renderGuideView();
+};
+
+/* ---------- 2) Lesson Grammar Tab (#lessonView) ---------- */
+function enhanceLessonGrammar(){
+  const lvEl = document.getElementById('lessonView');
+  if (!lvEl) return;
+  const h2 = lvEl.querySelector('.back-bar h2');
+  if (!h2) return;
+  const m = h2.textContent.match(/HSK\s*(\d)\s*·\s*الدرس\s*(\d+)/);
+  if (!m) return;
+  const lv = +m[1], n = +m[2];
+  const stepBtns = lvEl.querySelectorAll('.v2-step');
+  const nativeBtns = lvEl.querySelectorAll('[aria-label="أقسام الدرس"] button');
+  const gramActive = (nativeBtns[1] && nativeBtns[1].getAttribute('aria-pressed') === 'true') ||
+                     (stepBtns[1] && stepBtns[1].classList.contains('active'));
+  if (!gramActive || lvEl.querySelector('.gr-deck')) return;
+
+  /* Replace plain legacy grammar card inside lessonView with unified deck */
+  const oldCards = Array.from(lvEl.querySelectorAll(':scope > .card')).filter(function(c){ return c.id !== 'lessonActions'; });
+  const deck = window.renderGrammarDeck(buildLessonDeckCfg(lv, n, false));
+  if (oldCards.length) {
+    oldCards[0].replaceWith(deck);
+    oldCards.slice(1).forEach(function(c){ c.remove(); });
+  } else {
+    const anchor = lvEl.querySelector('.v2-stepper') || lvEl.querySelector('#lessonActions');
+    if (anchor) anchor.after(deck);
+  }
+}
+
+/* ---------- 3) Domain Grammar Tab (#topicView) ---------- */
+window.showTopicGrammar = function(){
+  const v = document.getElementById('topicView');
+  if (!v) return;
+  const titleEl = v.querySelector('.back-bar h2');
+  const title = titleEl ? titleEl.textContent : '';
+  const t = (window.__TOPICS || []).find(function(x){ return x.title === title; });
+  if (!t) return;
+
+  const dm = (window.DOMAIN_DESIGN && window.DOMAIN_DESIGN[t.id]) || { c:'#2874B8', bg:'rgba(40,116,184,.12)' };
+  const df = (window.DOMAIN_GRAMMAR_FORMULAS && window.DOMAIN_GRAMMAR_FORMULAS[t.id]) || null;
+  const st = typeof window.topicState === 'function' ? window.topicState(t.id) : null;
+  const masteryTxt = (st && st.score != null) ? ('إتقان '+st.score+'%') : (st && (st.state==='completed'||st.state==='proven') ? 'مكتمل' : 'لم تبدأ');
+  const mastered = !!(st && (st.state==='completed'||st.state==='proven'));
+
+  const deck = window.renderGrammarDeck({
+    color: dm.c,
+    bg: dm.bg,
+    badge: 'قواعد المجال · '+t.title,
+    title: t.pattern || ('نمط '+t.title),
+    masteryText: masteryTxt,
+    mastered: mastered,
+    favKey: 'grammar_'+t.id,
+    formula: df ? df.formula : [],
+    rules: df ? df.rules : [],
+    examples: (t.phrases || []).slice(0, 5),
+    watchOut: df ? df.watchOut : null,
+    practiceLabel: 'تدرّب على هذه القاعدة',
+    onPractice: function(){
+      if (typeof window.startTopicRetention === 'function') window.startTopicRetention();
+    },
+    secondaryLabel: 'كلمات المجال',
+    onSecondary: function(){
+      if (typeof window.setTopicTab === 'function') window.setTopicTab('words');
+    }
+  });
+
+  const tabs = v.querySelector('[aria-label="أقسام المجال"]');
+  const old = v.querySelector('#topicGrammarBody');
+  if (old) old.remove();
+  const wrap = document.createElement('div');
+  wrap.id = 'topicGrammarBody';
+  wrap.style.marginTop = '12px';
+  wrap.appendChild(deck);
+
+  Array.prototype.forEach.call(v.children, function(c){
+    if (c !== tabs && c.className !== 'back-bar' && !c.classList.contains('v2-dom-banner') && !c.classList.contains('sticky-practice') && c.id !== 'topicGrammarBody') {
+      c.style.display = 'none';
+    }
+  });
+  const sticky = v.querySelector('.sticky-practice');
+  if (sticky) v.insertBefore(wrap, sticky);
+  else v.appendChild(wrap);
+  if (tabs) tabs.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.id === 'grammarTabBtn')); });
+};
+
+/* Sync & Observe */
+syncToLegacyGuides();
+const mc = document.getElementById('mainContent');
+if (mc && window.MutationObserver) {
+  let gRaf = false;
+  new MutationObserver(function(){
+    if (gRaf) return;
+    gRaf = true;
+    requestAnimationFrame(function(){
+      gRaf = false;
+      enhanceLessonGrammar();
+    });
+  }).observe(mc, { childList: true, subtree: true });
+}
+})();
+
+</script>
 </body>
 </html>
