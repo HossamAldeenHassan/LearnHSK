@@ -5351,5 +5351,26 @@ new MutationObserver(enhancePractice2).observe(document.getElementById('mainCont
 })();
 </script>
 
+
+<style>
+/* Lively joyful layer, LearnHSK identity */
+@media(prefers-reduced-motion:no-preference){
+ .topic-card,.sec-btn,.story-card,.path-node,.part-row{transition:transform .18s ease,box-shadow .18s ease}
+ .topic-card:hover,.sec-btn:hover,.story-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.14)}
+ .path-node:hover{transform:scale(1.02)}
+ .overview-hero svg{animation:floaty 5s ease-in-out infinite}
+ @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+ .bottom-nav button:active{transform:scale(.94)}
+ .sticky-practice:active{transform:scale(.98)}
+}
+.topic-card{position:relative;overflow:hidden}
+.topic-card:after{content:"";position:absolute;inset-inline-end:-22px;top:-22px;width:64px;height:64px;border-radius:50%;background:color-mix(in srgb,var(--red) 12%,transparent)}
+.sec-btn{border-radius:18px}
+.bottom-nav{box-shadow:0 -6px 24px rgba(0,0,0,.10)}
+.bottom-nav button:hover{background:color-mix(in srgb,var(--red) 8%,transparent)}
+.path-node .dot{box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.story-cover{position:relative;overflow:hidden}
+.story-cover:after{content:"";position:absolute;inset-inline-end:-18px;bottom:-26px;width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.18)}
+</style>
 </body>
 </html>
