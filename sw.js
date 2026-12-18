@@ -1,4 +1,4 @@
-const CACHE = 'learnhsk-v2026-12-18-restructure';
+const CACHE = 'learnhsk-v2026-12-18-hsk3';
 const ASSETS = [
   './',
   './index.html',
@@ -9,7 +9,10 @@ const ASSETS = [
   './data/dialogues.json',
   './data/vocab_hsk2.json',
   './data/sentences_hsk2.json',
-  './data/dialogues_hsk2.json'
+  './data/dialogues_hsk2.json',
+  './data/vocab_hsk3.json',
+  './data/sentences_hsk3.json',
+  './data/dialogues_hsk3.json'
 ];
 
 self.addEventListener('install', (event) => {

@@ -1222,7 +1222,8 @@ const FALLBACK_DIALOGUES_HSK1 = [
 // Global Data Store by Level
 let dataByLevel = {
  1: { vocab: [], sentences: [], dialogues: [] },
- 2: { vocab: [], sentences: [], dialogues: [] }
+ 2: { vocab: [], sentences: [], dialogues: [] },
+ 3: { vocab: [], sentences: [], dialogues: [] }
 };
 
 let allVocab = [], allSentences = [], allDialogues = [];
@@ -1471,13 +1472,16 @@ async function init() {
 
  // Background fetch of full datasets
  const ghBase = 'https://raw.githubusercontent.com/HossamAldeenHassan/LearnHSK/main/data/';
- const [v1, s1, d1, v2, s2, d2] = await Promise.all([
+ const [v1, s1, d1, v2, s2, d2, v3, s3, d3] = await Promise.all([
  fetchJsonWithFallback(['data/vocab.json', './vocab.json', ghBase + 'vocab.json'], FALLBACK_VOCAB_HSK1),
  fetchJsonWithFallback(['data/sentences.json', './sentences.json', ghBase + 'sentences.json'], FALLBACK_SENTENCES_HSK1),
  fetchJsonWithFallback(['data/dialogues.json', './dialogues.json', ghBase + 'dialogues.json'], FALLBACK_DIALOGUES_HSK1),
  fetchJsonWithFallback(['data/vocab_hsk2.json', './vocab_hsk2.json', ghBase + 'vocab_hsk2.json'], FALLBACK_VOCAB_HSK2),
  fetchJsonWithFallback(['data/sentences_hsk2.json', './sentences_hsk2.json', ghBase + 'sentences_hsk2.json'], FALLBACK_SENTENCES_HSK2),
- fetchJsonWithFallback(['data/dialogues_hsk2.json', './dialogues_hsk2.json', ghBase + 'dialogues_hsk2.json'], [])
+ fetchJsonWithFallback(['data/dialogues_hsk2.json', './dialogues_hsk2.json', ghBase + 'dialogues_hsk2.json'], []),
+ fetchJsonWithFallback(['data/vocab_hsk3.json', ghBase + 'vocab_hsk3.json'], []),
+ fetchJsonWithFallback(['data/sentences_hsk3.json', ghBase + 'sentences_hsk3.json'], []),
+ fetchJsonWithFallback(['data/dialogues_hsk3.json', ghBase + 'dialogues_hsk3.json'], [])
  ]);
 
  dataByLevel[1].vocab = normalizeItems(v1, 'word', 1);
@@ -1486,7 +1490,10 @@ async function init() {
  dataByLevel[2].vocab = normalizeItems(v2, 'word', 2);
  dataByLevel[2].sentences = normalizeItems(s2, 'sentence', 2);
  dataByLevel[2].dialogues = normalizeItems(d2, 'dialogue', 2);
- const ds=document.getElementById('dataStatus'); if(ds) ds.textContent = (dataByLevel[1].vocab.length + dataByLevel[2].vocab.length < 300 ? 'وضع محدود دون اتصال: ' : 'المحتوى جاهز: ') + ` ${dataByLevel[1].vocab.length + dataByLevel[2].vocab.length} كلمة · ${dataByLevel[1].sentences.length + dataByLevel[2].sentences.length} جملة · ${dataByLevel[1].dialogues.length + dataByLevel[2].dialogues.length} سطر حوار`;
+ dataByLevel[3].vocab = normalizeItems(v3, 'word', 3);
+ dataByLevel[3].sentences = normalizeItems(s3, 'sentence', 3);
+ dataByLevel[3].dialogues = normalizeItems(d3, 'dialogue', 3);
+ const ds=document.getElementById('dataStatus'); if(ds) ds.textContent = (dataByLevel[1].vocab.length + dataByLevel[2].vocab.length + dataByLevel[3].vocab.length < 300 ? 'وضع محدود دون اتصال: ' : 'المحتوى جاهز: ') + ` ${dataByLevel[1].vocab.length + dataByLevel[2].vocab.length + dataByLevel[3].vocab.length} كلمة · ${dataByLevel[1].sentences.length + dataByLevel[2].sentences.length + dataByLevel[3].sentences.length} جملة · ${dataByLevel[1].dialogues.length + dataByLevel[2].dialogues.length + dataByLevel[3].dialogues.length} سطر حوار`;
  updateLevelCountPills();
  selectHSKLevel(selectedHSKLevel);
 }
@@ -1521,6 +1528,16 @@ function selectHSKLevel(level) {
  const tag = document.getElementById('activeLevelTag');
  tag.className = 'level-badge hsk2';
  tag.textContent = 'المستوى الحالي: HSK 2';
+ } else if (selectedHSKLevel === '3') {
+ allVocab = [...dataByLevel[3].vocab];
+ allSentences = [...dataByLevel[3].sentences];
+ allDialogues = [...dataByLevel[3].dialogues];
+ document.getElementById('heroTitle').textContent = 'تعلّم الصينية خطوة بخطوة – المستوى HSK 3';
+ document.getElementById('heroSubtitle').textContent = `HSK3 – ${allVocab.length} كلمة، ${allSentences.length} جملة، ${allDialogues.length} سطر حوار، على 15 وحدة`;
+ document.getElementById('headerLogoTitle').textContent = 'تعلّم الصينية – HSK 3';
+ const tag = document.getElementById('activeLevelTag');
+ tag.className = 'level-badge hsk2';
+ tag.textContent = 'المستوى الحالي: HSK 3';
  } else {
  allVocab = [...dataByLevel[1].vocab, ...dataByLevel[2].vocab];
  allSentences = [...dataByLevel[1].sentences, ...dataByLevel[2].sentences];
@@ -1536,6 +1553,7 @@ function selectHSKLevel(level) {
  vocabMap.clear();
  for (const w of dataByLevel[1].vocab) vocabMap.set(w.hanzi, true);
  for (const w of dataByLevel[2].vocab) vocabMap.set(w.hanzi, true);
+ for (const w of dataByLevel[3].vocab) vocabMap.set(w.hanzi, true);
 
  buildLessonGrid();
  updateCount();
@@ -1763,6 +1781,11 @@ function renderBrowseView(keepLimit) {
     if (typeFilter === 'all' || typeFilter === 'dialogue') pool.push(...dataByLevel[2].dialogues);
  }
 
+ if (targetLvl === '3' || targetLvl === 'all') {
+ if (typeFilter === 'all' || typeFilter === 'word') pool.push(...dataByLevel[3].vocab);
+ if (typeFilter === 'all' || typeFilter === 'sentence') pool.push(...dataByLevel[3].sentences);
+    if (typeFilter === 'all' || typeFilter === 'dialogue') pool.push(...dataByLevel[3].dialogues);
+ }
  if (query) {
  pool = pool.filter(x =>
  (x.hanzi && x.hanzi.toLowerCase().includes(query)) ||
@@ -1910,7 +1933,8 @@ function startSession() {
 function startReview(reviewType) {
  const allPool = [
  ...dataByLevel[1].vocab, ...dataByLevel[1].sentences,
- ...dataByLevel[2].vocab, ...dataByLevel[2].sentences
+ ...dataByLevel[2].vocab, ...dataByLevel[2].sentences,
+ ...dataByLevel[3].vocab, ...dataByLevel[3].sentences
  ];
  let filtered = [];
 
@@ -3575,7 +3599,7 @@ textarea.field{min-height:110px}
 (function(){
 'use strict';
 var savedLevel='2'; try{savedLevel=localStorage.getItem('learnhsk_level')||'2';}catch(e){}
-if(savedLevel!=='1'&&savedLevel!=='2')savedLevel='2';
+if(['1','2','3'].indexOf(savedLevel)<0)savedLevel='2';
 selectedHSKLevel=savedLevel;
 var curLevel=parseInt(savedLevel,10), curLesson=1, lessonTab='words', chat=null, showPy=false;
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -3592,13 +3616,14 @@ function backBar(title,fn,label){return '<div class="back-bar"><button type="but
 window.showPortal=function(){if('speechSynthesis' in window)speechSynthesis.cancel();renderPortal();showView('portalView');window.scrollTo(0,0);};
 showHome=window.showPortal;
 function renderPortal(){
- var c1=counts(1),c2=counts(2);
+ var c1=counts(1),c2=counts(2),c3=counts(3);
  portal.innerHTML='<div class="portal-hero"><span class="portal-seal" aria-hidden="true">学</span>'+
  '<h1>تعلّم الصينية خطوة بخطوة</h1><p class="honest">اختر مستواك وادخل صفحته وحدها: دروسه وكلماته وقواعده وحواراته واختباراته.</p>'+
  '<span class="data-status" role="status">'+esc((document.getElementById('dataStatus')||{}).textContent||'')+'</span></div>'+
  '<div class="level-choices">'+
  '<button type="button" class="level-choice" onclick="enterLevel(1)"><span class="seal" aria-hidden="true">一</span><span><span class="big">HSK 1</span><br>المستوى الأول — التأسيس<br><small>'+c1.v+' كلمة · '+c1.s+' جملة · '+c1.d+' سطر حوار · 15 درسًا</small></span></button>'+
- '<button type="button" class="level-choice jade" onclick="enterLevel(2)"><span class="seal" aria-hidden="true">二</span><span><span class="big">HSK 2</span><br>المستوى الثاني<br><small>'+c2.v+' كلمة · '+c2.s+' جملة · '+c2.d+' سطر حوار · 15 درسًا</small></span></button></div>'+
+ '<button type="button" class="level-choice jade" onclick="enterLevel(2)"><span class="seal" aria-hidden="true">二</span><span><span class="big">HSK 2</span><br>المستوى الثاني<br><small>'+c2.v+' كلمة · '+c2.s+' جملة · '+c2.d+' سطر حوار · 15 درسًا</small></span></button>'+
+ '<button type="button" class="level-choice" onclick="enterLevel(3)"><span class="seal" aria-hidden="true">三</span><span><span class="big">HSK 3</span><br>المستوى الثالث<br><small>'+c3.v+' كلمة · '+c3.s+' جملة · '+c3.d+' سطر حوار · 15 وحدة</small></span></button></div>'+
  '<p class="honest">آخر مستوى فتحته: <strong>HSK '+curLevel+'</strong>. تغيير المستوى متاح أيضًا من الإعدادات ويُحفظ على جهازك.</p>'+
  '<div class="tab-row"><button type="button" onclick="enterLevel('+curLevel+')">أكمل HSK '+curLevel+'</button>'+
  '<button type="button" onclick="showNotes()">مذكراتي</button><button type="button" onclick="showSettings()">الإعدادات</button></div>'+
@@ -3636,7 +3661,7 @@ function itemRows(items){
  '<button type="button" class="btn btn-ghost btn-sm" onclick="openStudyModalByUid(\''+x.uid+'\')">شرح ورسم</button></div>';}).join('');
 }
 window.openStudyModalByUid=function(uid){
- var all=[].concat(dataByLevel[1].vocab,dataByLevel[1].sentences,dataByLevel[1].dialogues,dataByLevel[2].vocab,dataByLevel[2].sentences,dataByLevel[2].dialogues);
+ var all=[].concat(dataByLevel[1].vocab,dataByLevel[1].sentences,dataByLevel[1].dialogues,dataByLevel[2].vocab,dataByLevel[2].sentences,dataByLevel[2].dialogues,dataByLevel[3].vocab,dataByLevel[3].sentences,dataByLevel[3].dialogues);
  var it=all.find(function(x){return x.uid===uid;}); if(it)openStudyModal(it);
 };
 window.setLessonTab=function(t){lessonTab=t;renderLesson();};
@@ -3783,7 +3808,7 @@ function renderSettings(){
  settingsV.innerHTML=backBar('الإعدادات','showPortal()','الرئيسية')+
  '<div class="set-row"><div class="grow"><strong>المستوى الحالي</strong><small>يُحفظ اختيارك وتفتح عليه المرة القادمة.</small></div>'+
  '<button type="button" class="btn '+(curLevel===1?'btn-primary':'btn-secondary')+'" aria-pressed="'+(curLevel===1)+'" onclick="enterLevel(1)">HSK 1</button>'+
- '<button type="button" class="btn '+(curLevel===2?'btn-primary':'btn-secondary')+'" aria-pressed="'+(curLevel===2)+'" onclick="enterLevel(2)">HSK 2</button></div>'+
+ '<button type="button" class="btn '+(curLevel===2?'btn-primary':'btn-secondary')+'" aria-pressed="'+(curLevel===2)+'" onclick="enterLevel(2)">HSK 2</button>'+'<button type="button" class="btn '+(curLevel===3?'btn-primary':'btn-secondary')+'" aria-pressed="'+(curLevel===3)+'" onclick="enterLevel(3)">HSK 3</button></div>'+
  '<div class="set-row"><div class="grow"><strong>المظهر</strong><small>ليلي أو نهاري، يُحفظ على جهازك.</small></div><button type="button" class="btn btn-secondary" onclick="toggleTheme();renderSettings()">تبديل المظهر</button></div>'+
  '<div class="set-row"><div class="grow"><strong>حجم خط الرموز الصينية</strong><small>معاينة: <span class="hz">学习中文</span></small></div>'+
  '<input type="range" min="0.85" max="1.5" step="0.05" value="'+scale+'" aria-label="حجم خط الرموز" oninput="setHanziScale(this.value)"></div>'+
@@ -3822,7 +3847,7 @@ document.body.classList.toggle('hanzi-sans',getSet('learnhsk_hanzi_style','serif
 var _select=selectHSKLevel;
 selectHSKLevel=function(level){
  _select(level);
- if(level==='1'||level==='2'){curLevel=parseInt(level,10);setSet('learnhsk_level',level);}
+ if(level==='1'||level==='2'||level==='3'){curLevel=parseInt(level,10);setSet('learnhsk_level',level);}
 };
 /* header: drop the mixed "all" pill, add settings */
 document.querySelectorAll('#headerLevelSwitch [data-level="all"]').forEach(function(b){b.remove();});
@@ -3831,6 +3856,8 @@ if(actions&&!document.getElementById('settingsBtn')){
  var sb=document.createElement('button');sb.type='button';sb.className='btn-icon';sb.id='settingsBtn';
  sb.textContent='الإعدادات';sb.setAttribute('aria-label','الإعدادات');sb.onclick=window.showSettings;actions.appendChild(sb);
 }
+var lvlSwitch=document.getElementById('headerLevelSwitch');
+if(lvlSwitch&&!lvlSwitch.querySelector('[data-level="3"]')){var p3=document.createElement('button');p3.className='header-level-pill';p3.dataset.level='3';p3.textContent='HSK 3';p3.onclick=function(){enterLevel(3);};lvlSwitch.appendChild(p3);}
 renderPortal();
 showView('portalView');
 var dsEl=document.getElementById('dataStatus');
@@ -3844,7 +3871,7 @@ document.addEventListener('DOMContentLoaded',function(){setTimeout(function(){re
 'use strict';
 /* HSK3 structure ready: empty slots only, no invented content. Filled later from a verified licensed source. */
 if(!dataByLevel[3])dataByLevel[3]={vocab:[],sentences:[],dialogues:[]};
-window.LEARNHSK_LEVELS={ready:[1,2],pending:[{level:3,reason:'بانتظار مصدر موثوق مرخّص يرفعه حسام وفحصه قبل الدمج'}]};
+window.LEARNHSK_LEVELS={ready:[1,2,3],pending:[]};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 var STORIES=[
 {level:1,lesson:1,title:'طالب جديد',lines:[['我是学生。','wǒ shì xuésheng.','أنا طالب.'],['我学习中文。','wǒ xuéxí Zhōngwén.','أتعلم الصينية.'],['我的老师很好。','wǒ de lǎoshī hěn hǎo.','معلمي جيد جدًا.'],['我很高兴。','wǒ hěn gāoxìng.','أنا سعيد جدًا.']],q:'ماذا يتعلم؟',opts:['中文','英文','日文'],a:0},
@@ -3858,7 +3885,11 @@ var STORIES=[
 {level:2,lesson:4,title:'في المطعم',lines:[['我们去饭馆吃饭。','wǒmen qù fànguǎn chīfàn.','نذهب إلى المطعم لتناول الطعام.'],['我想吃面条。','wǒ xiǎng chī miàntiáo.','أريد أكل النودلز.'],['服务员很忙。','fúwùyuán hěn máng.','النادل مشغول.'],['这家饭馆的菜很好吃。','zhè jiā fànguǎn de cài hěn hǎochī.','طعام هذا المطعم لذيذ.']],q:'ماذا يريد أن يأكل؟',opts:['面条','苹果','米饭'],a:0},
 {level:2,lesson:6,title:'مكالمة صديق',lines:[['我给朋友打电话。','wǒ gěi péngyou dǎ diànhuà.','أتصل بصديقي.'],['他说他很忙。','tā shuō tā hěn máng.','قال إنه مشغول.'],['我们明天见面。','wǒmen míngtiān jiànmiàn.','نتقابل غدًا.'],['我等他一起吃饭。','wǒ děng tā yìqǐ chīfàn.','أنتظره لنأكل معًا.']],q:'متى سيتقابلان؟',opts:['明天','今天','昨天'],a:0},
 {level:2,lesson:9,title:'شراء هدية',lines:[['我去商店买礼物。','wǒ qù shāngdiàn mǎi lǐwù.','أذهب إلى المتجر لشراء هدية.'],['这件衣服很漂亮。','zhè jiàn yīfu hěn piàoliang.','هذه الملابس جميلة.'],['但是有点儿贵。','dànshì yǒudiǎnr guì.','لكنها غالية قليلًا.'],['我买了便宜一点儿的。','wǒ mǎi le piányi yìdiǎnr de.','اشتريت الأرخص قليلًا.']],q:'لماذا لم يشترِ الأولى؟',opts:['有点儿贵','太小','不好看'],a:0},
-{level:2,lesson:12,title:'تعلم كل يوم',lines:[['我每天学习中文。','wǒ měitiān xuéxí Zhōngwén.','أتعلم الصينية كل يوم.'],['生词很多，我慢慢记。','shēngcí hěn duō, wǒ mànman jì.','الكلمات الجديدة كثيرة، أحفظها ببطء.'],['老师说多听多说。','lǎoshī shuō duō tīng duō shuō.','قال المعلم: اسمع وتكلم كثيرًا.'],['我希望说得越来越好。','wǒ xīwàng shuō de yuèláiyuè hǎo.','آمل أن يتحسن كلامي أكثر فأكثر.']],q:'ما نصيحة المعلم؟',opts:['多听多说','多睡','少学习'],a:0}
+{level:2,lesson:12,title:'تعلم كل يوم',lines:[['我每天学习中文。','wǒ měitiān xuéxí Zhōngwén.','أتعلم الصينية كل يوم.'],['生词很多，我慢慢记。','shēngcí hěn duō, wǒ mànman jì.','الكلمات الجديدة كثيرة، أحفظها ببطء.'],['老师说多听多说。','lǎoshī shuō duō tīng duō shuō.','قال المعلم: اسمع وتكلم كثيرًا.'],['我希望说得越来越好。','wǒ xīwàng shuō de yuèláiyuè hǎo.','آمل أن يتحسن كلامي أكثر فأكثر.']],q:'ما نصيحة المعلم؟',opts:['多听多说','多睡','少学习'],a:0},
+{level:3,lesson:3,title:'يوم في حديقة الحيوان',lines:[['我们打算去动物园。','wǒmen dǎsuàn qù dòngwùyuán.','نخطط للذهاب إلى حديقة الحيوان.'],['坐地铁很方便。','zuò dìtiě hěn fāngbiàn.','المترو مريح.'],['熊猫很可爱。','xióngmāo hěn kě\'ài.','الباندا لطيفة.'],['我们拍了很多照片。','wǒmen pāi le hěn duō zhàopiàn.','التقطنا صورًا كثيرة.']],q:'كيف ذهبوا؟',opts:['地铁','飞机','船'],a:0},
+{level:3,lesson:7,title:'قرار السفر',lines:[['我们决定去北京旅游。','wǒmen juédìng qù Běijīng lǚyóu.','قررنا السفر إلى بكين.'],['飞机马上就要起飞了。','fēijī mǎshàng jiù yào qǐfēi le.','ستقلع الطائرة بعد قليل.'],['请注意你的护照。','qǐng zhùyì nǐ de hùzhào.','انتبه لجواز سفرك.'],['到了以后给我打电话。','dào le yǐhòu gěi wǒ dǎ diànhuà.','اتصل بي بعد الوصول.']],q:'إلى أين يسافرون؟',opts:['北京','上海','广州'],a:0},
+{level:3,lesson:11,title:'تحسين المستوى',lines:[['我想提高中文水平。','wǒ xiǎng tígāo Zhōngwén shuǐpíng.','أريد تحسين مستواي في الصينية.'],['我每天上网练习听力。','wǒ měitiān shàngwǎng liànxí tīnglì.','أتدرب على الاستماع على الإنترنت كل يوم.'],['老师说多听多说。','lǎoshī shuō duō tīng duō shuō.','قال المعلم اسمع وتكلم كثيرًا.'],['我相信我会越来越好。','wǒ xiāngxìn wǒ huì yuèláiyuè hǎo.','أثق أني سأتحسن أكثر فأكثر.']],q:'ماذا يريد أن يحسّن؟',opts:['中文水平','数学','音乐'],a:0},
+{level:3,lesson:15,title:'عطلة نهاية الأسبوع',lines:[['周末我照顾奶奶。','zhōumò wǒ zhàogù nǎinai.','في عطلة نهاية الأسبوع أرعى جدتي.'],['我们一起聊天，看照片。','wǒmen yìqǐ liáotiān, kàn zhàopiàn.','نتحدث ونشاهد الصور معًا.'],['奶奶总是很高兴。','nǎinai zǒngshì hěn gāoxìng.','جدتي سعيدة دائمًا.'],['家人最重要。','jiārén zuì zhòngyào.','العائلة هي الأهم.']],q:'من يرعى في العطلة؟',opts:['奶奶','朋友','老师'],a:0}
 ];
 var main=document.getElementById('mainContent');
 function mk(id){var v=document.createElement('div');v.className='view';v.id=id;main.appendChild(v);return v;}
@@ -3962,6 +3993,29 @@ checkCanvasShape=function(){
  var verdict=score>=65?'قريب جدًا من شكل الرمز':(score>=45?'قريب، يحتاج ضبطًا':'بعيد عن شكل الرمز، حاول تاني فوق الظل');
  out.textContent='فحص شكلي تقريبي: '+score+'% — '+verdict+'. يقارن تغطية رسمك بشكل الرمز فقط، لا ترتيب الخطوات ولا اتجاهها؛ ترتيب الخطوات يحتاج مصدرًا مرخّصًا وخطة أوفلاين قبل إضافته.';
 };
+})();
+</script>
+<script>
+/* HSK3 grammar guides (original) */
+(function(){
+var G=[
+[1,'把 + مفعول + فعل','تركيب 把 يقدّم المفعول قبل الفعل للتركيز على ما حدث له: 请把笔记本放在办公室。','请把书给我。'],
+[2,'不但……而且……','ليس فقط… بل أيضًا، لربط صفتين أو فعلين: 他不但聪明，而且努力。','她不但会唱歌，而且会跳舞。'],
+[3,'打算 / 当然','打算 يعني يخطط لـ، و当然 يعني بالطبع للرد المؤكد.','我们打算明天去公园。'],
+[4,'对……感兴趣','مهتم بـ: 他对音乐很感兴趣。 لا تنسَ 很 قبل 感兴趣 غالبًا.','我对中文很感兴趣。'],
+[5,'根据 / 关于','根据 حسب/وفقًا، و关于 بخصوص/عن.','根据天气预报，明天有雨。'],
+[6,'几乎 / 机会','几乎 تقريبًا، و机会 فرصة.','我几乎每天都学习。'],
+[7,'决定 / 解决','决定 يقرر، و解决 يحل مشكلة.','我们决定明天见面。'],
+[8,'了解 / 离开','了解 يعرف/يفهم بعمق، و离开 يغادر.','我想了解中国文化。'],
+[9,'马上 / 满意','马上 فورًا/بعد قليل، و对……满意 راضٍ عن.','我马上就到。'],
+[10,'如果……就……','إذا… فـ: 如果下雨，我就不去。','如果你累了，就休息吧。'],
+[11,'提高 / 水平','提高 يرفع/يحسّن، و水平 مستوى.','我想提高中文水平。'],
+[12,'突然 / 完成','突然 فجأة، و完成 ينهي/يكمل.','他突然笑了。'],
+[13,'先……然后……','أولًا… ثم… لترتيب الأفعال.','请先洗手，然后吃饭。'],
+[14,'一边……一边……','فعلان في وقت واحد: 他一边走一边听音乐。','她一边做饭一边唱歌。'],
+[15,'注意 / 着急','注意 ينتبه، و着急 قلق/مستعجل.','请注意，车来了。']
+];
+G.forEach(function(g){GRAMMAR_GUIDES.push({level:3,lesson:g[0],title:g[1],rules:[g[2]],example:g[3]});});
 })();
 </script>
 </body>

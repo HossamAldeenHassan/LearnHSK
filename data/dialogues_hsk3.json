@@ -1,0 +1,578 @@
+[
+ {
+  "id": 1,
+  "lesson": 1,
+  "speaker": "A",
+  "hanzi": "阿姨，附近有银行吗？",
+  "pinyin": "āyí, fùjìn yǒu yínháng ma?",
+  "arabic": "يا خالة، هل يوجد بنك قريب؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 2,
+  "lesson": 1,
+  "speaker": "B",
+  "hanzi": "有，就在办公室旁边。",
+  "pinyin": "yǒu, jiù zài bàngōngshì pángbiān.",
+  "arabic": "نعم، بجوار المكتب تمامًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 3,
+  "lesson": 1,
+  "speaker": "A",
+  "hanzi": "太好了，我比较喜欢那家银行。",
+  "pinyin": "tài hǎo le, wǒ bǐjiào xǐhuan nà jiā yínháng.",
+  "arabic": "رائع، أفضل ذلك البنك.",
+  "type": "dialogue"
+ },
+ {
+  "id": 4,
+  "lesson": 1,
+  "speaker": "B",
+  "hanzi": "我带你去吧。",
+  "pinyin": "wǒ dài nǐ qù ba.",
+  "arabic": "دعني آخذك إليه.",
+  "type": "dialogue"
+ },
+ {
+  "id": 5,
+  "lesson": 2,
+  "speaker": "A",
+  "hanzi": "你参加明天的比赛吗？",
+  "pinyin": "nǐ cānjiā míngtiān de bǐsài ma?",
+  "arabic": "هل تشارك في مسابقة الغد؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 6,
+  "lesson": 2,
+  "speaker": "B",
+  "hanzi": "必须参加，我准备好了。",
+  "pinyin": "bìxū cānjiā, wǒ zhǔnbèi hǎo le.",
+  "arabic": "يجب أن أشارك، أنا مستعد.",
+  "type": "dialogue"
+ },
+ {
+  "id": 7,
+  "lesson": 2,
+  "speaker": "A",
+  "hanzi": "你的成绩一定很好。",
+  "pinyin": "nǐ de chéngjì yídìng hěn hǎo.",
+  "arabic": "نتيجتك ستكون جيدة حتمًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 8,
+  "lesson": 2,
+  "speaker": "B",
+  "hanzi": "谢谢，我会努力的。",
+  "pinyin": "xièxie, wǒ huì nǔlì de.",
+  "arabic": "شكرًا، سأجتهد.",
+  "type": "dialogue"
+ },
+ {
+  "id": 9,
+  "lesson": 3,
+  "speaker": "A",
+  "hanzi": "我们打算去动物园，你去吗？",
+  "pinyin": "wǒmen dǎsuàn qù dòngwùyuán, nǐ qù ma?",
+  "arabic": "نخطط للذهاب إلى حديقة الحيوان، هل تأتي؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 10,
+  "lesson": 3,
+  "speaker": "B",
+  "hanzi": "当然去，坐地铁很方便。",
+  "pinyin": "dāngrán qù, zuò dìtiě hěn fāngbiàn.",
+  "arabic": "بالطبع، المترو مريح.",
+  "type": "dialogue"
+ },
+ {
+  "id": 11,
+  "lesson": 3,
+  "speaker": "A",
+  "hanzi": "别忘了带地图。",
+  "pinyin": "bié wàng le dài dìtú.",
+  "arabic": "لا تنسَ إحضار الخريطة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 12,
+  "lesson": 3,
+  "speaker": "B",
+  "hanzi": "放心，我带了。",
+  "pinyin": "fàngxīn, wǒ dài le.",
+  "arabic": "اطمئن، أحضرتها.",
+  "type": "dialogue"
+ },
+ {
+  "id": 13,
+  "lesson": 4,
+  "speaker": "A",
+  "hanzi": "你怎么了？脸色不好。",
+  "pinyin": "nǐ zěnme le? liǎnsè bù hǎo.",
+  "arabic": "ما بك؟ وجهك شاحب.",
+  "type": "dialogue"
+ },
+ {
+  "id": 14,
+  "lesson": 4,
+  "speaker": "B",
+  "hanzi": "我感冒了，有点儿发烧。",
+  "pinyin": "wǒ gǎnmào le, yǒudiǎnr fāshāo.",
+  "arabic": "أصبت بالبرد وعندي حمى.",
+  "type": "dialogue"
+ },
+ {
+  "id": 15,
+  "lesson": 4,
+  "speaker": "A",
+  "hanzi": "你应该休息，多喝水。",
+  "pinyin": "nǐ yīnggāi xiūxi, duō hē shuǐ.",
+  "arabic": "يجب أن ترتاح وتشرب ماء كثيرًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 16,
+  "lesson": 4,
+  "speaker": "B",
+  "hanzi": "好的，谢谢你关心我。",
+  "pinyin": "hǎo de, xièxie nǐ guānxīn wǒ.",
+  "arabic": "حسنًا، شكرًا لاهتمامك بي.",
+  "type": "dialogue"
+ },
+ {
+  "id": 17,
+  "lesson": 5,
+  "speaker": "A",
+  "hanzi": "你的护照带了吗？",
+  "pinyin": "nǐ de hùzhào dài le ma?",
+  "arabic": "هل أحضرت جواز سفرك؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 18,
+  "lesson": 5,
+  "speaker": "B",
+  "hanzi": "带了，在包里。",
+  "pinyin": "dài le, zài bāo lǐ.",
+  "arabic": "نعم، في الحقيبة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 19,
+  "lesson": 5,
+  "speaker": "A",
+  "hanzi": "航班几点起飞？",
+  "pinyin": "hángbān jǐ diǎn qǐfēi?",
+  "arabic": "متى تقلع الرحلة؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 20,
+  "lesson": 5,
+  "speaker": "B",
+  "hanzi": "下午三点，我们早点儿去。",
+  "pinyin": "xiàwǔ sān diǎn, wǒmen zǎodiǎnr qù.",
+  "arabic": "الثالثة عصرًا، لنذهب مبكرًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 21,
+  "lesson": 6,
+  "speaker": "A",
+  "hanzi": "公园里的花真漂亮。",
+  "pinyin": "gōngyuán lǐ de huā zhēn piàoliang.",
+  "arabic": "زهور الحديقة جميلة حقًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 22,
+  "lesson": 6,
+  "speaker": "B",
+  "hanzi": "是啊，环境也很好。",
+  "pinyin": "shì a, huánjìng yě hěn hǎo.",
+  "arabic": "نعم، والبيئة جيدة أيضًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 23,
+  "lesson": 6,
+  "speaker": "A",
+  "hanzi": "我们经常来这里吧。",
+  "pinyin": "wǒmen jīngcháng lái zhèlǐ ba.",
+  "arabic": "لنجئ إلى هنا كثيرًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 24,
+  "lesson": 6,
+  "speaker": "B",
+  "hanzi": "好主意，我很喜欢这里。",
+  "pinyin": "hǎo zhǔyi, wǒ hěn xǐhuan zhèlǐ.",
+  "arabic": "فكرة جيدة، أحب هذا المكان.",
+  "type": "dialogue"
+ },
+ {
+  "id": 25,
+  "lesson": 7,
+  "speaker": "A",
+  "hanzi": "经理决定明天开会。",
+  "pinyin": "jīnglǐ juédìng míngtiān kāihuì.",
+  "arabic": "قرر المدير عقد اجتماع غدًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 26,
+  "lesson": 7,
+  "speaker": "B",
+  "hanzi": "几点开始？",
+  "pinyin": "jǐ diǎn kāishǐ?",
+  "arabic": "متى يبدأ؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 27,
+  "lesson": 7,
+  "speaker": "A",
+  "hanzi": "九点，请不要迟到。",
+  "pinyin": "jiǔ diǎn, qǐng búyào chídào.",
+  "arabic": "التاسعة، لا تتأخر من فضلك.",
+  "type": "dialogue"
+ },
+ {
+  "id": 28,
+  "lesson": 7,
+  "speaker": "B",
+  "hanzi": "好的，我记得了。",
+  "pinyin": "hǎo de, wǒ jìde le.",
+  "arabic": "حسنًا، تذكرت.",
+  "type": "dialogue"
+ },
+ {
+  "id": 29,
+  "lesson": 8,
+  "speaker": "A",
+  "hanzi": "你渴吗？想喝什么？",
+  "pinyin": "nǐ kě ma? xiǎng hē shénme?",
+  "arabic": "هل أنت عطشان؟ ماذا تريد أن تشرب؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 30,
+  "lesson": 8,
+  "speaker": "B",
+  "hanzi": "我想喝茶，谢谢。",
+  "pinyin": "wǒ xiǎng hē chá, xièxie.",
+  "arabic": "أريد شايًا، شكرًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 31,
+  "lesson": 8,
+  "speaker": "A",
+  "hanzi": "客人马上就到了。",
+  "pinyin": "kèrén mǎshàng jiù dào le.",
+  "arabic": "سيصل الضيوف فورًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 32,
+  "lesson": 8,
+  "speaker": "B",
+  "hanzi": "我去开空调。",
+  "pinyin": "wǒ qù kāi kōngtiáo.",
+  "arabic": "سأشغّل المكيف.",
+  "type": "dialogue"
+ },
+ {
+  "id": 33,
+  "lesson": 9,
+  "speaker": "A",
+  "hanzi": "奶奶身体怎么样？",
+  "pinyin": "nǎinai shēntǐ zěnmeyàng?",
+  "arabic": "كيف صحة الجدة؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 34,
+  "lesson": 9,
+  "speaker": "B",
+  "hanzi": "很好，她每天爬山。",
+  "pinyin": "hěn hǎo, tā měitiān páshān.",
+  "arabic": "جيدة، تتسلق الجبل كل يوم.",
+  "type": "dialogue"
+ },
+ {
+  "id": 35,
+  "lesson": 9,
+  "speaker": "A",
+  "hanzi": "真厉害，她很努力。",
+  "pinyin": "zhēn lìhai, tā hěn nǔlì.",
+  "arabic": "رائع حقًا، هي مجتهدة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 36,
+  "lesson": 9,
+  "speaker": "B",
+  "hanzi": "是啊，我们都很满意。",
+  "pinyin": "shì a, wǒmen dōu hěn mǎnyì.",
+  "arabic": "نعم، كلنا راضون.",
+  "type": "dialogue"
+ },
+ {
+  "id": 37,
+  "lesson": 10,
+  "speaker": "A",
+  "hanzi": "如果明天不下雨，我们去公园。",
+  "pinyin": "rúguǒ míngtiān bú xià yǔ, wǒmen qù gōngyuán.",
+  "arabic": "إذا لم تمطر غدًا نذهب إلى الحديقة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 38,
+  "lesson": 10,
+  "speaker": "B",
+  "hanzi": "好，我带伞，以防下雨。",
+  "pinyin": "hǎo, wǒ dài sǎn, yǐfáng xià yǔ.",
+  "arabic": "حسنًا، سآخذ مظلة احتياطًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 39,
+  "lesson": 10,
+  "speaker": "A",
+  "hanzi": "秋天的天气很舒服。",
+  "pinyin": "qiūtiān de tiānqì hěn shūfu.",
+  "arabic": "طقس الخريف مريح.",
+  "type": "dialogue"
+ },
+ {
+  "id": 40,
+  "lesson": 10,
+  "speaker": "B",
+  "hanzi": "我最喜欢秋天。",
+  "pinyin": "wǒ zuì xǐhuan qiūtiān.",
+  "arabic": "أحب الخريف أكثر شيء.",
+  "type": "dialogue"
+ },
+ {
+  "id": 41,
+  "lesson": 11,
+  "speaker": "A",
+  "hanzi": "你每天上网学中文吗？",
+  "pinyin": "nǐ měitiān shàngwǎng xué Zhōngwén ma?",
+  "arabic": "هل تتعلم الصينية على الإنترنت كل يوم؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 42,
+  "lesson": 11,
+  "speaker": "B",
+  "hanzi": "是的，我想提高水平。",
+  "pinyin": "shì de, wǒ xiǎng tígāo shuǐpíng.",
+  "arabic": "نعم، أريد تحسين مستواي.",
+  "type": "dialogue"
+ },
+ {
+  "id": 43,
+  "lesson": 11,
+  "speaker": "A",
+  "hanzi": "你的声音很好听。",
+  "pinyin": "nǐ de shēngyīn hěn hǎotīng.",
+  "arabic": "صوتك جميل.",
+  "type": "dialogue"
+ },
+ {
+  "id": 44,
+  "lesson": 11,
+  "speaker": "B",
+  "hanzi": "谢谢，我会继续练习。",
+  "pinyin": "xièxie, wǒ huì jìxù liànxí.",
+  "arabic": "شكرًا، سأواصل التدريب.",
+  "type": "dialogue"
+ },
+ {
+  "id": 45,
+  "lesson": 12,
+  "speaker": "A",
+  "hanzi": "同事同意我们的计划吗？",
+  "pinyin": "tóngshì tóngyì wǒmen de jìhuà ma?",
+  "arabic": "هل وافق الزملاء على خطتنا؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 46,
+  "lesson": 12,
+  "speaker": "B",
+  "hanzi": "同意了，他们很热情。",
+  "pinyin": "tóngyì le, tāmen hěn rèqíng.",
+  "arabic": "وافقوا، هم متحمسون.",
+  "type": "dialogue"
+ },
+ {
+  "id": 47,
+  "lesson": 12,
+  "speaker": "A",
+  "hanzi": "那我们明天开始吧。",
+  "pinyin": "nà wǒmen míngtiān kāishǐ ba.",
+  "arabic": "إذن لنبدأ غدًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 48,
+  "lesson": 12,
+  "speaker": "B",
+  "hanzi": "好，我先准备一下。",
+  "pinyin": "hǎo, wǒ xiān zhǔnbèi yíxià.",
+  "arabic": "حسنًا، سأستعد أولًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 49,
+  "lesson": 13,
+  "speaker": "A",
+  "hanzi": "请先洗手，然后吃饭。",
+  "pinyin": "qǐng xiān xǐ shǒu, ránhòu chīfàn.",
+  "arabic": "اغسل يديك أولًا ثم كل.",
+  "type": "dialogue"
+ },
+ {
+  "id": 50,
+  "lesson": 13,
+  "speaker": "B",
+  "hanzi": "好的，洗手间在哪儿？",
+  "pinyin": "hǎo de, xǐshǒujiān zài nǎr?",
+  "arabic": "حسنًا، أين الحمام؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 51,
+  "lesson": 13,
+  "speaker": "A",
+  "hanzi": "就在左边。",
+  "pinyin": "jiù zài zuǒbian.",
+  "arabic": "على اليسار تمامًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 52,
+  "lesson": 13,
+  "speaker": "B",
+  "hanzi": "谢谢，我马上回来。",
+  "pinyin": "xièxie, wǒ mǎshàng huílái.",
+  "arabic": "شكرًا، سأعود فورًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 53,
+  "lesson": 14,
+  "speaker": "A",
+  "hanzi": "你相信他会来吗？",
+  "pinyin": "nǐ xiāngxìn tā huì lái ma?",
+  "arabic": "هل تثق أنه سيأتي؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 54,
+  "lesson": 14,
+  "speaker": "B",
+  "hanzi": "我相信，他一定来。",
+  "pinyin": "wǒ xiāngxìn, tā yídìng lái.",
+  "arabic": "أثق، سيأتي حتمًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 55,
+  "lesson": 14,
+  "speaker": "A",
+  "hanzi": "我们先看新闻吧。",
+  "pinyin": "wǒmen xiān kàn xīnwén ba.",
+  "arabic": "لنشاهد الأخبار أولًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 56,
+  "lesson": 14,
+  "speaker": "B",
+  "hanzi": "好，新闻很有意思。",
+  "pinyin": "hǎo, xīnwén hěn yǒuyìsi.",
+  "arabic": "حسنًا، الأخبار ممتعة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 57,
+  "lesson": 15,
+  "speaker": "A",
+  "hanzi": "你一边听音乐一边做作业？",
+  "pinyin": "nǐ yìbiān tīng yīnyuè yìbiān zuò zuòyè?",
+  "arabic": "هل تسمع الموسيقى وتعمل الواجب معًا؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 58,
+  "lesson": 15,
+  "speaker": "B",
+  "hanzi": "是的，这样我很放松。",
+  "pinyin": "shì de, zhèyàng wǒ hěn fàngsōng.",
+  "arabic": "نعم، هكذا أسترخي.",
+  "type": "dialogue"
+ },
+ {
+  "id": 59,
+  "lesson": 15,
+  "speaker": "A",
+  "hanzi": "月亮出来了，我们回家吧。",
+  "pinyin": "yuèliang chūlái le, wǒmen huí jiā ba.",
+  "arabic": "ظهر القمر، لنعد إلى البيت.",
+  "type": "dialogue"
+ },
+ {
+  "id": 60,
+  "lesson": 15,
+  "speaker": "B",
+  "hanzi": "好，明天见。",
+  "pinyin": "hǎo, míngtiān jiàn.",
+  "arabic": "حسنًا، إلى الغد.",
+  "type": "dialogue"
+ },
+ {
+  "id": 61,
+  "lesson": 15,
+  "speaker": "A",
+  "hanzi": "周末你有什么打算？",
+  "pinyin": "zhōumò nǐ yǒu shénme dǎsuàn?",
+  "arabic": "ما خطتك لعطلة نهاية الأسبوع؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 62,
+  "lesson": 15,
+  "speaker": "B",
+  "hanzi": "我想照顾奶奶，陪她聊天。",
+  "pinyin": "wǒ xiǎng zhàogù nǎinai, péi tā liáotiān.",
+  "arabic": "أريد رعاية جدتي ومرافقتها في الحديث.",
+  "type": "dialogue"
+ },
+ {
+  "id": 63,
+  "lesson": 15,
+  "speaker": "A",
+  "hanzi": "你总是这么认真。",
+  "pinyin": "nǐ zǒngshì zhème rènzhēn.",
+  "arabic": "أنت جاد دائمًا هكذا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 64,
+  "lesson": 15,
+  "speaker": "B",
+  "hanzi": "家人最重要。",
+  "pinyin": "jiārén zuì zhòngyào.",
+  "arabic": "العائلة هي الأهم.",
+  "type": "dialogue"
+ }
+]

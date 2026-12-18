@@ -1,0 +1,482 @@
+[
+ {
+  "id": 1,
+  "lesson": 1,
+  "hanzi": "阿姨住在北方，家里很安静。",
+  "pinyin": "āyí zhù zài běifāng, jiā lǐ hěn ānjìng.",
+  "arabic": "تسكن الخالة في الشمال، وبيتها هادئ جدًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 2,
+  "lesson": 1,
+  "hanzi": "我的爱好是参加比赛。",
+  "pinyin": "wǒ de àihào shì cānjiā bǐsài.",
+  "arabic": "هوايتي المشاركة في المسابقات.",
+  "type": "sentence"
+ },
+ {
+  "id": 3,
+  "lesson": 1,
+  "hanzi": "请把笔记本放在办公室。",
+  "pinyin": "qǐng bǎ bǐjìběn fàng zài bàngōngshì.",
+  "arabic": "من فضلك ضع الدفتر في المكتب.",
+  "type": "sentence"
+ },
+ {
+  "id": 4,
+  "lesson": 1,
+  "hanzi": "我吃饱了，不想再吃了。",
+  "pinyin": "wǒ chī bǎo le, bù xiǎng zài chī le.",
+  "arabic": "شبعْتُ، لا أريد أن آكل أكثر.",
+  "type": "sentence"
+ },
+ {
+  "id": 5,
+  "lesson": 2,
+  "hanzi": "他必须参加明天的会议。",
+  "pinyin": "tā bìxū cānjiā míngtiān de huìyì.",
+  "arabic": "يجب أن يحضر اجتماع الغد.",
+  "type": "sentence"
+ },
+ {
+  "id": 6,
+  "lesson": 2,
+  "hanzi": "这个城市变化很大。",
+  "pinyin": "zhège chéngshì biànhuà hěn dà.",
+  "arabic": "تغيّرت هذه المدينة كثيرًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 7,
+  "lesson": 2,
+  "hanzi": "除了衬衫，我还买了裤子。",
+  "pinyin": "chúle chènshān, wǒ hái mǎi le kùzi.",
+  "arabic": "إضافة إلى القميص اشتريت بنطالًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 8,
+  "lesson": 2,
+  "hanzi": "他的成绩比我好。",
+  "pinyin": "tā de chéngjì bǐ wǒ hǎo.",
+  "arabic": "درجاته أفضل من درجاتي.",
+  "type": "sentence"
+ },
+ {
+  "id": 9,
+  "lesson": 3,
+  "hanzi": "我们打算坐地铁去动物园。",
+  "pinyin": "wǒmen dǎsuàn zuò dìtiě qù dòngwùyuán.",
+  "arabic": "نخطط للذهاب بالمترو إلى حديقة الحيوان.",
+  "type": "sentence"
+ },
+ {
+  "id": 10,
+  "lesson": 3,
+  "hanzi": "当然，我可以帮你打扫房间。",
+  "pinyin": "dāngrán, wǒ kěyǐ bāng nǐ dǎsǎo fángjiān.",
+  "arabic": "بالطبع، أستطيع مساعدتك في تنظيف الغرفة.",
+  "type": "sentence"
+ },
+ {
+  "id": 11,
+  "lesson": 3,
+  "hanzi": "请给我一张地图。",
+  "pinyin": "qǐng gěi wǒ yì zhāng dìtú.",
+  "arabic": "من فضلك أعطني خريطة.",
+  "type": "sentence"
+ },
+ {
+  "id": 12,
+  "lesson": 3,
+  "hanzi": "他带了词典来学校。",
+  "pinyin": "tā dài le cídiǎn lái xuéxiào.",
+  "arabic": "أحضر قاموسًا إلى المدرسة.",
+  "type": "sentence"
+ },
+ {
+  "id": 13,
+  "lesson": 4,
+  "hanzi": "这条路很短，很方便。",
+  "pinyin": "zhè tiáo lù hěn duǎn, hěn fāngbiàn.",
+  "arabic": "هذا الطريق قصير ومريح.",
+  "type": "sentence"
+ },
+ {
+  "id": 14,
+  "lesson": 4,
+  "hanzi": "我感冒了，有点儿发烧。",
+  "pinyin": "wǒ gǎnmào le, yǒudiǎnr fāshāo.",
+  "arabic": "أصبت بالبرد وعندي حمى خفيفة.",
+  "type": "sentence"
+ },
+ {
+  "id": 15,
+  "lesson": 4,
+  "hanzi": "他对音乐很感兴趣。",
+  "pinyin": "tā duì yīnyuè hěn gǎn xìngqù.",
+  "arabic": "هو مهتم بالموسيقى جدًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 16,
+  "lesson": 4,
+  "hanzi": "刚才我发现了一个新地方。",
+  "pinyin": "gāngcái wǒ fāxiàn le yí gè xīn dìfang.",
+  "arabic": "اكتشفت قبل قليل مكانًا جديدًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 17,
+  "lesson": 5,
+  "hanzi": "根据天气预报，明天会刮风。",
+  "pinyin": "gēnjù tiānqì yùbào, míngtiān huì guā fēng.",
+  "arabic": "حسب نشرة الطقس ستهب الريح غدًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 18,
+  "lesson": 5,
+  "hanzi": "我关心朋友的健康。",
+  "pinyin": "wǒ guānxīn péngyou de jiànkāng.",
+  "arabic": "أهتم بصحة صديقي.",
+  "type": "sentence"
+ },
+ {
+  "id": 19,
+  "lesson": 5,
+  "hanzi": "他的护照在包里。",
+  "pinyin": "tā de hùzhào zài bāo lǐ.",
+  "arabic": "جواز سفره في الحقيبة.",
+  "type": "sentence"
+ },
+ {
+  "id": 20,
+  "lesson": 5,
+  "hanzi": "后来他去了别的国家。",
+  "pinyin": "hòulái tā qù le biéde guójiā.",
+  "arabic": "ذهب بعد ذلك إلى بلد آخر.",
+  "type": "sentence"
+ },
+ {
+  "id": 21,
+  "lesson": 6,
+  "hanzi": "公园的环境很好，花很多。",
+  "pinyin": "gōngyuán de huánjìng hěn hǎo, huā hěn duō.",
+  "arabic": "بيئة الحديقة جيدة والزهور كثيرة.",
+  "type": "sentence"
+ },
+ {
+  "id": 22,
+  "lesson": 6,
+  "hanzi": "我几乎每天都检查邮件。",
+  "pinyin": "wǒ jīhū měitiān dōu jiǎnchá yóujiàn.",
+  "arabic": "أفحص بريدي كل يوم تقريبًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 23,
+  "lesson": 6,
+  "hanzi": "这是一个好机会。",
+  "pinyin": "zhè shì yí gè hǎo jīhuì.",
+  "arabic": "هذه فرصة جيدة.",
+  "type": "sentence"
+ },
+ {
+  "id": 24,
+  "lesson": 6,
+  "hanzi": "我记得他的生日。",
+  "pinyin": "wǒ jìde tā de shēngrì.",
+  "arabic": "أتذكر عيد ميلاده.",
+  "type": "sentence"
+ },
+ {
+  "id": 25,
+  "lesson": 7,
+  "hanzi": "飞机马上就要降落了。",
+  "pinyin": "fēijī mǎshàng jiù yào jiàngluò le.",
+  "arabic": "ستهبط الطائرة بعد قليل.",
+  "type": "sentence"
+ },
+ {
+  "id": 26,
+  "lesson": 7,
+  "hanzi": "我们决定周末去爬山。",
+  "pinyin": "wǒmen juédìng zhōumò qù páshān.",
+  "arabic": "قررنا تسلق الجبل في عطلة نهاية الأسبوع.",
+  "type": "sentence"
+ },
+ {
+  "id": 27,
+  "lesson": 7,
+  "hanzi": "这个句子很简单。",
+  "pinyin": "zhège jùzi hěn jiǎndān.",
+  "arabic": "هذه الجملة بسيطة.",
+  "type": "sentence"
+ },
+ {
+  "id": 28,
+  "lesson": 7,
+  "hanzi": "她经常去图书馆借书。",
+  "pinyin": "tā jīngcháng qù túshūguǎn jiè shū.",
+  "arabic": "تذهب كثيرًا إلى المكتبة لاستعارة الكتب.",
+  "type": "sentence"
+ },
+ {
+  "id": 29,
+  "lesson": 8,
+  "hanzi": "我渴了，想喝水。",
+  "pinyin": "wǒ kě le, xiǎng hē shuǐ.",
+  "arabic": "أنا عطشان وأريد شرب الماء.",
+  "type": "sentence"
+ },
+ {
+  "id": 30,
+  "lesson": 8,
+  "hanzi": "客人来了，我们一起聊天。",
+  "pinyin": "kèrén lái le, wǒmen yìqǐ liáotiān.",
+  "arabic": "جاء الضيوف ونتحدث معًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 31,
+  "lesson": 8,
+  "hanzi": "我想了解中国历史。",
+  "pinyin": "wǒ xiǎng liǎojiě Zhōngguó lìshǐ.",
+  "arabic": "أريد أن أعرف تاريخ الصين.",
+  "type": "sentence"
+ },
+ {
+  "id": 32,
+  "lesson": 8,
+  "hanzi": "他离开家去留学了。",
+  "pinyin": "tā líkāi jiā qù liúxué le.",
+  "arabic": "غادر البيت للدراسة في الخارج.",
+  "type": "sentence"
+ },
+ {
+  "id": 33,
+  "lesson": 9,
+  "hanzi": "奶奶住在南边，身体很好。",
+  "pinyin": "nǎinai zhù zài nánbian, shēntǐ hěn hǎo.",
+  "arabic": "تسكن الجدة في الجنوب وصحتها جيدة.",
+  "type": "sentence"
+ },
+ {
+  "id": 34,
+  "lesson": 9,
+  "hanzi": "这道题很难，但是我很努力。",
+  "pinyin": "zhè dào tí hěn nán, dànshì wǒ hěn nǔlì.",
+  "arabic": "هذا السؤال صعب لكني أجتهد.",
+  "type": "sentence"
+ },
+ {
+  "id": 35,
+  "lesson": 9,
+  "hanzi": "我马上就到，请等我。",
+  "pinyin": "wǒ mǎshàng jiù dào, qǐng děng wǒ.",
+  "arabic": "سأصل فورًا، انتظرني من فضلك.",
+  "type": "sentence"
+ },
+ {
+  "id": 36,
+  "lesson": 9,
+  "hanzi": "他对结果很满意。",
+  "pinyin": "tā duì jiéguǒ hěn mǎnyì.",
+  "arabic": "هو راضٍ عن النتيجة.",
+  "type": "sentence"
+ },
+ {
+  "id": 37,
+  "lesson": 10,
+  "hanzi": "其实这件事很容易。",
+  "pinyin": "qíshí zhè jiàn shì hěn róngyì.",
+  "arabic": "في الحقيقة هذا الأمر سهل.",
+  "type": "sentence"
+ },
+ {
+  "id": 38,
+  "lesson": 10,
+  "hanzi": "如果下雨，我就带伞。",
+  "pinyin": "rúguǒ xià yǔ, wǒ jiù dài sǎn.",
+  "arabic": "إذا أمطرت سآخذ مظلة.",
+  "type": "sentence"
+ },
+ {
+  "id": 39,
+  "lesson": 10,
+  "hanzi": "秋天来了，天气很舒服。",
+  "pinyin": "qiūtiān lái le, tiānqì hěn shūfu.",
+  "arabic": "جاء الخريف والطقس مريح.",
+  "type": "sentence"
+ },
+ {
+  "id": 40,
+  "lesson": 10,
+  "hanzi": "她穿了一条蓝裙子。",
+  "pinyin": "tā chuān le yì tiáo lán qúnzi.",
+  "arabic": "ارتدت تنورة زرقاء.",
+  "type": "sentence"
+ },
+ {
+  "id": 41,
+  "lesson": 11,
+  "hanzi": "我每天上网学习中文。",
+  "pinyin": "wǒ měitiān shàngwǎng xuéxí Zhōngwén.",
+  "arabic": "أتعلم الصينية على الإنترنت كل يوم.",
+  "type": "sentence"
+ },
+ {
+  "id": 42,
+  "lesson": 11,
+  "hanzi": "他的声音很好听。",
+  "pinyin": "tā de shēngyīn hěn hǎotīng.",
+  "arabic": "صوته جميل.",
+  "type": "sentence"
+ },
+ {
+  "id": 43,
+  "lesson": 11,
+  "hanzi": "我想提高我的中文水平。",
+  "pinyin": "wǒ xiǎng tígāo wǒ de Zhōngwén shuǐpíng.",
+  "arabic": "أريد تحسين مستواي في الصينية.",
+  "type": "sentence"
+ },
+ {
+  "id": 44,
+  "lesson": 11,
+  "hanzi": "太阳出来了，很暖和。",
+  "pinyin": "tàiyáng chūlái le, hěn nuǎnhuo.",
+  "arabic": "ظهرت الشمس والجو دافئ.",
+  "type": "sentence"
+ },
+ {
+  "id": 45,
+  "lesson": 12,
+  "hanzi": "同事同意了我的办法。",
+  "pinyin": "tóngshì tóngyì le wǒ de bànfǎ.",
+  "arabic": "وافق زميلي على طريقتي.",
+  "type": "sentence"
+ },
+ {
+  "id": 46,
+  "lesson": 12,
+  "hanzi": "我突然想起了一件事。",
+  "pinyin": "wǒ tūrán xiǎngqǐ le yí jiàn shì.",
+  "arabic": "تذكرت فجأة أمرًا ما.",
+  "type": "sentence"
+ },
+ {
+  "id": 47,
+  "lesson": 12,
+  "hanzi": "他完成了今天的作业。",
+  "pinyin": "tā wánchéng le jīntiān de zuòyè.",
+  "arabic": "أنهى واجب اليوم.",
+  "type": "sentence"
+ },
+ {
+  "id": 48,
+  "lesson": 12,
+  "hanzi": "我习惯早睡早起。",
+  "pinyin": "wǒ xíguàn zǎo shuì zǎo qǐ.",
+  "arabic": "اعتددت النوم والاستيقاظ مبكرًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 49,
+  "lesson": 13,
+  "hanzi": "请先洗手再吃饭。",
+  "pinyin": "qǐng xiān xǐ shǒu zài chīfàn.",
+  "arabic": "اغسل يديك أولًا ثم كل.",
+  "type": "sentence"
+ },
+ {
+  "id": 50,
+  "lesson": 13,
+  "hanzi": "我相信你一定能做好。",
+  "pinyin": "wǒ xiāngxìn nǐ yídìng néng zuò hǎo.",
+  "arabic": "أثق أنك ستتقنه حتمًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 51,
+  "lesson": 13,
+  "hanzi": "熊猫很可爱，大家都喜欢。",
+  "pinyin": "xióngmāo hěn kě'ài, dàjiā dōu xǐhuan.",
+  "arabic": "الباندا لطيفة والجميع يحبها.",
+  "type": "sentence"
+ },
+ {
+  "id": 52,
+  "lesson": 13,
+  "hanzi": "新闻说水果很新鲜。",
+  "pinyin": "xīnwén shuō shuǐguǒ hěn xīnxiān.",
+  "arabic": "تقول الأخبار إن الفاكهة طازجة.",
+  "type": "sentence"
+ },
+ {
+  "id": 53,
+  "lesson": 14,
+  "hanzi": "他一边走路一边听音乐。",
+  "pinyin": "tā yìbiān zǒulù yìbiān tīng yīnyuè.",
+  "arabic": "يمشي ويستمع إلى الموسيقى في الوقت نفسه.",
+  "type": "sentence"
+ },
+ {
+  "id": 54,
+  "lesson": 14,
+  "hanzi": "月亮出来了，晚上很安静。",
+  "pinyin": "yuèliang chūlái le, wǎnshang hěn ānjìng.",
+  "arabic": "ظهر القمر والليل هادئ.",
+  "type": "sentence"
+ },
+ {
+  "id": 55,
+  "lesson": 14,
+  "hanzi": "我愿意帮助别人。",
+  "pinyin": "wǒ yuànyì bāngzhù biérén.",
+  "arabic": "أنا مستعد لمساعدة الآخرين.",
+  "type": "sentence"
+ },
+ {
+  "id": 56,
+  "lesson": 14,
+  "hanzi": "他越学越喜欢中文。",
+  "pinyin": "tā yuè xué yuè xǐhuan Zhōngwén.",
+  "arabic": "كلما تعلم أحب الصينية أكثر.",
+  "type": "sentence"
+ },
+ {
+  "id": 57,
+  "lesson": 15,
+  "hanzi": "请注意，车来了。",
+  "pinyin": "qǐng zhùyì, chē lái le.",
+  "arabic": "انتبه، جاءت السيارة.",
+  "type": "sentence"
+ },
+ {
+  "id": 58,
+  "lesson": 15,
+  "hanzi": "周末我们去看照片。",
+  "pinyin": "zhōumò wǒmen qù kàn zhàopiàn.",
+  "arabic": "في عطلة نهاية الأسبوع نشاهد الصور.",
+  "type": "sentence"
+ },
+ {
+  "id": 59,
+  "lesson": 15,
+  "hanzi": "他总是很着急。",
+  "pinyin": "tā zǒngshì hěn zháojí.",
+  "arabic": "هو قلق دائمًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 60,
+  "lesson": 15,
+  "hanzi": "这件事很重要，请认真做。",
+  "pinyin": "zhè jiàn shì hěn zhòngyào, qǐng rènzhēn zuò.",
+  "arabic": "هذا الأمر مهم، اعمله بجدية.",
+  "type": "sentence"
+ }
+]

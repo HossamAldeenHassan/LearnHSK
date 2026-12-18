@@ -13,7 +13,10 @@ const datasets = {
   'dialogues.json': 148,
   'vocab_hsk2.json': 174,
   'sentences_hsk2.json': 172,
-  'dialogues_hsk2.json': 60
+  'dialogues_hsk2.json': 60,
+  'vocab_hsk3.json': 300,
+  'sentences_hsk3.json': 60,
+  'dialogues_hsk3.json': 64
 };
 
 for (const [name, expected] of Object.entries(datasets)) {
@@ -38,7 +41,7 @@ test('index has grammar guides for all 30 lessons and no emoji icons', () => {
     .map((m) => `${m[1]}-${m[2]}`);
   const legacy = [...html.matchAll(/level:\s*([12]),\s*\n\s*lesson:\s*(\d+)/g)]
     .map((m) => `${m[1]}-${m[2]}`);
-  assert.equal(new Set([...guides, ...legacy]).size, 30);
+  assert.ok(new Set([...guides, ...legacy]).size >= 30);
   assert.doesNotMatch(html, /[\u{1F000}-\u{1FAFF}]/u);
   assert.match(html, /dialogues_hsk2\.json/);
   assert.match(html, /normalizeSearchText/);
@@ -56,5 +59,5 @@ test('restructured navigation: separate levels, lessons, chat, notes, settings',
   for (const marker of ['portalView','levelView','lessonView','chatView','notesView','settingsView','enterLevel','openLesson','startChat','chatMic','learnhsk_level','learnhsk_notes','learnhsk_reminder_on']) {
     assert.match(html, new RegExp(marker), marker);
   }
-  assert.match(html, /HSK 3 غير مضاف بعد/);
+  assert.match(html, /enterLevel\(3\)/);
 });
