@@ -3841,16 +3841,17 @@ window.showTests=function(){
 };
 /* ---- Chat: turn-taking conversation from this level's dialogues ---- */
 window.startChat=function(lesson){
- var all=lvlData(curLevel).dialogues.filter(function(x){return !lesson||x.lesson===lesson;});
- if(all.length<2){showToast('حوارات هذا النطاق غير كافية بعد؛ جرّب بعد اكتمال التحميل');return;}
- var byLesson={};
- all.forEach(function(x){(byLesson[x.lesson]=byLesson[x.lesson]||[]).push(x);});
- var buckets=Object.values(byLesson).filter(function(b){return b.length>=2;});
+ /* المحادثة مسؤولة عن درس واحد: الدرس المختار أو الحالي أو أول درس غير منجز — لا دروس مستقبلية عشوائية */
+ if(!lesson)lesson=(typeof curLesson!=='undefined'&&curLesson)?curLesson:(typeof nextUnfinishedLesson==='function'?nextUnfinishedLesson(curLevel):1);
+ var all=lvlData(curLevel).dialogues.filter(function(x){return x.lesson===lesson;});
+ var core=all.filter(function(x){return x.source==='core';});
+ if(core.length>=2)all=core;
+ if(all.length<2){showToast('حوارات هذا الدرس غير كافية بعد؛ جرّب بعد اكتمال التحميل');return;}
+ var byDlg={};
+ all.forEach(function(x){var k=x.dialogue_id||'all';(byDlg[k]=byDlg[k]||[]).push(x);});
+ var buckets=Object.values(byDlg).filter(function(b){return b.length>=2;});
  var chosen=buckets.length?buckets[Math.floor(Math.random()*buckets.length)]:all;
- var pairStarts=[];
- for(var k=0;k+1<chosen.length;k+=2)pairStarts.push(k);
- var start=pairStarts.length?pairStarts[Math.floor(Math.random()*pairStarts.length)]:0;
- chat={lines:chosen.slice(start,Math.min(chosen.length,start+8)),i:0,meFirst:chat?chat.meFirst:false,log:[],done:false,feedback:''};
+ chat={lines:chosen.slice(0,Math.min(chosen.length,8)),i:0,meFirst:chat?chat.meFirst:false,log:[],done:false,feedback:'',lesson:lesson,level:curLevel};
  advanceChat();showView('chatView');window.scrollTo(0,0);
 };
 function chatExpected(){return chat.lines[chat.i];}
@@ -3884,26 +3885,28 @@ window.chatMic=function(){
  rec.onerror=function(e){showToast(window.__micError?window.__micError(e):'تعذر الميكروفون؛ اكتب إجابتك');};
  try{rec.start();}catch(e){showToast('تعذر بدء الميكروفون؛ جرّب الكتابة');}
 };
-window.chatToggleRole=function(){if(chat)chat.meFirst=!chat.meFirst;startChat();};
+window.chatToggleRole=function(){if(chat)chat.meFirst=!chat.meFirst;startChat(chat?chat.lesson:undefined);};
 window.chatTogglePy=function(){showPy=!showPy;renderChat();};
 function renderChat(){
  var exp=chat&&!chat.done?chatExpected():null;
  if(exp){
-  var pool=lvlData(curLevel).dialogues.filter(function(x){return x.uid!==exp.uid&&x.speaker===exp.speaker;});
+  var pool=lvlData(curLevel).dialogues.filter(function(x){return x.uid!==exp.uid&&x.lesson===chat.lesson;});
+  pool.sort(function(a,b){return ((b.speaker===exp.speaker)-(a.speaker===exp.speaker))||((b.source==='core')-(a.source==='core'));});
   chat.choices=shuffleArray([exp].concat(shuffleArray(pool).slice(0,2)));
  }
- chatV.innerHTML=backBar('محادثة HSK '+curLevel,'enterLevel('+curLevel+')','رجوع للمستوى')+
- '<p class="honest">تبادل أدوار من حوارات المستوى: '+(chat.meFirst?'أنت تبدأ الكلام والتطبيق يرد عليك.':'التطبيق يبدأ ويسألك وأنت ترد.')+' ردّ باختيار أو كتابة هانزي/بينيين أو ميكروفون. التصحيح مقارنة بالرد المتوقع في الحوار، لا تحليل نغمات متخصص، والتعرف الصوتي قد يعمل بخدمة جهازك/متصفحك فلا ندّعي أنه محلي بالكامل.</p>'+
+ var lessonOpts='';for(var ln=1;ln<=window.lessonCount(curLevel);ln++)lessonOpts+='<option value="'+ln+'"'+(ln===chat.lesson?' selected':'')+'>الدرس '+ln+'</option>';
+ chatV.innerHTML=backBar('محادثة HSK '+curLevel+' · الدرس '+chat.lesson,'enterLevel('+curLevel+')','رجوع للمستوى')+
+ '<p class="honest">محادثة من حوارات <strong>الدرس '+chat.lesson+' فقط</strong> في HSK '+curLevel+' — كلماته وقواعده، لا مواضيع من دروس لاحقة. غيّر الدرس إن أردت: <select class="field" style="width:auto;display:inline-block" aria-label="اختر درس المحادثة" onchange="startChat(+this.value)">'+lessonOpts+'</select><br>تبادل أدوار: '+(chat.meFirst?'أنت تبدأ الكلام والتطبيق يرد عليك.':'التطبيق يبدأ ويسألك وأنت ترد.')+' ردّ باختيار أو كتابة هانزي/بينيين أو ميكروفون. التصحيح مقارنة بالرد المتوقع في الحوار، لا تحليل نغمات متخصص، والتعرف الصوتي قد يعمل بخدمة جهازك/متصفحك فلا ندّعي أنه محلي بالكامل.</p>'+
  '<div class="tab-row"><button type="button" onclick="chatToggleRole()">'+(chat.meFirst?'اجعل التطبيق يبدأ':'أنا أبدأ الكلام')+'</button>'+
  '<button type="button" aria-pressed="'+showPy+'" onclick="chatTogglePy()">'+(showPy?'إخفاء البينيين والمعنى':'إظهار البينيين والمعنى')+'</button>'+
- '<button type="button" onclick="startChat()">محادثة جديدة</button></div>'+
+ '<button type="button" onclick="startChat(chat.lesson)">محادثة جديدة من الدرس</button></div>'+
  '<div class="chat-log">'+chat.log.map(function(m){
    return '<div class="bubble '+m.who+'"><small>'+(m.who==='app'?'التطبيق':'أنت')+'</small><div class="hz">'+esc(m.item.hanzi)+'</div>'+
    (showPy&&m.item.pinyin?'<div class="py">'+esc(m.item.pinyin)+'</div><div class="ar">'+esc(m.item.arabic)+'</div>':'')+
    (m.who==='app'?'<button type="button" class="btn btn-ghost btn-sm" onclick="speakText('+JSON.stringify(m.item.hanzi).replace(/"/g,'&quot;')+')">استمع وكرر</button>':'')+'</div>';
  }).join('')+'</div>'+
  (chat.feedback?'<p role="status" class="honest"><strong>'+esc(chat.feedback)+'</strong></p>':'')+
- (chat.done?'<p class="honest">انتهت هذه المحادثة.</p><div class="tab-row"><button type="button" onclick="startChat()">محادثة أخرى</button><button type="button" onclick="enterLevel('+curLevel+')">رجوع للمستوى</button></div>'
+ (chat.done?'<p class="honest">انتهت هذه المحادثة.</p><div class="tab-row"><button type="button" onclick="startChat(chat.lesson)">محادثة أخرى من الدرس</button><button type="button" onclick="enterLevel('+curLevel+')">رجوع للمستوى</button></div>'
  :'<h3>دورك الآن — اختر ردّك أو اكتبه</h3><div class="tab-row">'+chat.choices.map(function(c){
    return '<button type="button" onclick="chatPick(\''+c.uid+'\')"><span class="hz">'+esc(c.hanzi)+'</span>'+(showPy?'<br><small>'+esc(c.pinyin)+'</small>':'')+'</button>';}).join('')+'</div>'+
  '<label for="chatInput">أو اكتب ردّك بالهانزي أو البينيين</label><input class="field" id="chatInput" autocomplete="off" placeholder="اكتب ردّك هنا">'+
