@@ -1121,7 +1121,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  <input id="progressImportInput" type="file" accept="application/json,.json" hidden onchange="importProgress(event)">
  </div>
  <div class="reset-btn-wrap">
- <button class="btn btn-ghost btn-sm" onclick="confirmReset()"> إعادة تصفير البيانات</button>
+ <button class="btn btn-ghost btn-sm" onclick="confirmReset()"> تصفير تقدم العناصر فقط</button>
  </div>
  </div>
 
@@ -1195,7 +1195,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  <h3 style="margin-bottom:8px; color:var(--red-light);">تأكيد تصفير البيانات</h3>
  <p style="color:var(--text2); font-size:0.92rem; margin-bottom:18px;">هل أنت متأكد من حذف جميع سجلات التقدم والأخطاء المحفوظة؟</p>
  <div style="display:flex; gap:10px; justify-content:center;">
- <button class="btn btn-primary btn-sm" onclick="executeReset()">نعم، احذف الكل</button>
+ <button class="btn btn-primary btn-sm" onclick="executeReset()">نعم، صفّر تقدم العناصر</button>
  <button class="btn btn-secondary btn-sm" onclick="closeResetModal()">إلغاء</button>
  </div>
  </div>
@@ -3559,7 +3559,7 @@ function executeReset() {
  try { localStorage.removeItem('learnhsk_progress_v3'); } catch (e) {}
  closeResetModal();
  showStats();
- showToast('تم تصفير سجل الإحصائيات بنجاح');
+ showToast('تم تصفير تقدم العناصر؛ مذكراتك وإعداداتك باقية');
 }
 
 document.addEventListener('keydown', (e) => {
@@ -4908,12 +4908,14 @@ function renderStoriesLib(keepFocus){
  (topics.length?'':'<p class="honest">لا قصص مطابقة. '+(storySpace?'الخطوة الأولى: افتح قصة من المكتبة وابدأ قراءتها.':'جرّب بحثًا أو فلترًا آخر.')+'</p>');
  if(keepFocus){var s=document.getElementById('storySearch');if(s&&storyQuery){s.focus();s.setSelectionRange(s.value.length,s.value.length);}}
 }
+window.__curStoryId=null;
 window.openTopicStory=function(id){
  var prog=loadStoryProg(); if(!prog[id]){prog[id]={started:Date.now(),done:false};saveStoryProg(prog);}
+ window.__curStoryId=id;
  window.openTopic(id); window.setTopicTab('story');
- var _ans=window.answerTopicStory;
- window.answerTopicStory=function(i){_ans(i);var t=(window.__TOPICS||[]).find(function(x){return x.id===id;});
-  if(t&&i===t.q.answer){var p=loadStoryProg();p[id]={started:(p[id]||{}).started||Date.now(),done:true};saveStoryProg(p);}};
+ if(!window.__storyAnsWrapped){window.__storyAnsWrapped=true;var _ans=window.answerTopicStory;
+  window.answerTopicStory=function(i){_ans(i);var id2=window.__curStoryId;var t=(window.__TOPICS||[]).find(function(x){return x.id===id2;});
+   if(t&&i===t.q.answer){var p=loadStoryProg();p[id2]={started:(p[id2]||{}).started||Date.now(),done:true};saveStoryProg(p);}};}
 };
 /* Bottom navigation */
 var nav=document.createElement('nav');nav.className='bottom-nav';nav.setAttribute('aria-label','التنقل الرئيسي');
