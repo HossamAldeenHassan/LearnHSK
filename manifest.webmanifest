@@ -1,1 +1,19 @@
-{"background_color":"#f4ead8","dir":"rtl","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"lang":"ar","name":"Learn HSK – تعلّم الصينية","scope":"./","short_name":"LearnHSK","start_url":"./","theme_color":"#b42318"}
+{
+  "background_color": "#F7F8FA",
+  "dir": "rtl",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "ar",
+  "name": "Learn HSK – تعلّم الصينية",
+  "scope": "./",
+  "short_name": "LearnHSK",
+  "start_url": "./",
+  "theme_color": "#E04F44"
+}

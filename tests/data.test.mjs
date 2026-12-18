@@ -9,14 +9,14 @@ const readJson = (name) => JSON.parse(fs.readFileSync(path.join(root, 'data', na
 
 const datasets = {
   'vocab.json': 180,
-  'sentences.json': 178,
-  'dialogues.json': 148,
+  'sentences.json': 194,
+  'dialogues.json': 164,
   'vocab_hsk2.json': 174,
-  'sentences_hsk2.json': 172,
-  'dialogues_hsk2.json': 60,
-  'vocab_hsk3.json': 300,
-  'sentences_hsk3.json': 60,
-  'dialogues_hsk3.json': 64
+  'sentences_hsk2.json': 187,
+  'dialogues_hsk2.json': 304,
+  'vocab_hsk3.json': 341,
+  'sentences_hsk3.json': 391,
+  'dialogues_hsk3.json': 473
 };
 
 for (const [name, expected] of Object.entries(datasets)) {
@@ -25,13 +25,13 @@ for (const [name, expected] of Object.entries(datasets)) {
     assert.equal(items.length, expected);
     assert.equal(new Set(items.map((x) => x.id)).size, items.length, 'duplicate ids');
     for (const item of items) {
-      assert.ok(item.lesson >= 1 && item.lesson <= 15, `bad lesson ${item.id}`);
+      assert.ok(item.lesson >= 1 && item.lesson <= (name.includes('hsk3') ? 20 : 15), `bad lesson ${item.id}`);
       for (const field of ['hanzi', 'pinyin', 'arabic']) {
         assert.ok(String(item[field] || '').trim(), `missing ${field} in ${name}:${item.id}`);
       }
     }
     const lessons = new Set(items.map((x) => x.lesson));
-    assert.equal(lessons.size, 15, 'all 15 lessons represented');
+    assert.equal(lessons.size, name.includes('hsk3') ? 20 : 15, 'all lessons represented');
   });
 }
 
@@ -114,11 +114,9 @@ test('all 9 JSON datasets are free of replacement/Ethiopic OCR garbage and key H
   const v2Grow = v2.find((x) => x.id === 154);
   assert.notEqual(v2Long.arabic, v2Grow.arabic);
   const v3 = readJson('vocab_hsk3.json');
-  assert.equal(v3.find((x) => x.id === 25).hanzi, '冰箱');
-  assert.doesNotMatch(v3.find((x) => x.id === 5).arabic, /المفعول به/);
-  assert.equal(v3.find((x) => x.id === 28).arabic, 'قائمة الطعام');
-  assert.doesNotMatch(v3.find((x) => x.id === 142).arabic, /دقيقة05/);
-  assert.equal(v3.find((x) => x.id === 287).arabic, 'اللغة الصينية');
+  assert.equal(v3.filter((x) => x.source === 'core').length, 331);
+  assert.equal(v3.find((x) => x.hanzi === '菜单').arabic, 'قائمة الطعام');
+  assert.equal(v3.find((x) => x.hanzi === '中文').arabic, 'اللغة الصينية');
 });
 
 test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup, safe badges & SW navigate-only fallback', () => {
@@ -137,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-18-grammar1/);
+  assert.match(sw, /learnhsk-v2026-12-19-core1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -182,4 +180,31 @@ test('grammar v3: all 45 HSK1-3 lessons and 17 domains have visual formula, rule
   for (const id of domainIds) {
     assert.ok(df[id] && df[id].formula.length >= 2 && df[id].rules.length >= 2 && df[id].watchOut, `incomplete domain grammar ${id}`);
   }
+});
+
+test('core source integration: every lesson and every core word has a sentence', () => {
+  const core = readJson('core.json');
+  assert.match(core.attribution, /Seny Amr El-nagar/);
+  assert.equal(core.levels['1'].texts.length, 45);
+  assert.equal(core.levels['2'].texts.length, 60);
+  assert.equal(core.levels['3'].texts.length, 80);
+  assert.equal(core.levels['1'].grammar.length, 42);
+  assert.equal(core.levels['2'].grammar.length, 44);
+  assert.equal(core.levels['3'].grammar.length, 45);
+  assert.equal(core.levels['3'].proverbs.length, 20);
+  assert.equal(core.levels['3'].collocations.length, 100);
+  for (const [vocabName, sentName] of [['vocab.json','sentences.json'],['vocab_hsk2.json','sentences_hsk2.json'],['vocab_hsk3.json','sentences_hsk3.json']]) {
+    const vocab = readJson(vocabName).filter((x) => x.source === 'core');
+    const sents = readJson(sentName);
+    const covered = new Set(sents.map((x) => x.keyword_id));
+    for (const w of vocab) assert.ok(covered.has(w.id), `${vocabName} word without sentence: ${w.hanzi}`);
+  }
+});
+
+test('audit behaviour guards are present in code', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['finalizePracticeAnswer','if (session.answered) return','window.hskkScore','__micError','__audioDiagnosis','hz-sentence','story-progress','version: 4.1','Preserve progress by hanzi']) {
+    assert.match(html, new RegExp(marker.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), marker);
+  }
+  assert.doesNotMatch(html, /raw\.githubusercontent\.com/);
 });

@@ -1,4 +1,4 @@
-const CACHE = 'learnhsk-v2026-12-18-grammar1';
+const CACHE = 'learnhsk-v2026-12-19-core1';
 const ASSETS = [
   './',
   './index.html',
@@ -12,11 +12,12 @@ const ASSETS = [
   './data/dialogues_hsk2.json',
   './data/vocab_hsk3.json',
   './data/sentences_hsk3.json',
-  './data/dialogues_hsk3.json'
+  './data/dialogues_hsk3.json',
+  './data/core.json'
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then((cache) => Promise.allSettled(ASSETS.map((a) => cache.add(a)))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
