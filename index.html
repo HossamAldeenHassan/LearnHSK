@@ -4007,12 +4007,12 @@ if(!dataByLevel[3])dataByLevel[3]={vocab:[],sentences:[],dialogues:[]};
 window.LEARNHSK_LEVELS={ready:[1,2,3],pending:[]};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 var STORIES=[
-{level:1,lesson:1,title:'طالب جديد',lines:[['我是学生。','wǒ shì xuésheng.','أنا طالب.'],['我学习中文。','wǒ xuéxí Zhōngwén.','أتعلم الصينية.'],['我的老师很好。','wǒ de lǎoshī hěn hǎo.','معلمي جيد جدًا.'],['我很高兴。','wǒ hěn gāoxìng.','أنا سعيد جدًا.']],q:'ماذا يتعلم؟',opts:['中文','英文','日文'],a:0},
-{level:1,lesson:3,title:'في المدرسة',lines:[['我去学校。','wǒ qù xuéxiào.','أذهب إلى المدرسة.'],['学校很大。','xuéxiào hěn dà.','المدرسة كبيرة.'],['我有朋友。','wǒ yǒu péngyou.','عندي أصدقاء.'],['我们一起学习。','wǒmen yìqǐ xuéxí.','نتعلم معًا.']],q:'أين يذهب؟',opts:['学校','医院','商店'],a:0},
-{level:1,lesson:5,title:'يوم في البيت',lines:[['今天我在家。','jīntiān wǒ zài jiā.','اليوم أنا في البيت.'],['我喝水。','wǒ hē shuǐ.','أشرب الماء.'],['我看书。','wǒ kàn shū.','أقرأ كتابًا.'],['晚上我睡觉。','wǎnshang wǒ shuìjiào.','في المساء أنام.']],q:'ماذا يشرب؟',opts:['水','茶','咖啡'],a:0},
-{level:1,lesson:7,title:'إلى المتجر',lines:[['我去商店。','wǒ qù shāngdiàn.','أذهب إلى المتجر.'],['我想买苹果。','wǒ xiǎng mǎi píngguǒ.','أريد شراء تفاح.'],['苹果多少钱？','píngguǒ duōshao qián?','كم ثمن التفاح؟'],['我买三个苹果。','wǒ mǎi sān gè píngguǒ.','أشتري ثلاث تفاحات.']],q:'كم تفاحة اشترى؟',opts:['三个','两个','一个'],a:0},
-{level:1,lesson:10,title:'الطقس اليوم',lines:[['今天天气很好。','jīntiān tiānqì hěn hǎo.','طقس اليوم جيد.'],['我和朋友去公园。','wǒ hé péngyou qù gōngyuán.','أذهب مع صديقي إلى الحديقة.'],['公园里有花。','gōngyuán lǐ yǒu huā.','في الحديقة زهور.'],['我们很高兴。','wǒmen hěn gāoxìng.','نحن سعداء.']],q:'إلى أين ذهبوا؟',opts:['公园','学校','医院'],a:0},
-{level:1,lesson:13,title:'عائلتي',lines:[['我家有四个人。','wǒ jiā yǒu sì gè rén.','في عائلتي أربعة أشخاص.'],['爸爸是医生。','bàba shì yīshēng.','أبي طبيب.'],['妈妈是老师。','māma shì lǎoshī.','أمي معلمة.'],['我爱我的家。','wǒ ài wǒ de jiā.','أحب عائلتي.']],q:'ما عمل الأم؟',opts:['老师','医生','学生'],a:0},
+{level:1,lesson:1,title:'طالب جديد',lines:[['我是学生。','wǒ shì xuésheng.','أنا طالب.'],['我学习中文。','wǒ xuéxí Zhōngwén.','أتعلم الصينية.'],['我的老师很好。','wǒ de lǎoshī hěn hǎo.','معلمي جيد جدًا.'],['我很高兴。','wǒ hěn gāoxìng.','أنا سعيد جدًا.'],['我每天学习。','wǒ měitiān xuéxí.','أتعلم كل يوم.'],['中文很有意思。','Zhōngwén hěn yǒuyìsi.','الصينية ممتعة.']],q:'ماذا يتعلم؟',opts:['中文','英文','日文'],a:0},
+{level:1,lesson:3,title:'في المدرسة',lines:[['我去学校。','wǒ qù xuéxiào.','أذهب إلى المدرسة.'],['学校很大。','xuéxiào hěn dà.','المدرسة كبيرة.'],['我有朋友。','wǒ yǒu péngyou.','عندي أصدقاء.'],['我们一起学习。','wǒmen yìqǐ xuéxí.','نتعلم معًا.'],['老师很好。','lǎoshī hěn hǎo.','المعلم جيد.'],['我喜欢学校。','wǒ xǐhuan xuéxiào.','أحب المدرسة.']],q:'أين يذهب؟',opts:['学校','医院','商店'],a:0},
+{level:1,lesson:5,title:'يوم في البيت',lines:[['今天我在家。','jīntiān wǒ zài jiā.','اليوم أنا في البيت.'],['我喝水。','wǒ hē shuǐ.','أشرب الماء.'],['我看书。','wǒ kàn shū.','أقرأ كتابًا.'],['晚上我睡觉。','wǎnshang wǒ shuìjiào.','في المساء أنام.'],['我和妈妈说话。','wǒ hé māma shuōhuà.','أتحدث مع أمي.'],['今天很好。','jīntiān hěn hǎo.','اليوم جيد.']],q:'ماذا يشرب؟',opts:['水','茶','咖啡'],a:0},
+{level:1,lesson:7,title:'إلى المتجر',lines:[['我去商店。','wǒ qù shāngdiàn.','أذهب إلى المتجر.'],['我想买苹果。','wǒ xiǎng mǎi píngguǒ.','أريد شراء تفاح.'],['苹果多少钱？','píngguǒ duōshao qián?','كم ثمن التفاح؟'],['我买三个苹果。','wǒ mǎi sān gè píngguǒ.','أشتري ثلاث تفاحات.'],['苹果很好吃。','píngguǒ hěn hǎochī.','التفاح لذيذ.'],['我回家了。','wǒ huí jiā le.','عدت إلى البيت.']],q:'كم تفاحة اشترى؟',opts:['三个','两个','一个'],a:0},
+{level:1,lesson:10,title:'الطقس اليوم',lines:[['今天天气很好。','jīntiān tiānqì hěn hǎo.','طقس اليوم جيد.'],['我和朋友去公园。','wǒ hé péngyou qù gōngyuán.','أذهب مع صديقي إلى الحديقة.'],['公园里有花。','gōngyuán lǐ yǒu huā.','في الحديقة زهور.'],['我们很高兴。','wǒmen hěn gāoxìng.','نحن سعداء.'],['我们喝水。','wǒmen hē shuǐ.','نشرب الماء.'],['晚上我们回家。','wǎnshang wǒmen huí jiā.','في المساء نعود للبيت.']],q:'إلى أين ذهبوا؟',opts:['公园','学校','医院'],a:0},
+{level:1,lesson:13,title:'عائلتي',lines:[['我家有四个人。','wǒ jiā yǒu sì gè rén.','في عائلتي أربعة أشخاص.'],['爸爸是医生。','bàba shì yīshēng.','أبي طبيب.'],['妈妈是老师。','māma shì lǎoshī.','أمي معلمة.'],['我爱我的家。','wǒ ài wǒ de jiā.','أحب عائلتي.'],['我们一起吃饭。','wǒmen yìqǐ chīfàn.','نأكل معًا.'],['我很高兴。','wǒ hěn gāoxìng.','أنا سعيد.']],q:'ما عمل الأم؟',opts:['老师','医生','学生'],a:0},
 {level:2,lesson:1,title:'رحلة قصيرة',lines:[['我喜欢旅游。','wǒ xǐhuan lǚyóu.','أحب السفر.'],['明天我要去北京。','míngtiān wǒ yào qù Běijīng.','غدًا سأذهب إلى بكين.'],['北京很大，也很漂亮。','Běijīng hěn dà, yě hěn piàoliang.','بكين كبيرة وجميلة أيضًا.'],['我觉得旅游很有意思。','wǒ juéde lǚyóu hěn yǒuyìsi.','أرى أن السفر ممتع جدًا.']],q:'إلى أين سيسافر غدًا؟',opts:['北京','上海','学校'],a:0},
 {level:2,lesson:2,title:'يوم رياضي',lines:[['我每天早上跑步。','wǒ měitiān zǎoshang pǎobù.','أجري كل صباح.'],['运动对身体好。','yùndòng duì shēntǐ hǎo.','الرياضة مفيدة للجسم.'],['我和朋友一起踢足球。','wǒ hé péngyou yìqǐ tī zúqiú.','ألعب كرة القدم مع صديقي.'],['晚上我早点儿休息。','wǎnshang wǒ zǎodiǎnr xiūxi.','في المساء أرتاح مبكرًا قليلًا.']],q:'متى يجري؟',opts:['早上','晚上','中午'],a:0},
 {level:2,lesson:4,title:'في المطعم',lines:[['我们去饭馆吃饭。','wǒmen qù fànguǎn chīfàn.','نذهب إلى المطعم لتناول الطعام.'],['我想吃面条。','wǒ xiǎng chī miàntiáo.','أريد أكل النودلز.'],['服务员很忙。','fúwùyuán hěn máng.','النادل مشغول.'],['这家饭馆的菜很好吃。','zhè jiā fànguǎn de cài hěn hǎochī.','طعام هذا المطعم لذيذ.']],q:'ماذا يريد أن يأكل؟',opts:['面条','苹果','米饭'],a:0},
@@ -4022,30 +4022,93 @@ var STORIES=[
 {level:3,lesson:3,title:'يوم في حديقة الحيوان',lines:[['我们打算去动物园。','wǒmen dǎsuàn qù dòngwùyuán.','نخطط للذهاب إلى حديقة الحيوان.'],['坐地铁很方便。','zuò dìtiě hěn fāngbiàn.','المترو مريح.'],['熊猫很可爱。','xióngmāo hěn kě\'ài.','الباندا لطيفة.'],['我们拍了很多照片。','wǒmen pāi le hěn duō zhàopiàn.','التقطنا صورًا كثيرة.']],q:'كيف ذهبوا؟',opts:['地铁','飞机','船'],a:0},
 {level:3,lesson:7,title:'قرار السفر',lines:[['我们决定去北京旅游。','wǒmen juédìng qù Běijīng lǚyóu.','قررنا السفر إلى بكين.'],['飞机马上就要起飞了。','fēijī mǎshàng jiù yào qǐfēi le.','ستقلع الطائرة بعد قليل.'],['请注意你的护照。','qǐng zhùyì nǐ de hùzhào.','انتبه لجواز سفرك.'],['到了以后给我打电话。','dào le yǐhòu gěi wǒ dǎ diànhuà.','اتصل بي بعد الوصول.']],q:'إلى أين يسافرون؟',opts:['北京','上海','广州'],a:0},
 {level:3,lesson:11,title:'تحسين المستوى',lines:[['我想提高中文水平。','wǒ xiǎng tígāo Zhōngwén shuǐpíng.','أريد تحسين مستواي في الصينية.'],['我每天上网练习听力。','wǒ měitiān shàngwǎng liànxí tīnglì.','أتدرب على الاستماع على الإنترنت كل يوم.'],['老师说多听多说。','lǎoshī shuō duō tīng duō shuō.','قال المعلم اسمع وتكلم كثيرًا.'],['我相信我会越来越好。','wǒ xiāngxìn wǒ huì yuèláiyuè hǎo.','أثق أني سأتحسن أكثر فأكثر.']],q:'ماذا يريد أن يحسّن؟',opts:['中文水平','数学','音乐'],a:0},
-{level:3,lesson:15,title:'عطلة نهاية الأسبوع',lines:[['周末我照顾奶奶。','zhōumò wǒ zhàogù nǎinai.','في عطلة نهاية الأسبوع أرعى جدتي.'],['我们一起聊天，看照片。','wǒmen yìqǐ liáotiān, kàn zhàopiàn.','نتحدث ونشاهد الصور معًا.'],['奶奶总是很高兴。','nǎinai zǒngshì hěn gāoxìng.','جدتي سعيدة دائمًا.'],['家人最重要。','jiārén zuì zhòngyào.','العائلة هي الأهم.']],q:'من يرعى في العطلة؟',opts:['奶奶','朋友','老师'],a:0}
+{level:3,lesson:15,title:'عطلة نهاية الأسبوع',lines:[['周末我照顾奶奶。','zhōumò wǒ zhàogù nǎinai.','في عطلة نهاية الأسبوع أرعى جدتي.'],['我们一起聊天，看照片。','wǒmen yìqǐ liáotiān, kàn zhàopiàn.','نتحدث ونشاهد الصور معًا.'],['奶奶总是很高兴。','nǎinai zǒngshì hěn gāoxìng.','جدتي سعيدة دائمًا.'],['家人最重要。','jiārén zuì zhòngyào.','العائلة هي الأهم.']],q:'من يرعى في العطلة؟',opts:['奶奶','朋友','老师'],a:0},
+{level:1,lesson:2,title:'صديقي الجديد',lines:[['你好！我叫小明。','nǐ hǎo! wǒ jiào Xiǎomíng.','مرحبًا! اسمي شياو مينغ.'],['你叫什么名字？','nǐ jiào shénme míngzi?','ما اسمك؟'],['我叫小红。','wǒ jiào Xiǎohóng.','اسمي شياو هونغ.'],['很高兴认识你。','hěn gāoxìng rènshi nǐ.','سعيد بالتعرف عليك.'],['我也很高兴。','wǒ yě hěn gāoxìng.','وأنا سعيد أيضًا.'],['明天见！','míngtiān jiàn!','أراك غدًا!']],q:'ما اسم البنت؟',opts:['小红','小明','老师'],a:0},
+{level:1,lesson:8,title:'ماذا تحب أن تأكل؟',lines:[['你喜欢吃什么？','nǐ xǐhuan chī shénme?','ماذا تحب أن تأكل؟'],['我喜欢吃米饭。','wǒ xǐhuan chī mǐfàn.','أحب أكل الأرز.'],['你喝茶吗？','nǐ hē chá ma?','هل تشرب الشاي؟'],['我不喝茶，我喝水。','wǒ bù hē chá, wǒ hē shuǐ.','لا أشرب الشاي، أشرب الماء.'],['今天的菜很好吃。','jīntiān de cài hěn hǎochī.','طعام اليوم لذيذ.'],['谢谢你！','xièxie nǐ!','شكرًا لك!']],q:'ماذا يشرب؟',opts:['水','茶','咖啡'],a:0},
+{level:1,lesson:14,title:'يوم ممطر',lines:[['今天下雨了。','jīntiān xià yǔ le.','اليوم أمطرت.'],['天气有点儿冷。','tiānqì yǒudiǎnr lěng.','الطقس بارد قليلًا.'],['我不能去公园。','wǒ bù néng qù gōngyuán.','لا أستطيع الذهاب إلى الحديقة.'],['我在家看书。','wǒ zài jiā kàn shū.','أقرأ في البيت.'],['妈妈给我热茶。','māma gěi wǒ rè chá.','أمي تعطيني شايًا ساخنًا.'],['明天天气会好。','míngtiān tiānqì huì hǎo.','غدًا سيتحسن الطقس.']],q:'أين بقي اليوم؟',opts:['家','公园','学校'],a:0},
+{level:2,lesson:3,title:'أول يوم عمل',lines:[['今天是我第一天上班。','jīntiān shì wǒ dì-yī tiān shàngbān.','اليوم أول يوم عمل لي.'],['我早上七点起床。','wǒ zǎoshang qī diǎn qǐchuáng.','أستيقظ الساعة السابعة صباحًا.'],['我坐公共汽车去公司。','wǒ zuò gōnggòng qìchē qù gōngsī.','أذهب بالحافلة إلى الشركة.'],['同事们都很热情。','tóngshìmen dōu hěn rèqíng.','الزملاء ودودون.'],['我有点儿累，但是很高兴。','wǒ yǒudiǎnr lèi, dànshì hěn gāoxìng.','أنا متعب قليلًا لكن سعيد.'],['晚上我早点儿睡觉。','wǎnshang wǒ zǎodiǎnr shuìjiào.','في المساء أنام مبكرًا قليلًا.']],q:'كيف ذهب إلى الشركة؟',opts:['公共汽车','飞机','火车'],a:0},
+{level:2,lesson:8,title:'زيارة الطبيب',lines:[['我昨天有点儿不舒服。','wǒ zuótiān yǒudiǎnr bù shūfu.','كنت متعبًا قليلًا أمس.'],['我去医院看医生。','wǒ qù yīyuàn kàn yīshēng.','ذهبت إلى المستشفى لرؤية الطبيب.'],['医生让我多喝水。','yīshēng ràng wǒ duō hē shuǐ.','طلب الطبيب أن أشرب ماء أكثر.'],['他还让我多休息。','tā hái ràng wǒ duō xiūxi.','وطلب أيضًا أن أرتاح أكثر.'],['今天我好多了。','jīntiān wǒ hǎo duō le.','اليوم أنا أفضل بكثير.'],['谢谢医生！','xièxie yīshēng!','شكرًا أيها الطبيب!']],q:'ماذا طلب الطبيب؟',opts:['多喝水多休息','多跑步','少睡觉'],a:0},
+{level:2,lesson:14,title:'هدية لأمي',lines:[['下个星期是妈妈的生日。','xià gè xīngqī shì māma de shēngrì.','الأسبوع القادم عيد ميلاد أمي.'],['我想给她买一件衣服。','wǒ xiǎng gěi tā mǎi yí jiàn yīfu.','أريد شراء ملابس لها.'],['这件红色的很漂亮。','zhè jiàn hóngsè de hěn piàoliang.','هذه الحمراء جميلة.'],['价钱也不贵。','jiàqián yě bú guì.','والسعر ليس غاليًا.'],['妈妈一定会喜欢。','māma yídìng huì xǐhuan.','أمي ستعجبها بالتأكيد.'],['我希望她身体健康。','wǒ xīwàng tā shēntǐ jiànkāng.','أتمنى لها الصحة.']],q:'لمن الهدية؟',opts:['妈妈','爸爸','朋友'],a:0},
+{level:3,lesson:2,title:'متى يعود؟',lines:[['他什么时候回来？','tā shénme shíhou huílái?','متى سيعود؟'],['他下个星期回来。','tā xià gè xīngqī huílái.','سيعود الأسبوع القادم.'],['我已经给他打电话了。','wǒ yǐjīng gěi tā dǎ diànhuà le.','اتصلت به بالفعل.'],['他说工作很忙。','tā shuō gōngzuò hěn máng.','قال إن العمل مشغول.'],['我们打算一起吃饭。','wǒmen dǎsuàn yìqǐ chīfàn.','نخطط للأكل معًا.'],['我等他回来。','wǒ děng tā huílái.','أنتظر عودته.']],q:'متى يعود؟',opts:['下个星期','今天','昨天'],a:0},
+{level:3,lesson:5,title:'أصبحت أسمن',lines:[['我最近越来越胖了。','wǒ zuìjìn yuèláiyuè pàng le.','أصبحت أسمن مؤخرًا.'],['我每天吃很多东西。','wǒ měitiān chī hěn duō dōngxi.','آكل كثيرًا كل يوم.'],['我应该多运动。','wǒ yīnggāi duō yùndòng.','يجب أن أمارس الرياضة أكثر.'],['从明天开始我跑步。','cóng míngtiān kāishǐ wǒ pǎobù.','من الغد سأجري.'],['少吃一点儿，多走一点儿。','shǎo chī yìdiǎnr, duō zǒu yìdiǎnr.','آكل أقل وأمشي أكثر.'],['我相信我能做到。','wǒ xiāngxìn wǒ néng zuòdào.','أثق أني أستطيع.']],q:'ماذا سيبدأ غدًا؟',opts:['跑步','睡觉','看电视'],a:0},
+{level:3,lesson:9,title:'لغتها مثل الصينيين',lines:[['她的汉语说得跟中国人一样好。','tā de Hànyǔ shuō de gēn Zhōngguórén yíyàng hǎo.','تتكلم الصينية مثل الصينيين.'],['她每天练习听力。','tā měitiān liànxí tīnglì.','تتدرب على الاستماع كل يوم.'],['她还常常跟朋友聊天儿。','tā hái chángcháng gēn péngyou liáotiānr.','وتتحدث مع الأصدقاء كثيرًا.'],['我问她有什么办法。','wǒ wèn tā yǒu shénme bànfǎ.','سألتها عن الطريقة.'],['她说：多听，多说，别怕错。','tā shuō: duō tīng, duō shuō, bié pà cuò.','قالت: اسمع وتكلم كثيرًا ولا تخف الخطأ.'],['我也要这样学习。','wǒ yě yào zhèyàng xuéxí.','سأتعلم هكذا أيضًا.']],q:'ما نصيحتها؟',opts:['多听多说','少练习','别说话'],a:0},
+{level:3,lesson:13,title:'عدت مشيًا',lines:[['我是走回来的。','wǒ shì zǒu huílái de.','عدت مشيًا.'],['公共汽车太慢了。','gōnggòng qìchē tài màn le.','الحافلة بطيئة جدًا.'],['我走了半个小时。','wǒ zǒu le bàn gè xiǎoshí.','مشيت نصف ساعة.'],['路上我买了水果。','lùshang wǒ mǎi le shuǐguǒ.','في الطريق اشتريت فاكهة.'],['到家的时候我很累。','dào jiā de shíhou wǒ hěn lèi.','عندما وصلت البيت كنت متعبًا.'],['但是我觉得很舒服。','dànshì wǒ juéde hěn shūfu.','لكن شعرت بالراحة.']],q:'كيف عاد؟',opts:['走回来','坐飞机','坐地铁'],a:0},
+{level:3,lesson:19,title:'لم تلاحظ؟',lines:[['你没看出来吗？','nǐ méi kàn chūlái ma?','ألم تلاحظ؟'],['我换了新眼镜。','wǒ huàn le xīn yǎnjìng.','غيرت نظارتي.'],['这个颜色很好看。','zhège yánsè hěn hǎokàn.','هذا اللون جميل.'],['朋友们都说不错。','péngyoumen dōu shuō búcuò.','الأصدقاء يقولون إنها جيدة.'],['我自己也很喜欢。','wǒ zìjǐ yě hěn xǐhuan.','وأنا أحبها أيضًا.'],['谢谢你们！','xièxie nǐmen!','شكرًا لكم!']],q:'ماذا غيّر؟',opts:['眼镜','衣服','手机'],a:0}
 ];
 var main=document.getElementById('mainContent');
 function mk(id){var v=document.createElement('div');v.className='view';v.id=id;main.appendChild(v);return v;}
 var storyV=mk('storyView'), pronV=mk('pronView');
 var storyState=null, pronState=null;
-window.showStories=function(){
- var list=STORIES.filter(function(s){return s.level===parseInt(selectedHSKLevel,10);});
- storyV.innerHTML='<div class="back-bar"><button type="button" class="btn btn-ghost" onclick="enterLevel('+selectedHSKLevel+')">رجوع للمستوى</button><h2>قصص قصيرة HSK '+selectedHSKLevel+'</h2></div>'+
- '<p class="honest">قصص أصلية قصيرة مكتوبة بمفردات هذا المستوى، مع استماع وبينيين ومعنى قابلين للإخفاء وسؤال فهم.</p>'+
- '<div class="lesson-list">'+list.map(function(s,i){return '<button type="button" class="lesson-row" onclick="openStory('+STORIES.indexOf(s)+')"><span class="lesson-num">'+(i+1)+'</span><span class="grow"><strong>'+esc(s.title)+'</strong><small>قرب الدرس '+s.lesson+' · '+s.lines.length+' أسطر</small></span></button>';}).join('')+'</div>';
+var storyLevelSel=1, storyDiff='all';
+function storyDifficulty(st){var lim=st.level===3?[7,14]:[5,10];return st.lesson<=lim[0]?'easy':st.lesson<=lim[1]?'medium':'hard';}
+var DIFF_AR={easy:'سهل',medium:'متوسط',hard:'صعب'};
+window.showStories=function(lv){
+ if(lv)storyLevelSel=lv; else if(typeof curLevel!=='undefined'&&curLevel)storyLevelSel=curLevel;
+ var list=STORIES.filter(function(x){return x.level===storyLevelSel&&(storyDiff==='all'||storyDifficulty(x)===storyDiff);}).sort(function(a,b){return a.lesson-b.lesson;});
+ storyV.innerHTML='<div class="back-bar"><button type="button" class="btn btn-ghost" onclick="showPortal()">الرئيسية</button><h2>قصص HSK '+storyLevelSel+'</h2></div>'+
+ '<p class="honest">قصص قصيرة حقيقية من كلمات وجمل ومواضيع ملفاتك الأساسية في هذا المستوى فقط — لا مواضيع غريبة ولا مفردات من مستوى أعلى. اختر المستوى والصعوبة:</p>'+
+ '<div class="tab-row" role="group" aria-label="مستوى القصص">'+[1,2,3].map(function(l){return '<button type="button" aria-pressed="'+(storyLevelSel===l)+'" onclick="showStories('+l+')">HSK '+l+'</button>';}).join('')+'</div>'+
+ '<div class="tab-row" role="group" aria-label="صعوبة القصص">'+[['all','الكل'],['easy','سهل'],['medium','متوسط'],['hard','صعب']].map(function(d){return '<button type="button" aria-pressed="'+(storyDiff===d[0])+'" onclick="storyDiff=\''+d[0]+'\';showStories()">'+d[1]+'</button>';}).join('')+'</div>'+
+ '<div class="lesson-list">'+list.map(function(x){return '<button type="button" class="lesson-row" onclick="openStory('+STORIES.indexOf(x)+')"><span class="lesson-num">'+x.lesson+'</span><span class="grow"><strong>'+esc(x.title)+'</strong><small>HSK '+x.level+' · '+DIFF_AR[storyDifficulty(x)]+' · قرب الدرس '+x.lesson+' · '+x.lines.length+' أسطر</small></span></button>';}).join('')+'</div>'+
+ (list.length?'':'<p class="honest">لا قصص بهذه الصعوبة بعد.</p>');
  showView('storyView');window.scrollTo(0,0);
 };
-window.openStory=function(idx){storyState={s:STORIES[idx],show:false,picked:null};renderStory();showView('storyView');window.scrollTo(0,0);};
+window.showStoriesLib=function(){window.showStories();};
+function storyVocab(st){
+ var pool=[];for(var l=1;l<=st.level;l++){var d=dataByLevel[l];if(d)pool=pool.concat(d.vocab.map(function(w){return Object.assign({},w,{level:w.level||l});}));}
+ pool.sort(function(a,b){return b.hanzi.length-a.hanzi.length;});
+ return pool;
+}
+function storyWords(st){
+ var pool=storyVocab(st),found={},out=[];
+ st.lines.forEach(function(line){var rest=line[0];
+  pool.forEach(function(w){if(w.hanzi.length>=2&&rest.indexOf(w.hanzi)>=0&&!found[w.hanzi]){found[w.hanzi]=1;out.push(w);}});});
+ return out.sort(function(a,b){return (b.level-a.level)||(b.lesson-a.lesson);});
+}
+function tappableLine(st,line){
+ var pool=storyVocab(st).filter(function(w){return w.hanzi.length>=2;});
+ var out='',i=0;
+ while(i<line.length){
+  var m=null;
+  for(var k=0;k<pool.length;k++){if(line.substr(i,pool[k].hanzi.length)===pool[k].hanzi){m=pool[k];break;}}
+  if(m){out+='<button type="button" class="story-word" onclick="storyWordSheet(\''+m.uid+'\','+st.level+')">'+esc(m.hanzi)+'</button>';i+=m.hanzi.length;}
+  else{out+=esc(line[i]);i++;}
+ }
+ return out;
+}
+window.storyWordSheet=function(uid,lv){
+ var w=null;for(var l=1;l<=3&&!w;l++){var d=dataByLevel[l];if(d){var f=d.vocab.find(function(x){return x.uid===uid;});if(f)w=Object.assign({},f,{level:f.level||l});}}
+ if(!w)return;
+ var gram='';
+ if(window.__CORE){var pts=(window.__CORE.levels[String(w.level)]||{}).grammar||[];
+  var hit=pts.find(function(g){return g.title&&g.title.indexOf(w.hanzi)>=0;});
+  if(hit)gram='قاعدة أساسية في درسه: '+hit.title;}
+ var el=document.getElementById('storyWordSheet');
+ if(!el){el=document.createElement('div');el.id='storyWordSheet';el.className='word-sheet';document.body.appendChild(el);}
+ el.innerHTML='<button type="button" class="btn btn-ghost btn-sm" style="float:left" onclick="document.getElementById(\'storyWordSheet\').remove()">إغلاق</button>'+
+ '<div class="hz" style="font-size:2rem">'+esc(w.hanzi)+'</div><div class="py">'+esc(w.pinyin)+'</div><div class="ar" style="font-size:1.15rem;font-weight:700">'+esc(w.arabic)+'</div>'+
+ '<p class="honest">HSK '+w.level+' · الدرس '+w.lesson+(w.source==='core'?' · كلمة أساسية من الدليل':' · إضافة LearnHSK')+(gram?'<br>'+esc(gram):'')+'</p>'+
+ '<button type="button" class="btn btn-secondary" onclick="speakText('+JSON.stringify(w.hanzi).replace(/"/g,'&quot;')+')">استمع للكلمة</button>';
+ el.scrollIntoView({block:'nearest'});
+};
+window.openStory=function(idx){var st=STORIES[idx];
+ storyState={s:st,show:!document.body.classList.contains('hide-pinyin'),picked:null,hard:false,opts:shuffleArray(st.opts.map(function(o,i){return{o:o,ok:i===st.a};}))};
+ renderStory();showView('storyView');window.scrollTo(0,0);};
 window.storyToggle=function(){storyState.show=!storyState.show;renderStory();};
+window.storyHardToggle=function(){storyState.hard=!storyState.hard;renderStory();};
 window.storyAnswer=function(i){storyState.picked=i;renderStory();};
 function renderStory(){
- var s=storyState.s;
- storyV.innerHTML='<div class="back-bar"><button type="button" class="btn btn-ghost" onclick="showStories()">كل القصص</button><h2>'+esc(s.title)+'</h2></div>'+
+ var s=storyState.s, hard=storyWords(s).slice(0,8);
+ storyV.innerHTML='<div class="back-bar"><button type="button" class="btn btn-ghost" onclick="showStories('+s.level+')">قصص HSK '+s.level+'</button><h2>'+esc(s.title)+'</h2></div>'+
+ '<p class="honest">HSK '+s.level+' · '+DIFF_AR[storyDifficulty(s)]+' · قرب الدرس '+s.lesson+' — اضغط أي كلمة مظللة لمعناها وبينيينها وموضعها.</p>'+
  '<div class="tab-row"><button type="button" aria-pressed="'+storyState.show+'" onclick="storyToggle()">'+(storyState.show?'إخفاء البينيين والمعنى':'إظهار البينيين والمعنى')+'</button>'+
+ '<button type="button" aria-pressed="'+storyState.hard+'" onclick="storyHardToggle()">'+(storyState.hard?'إخفاء الكلمات الصعبة':'إظهار الكلمات الصعبة')+'</button>'+
  '<button type="button" onclick="speakText('+JSON.stringify(s.lines.map(function(l){return l[0];}).join('')).replace(/"/g,'&quot;')+',0.75)">استمع للقصة</button></div>'+
- s.lines.map(function(l){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(l[0])+'</div>'+(storyState.show?'<div class="py">'+esc(l[1])+'</div><div class="ar">'+esc(l[2])+'</div>':'')+'</div><button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(l[0]).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('')+
- '<h3>سؤال فهم: '+esc(s.q)+'</h3><div class="tab-row">'+s.opts.map(function(o,i){return '<button type="button" onclick="storyAnswer('+i+')"><span class="hz">'+esc(o)+'</span></button>';}).join('')+'</div>'+
- (storyState.picked!==null?'<p role="status" class="honest"><strong>'+(storyState.picked===s.a?'أحسنت، إجابة صحيحة.':'ليست الصحيحة. الصحيحة: '+esc(s.opts[s.a]))+'</strong></p>':'');
+ (storyState.hard?'<div class="study-section"><div class="study-section-title">الكلمات الصعبة في القصة</div>'+hard.map(function(w){
+   return '<button type="button" class="story-hard-row" onclick="storyWordSheet(\''+w.uid+'\','+s.level+')"><span class="hz">'+esc(w.hanzi)+'</span><span class="py">'+esc(w.pinyin)+'</span><span class="ar">'+esc(w.arabic)+'</span><small>درس '+w.lesson+'</small></button>';}).join('')+'</div>':'')+
+ s.lines.map(function(l){return '<div class="item-row"><div class="grow"><div class="hz story-line">'+tappableLine(s,l[0])+'</div>'+(storyState.show?'<div class="py">'+esc(l[1])+'</div><div class="ar">'+esc(l[2])+'</div>':'')+'</div><button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(l[0]).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('')+
+ '<h3>سؤال فهم: '+esc(s.q)+'</h3><div class="tab-row">'+storyState.opts.map(function(x,i){return '<button type="button" onclick="storyAnswer('+i+')"><span class="hz">'+esc(x.o)+'</span></button>';}).join('')+'</div>'+
+ (storyState.picked!==null?'<p role="status" class="honest"><strong>'+(storyState.opts[storyState.picked].ok?'أحسنت، إجابة صحيحة.':'ليست الصحيحة. الصحيحة: '+esc(s.opts[s.a]))+'</strong></p>':'');
 }
 /* Pronunciation practice: approximate comparison only */
 window.showPronounce=function(){
@@ -4872,7 +4935,7 @@ var storyFilter=0, storyQuery='', storySpace=false;
 window.setStoryFilter=function(l){storyFilter=l;renderStoriesLib();};
 window.setStoryQuery=function(q){storyQuery=q;renderStoriesLib(true);};
 window.toggleStorySpace=function(){storySpace=!storySpace;renderStoriesLib();};
-window.showStoriesLib=function(){renderStoriesLib();showView('storiesLibView');window.scrollTo(0,0);};
+/* قصص المستويات هي المدخل الأساسي؛ مكتبة المجالات باقية من داخل المجالات */
 function storyLevel(t){var w=window.__topicWords(t,0);return w.length?Math.min.apply(null,w.map(function(x){return x.hsk;})):1;}
 function storyCard(t){
  var prog=loadStoryProg()[t.id], fav=!!loadFavs()['story_'+t.id];
@@ -9321,6 +9384,11 @@ details.audit-fold>summary{cursor:pointer;font-weight:800;min-height:44px;displa
 .py-toggle-txt{font-size:.78rem}.py-toggle-state{font-size:.68rem;color:var(--jade)}
 .pinyin-toggle.is-off{opacity:.75}.pinyin-toggle.is-off .py-toggle-state{color:var(--red)}
 @media(max-width:380px){#browseBtn{display:none}.pinyin-toggle{min-width:48px;padding:4px 6px}.header-level-pill{padding:4px 7px}}
+.story-word{all:unset;cursor:pointer;border-bottom:2px dotted var(--gold);padding:2px 1px;font:inherit}
+.story-word:focus-visible{outline:3px solid var(--gold)}
+.story-line{font-size:1.35rem;line-height:2}
+.story-hard-row{display:flex;gap:10px;align-items:center;width:100%;min-height:48px;padding:8px 10px;border:0;border-bottom:1px solid var(--border);background:transparent;color:var(--text);font-family:inherit;text-align:right;cursor:pointer;flex-wrap:wrap}
+.word-sheet{position:fixed;inset-inline:12px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:950;background:var(--bg2);border:2px solid var(--gold);border-radius:20px;padding:16px;box-shadow:var(--shadow);max-width:520px;margin:0 auto}
 .toast{max-width:min(92vw,420px);text-align:center;line-height:1.7}
 .canvas-result{display:block;width:100%;max-width:420px;margin:12px auto 0;padding:14px 16px;border:1.5px solid var(--gold);border-radius:16px;background:var(--bg2);color:var(--text);font-size:.98rem;line-height:1.8;text-align:center;overflow-wrap:break-word}
 @media(max-width:340px){.v2-node{padding:8px}.v2-node-orb{width:42px;height:42px}.v2-dom-ico{width:48px!important;height:48px!important}}
