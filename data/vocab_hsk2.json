@@ -20,7 +20,7 @@
     "lesson": 1,
     "hanzi": "最",
     "pinyin": "zuì",
-    "arabic": "ظرف بمعنى الأكثر، الأكثر سرعة، الأكثر برودة الخ",
+    "arabic": "الأكثر (قبل الصفة)",
     "type": "word"
   },
   {
@@ -44,7 +44,7 @@
     "lesson": 1,
     "hanzi": "运动",
     "pinyin": "yùn dòng",
-    "arabic": "الرياضة",
+    "arabic": "يمارس الرياضة؛ رياضة",
     "type": "word"
   },
   {
@@ -68,7 +68,7 @@
     "lesson": 1,
     "hanzi": "要",
     "pinyin": "yào",
-    "arabic": "يريد",
+    "arabic": "يريد؛ سوف",
     "type": "word"
   },
   {
@@ -92,7 +92,7 @@
     "lesson": 1,
     "hanzi": "眼睛",
     "pinyin": "yǎn jing",
-    "arabic": "العيون",
+    "arabic": "العينان",
     "type": "word"
   },
   {
@@ -116,7 +116,7 @@
     "lesson": 2,
     "hanzi": "每",
     "pinyin": "měi",
-    "arabic": "كل، كل يوم، كل شهر، كل سنة",
+    "arabic": "كلّ",
     "type": "word"
   },
   {
@@ -156,7 +156,7 @@
     "lesson": 2,
     "hanzi": "身体",
     "pinyin": "shēn tǐ",
-    "arabic": "صحة، جسم",
+    "arabic": "الجسم؛ الصحة",
     "type": "word"
   },
   {
@@ -428,7 +428,7 @@
     "lesson": 4,
     "hanzi": "长",
     "pinyin": "cháng",
-    "arabic": "طويل",
+    "arabic": "طويل؛ ينمو (حسب السياق)",
     "type": "word"
   },
   {
@@ -1228,7 +1228,7 @@
     "lesson": 13,
     "hanzi": "长",
     "pinyin": "zhǎng",
-    "arabic": "يكبر، ينمو",
+    "arabic": "طويل؛ ينمو (حسب السياق)",
     "type": "word"
   },
   {

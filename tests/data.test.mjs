@@ -1,0 +1,52 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const readJson = (name) => JSON.parse(fs.readFileSync(path.join(root, 'data', name), 'utf8'));
+
+const datasets = {
+  'vocab.json': 180,
+  'sentences.json': 178,
+  'dialogues.json': 148,
+  'vocab_hsk2.json': 174,
+  'sentences_hsk2.json': 172,
+  'dialogues_hsk2.json': 60
+};
+
+for (const [name, expected] of Object.entries(datasets)) {
+  test(`${name} is complete and well formed`, () => {
+    const items = readJson(name);
+    assert.equal(items.length, expected);
+    assert.equal(new Set(items.map((x) => x.id)).size, items.length, 'duplicate ids');
+    for (const item of items) {
+      assert.ok(item.lesson >= 1 && item.lesson <= 15, `bad lesson ${item.id}`);
+      for (const field of ['hanzi', 'pinyin', 'arabic']) {
+        assert.ok(String(item[field] || '').trim(), `missing ${field} in ${name}:${item.id}`);
+      }
+    }
+    const lessons = new Set(items.map((x) => x.lesson));
+    assert.equal(lessons.size, 15, 'all 15 lessons represented');
+  });
+}
+
+test('index has grammar guides for all 30 lessons and no emoji icons', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const guides = [...html.matchAll(/\{\s*"level":\s*([12]),\s*"lesson":\s*(\d+)/g)]
+    .map((m) => `${m[1]}-${m[2]}`);
+  const legacy = [...html.matchAll(/level:\s*([12]),\s*\n\s*lesson:\s*(\d+)/g)]
+    .map((m) => `${m[1]}-${m[2]}`);
+  assert.equal(new Set([...guides, ...legacy]).size, 30);
+  assert.doesNotMatch(html, /[\u{1F000}-\u{1FAFF}]/u);
+  assert.match(html, /dialogues_hsk2\.json/);
+  assert.match(html, /normalizeSearchText/);
+  assert.match(html, /exportProgress/);
+});
+
+test('offline shell files exist', () => {
+  for (const name of ['sw.js', 'manifest.webmanifest', 'icon.svg']) {
+    assert.ok(fs.statSync(path.join(root, name)).size > 0, name);
+  }
+});
