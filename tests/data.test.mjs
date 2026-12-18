@@ -75,3 +75,11 @@ test('hellochinese patterns: path, mastery, practice hub, stories, hskk', () => 
     assert.match(html, new RegExp(marker), marker);
   }
 });
+
+test('data search instead of AI teacher; no native-video/OCR promises', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['ابحث واسأل من البيانات','نتائج من بيانات LearnHSK','webSearch','en.wiktionary.org','api.tatoeba.org','اختبار الميكروفون والصوت على هاتفك']) {
+    assert.match(html, new RegExp(marker.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), marker);
+  }
+  assert.doesNotMatch(html, /اسأل المعلم|كلام المعلم|حوارات المعلم|أدوات المعلم|ناطقين|OCR|HSK4/);
+});

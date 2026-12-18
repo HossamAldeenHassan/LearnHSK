@@ -1227,6 +1227,7 @@ let dataByLevel = {
 };
 
 let allVocab = [], allSentences = [], allDialogues = [];
+window.__LEARNSK_DATA=function(){return{vocab:allVocab,sentences:allSentences,dialogues:allDialogues,grammar:(typeof GRAMMAR_GUIDES!=='undefined'?GRAMMAR_GUIDES:[])};};
 let selectedHSKLevel = '2'; // '1', '2', or 'all'
 let selectedLessons = new Set([1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]);
 let selectedTypes = new Set(['word', 'sentence', 'dialogue']);
@@ -4689,8 +4690,8 @@ window.showCollection=function(kind){
    return '<div class="item-row"><div class="grow"><strong>'+esc(t.title)+'</strong><div class="ar">'+esc(t.pattern)+'</div><div class="mastery">إتقان من آخر تثبيت: '+window.topicState(t.id).score+'%</div></div></div>';}).join('')
    :'<p class="honest">لا قواعد مختبرة بعد. الخطوة الأولى: افتح مجالًا وتبويب قواعده ثم اختبر تثبيته.</p><div class="tab-row"><button type="button" onclick="showTopics(0)">افتح المجالات</button></div>');
  }else{
-  html='<h3>حوارات وشرح المعلم</h3><p class="honest">حوارات أصلية من مستواك الحالي بتبادل أدوار وتصحيح فوري، دون فيديوهات ناطقين أو محتوى مدفوع منسوخ.</p>'+
-  '<div class="tab-row"><button type="button" onclick="startChat()">ابدأ محادثة المعلم</button><button type="button" onclick="startDialoguePractice()">حوار تفاعلي باختيارات</button></div>';
+  html='<h3>حوارات وشرح من البيانات</h3><p class="honest">حوارات أصلية من مستواك الحالي بتبادل أدوار وتصحيح فوري.</p>'+
+  '<div class="tab-row"><button type="button" onclick="startChat()">ابدأ محادثة تدريبية</button><button type="button" onclick="startDialoguePractice()">حوار تفاعلي باختيارات</button></div>';
  }
  b.innerHTML=html; b.scrollIntoView({behavior:'smooth'});
 };
@@ -4703,10 +4704,10 @@ function renderPractice(){
  '<button type="button" class="sec-btn" onclick="practiceMode(\'characters\')"><strong>الرموز والكتابة</strong><span>تفكيك رمز ولوحة رسم بفحص شكلي تقريبي</span></button>'+
  '<button type="button" class="sec-btn" onclick="practiceMode(\'quiz_dictation\')"><strong>استماع مركز</strong><span>اسمع واكتب ما سمعته</span></button>'+
  '<button type="button" class="sec-btn" onclick="startListeningExam()"><strong>امتحان استماع مصغر</strong><span>مؤقت وتشغيل محدود ونتيجة ومراجعة</span></button>'+
- '<button type="button" class="sec-btn" onclick="startChat()"><strong>كلام المعلم</strong><span>محادثة تبادل أدوار من حواراتنا الأصلية</span></button>'+
+ '<button type="button" class="sec-btn" onclick="startChat()"><strong>محادثة تدريبية</strong><span>محادثة تبادل أدوار من حواراتنا الأصلية</span></button>'+
  '<button type="button" class="sec-btn" onclick="showPronounce()"><strong>تدريب النطق</strong><span>اسمع وكرر بمقارنة تقريبية صح/قريب/غلط</span></button></div>'+
  '<h3>مجموعاتي</h3><div class="sec-grid">'+
- '<button type="button" class="sec-btn" onclick="showCollection(\'teacher\')"><strong>حوارات المعلم</strong><span>محادثة وشرح من حوارات المستوى</span></button>'+
+ '<button type="button" class="sec-btn" onclick="showCollection(\'teacher\')"><strong>حوارات تدريبية</strong><span>محادثة وشرح من حوارات المستوى</span></button>'+
  '<button type="button" class="sec-btn" onclick="showCollection(\'favorites\')"><strong>المفضلة بالنجمة</strong><span>'+(favs?favs+' عنصرًا محفوظًا':'لا شيء بعد — نجّم كلمة من أي مجال')+'</span></button>'+
  '<button type="button" class="sec-btn" onclick="showCollection(\'words\')"><strong>كلماتي</strong><span>'+(words?words+' عنصرًا تدربت عليه':'لم تبدأ بعد — ابدأ بمجال التحيات')+'</span></button>'+
  '<button type="button" class="sec-btn" onclick="showCollection(\'grammar\')"><strong>قواعدي</strong><span>'+(gram?gram+' قاعدة مختبرة':'لا قواعد مختبرة بعد')+'</span></button></div>'+
@@ -4862,7 +4863,7 @@ function enhanceTopicParts(){
  ];
  var div=document.createElement('div');div.id='topicParts';div.className='card';
  div.innerHTML='<strong>أجزاء المجال مرتبة</strong> · مدة تقديرية نحو '+minutes+' دقيقة بحسب '+words.length+' كلمة و'+t.phrases.length+' عبارات · نقاطك الحقيقية في كلماته: '+points+
- '<p class="honest">المحادثة تدريبية بقواعد محلية من حواراتنا، ليست ذكاءً اصطناعيًا. النسبة تظهر فقط بعد محاولات فعلية.</p>'+
+ '<p class="honest">المحادثة تدريبية بقواعد محلية من حواراتنا. النسبة تظهر فقط بعد محاولات فعلية.</p>'+
  parts.map(function(p,i){
   return '<button type="button" class="part-row" onclick="'+p[2]+'"><span class="dot" aria-hidden="true">'+(p[1]===100?'✓':(i+1))+'</span>'+
   '<span class="grow"><strong>'+p[0]+'</strong><small>'+(p[1]==null?'لم تبدأ بعد':'من محاولاتك الفعلية')+'</small></span>'+
@@ -4883,7 +4884,7 @@ window.correctSentence=function(){
  if(/我很喜欢是/.test(s))notes.push('喜欢 فعل بنفسه، لا يحتاج 是 بعده.');
  if(/的的/.test(s))notes.push('تكرار 的 غير صحيح؛ واحدة تكفي للملكية أو الوصف.');
  if(/了了/.test(s))notes.push('تكرار 了 غير صحيح هنا.');
- if(!notes.length)notes.push('لم نجد خطأً من الأنماط المحلية التي نفحصها (吗، 叫، 没有، 喜欢، 的، 了). هذا فحص قواعد محلي محدود، ليس تصحيح ذكاء اصطناعي شاملًا.');
+ if(!notes.length)notes.push('لم نجد خطأً من الأنماط المحلية التي نفحصها (吗، 叫، 没有، 喜欢، 的، 了). هذا فحص قواعد محلي محدود.');
  out.innerHTML='<strong>ملاحظات التصحيح:</strong><br>'+notes.map(esc).join('<br>');
 };
 window.askLocalTeacher=function(){
@@ -4894,7 +4895,7 @@ window.askLocalTeacher=function(){
  out.innerHTML=hits.length?hits.map(function(t){
   return '<div class="item-row"><div class="grow"><strong>'+esc(t.title)+'</strong><div class="ar">'+esc(t.pattern)+'</div></div>'+
   '<button type="button" class="btn btn-ghost btn-sm" onclick="openTopic(\''+t.id+'\')">افتح المجال</button></div>';}).join('')
- :'<p class="honest">لا شرح محلي مطابق. جرّب كلمة صينية أو اسم مجال مثل «طقس». هذا مساعد شرح محلي من قواعدنا ومفرداتنا، لا نموذج ذكاء اصطناعي.</p>';
+ :'<p class="honest">لا شرح محلي مطابق. جرّب كلمة صينية أو اسم مجال مثل «طقس». هذا بحث في بيانات LearnHSK فقط.</p>';
 };
 window.describeScene=function(){
  var el=document.getElementById('sceneInput'), out=document.getElementById('sceneOut');
@@ -4908,8 +4909,8 @@ function enhancePractice(){
  var v=document.getElementById('practiceView'); if(!v||v.querySelector('#teacherTools'))return;
  if(!v.querySelector('#practiceBody'))return;
  var div=document.createElement('div');div.id='teacherTools';
- div.innerHTML='<h3>أدوات المعلم المحلية</h3>'+
- '<p class="honest">سيناريوهات تحدث من مجالاتنا بحسب مستواك، وتصحيح جمل بقواعد محلية، وشرح من مفرداتنا. التعرف على صورك مؤجل: لا خدمة مجانية موثوقة بخصوصية واضحة هنا، فلا زر وهمي له.</p>'+
+ div.innerHTML='<h3>أدوات البحث والتدريب</h3>'+
+ '<p class="honest">سيناريوهات تحدث من مجالاتنا بحسب مستواك، وتصحيح جمل بقواعد محلية، وشرح من مفرداتنا.</p>'+
  '<div class="tab-row"><button type="button" onclick="openTopic(\'greetings\')">سيناريو: أصدقاء جدد</button>'+
  '<button type="button" onclick="openTopic(\'travel\')">سيناريو: شراء تذكرة قطار</button>'+
  '<button type="button" onclick="topicCumulativeReview()">موضوع مخصص من مجالاتي المنجزة</button></div>'+
@@ -5021,7 +5022,7 @@ function enhanceOverview(){
  '<h3>ابدأ من هنا</h3><div class="sec-grid">'+
  '<button type="button" class="sec-btn" style="border-top:8px solid #c0392b" onclick="startChat()"><strong>محادثة صوتية واقعية</strong><span>مواقف تبادل أدوار كتابة أو ميكروفون</span></button>'+
  '<button type="button" class="sec-btn" style="border-top:8px solid #1e8449" onclick="showPronounce()"><strong>قراءة ونطق بصوت عال</strong><span>اسمع وكرر بمقارنة تقريبية، وقصص جاهزة</span></button>'+
- '<button type="button" class="sec-btn" style="border-top:8px solid #2471a3" onclick="showPractice()"><strong>اسأل واشرح</strong><span>شرح محلي نصًا وصوتًا من قواعدنا؛ الصورة مؤجلة بلا زر وهمي</span></button>'+
+ '<button type="button" class="sec-btn" style="border-top:8px solid #2471a3" onclick="showPractice()"><strong>اسأل واشرح</strong><span>بحث وشرح نصًا وصوتًا من بياناتنا</span></button>'+
  '<button type="button" class="sec-btn" style="border-top:8px solid #b7950b" onclick="showHSKK(1)"><strong>اختبار شفهي HSKK تجريبي</strong><span>ثلاثة مستويات ودرجة تقريبية من 100</span></button>'+
  '<button type="button" class="sec-btn" style="border-top:8px solid #7d3c98" onclick="topicCumulativeReview()"><strong>بطاقات مراجعة</strong><span>من مجالاتك المنجزة فقط</span></button>'+
  '<button type="button" class="sec-btn" style="border-top:8px solid #ca6f1e" onclick="showStoriesLib()"><strong>قصص جاهزة</strong><span>مكتبة قصص أصلية بسلاسل المجالات</span></button></div>';
@@ -5088,7 +5089,7 @@ function enhanceOverview2(){
  '<p class="honest">'+(difficult?('نصيحة اليوم: عندك '+difficult+' عنصرًا صعبًا؛ راجعه قبل محتوى جديد.'):'نصيحة اليوم: أكمل مجالًا واحدًا ثم اختبر تثبيته.')+'</p>'+
  '<h3>بطاقات مراجعة المستويات الفعلية</h3><div class="tab-row">'+
  [1,2,3].map(function(l){return '<button type="button" onclick="reviewLevel('+l+')">كل كلمات HSK '+l+' بأمثلة ونطق</button>';}).join('')+'</div>'+
- '<p class="honest">عندنا HSK1 إلى HSK3 فقط، لا ادعاء HSK4-6.</p>'+
+ '<p class="honest">المحتوى الحالي HSK1 إلى HSK3.</p>'+
  '<div class="tab-row"><button type="button" onclick="writingTest()">اختبار كتابة منظم</button>'+
  '<button type="button" onclick="showTopics(0)">مسار التعلم بالمجالات</button></div>'+
  '<h3>سجل جلساتي</h3>'+(log.length?log.slice(0,8).map(function(s){
@@ -5143,7 +5144,7 @@ window.showConvTopics=function(){
  var cur=parseInt(selectedHSKLevel,10)||1;
  convV.innerHTML='<div class="back-bar"><button type="button" class="btn btn-ghost" onclick="showPractice()">مركز التدريب</button><h2>مواضيع المحادثة</h2></div>'+
  '<p class="honest">مواضيع مرتبة بالمستوى مع مثال ثم تدريب تبادلي. التدرج توصية لا قفل صارم: افتح أي مستوى بحرية. '+
- (done?('تقدمك الحقيقي: '+done+' من '+total+' مجالًا منجزًا.'):'ابدأ بأول موضوع يناسبك، وسيظهر تقدمك الحقيقي هنا.')+' مواضيع HSK4 (البحث عن عمل، التعبير عن الرأي، البيئة) خارطة مستقبلية فقط حتى مصدر مفردات موثوق، لا قسم محتوى وهمي.</p>'+
+ (done?('تقدمك الحقيقي: '+done+' من '+total+' مجالًا منجزًا.'):'ابدأ بأول موضوع يناسبك، وسيظهر تقدمك الحقيقي هنا.')+'</p>'+
  [1,2,3].map(function(l){
   return '<h3>HSK '+l+(l===cur?' · مستواك الحالي':(l===cur+1?' · التالي المقترح':''))+'</h3>'+
   CONV.filter(function(c){return c.level===l;}).map(function(c){
@@ -5243,7 +5244,7 @@ window.askLocalTeacher=function(){
  }else{
   _ask();
   if(out.textContent.indexOf('لا شرح محلي مطابق')>=0)
-   out.innerHTML='<p class="honest">لا أعرف إجابة موثوقة من محتوى دروسنا لهذا السؤال، ولن أخترعها. جرّب سؤالًا جاهزًا أو كلمة/مجالًا من التطبيق.</p>'+qHistoryHtml();
+   out.innerHTML='<p class="honest">لا نتيجة موثوقة في بيانات LearnHSK لهذا السؤال، ولن أخترع إجابة. جرّب كلمة أو مجالًا، أو ابحث في الإنترنت بالزر التالي بعد موافقتك.</p>'+qHistoryHtml();
   else out.innerHTML+=qHistoryHtml();
  }
 };
@@ -5270,7 +5271,7 @@ window.readPasted=function(){
  out.innerHTML='<div class="hz" style="font-size:1.4rem;line-height:1.9">'+esc(text)+'</div>'+
  '<div class="tab-row"><button type="button" onclick="speakText('+JSON.stringify(text).replace(/"/g,'&quot;')+',0.75)">استمع وكرر</button>'+
  '<button type="button" onclick="speakText('+JSON.stringify(text).replace(/"/g,'&quot;')+',0.5)">استمع ببطء</button></div>'+
- '<p class="honest">النص يبقى في صفحتك محليًا ولا يُرسل لخادم من التطبيق. استخراج النص من صورة OCR مؤجل بلا زر وهمي حتى خدمة مجانية بخصوصية واضحة.</p>';
+ '<p class="honest">النص يبقى في صفحتك محليًا ولا يُرسل لخادم من التطبيق.</p>';
 };
 /* Review browser with real filters */
 var revLevel=1, revFilter='all', revMode='cards', revCat='levels';
@@ -5332,11 +5333,11 @@ function enhancePractice2(){
  var v=document.getElementById('practiceView');if(!v||v.querySelector('#askTeacher'))return;
  if(!v.querySelector('#teacherTools'))return;
  var div=document.createElement('div');div.id='askTeacher';
- div.innerHTML='<h3>اسأل المعلم</h3><p class="honest">أسئلة جاهزة أصلية من محتوى دروسنا، وإجابة محلية بمثال وصوت. الصورة مؤجلة بلا زر وهمي حتى تنفيذ بخصوصية واضحة.</p>'+
+ div.innerHTML='<h3>ابحث واسأل من البيانات</h3><p class="honest">أسئلة جاهزة أصلية من محتوى دروسنا، وإجابة محلية بمثال وصوت.</p>'+
  '<div class="tab-row">'+QA.map(function(x,i){return '<button type="button" onclick="askReady('+i+')">'+esc(x.q)+'</button>';}).join('')+'</div>'+
  '<div class="tab-row"><button type="button" onclick="askMic()">اسأل بالميكروفون</button></div>'+
  '<h3>تدريب النطق: اقرأ بصوت عال / استمع وكرر</h3>'+
- '<p class="honest">من قصص مجالاتنا بحسب مستواك الفعلي HSK1-3 أو مبتدئ تمامًا من التحيات، وثقافة صينية أصلية في مجال الثقافة. لا HSK4-6 وهمية.</p>'+
+ '<p class="honest">من قصص مجالاتنا بحسب مستواك الفعلي HSK1-3 أو مبتدئ تمامًا من التحيات، وثقافة صينية أصلية في مجال الثقافة.</p>'+
  '<div class="tab-row"><button type="button" onclick="openTopic(\'greetings\');setTopicTab(\'story\')">مبتدئ تمامًا: قصة تحيات</button>'+
  '<button type="button" onclick="openTopic(\'culture\');setTopicTab(\'story\')">الثقافة الصينية</button>'+
  '<button type="button" onclick="showStoriesLib()">قصص بحسب المجال والمستوى</button></div>'+
@@ -5372,5 +5373,113 @@ new MutationObserver(enhancePractice2).observe(document.getElementById('mainCont
 .story-cover{position:relative;overflow:hidden}
 .story-cover:after{content:"";position:absolute;inset-inline-end:-18px;bottom:-26px;width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.18)}
 </style>
+
+<script>
+/* Data search (not an AI teacher) + optional consented web lookup */
+(function(){
+'use strict';
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/\s+/g,' ').trim();}
+function row(kind,hanzi,pinyin,arabic,meta){
+ return '<div class="item-row"><div class="grow"><span class="ar">'+esc(kind)+(meta?' · '+esc(meta):'')+'</span>'+
+ (hanzi?'<div class="hz">'+esc(hanzi)+'</div>':'')+(pinyin?'<div class="py">'+esc(pinyin)+'</div>':'')+
+ (arabic?'<div class="ar">'+esc(arabic)+'</div>':'')+'</div>'+
+ (hanzi?'<button type="button" class="btn btn-secondary btn-sm" data-speak="'+esc(hanzi)+'">استمع</button>':'')+'</div>';
+}
+function localSearch(q){
+ var nq=norm(q), out=[];
+ if(!nq)return out;
+ var d=(window.__LEARNSK_DATA?window.__LEARNSK_DATA():{vocab:[],sentences:[],dialogues:[],grammar:[]});
+ function scan(items,kind,limit){
+  var c=0;
+  (items||[]).forEach(function(x){
+   if(c>=limit)return;
+   var hay=norm([x.hanzi,x.pinyin,x.arabic,x.title,(x.rules||[]).join(' '),x.example].join(' '));
+   if(hay.indexOf(nq)>=0){out.push(row(kind,x.hanzi||x.title,x.pinyin,x.arabic||((x.rules||[])[0]||x.example||''),(x.level?'HSK'+x.level+' · ':'')+(x.lesson?'درس '+x.lesson:'')));c++;}
+  });
+ }
+ scan(d.vocab,'كلمة',6); scan(d.sentences,'جملة',4); scan(d.dialogues,'حوار',4); scan(d.grammar,'قاعدة',3);
+ (window.__TOPICS||[]).forEach(function(t){
+  if(norm(t.title+' '+t.pattern+' '+(t.words||[]).join(' ')).indexOf(nq)>=0)
+   out.push('<div class="item-row"><div class="grow"><strong>'+esc(t.title)+'</strong><div class="ar">'+esc(t.pattern)+'</div></div><button type="button" class="btn btn-ghost btn-sm" onclick="openTopic(\''+t.id+'\')">افتح المجال</button></div>');
+ });
+ return out.slice(0,14);
+}
+var prev=window.askLocalTeacher;
+window.askLocalTeacher=function(){
+ var el=document.getElementById('faqInput'), out=document.getElementById('faqOut');
+ if(!el||!out){if(prev)prev();return;}
+ var q=el.value.trim();
+ /* ready-made QA first via previous handler when exact/keyword */
+ var before=out.innerHTML;
+ if(prev)prev();
+ var qaHit=out.innerHTML.indexOf('item-row')>=0 && out.textContent.indexOf('لا نتيجة')<0 && out.textContent.indexOf('لا شرح')<0;
+ var hits=localSearch(q);
+ var web='<div class="tab-row"><button type="button" onclick="webSearch()">ابحث في الإنترنت عن هذه الكلمة</button></div>'+
+ '<p class="honest">بحث الإنترنت اختياري: لن يُرسل شيء إلا بعد ضغط الزر والموافقة، ويُرسل نص البحث فقط إلى Wiktionary وTatoeba، بلا بيانات تقدم أو بيانات شخصية.</p><div id="webOut"></div>';
+ if(hits.length){
+  out.innerHTML=(qaHit?out.innerHTML:'')+'<h3>نتائج من بيانات LearnHSK</h3>'+hits.join('')+web;
+ }else if(!qaHit){
+  out.innerHTML='<p class="honest">لا نتيجة موثوقة في بيانات LearnHSK لهذا السؤال، ولن أخترع إجابة.</p>'+web;
+ }else{
+  out.innerHTML+=web;
+ }
+ out.querySelectorAll('[data-speak]').forEach(function(b){b.onclick=function(){if(window.speakText)speakText(b.getAttribute('data-speak'));};});
+};
+function stripHtml(html){var d=document.createElement('div');d.innerHTML=html||'';return (d.textContent||'').replace(/\s+/g,' ').trim();}
+window.webSearch=async function(){
+ var el=document.getElementById('faqInput'), out=document.getElementById('webOut');
+ if(!el||!out)return;
+ var q=el.value.trim();
+ if(!q){out.innerHTML='<p class="honest">اكتب كلمة أو عبارة صينية أولًا.</p>';return;}
+ if(!confirm('سيُرسل نص البحث فقط إلى Wiktionary وTatoeba لعرض تعريف وأمثلة مع المصدر. لن تُرسل بيانات تقدمك أو بيانات شخصية. موافق؟'))return;
+ out.innerHTML='<p class="honest">جارٍ البحث في الإنترنت…</p>';
+ var html='';
+ try{
+  var r=await fetch('https://en.wiktionary.org/api/rest_v1/page/definition/'+encodeURIComponent(q),{headers:{'Accept':'application/json'}});
+  if(r.ok){
+   var j=await r.json(), zh=(j.zh||j['zh-cn']||[]);
+   var defs=[];
+   zh.forEach(function(g){(g.definitions||[]).forEach(function(x){var t=stripHtml(x.definition);if(t)defs.push((g.partOfSpeech?g.partOfSpeech+': ':'')+t);});});
+   if(defs.length)html+='<h3>من Wiktionary</h3>'+defs.slice(0,3).map(function(t){return '<div class="item-row"><div class="grow">'+esc(t)+'</div></div>';}).join('')+
+    '<p class="honest">المصدر: <a href="https://en.wiktionary.org/wiki/'+encodeURIComponent(q)+'" target="_blank" rel="noopener noreferrer">Wiktionary — '+esc(q)+'</a> (CC BY-SA). التعريف بالإنجليزية غالبًا؛ قارنه ببياناتنا العربية.</p>';
+  }
+ }catch(e){}
+ try{
+  var u='https://api.tatoeba.org/v1/sentences?lang=cmn&q='+encodeURIComponent(q)+'&sort=relevance&limit=3&showtrans=matching&trans:lang=ara';
+  var r2=await fetch(u,{headers:{'Accept':'application/json'}});
+  if(r2.ok){
+   var j2=await r2.json(), arr=j2.data||j2.results||j2.sentences||[];
+   var rows=[];
+   arr.slice(0,3).forEach(function(x){
+    var text=x.text||x.sentence||''; if(!text)return;
+    var tr='';
+    var ts=x.translations||[];
+    if(Array.isArray(ts)&&ts.length){var t0=Array.isArray(ts[0])?ts[0][0]:ts[0]; tr=(t0&&(t0.text||t0.sentence))||'';}
+    rows.push(row('مثال Tatoeba',text,'',tr,(x.license||'')+(x.owner&&x.owner.username?' · '+x.owner.username:'')));
+   });
+   if(rows.length)html+='<h3>أمثلة من Tatoeba</h3>'+rows.join('')+
+    '<p class="honest">المصدر: <a href="https://tatoeba.org/en/sentences/search?from=cmn&to=ara&query='+encodeURIComponent(q)+'" target="_blank" rel="noopener noreferrer">Tatoeba</a>، والترخيص والمؤلف بجانب كل مثال إن توفرا.</p>';
+  }
+ }catch(e){}
+ out.innerHTML=html||('<p class="honest">لم يصل رد داخل الموقع من Wiktionary أو Tatoeba. افتح المصدر مباشرة: <a href="https://en.wiktionary.org/wiki/'+encodeURIComponent(q)+'" target="_blank" rel="noopener noreferrer">Wiktionary</a> · <a href="https://tatoeba.org/en/sentences/search?from=cmn&to=ara&query='+encodeURIComponent(q)+'" target="_blank" rel="noopener noreferrer">Tatoeba</a></p>');
+ out.querySelectorAll('[data-speak]').forEach(function(b){b.onclick=function(){if(window.speakText)speakText(b.getAttribute('data-speak'));};});
+};
+/* Short phone mic/sound test card */
+function micCard(){
+ var v=document.getElementById('practiceView');
+ if(!v||v.querySelector('#micPhoneTest'))return;
+ var d=document.createElement('div');d.id='micPhoneTest';
+ d.innerHTML='<h3>اختبار الميكروفون والصوت على هاتفك</h3><ol>'+
+ '<li>اضغط «استمع» على كلمة صينية: هل تسمع صوتًا صينيًا واضحًا؟</li>'+
+ '<li>افتح محادثة تدريبية ورد بالميكروفون بعد السماح بالإذن: هل يظهر كلامك ويُقارن تقريبيًا؟</li>'+
+ '<li>جرّب «اسأل بالميكروفون» بسؤال عربي قصير.</li></ol>'+
+ '<p class="honest">هذا اختبار جهازك أنت؛ لم يُثبت الميكروفون أو الصوت الصيني في بيئة التطوير.</p>';
+ v.appendChild(d);
+}
+new MutationObserver(micCard).observe(document.getElementById('mainContent'),{childList:true,subtree:true});
+micCard();
+})();
+</script>
 </body>
 </html>
