@@ -50,3 +50,11 @@ test('offline shell files exist', () => {
     assert.ok(fs.statSync(path.join(root, name)).size > 0, name);
   }
 });
+
+test('restructured navigation: separate levels, lessons, chat, notes, settings', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['portalView','levelView','lessonView','chatView','notesView','settingsView','enterLevel','openLesson','startChat','chatMic','learnhsk_level','learnhsk_notes','learnhsk_reminder_on']) {
+    assert.match(html, new RegExp(marker), marker);
+  }
+  assert.match(html, /HSK 3 غير مضاف بعد/);
+});
