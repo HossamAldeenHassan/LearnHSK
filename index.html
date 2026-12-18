@@ -1563,7 +1563,7 @@ function selectHSKLevel(level) {
  allSentences = [...dataByLevel[3].sentences];
  allDialogues = [...dataByLevel[3].dialogues];
  document.getElementById('heroTitle').textContent = 'تعلّم الصينية خطوة بخطوة – المستوى HSK 3';
- document.getElementById('heroSubtitle').textContent = `HSK3 – ${allVocab.length} كلمة، ${allSentences.length} جملة، ${allDialogues.length} سطر حوار، على 20 درسًا من دليل Seny Amr El-nagar`;
+ document.getElementById('heroSubtitle').textContent = `HSK3 – ${allVocab.length} كلمة، ${allSentences.length} جملة، ${allDialogues.length} سطر حوار، على 20 درسًا`;
  document.getElementById('headerLogoTitle').textContent = 'LearnHSK';
  const tag = document.getElementById('activeLevelTag');
  tag.className = 'level-badge hsk3';
@@ -3664,6 +3664,15 @@ body.hanzi-sans .hz{font-family:'Noto Sans SC',sans-serif}
 .level-choice .big{font-size:2rem;font-weight:800;white-space:nowrap}
 .level-choice .seal{flex:0 0 auto;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:var(--red);color:#fff;font-family:'Noto Serif SC',serif;font-size:2rem}
 .level-choice.jade .seal{background:var(--jade,#1e7a5a)}
+
+.train-setup{box-sizing:border-box;max-width:100%;border:2px solid var(--v2-jade,#2e7d6b);border-radius:18px;padding:16px;margin:16px 0;background:var(--card,#fff)}
+.train-setup h3{margin:0 0 4px}.train-setup .ts-label{font-weight:700;margin:14px 0 8px}
+.ts-row{display:flex;flex-wrap:wrap;gap:8px}.ts-chip{min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--border,#ccc);background:transparent;color:inherit;cursor:pointer;font:inherit}
+.ts-chip[aria-pressed="true"]{background:var(--v2-jade,#2e7d6b);border-color:transparent;color:#fff;font-weight:700}
+.ts-lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px}
+.ts-lessons .ts-chip{padding:6px 2px;text-align:center;min-height:52px;line-height:1.25}
+.ts-selects{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:420px){.ts-selects{grid-template-columns:1fr}}
+.ts-start{width:100%;min-height:52px;font-size:1.05rem;margin-top:16px}
 .sec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:16px 0}
 .sec-btn{min-height:104px;padding:16px;border-radius:16px;border:1px solid var(--border);background:var(--card,var(--bg2));color:var(--text);cursor:pointer;text-align:right;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .sec-btn:hover,.sec-btn:focus-visible{border-color:var(--red);outline:3px solid color-mix(in srgb,var(--red) 30%,transparent)}
@@ -3745,7 +3754,7 @@ function renderLevel(){
  '<div class="sec-grid">'+
  secBtn('lessons','الدروس',window.lessonCount(curLevel)+' درسًا مرقّمًا، لكل درس كلماته وقواعده ونصوصه وحواراته وتدريبه','document.getElementById(\'lessonList\').scrollIntoView({behavior:\'smooth\'})')+
  secBtn('words','الكلمات والقاموس','ابحث وتصفّح كلمات وجمل وحوارات هذا المستوى','showBrowse()')+
- secBtn('grammar','القواعد','قواعد الدليل الأساسية وشرح LearnHSK مع أمثلة تُسمَع','showGuide()')+
+ secBtn('grammar','القواعد','قواعد الدروس مع أمثلة تُسمَع','showGuide()')+
  secBtn('chat','محادثة تفاعلية','تبادل أدوار مع التطبيق: مرة يسألك ومرة تبدأ أنت، كتابة أو ميكروفون','startChat()')+
  secBtn('story','قصص قصيرة','قصص أصلية بمفردات المستوى مع استماع وسؤال فهم','showStories()')+
  secBtn('pron','تدريب النطق','اسمع وكرر بالميكروفون مع مقارنة تقريبية صح/قريب/غلط','showPronounce()')+
@@ -3760,7 +3769,7 @@ function renderLevel(){
 window.openLesson=function(n){curLesson=n;lessonTab='words';renderLesson();showView('lessonView');window.scrollTo(0,0);};
 function itemRows(items,kind){
  if(!items.length)return '<p class="honest">لا عناصر هنا بعد في بيانات هذا الدرس.</p>';
- return items.map(function(x,i){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(x.hanzi)+' <span class="lvl-badge">'+(x.source==='addition'?'إضافة LearnHSK':'أساسي · Seny Amr El-nagar')+'</span></div><div class="py">'+esc(x.pinyin)+'</div><div class="ar">'+esc(x.arabic)+'</div></div>'+
+ return items.map(function(x,i){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(x.hanzi)+'</div><div class="py">'+esc(x.pinyin)+'</div><div class="ar">'+esc(x.arabic)+'</div></div>'+
  '<div class="actions"><button type="button" class="btn btn-secondary" aria-label="استمع" onclick="speakText('+JSON.stringify(x.hanzi).replace(/"/g,'&quot;')+')">استمع</button>'+
  (kind==='word'
    ?'<button type="button" class="btn btn-ghost" onclick="openStudyModalByUid(\''+x.uid+'\')">شرح ورسم</button>'
@@ -3791,30 +3800,30 @@ window.explainSentence=function(uid){
  '<strong>شرح تركيب الجملة</strong><div class="hz" style="font-size:1.5rem">'+esc(it.hanzi)+'</div><div class="py">'+esc(it.pinyin)+'</div><div class="ar">'+esc(it.arabic)+'</div>'+
  '<p class="honest">الصينية ترتب غالبًا: فاعل + زمان/مكان + فعل + مفعول، والصفة قبل الموصوف بـ 的، والظرف قبل الفعل. تفكيك كلمات هذه الجملة بترتيبها:</p>'+
  '<div>'+parts.map(function(w){return '<span class="lvl-badge" style="display:inline-block;margin:3px"><span class="hz">'+esc(w.hanzi)+'</span> '+esc(w.pinyin)+' · '+esc(w.arabic)+' (درس '+w.lesson+')</span>';}).join('')+'</div>'+
- (grams.length?'<p class="honest"><strong>قواعد هذا الدرس الأساسية:</strong> '+grams.map(function(g){return esc(g.title_zh||g.title);}).join(' · ')+'</p>':'')+
+ (grams.length?'<p class="honest"><strong>قواعد هذا الدرس:</strong> '+grams.map(function(g){return esc(g.title_zh||g.title);}).join(' · ')+'</p>':'')+
  '<button type="button" class="btn btn-secondary" onclick="speakText('+JSON.stringify(it.hanzi).replace(/"/g,'&quot;')+')">استمع للجملة</button>';
  el.scrollIntoView({block:'nearest'});
 };
 window.setLessonTab=function(t){lessonTab=t;renderLesson();};
 function coreLevel(){return window.__CORE&&window.__CORE.levels[String(curLevel)];}
 function coreTextsHtml(){
- var c=coreLevel();if(!c)return '<p class="honest">جارٍ تحميل نصوص الدليل الأساسية… إن لم تظهر، حدّث الصفحة مرة واحدة بعد الاتصال.</p>';
+ var c=coreLevel();if(!c)return '<p class="honest">جارٍ تحميل نصوص الدرس… إن لم تظهر، حدّث الصفحة مرة واحدة بعد الاتصال.</p>';
  var texts=c.texts.filter(function(t){return t.lesson===curLesson;});
- var html='<p class="honest">نصوص الدرس الأساسية من دليل Seny Amr El-nagar ('+texts.length+' نصوص)، مع نسخة الوقفات للقراءة ببطء. إضافات LearnHSK في تبويب الحوارات موسومة ولا تحل محلها.</p>';
+ var html='<p class="honest">نصوص الدرس ('+texts.length+' نصوص)، مع نسخة الوقفات للقراءة ببطء.</p>';
  html+=texts.map(function(t){
   return '<section class="card"><h3>النص '+t.index+(t.scene_zh?' · <span class="hz">'+esc(t.scene_zh)+'</span>':'')+'</h3>'+
   t.lines.map(function(l){return '<div class="item-row"><div class="grow"><small>'+esc(l.speaker)+'</small><div class="hz">'+esc(l.hanzi)+'</div><div class="py">'+esc(l.pinyin)+'</div><div class="ar">'+esc(l.arabic)+'</div></div><button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(l.hanzi).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('')+
   (t.pause?'<details class="audit-fold"><summary>نسخة الوقفات للقراءة</summary><p class="hz" style="line-height:2">'+t.pause.map(esc).join('<br>')+'</p></details>':'')+'</section>';
  }).join('');
  if(curLevel===3&&c.proverbs&&c.proverbs[curLesson-1]){var pr=c.proverbs[curLesson-1];html+='<section class="card"><h3>مثل الدرس</h3><div class="hz">'+esc(pr.hanzi)+'</div><div class="py">'+esc(pr.pinyin)+'</div><div class="ar">'+esc(pr.arabic)+'</div></section>';}
- if(curLevel===3&&c.collocations){var cols=c.collocations.filter(function(x){return x.lesson===curLesson;});if(cols.length)html+='<section class="card"><h3>تراكيب الدرس الأساسية</h3>'+cols.map(function(x){return '<p><strong class="hz">'+esc(x.word)+'</strong></p>'+x.examples.map(function(e){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(e.hanzi)+'</div><div class="py">'+esc(e.pinyin)+'</div></div><button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(e.hanzi).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('');}).join('')+'</section>';}
+ if(curLevel===3&&c.collocations){var cols=c.collocations.filter(function(x){return x.lesson===curLesson;});if(cols.length)html+='<section class="card"><h3>تراكيب الدرس</h3>'+cols.map(function(x){return '<p><strong class="hz">'+esc(x.word)+'</strong></p>'+x.examples.map(function(e){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(e.hanzi)+'</div><div class="py">'+esc(e.pinyin)+'</div></div><button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(e.hanzi).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('');}).join('')+'</section>';}
  return html;
 }
 function coreGrammarHtml(){
  var c=coreLevel();if(!c)return '';
  var pts=c.grammar.filter(function(g){return g.lesson===curLesson;});
  if(!pts.length)return '';
- return '<section class="card"><h3>قواعد الدليل الأساسية في هذا الدرس ('+pts.length+')</h3><p class="honest">من دليل Seny Amr El-nagar؛ شرح LearnHSK الإضافي أسفلها ولا يحل محلها.</p>'+
+ return '<section class="card"><h3>قواعد هذا الدرس ('+pts.length+')</h3>'+
  pts.map(function(g){return '<details class="audit-fold" open><summary>'+g.index+'. <span class="hz">'+esc(g.title_zh||'قاعدة الدرس')+'</span></summary>'+
   g.examples.map(function(e){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(e.hanzi)+'</div><div class="py">'+esc(e.pinyin)+'</div><div class="ar">'+esc(e.arabic)+'</div></div><button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(e.hanzi).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('')+'</details>';}).join('')+'</section>';
 }
@@ -3823,15 +3832,15 @@ function renderLesson(){
  var words=d.vocab.filter(function(x){return x.lesson===curLesson;});
  var sents=d.sentences.filter(function(x){return x.lesson===curLesson;});
  var dlgs=d.dialogues.filter(function(x){return x.lesson===curLesson;});
- var tabs=[['words','كلمات الدرس ('+words.length+')'],['grammar','قواعد الدرس'],['core','نصوص الدليل الأساسية'],['sentences','جمل الدرس ('+sents.length+')'],['dialogues','حوارات وإضافات ('+dlgs.length+')'],['train','تدريب تفاعلي']];
+ var tabs=[['words','كلمات الدرس ('+words.length+')'],['grammar','قواعد الدرس'],['core','نصوص الدرس'],['sentences','جمل الدرس ('+sents.length+')'],['dialogues','حوارات الدرس ('+dlgs.length+')'],['train','تدريب تفاعلي']];
  var body='';
  if(lessonTab==='words')body=itemRows(words,'word');
  else if(lessonTab==='core')body=coreTextsHtml();
  else if(lessonTab==='sentences')body=itemRows(sents,'sentence');
  else if(lessonTab==='dialogues')body=itemRows(dlgs,'dialogue')+'<div class="tab-row"><button type="button" onclick="startChat('+curLesson+')">محادثة تفاعلية من هذا الدرس</button></div>';
  else if(lessonTab==='grammar'){
-  body=coreGrammarHtml()+(g?'<div class="card"><h3>شرح LearnHSK الإضافي: '+esc(g.title)+'</h3><ul>'+g.rules.map(function(r){return '<li style="line-height:1.9">'+esc(r)+'</li>';}).join('')+'</ul><p class="hz">'+esc(g.example||'')+'</p></div>'
-       :'<p class="honest">لا شرح إضافي من LearnHSK لهذا الدرس بعد؛ قواعد الدليل الأساسية أعلاه هي المرجع.</p>');
+  body=coreGrammarHtml()+(g?'<div class="card"><h3>شرح القاعدة: '+esc(g.title)+'</h3><ul>'+g.rules.map(function(r){return '<li style="line-height:1.9">'+esc(r)+'</li>';}).join('')+'</ul><p class="hz">'+esc(g.example||'')+'</p></div>'
+       :'<p class="honest">لا شرح لهذا الدرس بعد.</p>');
  } else {
   body='<p class="honest">تدرّب على محتوى الدرس '+curLesson+' وحده، أو اجمعه مع دروس أخرى من صفحة الاختبارات.</p><div class="sec-grid">'+
   secBtn('words','بطاقات الدرس','كلمات وجمل وحوارات الدرس ببطاقات إخفاء وإظهار','trainLesson(\'flashcard\')')+
@@ -4073,7 +4082,7 @@ window.showStories=function(lv){
  if(lv)storyLevelSel=lv; else if(typeof curLevel!=='undefined'&&curLevel)storyLevelSel=curLevel;
  var list=STORIES.filter(function(x){return x.level===storyLevelSel&&(storyDiff==='all'||storyDifficulty(x)===storyDiff);}).sort(function(a,b){return a.lesson-b.lesson;});
  storyV.innerHTML='<div class="back-bar"><button type="button" class="btn btn-ghost" onclick="showPortal()">الرئيسية</button><h2>قصص HSK '+storyLevelSel+'</h2></div>'+
- '<p class="honest">قصص قصيرة حقيقية من كلمات وجمل ومواضيع ملفاتك الأساسية في هذا المستوى فقط — لا مواضيع غريبة ولا مفردات من مستوى أعلى. اختر المستوى والصعوبة:</p>'+
+ '<p class="honest">قصص قصيرة حقيقية من كلمات وجمل ومواضيع هذا المستوى فقط — لا مواضيع غريبة ولا مفردات من مستوى أعلى. اختر المستوى والصعوبة:</p>'+
  '<div class="tab-row" role="group" aria-label="مستوى القصص">'+[1,2,3].map(function(l){return '<button type="button" aria-pressed="'+(storyLevelSel===l)+'" onclick="showStories('+l+')">HSK '+l+'</button>';}).join('')+'</div>'+
  '<div class="tab-row" role="group" aria-label="صعوبة القصص">'+[['all','الكل'],['easy','سهل'],['medium','متوسط'],['hard','صعب']].map(function(d){return '<button type="button" aria-pressed="'+(storyDiff===d[0])+'" onclick="storyDiff=\''+d[0]+'\';showStories()">'+d[1]+'</button>';}).join('')+'</div>'+
  '<div class="lesson-list">'+list.map(function(x){return '<button type="button" class="lesson-row" onclick="openStory('+STORIES.indexOf(x)+')"><span class="lesson-num">'+x.lesson+'</span><span class="grow"><strong>'+esc(x.title)+'</strong><small>HSK '+x.level+' · '+DIFF_AR[storyDifficulty(x)]+' · قرب الدرس '+x.lesson+' · '+x.lines.length+' أسطر</small></span></button>';}).join('')+'</div>'+
@@ -4109,12 +4118,12 @@ window.storyWordSheet=function(uid,lv){
  var gram='';
  if(window.__CORE){var pts=(window.__CORE.levels[String(w.level)]||{}).grammar||[];
   var hit=pts.find(function(g){return g.title&&g.title.indexOf(w.hanzi)>=0;});
-  if(hit)gram='قاعدة أساسية في درسه: '+hit.title;}
+  if(hit)gram='قاعدة في درسه: '+hit.title;}
  var el=document.getElementById('storyWordSheet');
  if(!el){el=document.createElement('div');el.id='storyWordSheet';el.className='word-sheet';document.body.appendChild(el);}
  el.innerHTML='<button type="button" class="btn btn-ghost btn-sm" style="float:left" onclick="document.getElementById(\'storyWordSheet\').remove()">إغلاق</button>'+
  '<div class="hz" style="font-size:2rem">'+esc(w.hanzi)+'</div><div class="py">'+esc(w.pinyin)+'</div><div class="ar" style="font-size:1.15rem;font-weight:700">'+esc(w.arabic)+'</div>'+
- '<p class="honest">HSK '+w.level+' · الدرس '+w.lesson+(w.source==='core'?' · كلمة أساسية من الدليل':' · إضافة LearnHSK')+(gram?'<br>'+esc(gram):'')+'</p>'+
+ '<p class="honest">HSK '+w.level+' · الدرس '+w.lesson+''+(gram?'<br>'+esc(gram):'')+'</p>'+
  '<button type="button" class="btn btn-secondary" onclick="speakText('+JSON.stringify(w.hanzi).replace(/"/g,'&quot;')+')">استمع للكلمة</button>';
  el.scrollIntoView({block:'nearest'});
 };
@@ -4900,15 +4909,87 @@ function enhanceTopics(force){
 /* Practice hub + collections */
 function studiedCount(){return (typeof userProgress!=='undefined'&&userProgress.studied)?Object.keys(userProgress.studied).length:0;}
 function grammarCount(){return (window.__TOPICS||[]).filter(function(t){var s=window.topicState(t.id);return s&&s.score!=null;}).length;}
+
+/* ---- Training setup: choose level/lessons/content/mode/count first ---- */
+var trainSetup=(function(){try{return JSON.parse(localStorage.getItem('learnhsk_train_setup')||'null');}catch(e){return null;}})()
+ ||{level:parseInt(selectedHSKLevel,10)||1,lessons:[1],mixed:false,content:'all',mode:'flashcard',count:'10'};
+function saveTrainSetup(){try{localStorage.setItem('learnhsk_train_setup',JSON.stringify(trainSetup));}catch(e){}}
+function trainGrammarItems(level,lessons){
+ var out=[],rich=window.GRAMMAR_RICH||{};
+ lessons.forEach(function(n){var r=rich[level+'-'+n];if(!r||!r.examples)return;
+  r.examples.forEach(function(e,i){out.push({id:'g'+level+'-'+n+'-'+i,uid:'grammar_'+level+'_'+n+'_'+i,hanzi:e.hanzi,pinyin:e.pinyin,arabic:e.arabic,lesson:n,hsk:level,type:'grammar'});});});
+ return out;
+}
+function trainSetupPool(){
+ var level=trainSetup.level,d=dataByLevel[level]||{vocab:[],sentences:[],dialogues:[]};
+ var lessons=trainSetup.mixed?Array.from({length:window.lessonCount(level)},function(_,i){return i+1;}):trainSetup.lessons.slice();
+ var inL=function(x){return lessons.indexOf(x.lesson)>=0;};
+ var items=[];
+ if(trainSetup.content==='words'||trainSetup.content==='words_sent'||trainSetup.content==='all')items=items.concat(d.vocab.filter(inL));
+ if(trainSetup.content==='words_sent'||trainSetup.content==='all')items=items.concat(d.sentences.filter(inL));
+ if(trainSetup.content==='all')items=items.concat(d.dialogues.filter(inL),trainGrammarItems(level,lessons));
+ return {level:level,lessons:lessons,items:items};
+}
+function trainModePool(mode){
+ var pool=trainSetupPool(),items=pool.items;
+ if(mode==='quiz_tone'||mode==='quiz_memory')items=items.filter(function(x){return x.type==='word';});
+ if(mode==='quiz_build'||mode==='quiz_cloze'||mode==='quiz_error')items=items.filter(function(x){return x.type!=='word';});
+ pool.items=items;return pool;
+}
+window.trainSetupState=function(){return trainSetup;};window.trainSetupPool=trainSetupPool;window.trainModePool=trainModePool;
+window.setTrainLevel=function(l){trainSetup.level=l;var max=window.lessonCount(l);trainSetup.lessons=trainSetup.lessons.filter(function(n){return n<=max;});if(!trainSetup.lessons.length)trainSetup.lessons=[1];saveTrainSetup();renderPractice();};
+window.toggleTrainLesson=function(n){trainSetup.mixed=false;var i=trainSetup.lessons.indexOf(n);if(i>=0)trainSetup.lessons.splice(i,1);else trainSetup.lessons.push(n);trainSetup.lessons.sort(function(a,b){return a-b;});saveTrainSetup();renderPractice();};
+window.setTrainMixed=function(){trainSetup.mixed=!trainSetup.mixed;saveTrainSetup();renderPractice();};
+window.setTrainContent=function(c){trainSetup.content=c;saveTrainSetup();renderPractice();};
+window.setTrainMode=function(m){trainSetup.mode=m;saveTrainSetup();renderPractice();};
+window.setTrainCount=function(c){trainSetup.count=c;saveTrainSetup();renderPractice();};
+window.startTrainSetup=function(){
+ var pool=trainModePool(trainSetup.mode);
+ if(!trainSetup.mixed&&!trainSetup.lessons.length){showToast('اختر درسًا واحدًا على الأقل أو فعّل مختلط المستوى');return;}
+ if(!pool.items.length){showToast('لا عناصر مناسبة لهذا النوع في الدروس والمحتوى المختارين؛ وسّع المحتوى أو غيّر النوع');return;}
+ selectHSKLevel(String(trainSetup.level));
+ selectedLessons=new Set(pool.lessons);
+ selectedTypes=new Set(trainSetup.content==='words'?['word']:trainSetup.content==='words_sent'?['word','sentence']:['word','sentence','dialogue']);
+ currentMode=trainSetup.mode;renderLessons();updateCount();
+ if(trainSetup.mode==='quiz_memory'){showView('memoryView');initMemoryGame();return;}
+ var items=shuffleArray(pool.items.slice());
+ if(trainSetup.count!=='all')items=items.slice(0,parseInt(trainSetup.count,10)||10);
+ launchSessionWithItems(items,trainSetup.mode);
+};
+function trainSetupHtml(){
+ var level=trainSetup.level,max=window.lessonCount(level),pool=trainModePool(trainSetup.mode);
+ var chip=function(label,pressed,onclick){return '<button type="button" class="ts-chip" aria-pressed="'+pressed+'" onclick="'+onclick+'">'+label+'</button>';};
+ var modes=[['flashcard','بطاقات قلب'],['quiz_ar_zh','ترجمة صيني ← عربي'],['quiz_zh_ar','كتابة عربي ← صيني'],['quiz_dictation','استماع وإملاء'],['quiz_listen','استماع وكتابة'],['quiz_memory','مطابقة الذاكرة'],['quiz_build','تركيب الجمل'],['quiz_cloze','إكمال الفراغ'],['quiz_tone','النغمات'],['quiz_error','تصحيح الأخطاء'],['quiz_record','تسجيل صوتي']];
+ var lessons='';for(var n=1;n<=max;n++)lessons+=chip('درس '+n,!trainSetup.mixed&&trainSetup.lessons.indexOf(n)>=0,'toggleTrainLesson('+n+')');
+ var summary=trainSetup.mixed?('مختلط HSK '+level+' كله'):('HSK '+level+' · دروس '+(trainSetup.lessons.join(' و')||'—'));
+ return '<section class="train-setup" aria-label="اختيار التدريب"><h3>عايز تتدرب على إيه؟</h3>'+
+ '<p class="honest">اختر المستوى والدرس والمحتوى أولًا، ولن تأتيك أسئلة من دروس لم تخترها.</p>'+
+ '<div class="ts-label">المستوى</div><div class="ts-row">'+[1,2,3].map(function(l){return chip('HSK '+l,level===l,'setTrainLevel('+l+')');}).join('')+'</div>'+
+ '<div class="ts-label">الدروس — واحد أو أكثر</div><div class="ts-row" style="margin-bottom:8px">'+chip('مختلط المستوى كله',trainSetup.mixed,'setTrainMixed()')+'</div>'+
+ '<div class="ts-lessons">'+lessons+'</div>'+
+ '<div class="ts-label">المحتوى</div><div class="ts-row">'+
+ chip('كلمات فقط',trainSetup.content==='words',"setTrainContent('words')")+
+ chip('كلمات وجمل',trainSetup.content==='words_sent',"setTrainContent('words_sent')")+
+ chip('كلمات وجمل وحوارات وقواعد',trainSetup.content==='all',"setTrainContent('all')")+'</div>'+
+ '<div class="ts-selects"><div><div class="ts-label"><label for="trainModeSel">نوع التدريب</label></div>'+
+ '<select id="trainModeSel" class="form-select" onchange="setTrainMode(this.value)">'+modes.map(function(m){return '<option value="'+m[0]+'"'+(trainSetup.mode===m[0]?' selected':'')+'>'+m[1]+'</option>';}).join('')+'</select></div>'+
+ '<div><div class="ts-label"><label for="trainCountSel">عدد الأسئلة</label></div>'+
+ '<select id="trainCountSel" class="form-select" onchange="setTrainCount(this.value)">'+['5','10','20','30','all'].map(function(c){return '<option value="'+c+'"'+(trainSetup.count===c?' selected':'')+'>'+(c==='all'?'الكل':c)+'</option>';}).join('')+'</select></div></div>'+
+ '<p class="honest" role="status">'+summary+' · العناصر المناسبة المتاحة: <strong>'+pool.items.length+'</strong></p>'+
+ '<button type="button" class="btn btn-primary ts-start" onclick="startTrainSetup()"'+(pool.items.length?'':' disabled')+'>ابدأ التدريب</button></section>';
+}
 window.showPractice=function(){renderPractice();showView('practiceView');window.scrollTo(0,0);};
 function poolLevel(){
  var l=parseInt(selectedHSKLevel,10)||1, d=dataByLevel[l];
  return {level:l,items:[].concat(d.vocab,d.sentences)};
 }
 window.practiceMode=function(mode){
- var p=poolLevel();
- if(mode==='characters'){var w=dataByLevel[p.level].vocab;openStudyModal(w[Math.floor(Math.random()*w.length)]);return;}
- launchSessionWithItems(shuffleArray(p.items.slice()).slice(0,20),mode);
+ var pool=trainModePool(mode==='characters'?'flashcard':mode);
+ var words=pool.items.filter(function(x){return x.type==='word';});
+ if(mode==='characters'){if(!words.length){showToast('اختر درسًا ومحتوى فيه كلمات أولًا');return;}openStudyModal(words[Math.floor(Math.random()*words.length)]);return;}
+ if(!pool.items.length){showToast('لا عناصر مناسبة في اختيارك الحالي؛ غيّر الدروس أو المحتوى من بطاقة اختيار التدريب');return;}
+ selectHSKLevel(String(trainSetup.level));selectedLessons=new Set(pool.lessons);currentMode=mode;
+ launchSessionWithItems(shuffleArray(pool.items.slice()).slice(0,trainSetup.count==='all'?pool.items.length:(parseInt(trainSetup.count,10)||10)),mode);
 };
 window.showCollection=function(kind){
  var b=document.getElementById('practiceBody'); if(!b)return;
@@ -4940,7 +5021,7 @@ window.showCollection=function(kind){
 function renderPractice(){
  var favs=window.favoriteUids().length, words=studiedCount(), gram=grammarCount();
  practiceV.innerHTML=backBar('مركز التدريب','showPortal()','الرئيسية')+
- '<p class="honest">تدريب مركز على مستواك الحالي HSK '+esc(selectedHSKLevel)+'، بأعداد حقيقية من بياناتك وتقدمك فقط.</p>'+
+ '<p class="honest">اختر درسك ومحتواك أولًا من البطاقة التالية، وأزرار المهارات تحتها تعمل على نفس اختيارك.</p>'+trainSetupHtml()+
  '<div class="sec-grid">'+
  '<button type="button" class="sec-btn" onclick="practiceMode(\'quiz_tone\')"><strong>إتقان النغمات</strong><span>ميّز نغمة الكلمة من البينيين</span></button>'+
  '<button type="button" class="sec-btn" onclick="practiceMode(\'characters\')"><strong>الرموز والكتابة</strong><span>تفكيك رمز ولوحة رسم بفحص شكلي تقريبي</span></button>'+

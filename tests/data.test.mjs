@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-core1/);
+  assert.match(sw, /learnhsk-v2026-12-19-train1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -207,4 +207,18 @@ test('audit behaviour guards are present in code', () => {
     assert.match(html, new RegExp(marker.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), marker);
   }
   assert.doesNotMatch(html, /raw\.githubusercontent\.com/);
+});
+
+test('training setup chooses level/lessons/content/mode/count before starting', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['trainSetupHtml','startTrainSetup','toggleTrainLesson','setTrainMixed','setTrainContent','learnhsk_train_setup','عايز تتدرب على إيه؟','كلمات وجمل وحوارات وقواعد','ابدأ التدريب']) {
+    assert.match(html, new RegExp(marker.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), marker);
+  }
+});
+
+test('no person names or core/addition badges anywhere in UI', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.equal((html.match(/Seny|El-nagar|حسام/g) || []).length, 0);
+  assert.doesNotMatch(html, /إضافة LearnHSK|أساسي ·/);
+  assert.doesNotMatch(html, /مصادر المحتوى/);
 });
