@@ -68,3 +68,10 @@ test('topics track beside sequential lessons', () => {
     assert.match(html, new RegExp(marker), marker);
   }
 });
+
+test('hellochinese patterns: path, mastery, practice hub, stories, hskk', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['bottom-nav','path-node','learnhsk_favorites','practiceView','storiesLibView','overviewView','hskkView','learnhsk_hide_learned','topicParts','correctSentence','dailyPlan','التفاعلات اليومية','الثقافة والعادات']) {
+    assert.match(html, new RegExp(marker), marker);
+  }
+});
