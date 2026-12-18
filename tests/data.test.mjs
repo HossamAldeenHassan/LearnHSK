@@ -137,5 +137,17 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-18-audit3/);
+  assert.match(sw, /learnhsk-v2026-12-18-redesign1/);
+});
+
+test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /id="learnhsk-design-v2"/);
+  assert.match(html, /id="learnhsk-ui-v2"/);
+  assert.match(html, /window\.DOMAIN_DESIGN\s*=\s*DOMAIN_DESIGN/);
+  const domainIds = ['greetings','family','travel','daily','sport','weather','food','shopping','time','study','health','places','feelings','everyday','workplace','culture','relationships'];
+  for (const id of domainIds) {
+    assert.match(html, new RegExp(`\\b${id}\\s*:\\s*\\{\\s*c:'#[0-9A-Fa-f]{6}'`), `missing domain design for ${id}`);
+  }
+  assert.doesNotMatch(html, /[\u{1F000}-\u{1FAFF}]/u);
 });

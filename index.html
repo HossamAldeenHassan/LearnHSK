@@ -6,11 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Learn HSK – تعلّم الصينية HSK 1 وHSK 2 وHSK 3</title>
 <meta name="description" content="منصة عربية تفاعلية لتعلّم مفردات وجمل وحوارات HSK 1 وHSK 2 وHSK 3 بالهانزي والبينيين والمعنى العربي، مع دروس واختبارات ومحادثة وقصص ومراجعة تراكمية.">
-<meta name="theme-color" content="#f4ead8">
+<meta name="theme-color" content="#F7F8FA">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Noto+Sans+SC:wght@500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root {
  --red: #c0392b;
@@ -649,21 +649,22 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
 <body>
 <a class="skip-link" href="#mainContent">تخطَّ إلى المحتوى</a>
 
-<header class="app-header">
+<header class="app-header" id="appHeader">
  <button type="button" class="app-logo" onclick="showHome()" aria-label="العودة إلى الرئيسية">
- <span class="logo-seal" aria-hidden="true">学</span>
- <span class="header-logo-text" id="headerLogoTitle">تعلّم الصينية – HSK 1 وHSK 2</span>
+ <span class="logo-seal" aria-hidden="true"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11.5C8 8 11 7 14 7s6 1 9 4.5"/><path d="M8 14h12v5a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3z"/><path d="M14 5v2M14 14v8"/></svg></span>
+ <span class="header-logo-text" id="headerLogoTitle">LearnHSK</span>
  </button>
- <div class="header-actions">
- <div class="header-level-pills" id="headerLevelSwitch">
- <button class="header-level-pill" data-level="1" onclick="enterLevel(1)">HSK 1</button>
- <button class="header-level-pill active" data-level="2" onclick="enterLevel(2)">HSK 2</button>
- <button class="header-level-pill" data-level="all" onclick="selectHSKLevel('all')">الكل 1+2</button>
+ <div class="header-level-pills" id="headerLevelSwitch" role="group" aria-label="اختيار المستوى">
+ <button type="button" class="header-level-pill" data-level="1" onclick="enterLevel(1)">HSK 1</button>
+ <button type="button" class="header-level-pill active" data-level="2" onclick="enterLevel(2)">HSK 2</button>
+ <button type="button" class="header-level-pill" data-level="all" onclick="selectHSKLevel('all')">الكل 1+2</button>
  </div>
- <button class="btn-icon" id="guideBtn" aria-label="شروحات القواعد والدروس" title="شروحات القواعد والدروس" onclick="showGuide()">القواعد</button>
- <button class="btn-icon" id="browseBtn" aria-label="قاموس وتصفح الكلمات والجمل" title="قاموس وتصفح الكلمات والجمل" onclick="showBrowse()">القاموس</button>
- <button class="btn-icon" id="statsBtn" aria-label="الإحصائيات والتقدم" title="الإحصائيات">تقدمي</button>
- <button class="btn-icon" id="darkToggle" aria-label="تبديل المظهر" title="الوضع الليلي">ليلي</button>
+ <div class="header-actions">
+ <button type="button" class="btn-icon hdr-desk-only" id="guideBtn" aria-label="شروحات القواعد والدروس" title="شروحات القواعد والدروس" onclick="showGuide()"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span class="hdr-lbl">القواعد</span></button>
+ <button type="button" class="btn-icon" id="browseBtn" aria-label="القاموس والبحث" title="القاموس والبحث" onclick="showBrowse()"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="hdr-lbl">القاموس</span></button>
+ <button type="button" class="btn-icon hdr-desk-only" id="statsBtn" aria-label="الإحصائيات والتقدم" title="الإحصائيات والتقدم"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><span class="hdr-lbl">تقدمي</span></button>
+ <button type="button" class="btn-icon" id="darkToggle" aria-label="تبديل المظهر" title="تبديل المظهر الليلي والنهاري"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+ <button type="button" class="btn-icon" id="settingsTopBtn" aria-label="الإعدادات" title="الإعدادات" onclick="if(typeof showSettings==='function')showSettings()"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
  </div>
 </header>
 
@@ -1519,7 +1520,7 @@ function selectHSKLevel(level) {
  allDialogues = [...dataByLevel[1].dialogues];
  document.getElementById('heroTitle').textContent = 'تعلّم الصينية خطوة بخطوة – المستوى HSK 1';
  document.getElementById('heroSubtitle').textContent = `HSK1 – ${allVocab.length} مفردة، ${allSentences.length} جملة، ومحادثات كاملة مع أدوات الحفظ`;
- document.getElementById('headerLogoTitle').textContent = 'تعلّم الصينية – HSK 1';
+ document.getElementById('headerLogoTitle').textContent = 'LearnHSK';
  const tag = document.getElementById('activeLevelTag');
  tag.className = 'level-badge hsk1';
  tag.textContent = 'المستوى الحالي: HSK 1';
@@ -1529,7 +1530,7 @@ function selectHSKLevel(level) {
  allDialogues = [...dataByLevel[2].dialogues];
  document.getElementById('heroTitle').textContent = 'تعلّم الصينية خطوة بخطوة – المستوى HSK 2';
  document.getElementById('heroSubtitle').textContent = `HSK2 – ${allVocab.length} كلمة، ${allSentences.length} جملة، ${allDialogues.length} سطر حوار، وشرح قواعد لكل درس`;
- document.getElementById('headerLogoTitle').textContent = 'تعلّم الصينية – HSK 2';
+ document.getElementById('headerLogoTitle').textContent = 'LearnHSK';
  const tag = document.getElementById('activeLevelTag');
  tag.className = 'level-badge hsk2';
  tag.textContent = 'المستوى الحالي: HSK 2';
@@ -1539,7 +1540,7 @@ function selectHSKLevel(level) {
  allDialogues = [...dataByLevel[3].dialogues];
  document.getElementById('heroTitle').textContent = 'تعلّم الصينية خطوة بخطوة – المستوى HSK 3';
  document.getElementById('heroSubtitle').textContent = `HSK3 – ${allVocab.length} كلمة، ${allSentences.length} جملة، ${allDialogues.length} سطر حوار، على 15 وحدة`;
- document.getElementById('headerLogoTitle').textContent = 'تعلّم الصينية – HSK 3';
+ document.getElementById('headerLogoTitle').textContent = 'LearnHSK';
  const tag = document.getElementById('activeLevelTag');
  tag.className = 'level-badge hsk3';
  tag.textContent = 'المستوى الحالي: HSK 3';
@@ -1549,7 +1550,7 @@ function selectHSKLevel(level) {
  allDialogues = [...dataByLevel[1].dialogues, ...dataByLevel[2].dialogues, ...dataByLevel[3].dialogues];
  document.getElementById('heroTitle').textContent = 'تعلّم الصينية خطوة بخطوة – المستويان HSK 1 + HSK 2';
  document.getElementById('heroSubtitle').textContent = `مراجعة شاملة تضم ${allVocab.length} كلمة و${allSentences.length} جملة و${allDialogues.length} سطر حوار من المستويين`;
- document.getElementById('headerLogoTitle').textContent = 'تعلّم الصينية – HSK 1 & 2';
+ document.getElementById('headerLogoTitle').textContent = 'LearnHSK';
  const tag = document.getElementById('activeLevelTag');
  tag.className = 'level-badge hskall';
  tag.textContent = 'المستوى الحالي: HSK 1 + 2';
@@ -1745,6 +1746,7 @@ function showView(viewId) {
  v.classList.toggle('active', v.id === viewId);
  v.style.display = v.id === viewId ? 'block' : 'none';
  });
+ if (typeof window.__syncBottomNav === 'function') window.__syncBottomNav(viewId);
 }
 
 function showHome() {
@@ -1850,23 +1852,32 @@ function showToast(msg) {
  setTimeout(() => t.classList.remove('show'), 2400);
 }
 
+function setThemeBtnIcon(btn, dark) {
+  if (!btn) return;
+  btn.innerHTML = dark
+    ? '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
+    : '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+  btn.setAttribute('aria-pressed', String(dark));
+  btn.setAttribute('aria-label', dark ? 'التبديل إلى الوضع النهاري' : 'التبديل إلى الوضع الليلي');
+  btn.setAttribute('title', dark ? 'نهاري' : 'ليلي');
+  const tc = document.querySelector('meta[name="theme-color"]');
+  if (tc) tc.setAttribute('content', dark ? '#0E141B' : '#F7F8FA');
+}
+
 function loadTheme() {
   let saved = null;
   try { saved = localStorage.getItem('learnhsk_theme'); } catch (e) {}
   const dark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
   document.body.classList.toggle('dark-mode', dark);
   document.body.classList.toggle('light-mode', !dark);
-  const btn = document.getElementById('darkToggle');
-  if (btn) { btn.textContent = dark ? 'نهاري' : 'ليلي'; btn.setAttribute('aria-pressed', String(dark)); }
+  setThemeBtnIcon(document.getElementById('darkToggle'), dark);
 }
 
 function toggleTheme() {
   const dark = !document.body.classList.contains('dark-mode');
   document.body.classList.toggle('dark-mode', dark);
   document.body.classList.toggle('light-mode', !dark);
-  const btn = document.getElementById('darkToggle');
-  btn.textContent = dark ? 'نهاري' : 'ليلي';
-  btn.setAttribute('aria-pressed', String(dark));
+  setThemeBtnIcon(document.getElementById('darkToggle'), dark);
   try { localStorage.setItem('learnhsk_theme', dark ? 'dark' : 'light'); } catch (e) {}
 }
 
@@ -3895,13 +3906,8 @@ selectHSKLevel=function(level){
 };
 /* header: drop the mixed "all" pill, add settings */
 document.querySelectorAll('#headerLevelSwitch [data-level="all"]').forEach(function(b){b.remove();});
-var actions=document.querySelector('.header-actions');
-if(actions&&!document.getElementById('settingsBtn')){
- var sb=document.createElement('button');sb.type='button';sb.className='btn-icon';sb.id='settingsBtn';
- sb.textContent='الإعدادات';sb.setAttribute('aria-label','الإعدادات');sb.onclick=window.showSettings;actions.appendChild(sb);
-}
 var lvlSwitch=document.getElementById('headerLevelSwitch');
-if(lvlSwitch&&!lvlSwitch.querySelector('[data-level="3"]')){var p3=document.createElement('button');p3.className='header-level-pill';p3.dataset.level='3';p3.textContent='HSK 3';p3.onclick=function(){enterLevel(3);};lvlSwitch.appendChild(p3);}
+if(lvlSwitch&&!lvlSwitch.querySelector('[data-level="3"]')){var p3=document.createElement('button');p3.type='button';p3.className='header-level-pill';p3.dataset.level='3';p3.textContent='HSK 3';p3.onclick=function(){enterLevel(3);};lvlSwitch.appendChild(p3);}
 renderPortal();
 showView('portalView');
 var dsEl=document.getElementById('dataStatus');
@@ -5980,5 +5986,1551 @@ new MutationObserver(function(){
 .stroke-stage svg{width:100%;height:auto;display:block;touch-action:none;cursor:crosshair}
 #strokeChars button{min-width:52px;min-height:48px;font-size:1.3rem}
 </style>
+
+<style id="learnhsk-design-v2">
+/* =========================================================================
+   LearnHSK Design System v2 — Light, Alive, Balanced, Built From Scratch
+   Fuses: Clean Daily Shell (B) + Living Winding Path (A) + Hanzi Stage (C)
+   + 17 Bespoke Illustrated Domains. Full Light & Dark Parity.
+   ========================================================================= */
+
+:root, body.light-mode {
+  --v2-bg: #F7F8FA;
+  --v2-surface: #FFFFFF;
+  --v2-soft: #F1F4F8;
+  --v2-hover: #E8EDF4;
+  --v2-line: #E2E8F0;
+  --v2-line-strong: #CBD5E1;
+  --v2-ink: #131B26;
+  --v2-ink2: #4E5B6E;
+  --v2-ink3: #7A8699;
+
+  /* Fixed semantic palette (never recolors whole app on level switch) */
+  --v2-coral: #E04F44;
+  --v2-coral-deep: #B83A30;
+  --v2-coral-soft: #FDEEEC;
+  --v2-jade: #11947C;
+  --v2-jade-deep: #0B705E;
+  --v2-jade-soft: #E6F6F2;
+  --v2-amber: #D9821E;
+  --v2-amber-deep: #B06410;
+  --v2-amber-soft: #FEF4E6;
+  --v2-sky: #2874B8;
+  --v2-sky-deep: #1D588E;
+  --v2-sky-soft: #EAF3FB;
+  --v2-plum: #6B52B8;
+  --v2-plum-soft: #F1EEFA;
+  --v2-rose: #D4456E;
+  --v2-rose-soft: #FCECF1;
+  --v2-err: #D13C46;
+
+  --v2-shadow-sm: 0 2px 8px rgba(15, 23, 42, .05);
+  --v2-shadow-md: 0 8px 24px rgba(15, 23, 42, .07);
+  --v2-r-sm: 10px;
+  --v2-r-md: 16px;
+  --v2-r-lg: 22px;
+  --v2-font-ar: 'Cairo', system-ui, -apple-system, sans-serif;
+  --v2-font-zh: 'Noto Sans SC', 'Noto Serif SC', sans-serif;
+  --v2-font-zh-serif: 'Noto Serif SC', 'Noto Sans SC', serif;
+
+  /* Sync legacy variables so inner/unwrapped elements match seamlessly */
+  --bg: var(--v2-bg);
+  --bg2: var(--v2-surface);
+  --bg3: var(--v2-soft);
+  --bg4: var(--v2-hover);
+  --card: var(--v2-surface);
+  --border: var(--v2-line);
+  --text: var(--v2-ink);
+  --text2: var(--v2-ink2);
+  --text3: var(--v2-ink3);
+  --red: var(--v2-coral);
+  --red-dark: var(--v2-coral-deep);
+  --red-light: var(--v2-coral);
+  --jade: var(--v2-jade);
+  --jade-light: var(--v2-jade);
+  --gold: var(--v2-amber);
+  --gold-light: var(--v2-amber);
+  --correct: var(--v2-jade);
+  --wrong: var(--v2-err);
+}
+
+body.dark-mode {
+  --v2-bg: #0E141B;
+  --v2-surface: #161F2A;
+  --v2-soft: #1E2937;
+  --v2-hover: #263445;
+  --v2-line: #2B394B;
+  --v2-line-strong: #3B4E66;
+  --v2-ink: #F1F5F9;
+  --v2-ink2: #A9B8CC;
+  --v2-ink3: #7A8CA3;
+
+  --v2-coral: #F26A5E;
+  --v2-coral-deep: #C4473D;
+  --v2-coral-soft: rgba(242, 106, 94, .16);
+  --v2-jade: #28C1A2;
+  --v2-jade-deep: #158C74;
+  --v2-jade-soft: rgba(40, 193, 162, .16);
+  --v2-amber: #F0A33C;
+  --v2-amber-deep: #BE791C;
+  --v2-amber-soft: rgba(240, 163, 60, .16);
+  --v2-sky: #55A6E8;
+  --v2-sky-deep: #2B74B2;
+  --v2-sky-soft: rgba(85, 166, 232, .16);
+  --v2-plum: #A089E8;
+  --v2-plum-soft: rgba(160, 137, 232, .16);
+  --v2-rose: #F06D94;
+  --v2-rose-soft: rgba(240, 109, 148, .16);
+  --v2-err: #F2626E;
+
+  --v2-shadow-sm: 0 2px 10px rgba(0, 0, 0, .28);
+  --v2-shadow-md: 0 10px 28px rgba(0, 0, 0, .38);
+
+  --bg: var(--v2-bg);
+  --bg2: var(--v2-surface);
+  --bg3: var(--v2-soft);
+  --bg4: var(--v2-hover);
+  --card: var(--v2-surface);
+  --border: var(--v2-line);
+  --text: var(--v2-ink);
+  --text2: var(--v2-ink2);
+  --text3: var(--v2-ink3);
+}
+
+/* Base */
+body {
+  font-family: var(--v2-font-ar) !important;
+  background: var(--v2-bg) !important;
+  background-image:
+    radial-gradient(circle at 8% 0%, color-mix(in srgb, var(--v2-coral) 5%, transparent), transparent 28rem),
+    radial-gradient(circle at 92% 4%, color-mix(in srgb, var(--v2-jade) 6%, transparent), transparent 30rem),
+    radial-gradient(circle at 50% 96%, color-mix(in srgb, var(--v2-sky) 5%, transparent), transparent 30rem) !important;
+  background-attachment: fixed !important;
+  color: var(--v2-ink) !important;
+  line-height: 1.55 !important;
+  padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)) !important;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+.hz, .hanzi-big, .quiz-prompt-hanzi, .chinese-text {
+  font-family: var(--v2-font-zh) !important;
+}
+body.hanzi-sans .hz { font-family: var(--v2-font-zh) !important; }
+body:not(.hanzi-sans) .hz { font-family: var(--v2-font-zh-serif) !important; }
+.py, .pinyin-text { direction: ltr; unicode-bidi: isolate; font-weight: 600; color: var(--v2-amber) !important; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 2.5px solid var(--v2-sky) !important;
+  outline-offset: 2px !important;
+}
+
+/* ===== 1. Ultra-Slim Single-Row App Header (54px) ===== */
+.app-header {
+  height: 54px !important;
+  min-height: 54px !important;
+  padding: 0 12px !important;
+  background: color-mix(in srgb, var(--v2-surface) 92%, transparent) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  border-bottom: 1px solid var(--v2-line) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+  gap: 8px !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 120 !important;
+}
+.app-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 44px !important;
+  padding: 0 2px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--v2-ink) !important;
+  font-weight: 800 !important;
+  font-size: .95rem !important;
+  flex-shrink: 0 !important;
+}
+.logo-seal {
+  width: 34px !important;
+  height: 34px !important;
+  border-radius: 10px !important;
+  background: linear-gradient(135deg, var(--v2-coral) 0%, #F07148 100%) !important;
+  color: #fff !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  box-shadow: 0 2px 0 var(--v2-coral-deep) !important;
+}
+.header-logo-text { display: inline !important; font-size: .95rem !important; white-space: nowrap !important; }
+.header-level-pills {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: var(--v2-soft) !important;
+  border: 1px solid var(--v2-line) !important;
+  border-radius: 999px !important;
+  padding: 3px !important;
+  gap: 2px !important;
+  flex: 0 1 auto !important;
+}
+.header-level-pill {
+  min-height: 34px !important;
+  min-width: 44px !important;
+  padding: 0 10px !important;
+  border-radius: 999px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--v2-ink2) !important;
+  font-weight: 800 !important;
+  font-size: .78rem !important;
+  white-space: nowrap !important;
+  transition: background .16s, color .16s !important;
+}
+.header-level-pill[data-level="1"].active { background: var(--v2-coral) !important; color: #fff !important; }
+.header-level-pill[data-level="2"].active { background: var(--v2-jade) !important; color: #fff !important; }
+.header-level-pill[data-level="3"].active { background: var(--v2-amber) !important; color: #fff !important; }
+.header-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 2px !important;
+  flex-wrap: nowrap !important;
+  width: auto !important;
+  flex-shrink: 0 !important;
+}
+.header-actions .btn-icon {
+  min-width: 44px !important;
+  min-height: 44px !important;
+  padding: 0 8px !important;
+  border-radius: 12px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--v2-ink2) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  box-shadow: none !important;
+  font-size: .84rem !important;
+  font-weight: 700 !important;
+}
+.header-actions .btn-icon:hover { background: var(--v2-soft) !important; color: var(--v2-ink) !important; }
+.header-actions .hdr-lbl { display: none; }
+#guideBtn, #statsBtn, .hdr-desk-only { display: none !important; }
+@media (min-width: 820px) {
+  .app-header { padding: 0 22px !important; }
+  #guideBtn, #statsBtn, .hdr-desk-only { display: inline-flex !important; }
+  .header-actions .hdr-lbl { display: inline; }
+  .header-actions .btn-icon { padding: 0 12px !important; }
+  .header-level-pill { padding: 0 14px !important; font-size: .82rem !important; }
+}
+@media (max-width: 480px) {
+  .header-logo-text { display: none !important; }
+  .header-level-pill { padding: 0 8px !important; font-size: .74rem !important; min-width: 40px !important; }
+  .header-actions .btn-icon { min-width: 40px !important; width: 40px !important; padding: 0 !important; }
+}
+@media (max-width: 350px) {
+  .app-header { padding: 0 6px !important; gap: 4px !important; }
+  .logo-seal { width: 30px !important; height: 30px !important; }
+  .header-level-pills { padding: 2px !important; gap: 1px !important; }
+  .header-level-pill { padding: 0 5px !important; font-size: .68rem !important; min-width: 36px !important; min-height: 30px !important; }
+  .header-actions .btn-icon { min-width: 34px !important; width: 34px !important; min-height: 38px !important; }
+}
+
+/* Main Content Container */
+.main-content {
+  max-width: 1080px !important;
+  margin: 0 auto !important;
+  padding: 16px 14px 104px !important;
+}
+@media (min-width: 820px) {
+  .main-content { padding: 22px 24px 112px !important; }
+}
+
+/* Unified Buttons */
+.btn, .tab-row button {
+  font-family: var(--v2-font-ar) !important;
+  font-weight: 700 !important;
+  border-radius: 13px !important;
+  min-height: 44px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  transition: transform .13s ease, background .15s ease, border-color .15s ease !important;
+}
+.btn-primary, .tab-row button.btn-primary, .v2-cta {
+  background: var(--v2-coral) !important;
+  color: #fff !important;
+  border: 0 !important;
+  box-shadow: 0 3px 0 var(--v2-coral-deep) !important;
+  padding: 0 20px !important;
+  min-height: 46px !important;
+  border-radius: 14px !important;
+  font-weight: 800 !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  text-decoration: none !important;
+}
+.btn-primary:hover, .v2-cta:hover { filter: brightness(1.05); }
+.btn-primary:active, .v2-cta:active { transform: translateY(2px) !important; box-shadow: 0 1px 0 var(--v2-coral-deep) !important; }
+.v2-cta.jade { background: var(--v2-jade) !important; box-shadow: 0 3px 0 var(--v2-jade-deep) !important; }
+.v2-cta.amber { background: var(--v2-amber) !important; box-shadow: 0 3px 0 var(--v2-amber-deep) !important; }
+.v2-cta.sky { background: var(--v2-sky) !important; box-shadow: 0 3px 0 var(--v2-sky-deep) !important; }
+.v2-cta.full { width: 100%; min-height: 50px !important; font-size: 1rem !important; }
+
+.btn-secondary, .tab-row button.btn-secondary {
+  background: var(--v2-surface) !important;
+  color: var(--v2-ink) !important;
+  border: 1px solid var(--v2-line) !important;
+  box-shadow: 0 2px 0 var(--v2-line) !important;
+}
+.btn-ghost {
+  background: var(--v2-soft) !important;
+  color: var(--v2-ink2) !important;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+}
+.btn-ghost:hover { color: var(--v2-ink) !important; background: var(--v2-hover) !important; }
+
+.tab-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; align-items: center; }
+.tab-row button {
+  padding: 0 14px !important;
+  border-radius: 999px !important;
+  border: 1px solid var(--v2-line) !important;
+  background: var(--v2-surface) !important;
+  color: var(--v2-ink2) !important;
+  font-size: .86rem !important;
+  box-shadow: none !important;
+}
+.tab-row button[aria-pressed="true"] {
+  background: var(--v2-ink) !important;
+  color: var(--v2-surface) !important;
+  border-color: var(--v2-ink) !important;
+}
+
+/* Cards & Common Surfaces */
+.card, .note-card, .grammar-card, .item-row, .lesson-row, .sec-btn {
+  background: var(--v2-surface) !important;
+  border: 1px solid var(--v2-line) !important;
+  border-radius: var(--v2-r-md) !important;
+  color: var(--v2-ink) !important;
+  box-shadow: var(--v2-shadow-sm) !important;
+}
+.card { padding: 18px !important; margin-bottom: 14px !important; }
+.field, .form-input, .form-select {
+  background: var(--v2-surface) !important;
+  color: var(--v2-ink) !important;
+  border: 1.5px solid var(--v2-line) !important;
+  border-radius: 13px !important;
+  min-height: 46px !important;
+  font-family: var(--v2-font-ar) !important;
+}
+.field:focus, .form-input:focus, .form-select:focus { border-color: var(--v2-sky) !important; }
+.honest { color: var(--v2-ink2) !important; font-size: .88rem !important; line-height: 1.65 !important; }
+
+/* Back bar */
+.back-bar {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 14px !important;
+}
+.back-bar h2 {
+  font-size: 1.25rem !important;
+  font-weight: 800 !important;
+  color: var(--v2-ink) !important;
+  margin: 0 !important;
+  line-height: 1.25 !important;
+}
+
+/* ===== 2. Living Learning World — Home (portalView) ===== */
+.v2-world { display: grid; gap: 18px; }
+.v2-world > * { min-width: 0; }
+@media (min-width: 940px) {
+  .v2-world { grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr); align-items: start; gap: 22px; }
+}
+
+/* Today Plan + Honest Progress Ring */
+.v2-today {
+  position: relative;
+  overflow: hidden;
+  background: var(--v2-surface);
+  border: 1px solid var(--v2-line);
+  border-radius: var(--v2-r-lg);
+  padding: 18px;
+  box-shadow: var(--v2-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.v2-today::before {
+  content: "";
+  position: absolute;
+  inset-inline-end: -34px;
+  top: -34px;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--lvl-c, var(--v2-coral)) 14%, transparent) 0%, transparent 70%);
+  pointer-events: none;
+}
+.v2-today-top { display: flex; align-items: center; gap: 14px; position: relative; z-index: 1; }
+.v2-ring { position: relative; width: 68px; height: 68px; flex-shrink: 0; display: grid; place-items: center; }
+.v2-ring svg { position: absolute; inset: 0; transform: rotate(-90deg); }
+.v2-ring-txt { text-align: center; font-size: .7rem; font-weight: 800; line-height: 1.15; color: var(--v2-ink2); }
+.v2-ring-txt strong { display: block; font-size: .88rem; color: var(--v2-ink); }
+.v2-today-meta { flex: 1; min-width: 0; }
+.v2-lvl-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: .74rem; font-weight: 800; padding: 2px 10px; border-radius: 999px;
+  background: var(--lvl-bg, var(--v2-coral-soft)); color: var(--lvl-c, var(--v2-coral));
+  margin-bottom: 4px;
+}
+.v2-today-title { font-size: 1.12rem; font-weight: 800; color: var(--v2-ink); line-height: 1.3; }
+.v2-today-sub { font-size: .8rem; color: var(--v2-ink2); margin-top: 2px; }
+.v2-preview-tiles { display: flex; gap: 6px; flex-wrap: wrap; position: relative; z-index: 1; }
+.v2-ptile {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 44px; height: 40px; padding: 0 10px;
+  border-radius: 12px; background: var(--v2-soft); border: 1px solid var(--v2-line);
+  font-family: var(--v2-font-zh); font-weight: 700; font-size: 1.15rem; color: var(--v2-ink);
+}
+.v2-today-foot { display: flex; gap: 10px; align-items: center; position: relative; z-index: 1; }
+.v2-today-foot .v2-cta { flex: 1; }
+
+/* Track Switch */
+.v2-seg {
+  display: grid; grid-template-columns: 1fr 1fr;
+  background: var(--v2-soft); border: 1px solid var(--v2-line);
+  border-radius: 14px; padding: 4px; gap: 4px;
+}
+.v2-seg button {
+  min-height: 44px; border-radius: 10px; border: 0; background: transparent;
+  font-family: inherit; font-weight: 800; font-size: .88rem; color: var(--v2-ink2); cursor: pointer;
+}
+.v2-seg button.active {
+  background: var(--v2-surface); color: var(--v2-ink); box-shadow: var(--v2-shadow-sm);
+}
+
+/* Winding Living Path (A's soul, fused cleanly) */
+.v2-path-wrap {
+  position: relative;
+  padding: 14px 8px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.v2-path-wrap::before {
+  content: "";
+  position: absolute;
+  top: 28px; bottom: 28px; left: 50%;
+  width: 4px; margin-left: -2px; border-radius: 999px;
+  background: repeating-linear-gradient(to bottom, var(--v2-line-strong) 0 9px, transparent 9px 18px);
+}
+.v2-node {
+  position: relative; z-index: 1;
+  display: flex; align-items: center; gap: 12px;
+  width: 100%; max-width: 318px;
+  min-height: 68px; padding: 8px 12px;
+  border-radius: 999px;
+  background: var(--v2-surface);
+  border: 1.5px solid var(--v2-line);
+  box-shadow: var(--v2-shadow-sm);
+  cursor: pointer;
+  text-align: start;
+  color: var(--v2-ink);
+  transition: transform .16s ease, border-color .16s ease;
+}
+.v2-node:hover { transform: translateY(-2px); border-color: var(--v2-line-strong); }
+.v2-node.shift-r { align-self: flex-start; }
+.v2-node.shift-l { align-self: flex-end; }
+.v2-node.current {
+  border-color: var(--node-c, var(--v2-coral));
+  box-shadow: 0 0 0 5px var(--node-bg, var(--v2-coral-soft)), var(--v2-shadow-md);
+}
+.v2-node.done { border-color: var(--v2-jade); }
+.v2-node.checkpoint {
+  max-width: 268px;
+  align-self: center;
+  background: var(--v2-amber-soft);
+  border-color: color-mix(in srgb, var(--v2-amber) 38%, var(--v2-line));
+}
+.v2-node-orb {
+  width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+  display: grid; place-items: center;
+  font-weight: 800; font-size: 1.05rem;
+  background: var(--v2-soft); color: var(--v2-ink2);
+  border: 2px solid var(--v2-line);
+}
+.v2-node.current .v2-node-orb {
+  background: var(--node-c, var(--v2-coral)); border-color: transparent; color: #fff;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--node-c, var(--v2-coral)) 70%, #000);
+}
+.v2-node.done .v2-node-orb { background: var(--v2-jade); border-color: transparent; color: #fff; }
+.v2-node.checkpoint .v2-node-orb { background: var(--v2-amber); border-color: transparent; color: #fff; }
+.v2-node-txt { flex: 1; min-width: 0; }
+.v2-node-txt strong { display: block; font-size: .92rem; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.v2-node-txt small { display: block; font-size: .76rem; color: var(--v2-ink2); margin-top: 2px; }
+.v2-node-pill {
+  font-size: .68rem; font-weight: 800; padding: 3px 8px; border-radius: 999px;
+  background: var(--node-bg, var(--v2-coral-soft)); color: var(--node-c, var(--v2-coral));
+  flex-shrink: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .v2-node.current .v2-node-orb { animation: v2Pulse 2.8s ease-in-out infinite; }
+  @keyframes v2Pulse {
+    0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--node-c, var(--v2-coral)) 28%, transparent); }
+    50% { box-shadow: 0 0 0 8px color-mix(in srgb, var(--node-c, var(--v2-coral)) 0%, transparent); }
+  }
+}
+
+/* Rail Section Headers */
+.v2-sec-h {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin: 4px 2px 10px;
+}
+.v2-sec-h h3 { font-size: .98rem; font-weight: 800; color: var(--v2-ink); margin: 0; }
+.v2-sec-h button {
+  border: 0; background: transparent; color: var(--v2-sky);
+  font-family: inherit; font-weight: 700; font-size: .82rem; cursor: pointer;
+  min-height: 36px; padding: 0 6px;
+}
+
+/* Illustrated Domain Tiles (17 fixed semantic colors + icons + corner motifs) */
+.v2-dom-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  align-items: stretch;
+}
+.v2-dom-tile {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 112px;
+  height: 100%;
+  padding: 14px;
+  border-radius: var(--v2-r-md);
+  background: var(--v2-surface);
+  border: 1.5px solid color-mix(in srgb, var(--dom-c, var(--v2-sky)) 22%, var(--v2-line));
+  box-shadow: var(--v2-shadow-sm);
+  cursor: pointer;
+  text-align: start;
+  color: var(--v2-ink);
+  transition: transform .16s ease, border-color .16s ease;
+}
+.v2-dom-tile:hover { transform: translateY(-2px); border-color: var(--dom-c, var(--v2-sky)); }
+.v2-dom-motif {
+  position: absolute;
+  inset-inline-end: -8px;
+  bottom: -10px;
+  width: 68px;
+  height: 68px;
+  color: var(--dom-c, var(--v2-sky));
+  opacity: .11;
+  pointer-events: none;
+}
+.v2-dom-ico {
+  position: relative; z-index: 1;
+  width: 40px; height: 40px; border-radius: 12px;
+  display: grid; place-items: center;
+  background: var(--dom-bg, var(--v2-sky-soft));
+  color: var(--dom-c, var(--v2-sky));
+}
+.v2-dom-ico svg { width: 22px; height: 22px; }
+.v2-dom-tile strong { position: relative; z-index: 1; font-size: .88rem; line-height: 1.25; }
+.v2-dom-tile small { position: relative; z-index: 1; font-size: .74rem; color: var(--v2-ink2); }
+
+/* Compact 3-Card Level Gateway (Equal Heights, Fixed Semantic Colors) */
+.v2-lvl-grid { display: grid; gap: 10px; }
+.v2-lvl-card {
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; gap: 12px;
+  padding: 13px 14px; min-height: 76px;
+  border-radius: var(--v2-r-md);
+  background: var(--v2-surface);
+  border: 1.5px solid var(--v2-line);
+  box-shadow: var(--v2-shadow-sm);
+  cursor: pointer; text-align: start; width: 100%;
+  color: var(--v2-ink);
+  transition: transform .15s ease, border-color .15s ease;
+}
+.v2-lvl-card:hover { transform: translateY(-2px); border-color: var(--lvl-c); }
+.v2-lvl-card.active { border-color: var(--lvl-c); background: color-mix(in srgb, var(--lvl-bg) 45%, var(--v2-surface)); }
+.v2-lvl-seal {
+  width: 46px; height: 46px; border-radius: 14px; flex-shrink: 0;
+  display: grid; place-items: center;
+  background: var(--lvl-c); color: #fff;
+  font-family: var(--v2-font-zh-serif); font-size: 1.5rem; font-weight: 700;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--lvl-c) 70%, #000);
+}
+.v2-lvl-body { flex: 1; min-width: 0; }
+.v2-lvl-body strong { display: flex; align-items: center; justify-content: space-between; font-size: .95rem; }
+.v2-lvl-body small { display: block; font-size: .74rem; color: var(--v2-ink2); margin-top: 2px; }
+.v2-bar {
+  height: 5px; border-radius: 999px; background: var(--v2-soft);
+  margin-top: 6px; overflow: hidden;
+}
+.v2-bar > i { display: block; height: 100%; border-radius: 999px; background: var(--lvl-c); }
+
+/* Quick Pills Row */
+.v2-quick-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+}
+.v2-quick-btn {
+  display: flex; align-items: center; gap: 8px;
+  min-height: 46px; padding: 8px 12px;
+  border-radius: 13px;
+  background: var(--v2-surface); border: 1px solid var(--v2-line);
+  font-family: inherit; font-weight: 700; font-size: .8rem; color: var(--v2-ink);
+  cursor: pointer; text-align: start;
+}
+.v2-quick-btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+/* ===== 3. Level Page Banner & Tools ===== */
+.v2-lvl-banner {
+  background: var(--v2-surface);
+  border: 1.5px solid color-mix(in srgb, var(--lvl-c, var(--v2-coral)) 26%, var(--v2-line));
+  border-radius: var(--v2-r-lg);
+  padding: 18px;
+  margin-bottom: 14px;
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+}
+#levelView .sec-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important;
+  gap: 10px !important;
+  align-items: stretch !important;
+}
+#levelView .sec-btn, #practiceView .sec-btn {
+  height: 100% !important;
+  min-height: 108px !important;
+  padding: 14px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+}
+#levelView .lesson-row {
+  display: flex !important; align-items: center !important; gap: 12px !important;
+  padding: 12px 14px !important; min-height: 66px !important;
+}
+#levelView .lesson-num {
+  width: 42px !important; height: 42px !important; font-size: .96rem !important;
+  background: var(--v2-coral) !important; box-shadow: 0 2px 0 var(--v2-coral-deep) !important;
+}
+.lesson-state {
+  border-radius: 999px !important; font-size: .74rem !important; font-weight: 800 !important;
+  padding: 4px 10px !important; border: 1px solid var(--v2-line) !important;
+  background: var(--v2-soft) !important; color: var(--v2-ink2) !important;
+}
+.lesson-state.started { background: var(--v2-amber-soft) !important; color: var(--v2-amber) !important; border-color: color-mix(in srgb, var(--v2-amber) 35%, var(--v2-line)) !important; }
+.lesson-state.completed { background: var(--v2-jade) !important; color: #fff !important; border-color: var(--v2-jade) !important; }
+.lesson-state.proven { background: var(--v2-sky) !important; color: #fff !important; border-color: var(--v2-sky) !important; }
+
+/* ===== 4. Lesson Page: Stepper + Hanzi Stage + Folded Secondary Actions ===== */
+.v2-stepper {
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px;
+  margin-bottom: 14px;
+}
+.v2-step {
+  min-height: 48px; padding: 6px 4px; border-radius: 13px;
+  background: var(--v2-surface); border: 1px solid var(--v2-line);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  font-family: inherit; font-size: .72rem; font-weight: 700; color: var(--v2-ink2); cursor: pointer;
+}
+.v2-step b {
+  width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--v2-soft); font-size: .7rem; color: var(--v2-ink2);
+}
+.v2-step.active {
+  background: var(--v2-coral-soft); border-color: var(--v2-coral); color: var(--v2-coral);
+}
+.v2-step.active b { background: var(--v2-coral); color: #fff; }
+
+/* Lesson Action Hierarchy Box */
+#lessonActions {
+  background: var(--v2-surface) !important;
+  border: 1px solid var(--v2-line) !important;
+  border-radius: var(--v2-r-md) !important;
+  padding: 14px !important;
+  margin-bottom: 14px !important;
+}
+.v2-fold {
+  margin-top: 8px;
+  border-top: 1px dashed var(--v2-line);
+  padding-top: 6px;
+}
+.v2-fold > summary {
+  list-style: none; cursor: pointer;
+  min-height: 44px; padding: 0 4px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-weight: 700; font-size: .85rem; color: var(--v2-ink2);
+}
+.v2-fold > summary::-webkit-details-marker { display: none; }
+.v2-fold-body { display: flex; flex-wrap: wrap; gap: 8px; padding: 6px 0 2px; }
+.v2-fold-body button {
+  min-height: 44px; padding: 0 14px; border-radius: 12px;
+  background: var(--v2-soft); border: 1px solid var(--v2-line);
+  color: var(--v2-ink); font-family: inherit; font-weight: 700; font-size: .82rem; cursor: pointer;
+}
+
+/* Hanzi Stage (C's soul fused into Lesson!) */
+.v2-studio { display: grid; gap: 12px; margin-bottom: 14px; }
+@media (min-width: 860px) {
+  .v2-studio { grid-template-columns: 280px 1fr; align-items: start; }
+}
+.v2-strip {
+  display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 6px; scrollbar-width: none;
+}
+.v2-strip::-webkit-scrollbar { display: none; }
+@media (min-width: 860px) {
+  .v2-strip { flex-direction: column; overflow: visible; max-height: 360px; overflow-y: auto; }
+}
+.v2-strip-btn {
+  flex-shrink: 0; min-height: 48px; padding: 6px 14px; border-radius: 13px;
+  background: var(--v2-surface); border: 1.5px solid var(--v2-line);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  cursor: pointer; color: var(--v2-ink);
+}
+.v2-strip-btn.active { border-color: var(--v2-sky); background: var(--v2-sky-soft); color: var(--v2-sky); }
+.v2-strip-btn .zh { font-size: 1.25rem; font-weight: 700; }
+.v2-strip-btn .ar-mini { display: none; font-size: .78rem; color: var(--v2-ink2); }
+@media (min-width: 860px) { .v2-strip-btn .ar-mini { display: inline; } }
+
+.v2-stage {
+  background: var(--v2-surface);
+  border: 1.5px solid var(--v2-line);
+  border-radius: var(--v2-r-lg);
+  padding: 24px 18px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--v2-shadow-sm);
+}
+.v2-stage::after {
+  content: ""; position: absolute; inset: 0;
+  background-image: linear-gradient(var(--v2-line) 1px, transparent 1px), linear-gradient(90deg, var(--v2-line) 1px, transparent 1px);
+  background-size: 36px 36px;
+  opacity: .18;
+  pointer-events: none;
+}
+.v2-stage > * { position: relative; z-index: 1; }
+.v2-stage-hz, .v2-stage .hz {
+  font-family: var(--v2-font-zh-serif) !important;
+  font-size: clamp(2.8rem, 11vw, 3.9rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  color: var(--v2-ink) !important;
+  text-align: center !important;
+  display: block !important;
+  width: 100% !important;
+  margin-inline: auto !important;
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+}
+.v2-stage-py, .v2-stage .py {
+  font-size: 1.05rem !important;
+  margin-top: 4px !important;
+  text-align: center !important;
+  display: block !important;
+  width: 100% !important;
+}
+.v2-stage-ar { font-size: 1.1rem; font-weight: 800; color: var(--v2-ink); margin-top: 6px; text-align: center; }
+.v2-stage-mastery { display: inline-block; margin-top: 8px; font-size: .75rem; font-weight: 700; color: var(--v2-ink2); background: var(--v2-soft); padding: 3px 10px; border-radius: 999px; }
+.v2-stage-acts { display: flex; justify-content: center; gap: 8px; margin-top: 16px; flex-wrap: nowrap; }
+.v2-stage-btn {
+  min-height: 44px; padding: 0 12px; border-radius: 999px;
+  background: var(--v2-soft); border: 1px solid var(--v2-line);
+  color: var(--v2-ink); font-family: inherit; font-weight: 700; font-size: .8rem;
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px; cursor: pointer;
+  white-space: nowrap;
+}
+.v2-stage-btn:hover { border-color: var(--v2-sky); color: var(--v2-sky); }
+@media (max-width: 350px) {
+  .v2-stage-acts { flex-wrap: wrap; }
+  .v2-today-title { font-size: 1rem !important; }
+}
+
+/* Hide duplicate raw tab-row inside lessonView only when v2 stepper is visible */
+#lessonView [aria-label="أقسام الدرس"] { display: none !important; }
+
+/* ===== 5. Topics & Domain Screens (17 Unique Fixed Motifs) ===== */
+.topic-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch !important;
+}
+.topic-grid > div { display: flex; flex-direction: column; height: 100%; }
+.topic-card {
+  position: relative !important;
+  overflow: hidden !important;
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 8px !important;
+  height: 100% !important;
+  min-height: 148px !important;
+  padding: 15px !important;
+  border-radius: var(--v2-r-md) !important;
+  background: var(--v2-surface) !important;
+  border: 1.5px solid color-mix(in srgb, var(--dom-c, var(--v2-sky)) 25%, var(--v2-line)) !important;
+  border-top: 5px solid var(--dom-c, var(--v2-sky)) !important;
+  box-shadow: var(--v2-shadow-sm) !important;
+  text-align: start !important;
+}
+.topic-card::after { display: none !important; }
+.topic-card .v2-dom-motif { width: 74px; height: 74px; opacity: .12; }
+.topic-card .v2-dom-ico { margin-bottom: 2px; }
+.topic-card strong { position: relative; z-index: 1; font-size: .96rem !important; color: var(--v2-ink) !important; line-height: 1.3 !important; }
+.topic-card span { position: relative; z-index: 1; font-size: .78rem !important; color: var(--v2-ink2) !important; line-height: 1.45 !important; }
+.topic-card .lesson-state { margin-top: auto !important; }
+.topic-pick { font-size: .8rem !important; color: var(--v2-ink2) !important; padding: 6px 4px 0 !important; }
+.topic-pick input { accent-color: var(--v2-jade) !important; }
+
+/* Domain Header Banner inside topicView */
+.v2-dom-banner {
+  position: relative; overflow: hidden;
+  border-radius: var(--v2-r-lg);
+  padding: 18px;
+  margin-bottom: 14px;
+  background: var(--v2-surface);
+  border: 1.5px solid color-mix(in srgb, var(--dom-c, var(--v2-sky)) 32%, var(--v2-line));
+  display: flex; align-items: center; gap: 14px;
+}
+.v2-dom-banner .v2-dom-ico { width: 52px; height: 52px; border-radius: 16px; }
+.v2-dom-banner .v2-dom-ico svg { width: 28px; height: 28px; }
+.v2-dom-banner .v2-dom-motif { width: 110px; height: 110px; opacity: .12; }
+.sticky-practice {
+  background: var(--v2-jade) !important;
+  box-shadow: 0 3px 0 var(--v2-jade-deep) !important;
+  border-radius: 14px !important;
+  min-height: 50px !important;
+  position: static !important;
+}
+
+/* Winding Path inside topicsView */
+.path-wrap::before {
+  background: repeating-linear-gradient(to bottom, var(--v2-line-strong) 0 10px, transparent 10px 20px) !important;
+}
+.path-node {
+  background: var(--v2-surface) !important;
+  border: 1.5px solid color-mix(in srgb, var(--dom-c, var(--v2-sky)) 35%, var(--v2-line)) !important;
+  box-shadow: var(--v2-shadow-sm) !important;
+  color: var(--v2-ink) !important;
+}
+.path-node .dot {
+  background: var(--dom-c, var(--v2-sky)) !important;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--dom-c, var(--v2-sky)) 70%, #000) !important;
+}
+.path-node.done { border-color: var(--v2-jade) !important; }
+.path-node.done .dot { background: var(--v2-jade) !important; }
+
+/* ===== 6. Stories Library (Plum / Domain Motif Covers) ===== */
+.story-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(152px, 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch !important;
+}
+.story-card {
+  display: flex !important; flex-direction: column !important; height: 100% !important;
+  background: var(--v2-surface) !important;
+  border: 1.5px solid var(--v2-line) !important;
+  border-radius: var(--v2-r-md) !important;
+  overflow: hidden !important;
+  box-shadow: var(--v2-shadow-sm) !important;
+}
+.story-cover {
+  position: relative !important; height: 96px !important;
+  display: grid !important; place-items: center !important;
+  background: linear-gradient(135deg, var(--dom-c, var(--v2-plum)) 0%, color-mix(in srgb, var(--dom-c, var(--v2-plum)) 70%, #1E293B) 100%) !important;
+  color: #fff !important;
+}
+.story-cover::after { display: none !important; }
+.story-cover svg { width: 34px; height: 34px; }
+.story-card .meta { padding: 12px !important; flex: 1 !important; }
+.story-grid > .story-card:only-child { grid-column: 1 / -1; max-width: 360px; }
+.story-card .star-btn { align-self: flex-end; margin: 0 10px 10px !important; border-color: var(--v2-line) !important; }
+#settingsView .set-row .tab-row { flex-wrap: nowrap !important; gap: 6px !important; margin: 0 !important; }
+#settingsView .set-row .tab-row button { min-height: 42px !important; padding: 0 12px !important; font-size: .8rem !important; white-space: nowrap !important; }
+@media (max-width: 600px) {
+  #settingsView .set-row { gap: 8px !important; }
+  #settingsView .set-row > .grow { flex: 1 1 100% !important; min-width: 0 !important; }
+  #settingsView .set-row > .btn { flex: 1 1 auto !important; min-height: 44px !important; }
+}
+
+/* ===== 7. Chat, Training, Progress, Overview, Modals (Light & Dark Safe) ===== */
+.bubble {
+  background: var(--v2-surface) !important;
+  border: 1px solid var(--v2-line) !important;
+  color: var(--v2-ink) !important;
+  box-shadow: var(--v2-shadow-sm) !important;
+}
+.bubble.me {
+  background: var(--v2-rose-soft) !important;
+  border-color: color-mix(in srgb, var(--v2-rose) 40%, var(--v2-line)) !important;
+}
+.overview-hero {
+  background: linear-gradient(135deg, var(--v2-sky-soft) 0%, var(--v2-jade-soft) 55%, var(--v2-amber-soft) 100%) !important;
+  color: var(--v2-ink) !important;
+  border: 1px solid var(--v2-line) !important;
+}
+.stroke-stage {
+  background: var(--v2-surface) !important;
+  border: 1.5px solid var(--v2-line) !important;
+  border-radius: 18px !important;
+}
+.modal-box {
+  background: var(--v2-surface) !important;
+  border: 1px solid var(--v2-line) !important;
+  color: var(--v2-ink) !important;
+}
+.dict-card {
+  background: var(--v2-surface) !important;
+  border: 1px solid var(--v2-line) !important;
+  border-radius: var(--v2-r-md) !important;
+  box-shadow: var(--v2-shadow-sm) !important;
+}
+.dict-card .hanzi { color: var(--v2-ink) !important; }
+.level-badge.hsk1 { background: var(--v2-coral-soft) !important; color: var(--v2-coral) !important; border-color: color-mix(in srgb, var(--v2-coral) 35%, transparent) !important; }
+.level-badge.hsk2 { background: var(--v2-jade-soft) !important; color: var(--v2-jade) !important; border-color: color-mix(in srgb, var(--v2-jade) 35%, transparent) !important; }
+.level-badge.hsk3 { background: var(--v2-amber-soft) !important; color: var(--v2-amber) !important; border-color: color-mix(in srgb, var(--v2-amber) 35%, transparent) !important; }
+
+/* Stats strip & screen motifs */
+.v2-screen-banner {
+  position: relative; overflow: hidden;
+  border-radius: var(--v2-r-lg);
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  background: var(--bn-bg, var(--v2-soft));
+  border: 1px solid color-mix(in srgb, var(--bn-c, var(--v2-sky)) 25%, var(--v2-line));
+  display: flex; align-items: center; gap: 12px;
+}
+.v2-screen-banner .bn-ico {
+  width: 44px; height: 44px; border-radius: 13px; flex-shrink: 0;
+  display: grid; place-items: center;
+  background: var(--v2-surface); color: var(--bn-c, var(--v2-sky));
+  box-shadow: var(--v2-shadow-sm);
+}
+.v2-screen-banner strong { display: block; font-size: 1rem; color: var(--v2-ink); }
+.v2-screen-banner small { display: block; font-size: .8rem; color: var(--v2-ink2); line-height: 1.45; }
+
+/* ===== 8. Bottom Navigation (Crisp Full-Width Mobile / Centered Pill Desktop) ===== */
+.bottom-nav {
+  position: fixed !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  transform: none !important;
+  z-index: 110 !important;
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  background: color-mix(in srgb, var(--v2-surface) 96%, transparent) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border-top: 1px solid var(--v2-line) !important;
+  border-radius: 0 !important;
+  padding: 5px 4px calc(5px + env(safe-area-inset-bottom, 0px)) !important;
+  gap: 2px !important;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, .06) !important;
+}
+.bottom-nav button {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 2px !important;
+  min-height: 52px !important;
+  padding: 4px 2px !important;
+  border-radius: 12px !important;
+  font-size: .72rem !important;
+  font-weight: 700 !important;
+  color: var(--v2-ink2) !important;
+  background: transparent !important;
+  white-space: nowrap !important;
+  transition: none !important;
+}
+.bottom-nav button svg { width: 21px !important; height: 21px !important; stroke: currentColor !important; fill: none !important; stroke-width: 1.9 !important; }
+.bottom-nav button[aria-current="page"],
+.bottom-nav button.nav-active {
+  color: var(--v2-coral) !important;
+  background: var(--v2-coral-soft) !important;
+}
+@media (min-width: 820px) {
+  html body nav.bottom-nav {
+    width: 540px !important;
+    max-width: calc(100vw - 32px) !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    bottom: 14px !important;
+    border: 1px solid var(--v2-line) !important;
+    border-radius: 20px !important;
+    padding: 6px 8px !important;
+    box-shadow: var(--v2-shadow-md) !important;
+  }
+}
+@media (max-width: 340px) {
+  .bottom-nav button { font-size: .66rem !important; min-height: 50px !important; }
+  .bottom-nav button svg { width: 19px !important; height: 19px !important; }
+  .v2-dom-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .v2-dom-tile { padding: 10px; min-height: 102px; }
+  .topic-grid { grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+  .v2-quick-grid { grid-template-columns: 1fr; }
+  .v2-step { font-size: .65rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+</style>
+<script id="learnhsk-ui-v2">
+/* =========================================================================
+   LearnHSK UI Layer v2 — Visual Layer & Layout Only (Zero Logic Changes)
+   17 Bespoke Illustrated Domains + Living Home World + Hanzi Stage
+   + 5-Step Lesson Stepper + Screen-Specific Motifs + Nav Sync
+   ========================================================================= */
+(function(){
+'use strict';
+
+function esc(s){
+  return String(s==null?'':s).replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+
+/* ---------- 1) 17 Bespoke Domain Visual Identities ---------- */
+const DOMAIN_DESIGN = {
+  greetings:     { c:'#E04F44', bg:'rgba(224,79,68,.12)',   ic:'<path d="M4 11a7 7 0 0 1 14 0v1a7 7 0 0 1-7 7H6l-3 2 1-4a6.9 6.9 0 0 1 0-6z"/><path d="M8.5 11.5h.01M13.5 11.5h.01M9 14.5c1 .8 2.8.8 3.8 0"/>', motif:'<circle cx="48" cy="48" r="24" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="48" cy="48" r="12" fill="currentColor"/>' },
+  family:        { c:'#C96A32', bg:'rgba(201,106,50,.12)',  ic:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9.5 20v-5h5v5"/>', motif:'<path d="M12 52L40 20l28 32H12z" fill="currentColor"/><rect x="28" y="38" width="24" height="14" fill="none" stroke="currentColor" stroke-width="3"/>' },
+  travel:        { c:'#2874B8', bg:'rgba(40,116,184,.12)',  ic:'<path d="M21 3L3 10.5l7.5 2.5L13 20.5 21 3z"/><path d="M10.5 13L21 3"/>', motif:'<path d="M8 54C20 26 42 18 68 24" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="6 6"/><circle cx="58" cy="22" r="8" fill="currentColor"/>' },
+  daily:         { c:'#D9821E', bg:'rgba(217,130,30,.13)',  ic:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/>', motif:'<circle cx="52" cy="52" r="24" fill="currentColor"/><path d="M22 52h60" stroke="currentColor" stroke-width="4"/>' },
+  sport:         { c:'#1B9A59', bg:'rgba(27,154,89,.12)',   ic:'<circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18"/>', motif:'<circle cx="48" cy="48" r="22" fill="none" stroke="currentColor" stroke-width="4"/><path d="M26 48h44M48 26v44" stroke="currentColor" stroke-width="3"/>' },
+  weather:       { c:'#0E8FA8', bg:'rgba(14,143,168,.12)',  ic:'<path d="M17.5 16a3.5 3.5 0 0 0 .3-7A5.5 5.5 0 0 0 7 8.5a4 4 0 0 0-.5 7.5z"/><path d="M8 19l-1 2M12 19l-1 2M16 19l-1 2"/>', motif:'<circle cx="44" cy="40" r="14" fill="currentColor"/><circle cx="60" cy="46" r="12" fill="currentColor"/><rect x="28" y="42" width="36" height="16" rx="8" fill="currentColor"/>' },
+  food:          { c:'#DC5E24', bg:'rgba(220,94,36,.12)',   ic:'<path d="M4 12h16a8 8 0 0 1-16 0z"/><path d="M8 8c0-1.5 1-2.5 1-4M12 8c0-1.5 1-2.5 1-4M16 8c0-1.5 1-2.5 1-4"/>', motif:'<path d="M18 42h44a22 22 0 0 1-44 0z" fill="currentColor"/><path d="M24 30l40-10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>' },
+  shopping:      { c:'#8E44AD', bg:'rgba(142,68,173,.12)',  ic:'<path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8a3 3 0 0 1 6 0"/><circle cx="12" cy="14" r="1.5"/>', motif:'<rect x="24" y="28" width="34" height="32" rx="8" fill="currentColor"/><path d="M32 28a9 9 0 0 1 18 0" fill="none" stroke="currentColor" stroke-width="4"/>' },
+  time:          { c:'#4A65A3', bg:'rgba(74,101,163,.12)',  ic:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>', motif:'<circle cx="48" cy="48" r="24" fill="none" stroke="currentColor" stroke-width="4"/><path d="M48 32v16l11 8" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>' },
+  study:         { c:'#11947C', bg:'rgba(17,148,124,.12)',  ic:'<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2z"/><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>', motif:'<rect x="20" y="24" width="24" height="34" rx="4" fill="currentColor"/><rect x="46" y="24" width="20" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="4"/>' },
+  health:        { c:'#159E88', bg:'rgba(21,158,136,.12)',  ic:'<path d="M3 12h4l2-5 4 10 2-5h6"/><circle cx="12" cy="12" r="9" opacity=".35"/>', motif:'<rect x="38" y="22" width="16" height="44" rx="5" fill="currentColor"/><rect x="24" y="36" width="44" height="16" rx="5" fill="currentColor"/>' },
+  places:        { c:'#1D6FA5', bg:'rgba(29,111,165,.12)',  ic:'<path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>', motif:'<path d="M46 66c0 0-20-16-20-32a20 20 0 0 1 40 0c0 16-20 32-20 32z" fill="currentColor"/>' },
+  feelings:      { c:'#D4456E', bg:'rgba(212,69,110,.12)',  ic:'<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.3 2 3.5 2 3.5-2 3.5-2"/><path d="M9 9.5h.01M15 9.5h.01"/>', motif:'<circle cx="48" cy="48" r="24" fill="currentColor"/><path d="M34 50c4 8 24 8 28 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>' },
+  everyday:      { c:'#C98A12', bg:'rgba(201,138,18,.13)',  ic:'<circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/>', motif:'<circle cx="38" cy="46" r="18" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="56" cy="46" r="18" fill="currentColor"/>' },
+  workplace:     { c:'#3F6280', bg:'rgba(63,98,128,.13)',   ic:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>', motif:'<rect x="20" y="30" width="44" height="30" rx="6" fill="currentColor"/><path d="M32 30v-6h20v6" fill="none" stroke="currentColor" stroke-width="4"/>' },
+  culture:       { c:'#6B52B8', bg:'rgba(107,82,184,.12)',  ic:'<path d="M12 20L3 9a13 13 0 0 1 18 0z"/><path d="M12 20V8M12 20L7.5 8M12 20l4.5-12"/>', motif:'<path d="M46 66L16 28a40 40 0 0 1 60 0z" fill="currentColor"/>' },
+  relationships: { c:'#C93E5B', bg:'rgba(201,62,91,.12)',   ic:'<path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>', motif:'<path d="M46 66S20 48 20 32a15 15 0 0 1 26-9 15 15 0 0 1 26 9c0 16-26 34-26 34z" fill="currentColor"/>' }
+};
+window.DOMAIN_DESIGN = DOMAIN_DESIGN;
+
+function domMeta(id){
+  return DOMAIN_DESIGN[id] || { c:'#2874B8', bg:'rgba(40,116,184,.12)', ic:'<circle cx="12" cy="12" r="8"/>', motif:'<circle cx="48" cy="48" r="22" fill="currentColor"/>' };
+}
+function domIconSvg(id){
+  const m = domMeta(id);
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+m.ic+'</svg>';
+}
+function domMotifSvg(id){
+  const m = domMeta(id);
+  return '<svg class="v2-dom-motif" viewBox="0 0 80 80" aria-hidden="true">'+m.motif+'</svg>';
+}
+function domStyleAttr(id){
+  const m = domMeta(id);
+  return '--dom-c:'+m.c+';--dom-bg:'+m.bg;
+}
+function levelMeta(lv){
+  if (lv === 1) return { c:'#E04F44', bg:'rgba(224,79,68,.12)', zh:'一', name:'التأسيس' };
+  if (lv === 2) return { c:'#11947C', bg:'rgba(17,148,124,.12)', zh:'二', name:'التوسع' };
+  return { c:'#D9821E', bg:'rgba(217,130,30,.13)', zh:'三', name:'الطلاقة' };
+}
+function progressRingSvg(done, total, color){
+  const r = 28, circ = 2 * Math.PI * r;
+  const pct = total > 0 ? Math.min(1, done / total) : 0;
+  const off = circ * (1 - pct);
+  const label = done > 0 ? '<strong>'+Math.round(pct*100)+'%</strong>'+done+'/'+total : '<strong>لم تبدأ</strong>0/'+total;
+  return '<div class="v2-ring"><svg viewBox="0 0 68 68" width="68" height="68" aria-hidden="true">'+
+    '<circle cx="34" cy="34" r="'+r+'" fill="none" stroke="var(--v2-soft)" stroke-width="6"/>'+
+    '<circle cx="34" cy="34" r="'+r+'" fill="none" stroke="'+color+'" stroke-width="6" stroke-dasharray="'+circ.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'" stroke-linecap="round"/>'+
+    '</svg><div class="v2-ring-txt">'+label+'</div></div>';
+}
+function activeLevelNum(){
+  const n = parseInt(typeof selectedHSKLevel !== 'undefined' ? selectedHSKLevel : '1', 10);
+  return (n === 1 || n === 2 || n === 3) ? n : 1;
+}
+function levelCompletedCount(lv){
+  let n = 0;
+  for (let i = 1; i <= 15; i++) {
+    const st = typeof window.lessonState === 'function' ? window.lessonState(lv, i) : null;
+    if (st && (st.state === 'completed' || st.state === 'proven')) n++;
+  }
+  return n;
+}
+function nextUnfinishedLesson(lv){
+  for (let i = 1; i <= 15; i++) {
+    const st = typeof window.lessonState === 'function' ? window.lessonState(lv, i) : null;
+    if (!st || (st.state !== 'completed' && st.state !== 'proven')) return i;
+  }
+  return 1;
+}
+function guideTitle(lv, n){
+  if (typeof GRAMMAR_GUIDES === 'undefined') return 'الدرس '+n;
+  const g = GRAMMAR_GUIDES.find(function(x){ return x.level === lv && x.lesson === n; });
+  return g ? g.title : 'الدرس '+n;
+}
+function shortWords(n){
+  return n === 1 ? 'كلمة واحدة' : n === 2 ? 'كلمتان' : (n >= 3 && n <= 10) ? n+' كلمات' : n+' كلمة';
+}
+
+/* ---------- 2) Bottom Nav Active State Sync ---------- */
+window.__syncBottomNav = function(viewId){
+  const nav = document.querySelector('.bottom-nav');
+  if (!nav) return;
+  const btns = nav.querySelectorAll('button');
+  const map = {
+    portalView: 0, levelView: 0, lessonView: 0, homeView: 0, topicsView: 0, topicView: 0, overviewView: 0,
+    practiceView: 1, extraView: 1, quizView: 1, flashcardView: 1, memoryView: 1, resultsView: 1,
+    storiesLibView: 2,
+    chatView: 3,
+    statsView: 4
+  };
+  const activeIdx = (viewId in map) ? map[viewId] : -1;
+  btns.forEach(function(b, i){
+    if (i === activeIdx) { b.setAttribute('aria-current', 'page'); b.classList.add('nav-active'); }
+    else { b.removeAttribute('aria-current'); b.classList.remove('nav-active'); }
+  });
+};
+function syncActiveViewNav(){
+  const act = document.querySelector('#mainContent > .view.active');
+  if (act && act.id) window.__syncBottomNav(act.id);
+}
+
+/* ---------- 3) Home — Living Learning World (#portalView) ---------- */
+let homeTrack = 'lessons';
+window.v2SetHomeTrack = function(t){
+  homeTrack = t;
+  enhancePortal(true);
+};
+function enhancePortal(force){
+  const v = document.getElementById('portalView');
+  if (!v) return;
+  if (!force && v.querySelector('.v2-world')) return;
+  if (typeof dataByLevel === 'undefined' || !dataByLevel[1]) return;
+
+  const lv = activeLevelNum();
+  const lm = levelMeta(lv);
+  const doneCnt = levelCompletedCount(lv);
+  const nextN = nextUnfinishedLesson(lv);
+  const nextTitle = guideTitle(lv, nextN);
+  const lvVocab = dataByLevel[lv].vocab || [];
+  const nextWords = lvVocab.filter(function(w){ return w.lesson === nextN; });
+  const preview = nextWords.slice(0, 4).map(function(w){ return '<span class="v2-ptile">'+esc(w.hanzi)+'</span>'; }).join('');
+  const topics = window.__TOPICS || [];
+  const statusTxt = (document.getElementById('dataStatus') || {}).textContent || '';
+
+  /* Build 15-lesson living winding path with milestone checkpoints */
+  let pathHtml = '<div class="v2-path-wrap">';
+  for (let i = 1; i <= 15; i++) {
+    const st = typeof window.lessonState === 'function' ? window.lessonState(lv, i) : null;
+    const isDone = st && (st.state === 'completed' || st.state === 'proven');
+    const isCur = i === nextN && !isDone;
+    const wCnt = lvVocab.filter(function(x){ return x.lesson === i; }).length;
+    const shift = (i % 4 === 2) ? ' shift-r' : (i % 4 === 0) ? ' shift-l' : '';
+    const sample = (lvVocab.find(function(x){ return x.lesson === i; }) || {}).hanzi || '';
+    const cls = 'v2-node' + shift + (isDone ? ' done' : isCur ? ' current' : '');
+    pathHtml += '<button type="button" class="'+cls+'" style="--node-c:'+lm.c+';--node-bg:'+lm.bg+'" onclick="openLesson('+i+')">'+
+      '<span class="v2-node-orb">'+(isDone ? '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>' : i)+'</span>'+
+      '<span class="v2-node-txt"><strong>الدرس '+i+' · '+esc(guideTitle(lv, i))+'</strong><small>'+(sample ? '<span class="hz" style="font-size:.82rem">'+esc(sample)+'</span> · ' : '')+shortWords(wCnt)+'</small></span>'+
+      (isCur ? '<span class="v2-node-pill">التالي</span>' : (isDone ? '<span class="v2-node-pill" style="--node-c:#11947C;--node-bg:rgba(17,148,124,.12)">مكتمل</span>' : ''))+
+      '</button>';
+    if (i === 5 || i === 10 || i === 15) {
+      pathHtml += '<button type="button" class="v2-node checkpoint" onclick="showTests()">'+
+        '<span class="v2-node-orb"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9-4.3-4.1 5.9-.9z"/></svg></span>'+
+        '<span class="v2-node-txt"><strong>نقطة تثبيت '+(i/5)+'</strong><small>مراجعة وتثبيت الدروس '+(i-4)+'–'+i+'</small></span></button>';
+    }
+  }
+  pathHtml += '</div>';
+
+  /* Illustrated Domain Tiles (all 17 when track=domains, 6 featured in rail) */
+  function domTile(t){
+    const wCnt = typeof window.__topicWords === 'function' ? window.__topicWords(t, 0).length : 0;
+    return '<button type="button" class="v2-dom-tile" style="'+domStyleAttr(t.id)+'" onclick="openTopic(\''+esc(t.id)+'\')">'+
+      domMotifSvg(t.id)+
+      '<span class="v2-dom-ico">'+domIconSvg(t.id)+'</span>'+
+      '<strong>'+esc(t.title)+'</strong>'+
+      '<small>'+shortWords(wCnt)+'</small>'+
+      '</button>';
+  }
+  const featuredIds = ['greetings','family','food','travel','weather','shopping'];
+  const featuredTopics = featuredIds.map(function(id){ return topics.find(function(t){ return t.id === id; }); }).filter(Boolean);
+
+  /* Level Gateway Cards */
+  const lvlCards = [1, 2, 3].map(function(l){
+    const m = levelMeta(l);
+    const d = dataByLevel[l];
+    const done = levelCompletedCount(l);
+    const pct = Math.round(done / 15 * 100);
+    return '<button type="button" class="v2-lvl-card'+(l===lv?' active':'')+'" style="--lvl-c:'+m.c+';--lvl-bg:'+m.bg+'" onclick="enterLevel('+l+')">'+
+      '<span class="v2-lvl-seal">'+m.zh+'</span>'+
+      '<span class="v2-lvl-body">'+
+      '<strong><span>HSK '+l+' · '+m.name+'</span><span style="font-size:.74rem;color:'+m.c+'">'+(done?done+'/15':'لم تبدأ')+'</span></strong>'+
+      '<small>'+d.vocab.length+' كلمة · '+d.sentences.length+' جملة · 15 درسًا</small>'+
+      '<span class="v2-bar"><i style="width:'+pct+'%"></i></span>'+
+      '</span></button>';
+  }).join('');
+
+  v.innerHTML =
+    '<div class="v2-world">'+
+      '<div>'+
+        '<section class="v2-today" style="--lvl-c:'+lm.c+';--lvl-bg:'+lm.bg+'">'+
+          '<div class="v2-today-top">'+
+            progressRingSvg(doneCnt, 15, lm.c)+
+            '<div class="v2-today-meta">'+
+              '<span class="v2-lvl-chip">HSK '+lv+' · '+lm.name+'</span>'+
+              '<div class="v2-today-title">الدرس '+nextN+': '+esc(nextTitle)+'</div>'+
+              '<div class="v2-today-sub">'+(doneCnt ? 'أنجزت '+doneCnt+' من 15 درسًا' : 'خطوتك الأولى')+' · '+shortWords(nextWords.length)+'</div>'+
+            '</div>'+
+          '</div>'+
+          (preview ? '<div class="v2-preview-tiles" aria-label="معاينة كلمات الدرس">'+preview+'</div>' : '')+
+          '<div class="v2-today-foot">'+
+            '<button type="button" class="v2-cta" style="background:'+lm.c+'!important;box-shadow:0 3px 0 color-mix(in srgb,'+lm.c+' 75%,#000)!important" onclick="openLesson('+nextN+')">'+(doneCnt?'تابع الدرس ':'ابدأ الدرس ')+nextN+'</button>'+
+            '<button type="button" class="btn btn-secondary" onclick="showOverview()" style="min-height:46px;padding:0 14px">خطة اليوم</button>'+
+          '</div>'+
+        '</section>'+
+
+        '<div class="v2-seg" role="tablist" style="margin:14px 0 8px">'+
+          '<button type="button" class="'+(homeTrack==='lessons'?'active':'')+'" onclick="v2SetHomeTrack(\'lessons\')">الدروس الترتيبية (15)</button>'+
+          '<button type="button" class="'+(homeTrack==='domains'?'active':'')+'" onclick="v2SetHomeTrack(\'domains\')">المجالات ('+topics.length+')</button>'+
+        '</div>'+
+
+        (homeTrack === 'lessons'
+          ? '<div class="v2-sec-h"><h3>مسار HSK '+lv+'</h3><button type="button" onclick="enterLevel('+lv+')">كل أدوات المستوى ←</button></div>'+pathHtml
+          : '<div class="v2-sec-h"><h3>المجالات المصوّرة</h3><button type="button" onclick="showTopics(0)">المسار المتعرج والفلتر ←</button></div><div class="v2-dom-grid">'+topics.map(domTile).join('')+'</div>')+
+      '</div>'+
+
+      '<aside style="display:flex;flex-direction:column;gap:16px">'+
+        '<div>'+
+          '<div class="v2-sec-h"><h3>المجالات المميزة</h3><button type="button" onclick="showTopics(0)">كل الـ '+topics.length+' ←</button></div>'+
+          '<div class="v2-dom-grid">'+featuredTopics.map(domTile).join('')+'</div>'+
+        '</div>'+
+        '<div>'+
+          '<div class="v2-sec-h"><h3>بوابة المستويات</h3><span style="font-size:.74rem;color:var(--v2-ink3)">'+esc(statusTxt)+'</span></div>'+
+          '<div class="v2-lvl-grid">'+lvlCards+'</div>'+
+        '</div>'+
+        '<div>'+
+          '<div class="v2-sec-h"><h3>وصول سريع</h3></div>'+
+          '<div class="v2-quick-grid">'+
+            '<button type="button" class="v2-quick-btn" onclick="if(typeof showListeningBank===\'function\')showListeningBank()"><svg viewBox="0 0 24 24" fill="none" stroke="var(--v2-sky)" stroke-width="2" stroke-linecap="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>بنك الاستماع</button>'+
+            '<button type="button" class="v2-quick-btn" onclick="showBrowse()"><svg viewBox="0 0 24 24" fill="none" stroke="var(--v2-jade)" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>القاموس والبحث</button>'+
+            '<button type="button" class="v2-quick-btn" onclick="showNotes()"><svg viewBox="0 0 24 24" fill="none" stroke="var(--v2-amber)" stroke-width="2" stroke-linecap="round"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg>مذكراتي</button>'+
+            '<button type="button" class="v2-quick-btn" onclick="showSettings()"><svg viewBox="0 0 24 24" fill="none" stroke="var(--v2-plum)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>الإعدادات</button>'+
+          '</div>'+
+        '</div>'+
+      '</aside>'+
+    '</div>';
+  v.dataset.v2Done = '1';
+}
+
+/* ---------- 4) Level Page Banner Enhancement ---------- */
+function enhanceLevel(){
+  const v = document.getElementById('levelView');
+  if (!v || v.querySelector('.v2-lvl-banner')) return;
+  const lv = activeLevelNum(), lm = levelMeta(lv), done = levelCompletedCount(lv), nextN = nextUnfinishedLesson(lv);
+  const back = v.querySelector('.back-bar');
+  if (!back) return;
+  const b = document.createElement('div');
+  b.className = 'v2-lvl-banner';
+  b.style.cssText = '--lvl-c:'+lm.c+';--lvl-bg:'+lm.bg;
+  b.innerHTML = progressRingSvg(done, 15, lm.c)+
+    '<div style="flex:1;min-width:160px"><span class="v2-lvl-chip">HSK '+lv+' · '+lm.name+'</span>'+
+    '<div style="font-weight:800;font-size:1.08rem">'+(done?'أنجزت '+done+' من 15 درسًا':'ابدأ رحلتك في هذا المستوى')+'</div>'+
+    '<div class="honest">الدرس التالي: '+nextN+' · '+esc(guideTitle(lv, nextN))+'</div></div>'+
+    '<button type="button" class="v2-cta" style="background:'+lm.c+'!important;box-shadow:0 3px 0 color-mix(in srgb,'+lm.c+' 75%,#000)!important" onclick="openLesson('+nextN+')">تابع الدرس '+nextN+'</button>';
+  back.after(b);
+}
+
+/* ---------- 5) Lesson Page: 5-Step Stepper + Hanzi Stage + Folded Actions ---------- */
+let stageWordIdx = 0, lastLessonKey = '';
+function enhanceLesson(){
+  const v = document.getElementById('lessonView');
+  if (!v) return;
+  const h2 = v.querySelector('.back-bar h2');
+  if (!h2) return;
+  const m = h2.textContent.match(/HSK\s*(\d)\s*·\s*الدرس\s*(\d+)/);
+  if (!m) return;
+  const lv = +m[1], n = +m[2];
+  const key = lv+'-'+n;
+
+  /* 5-step stepper synced to native lesson tabs */
+  const nativeTabs = v.querySelector('[aria-label="أقسام الدرس"]');
+  if (nativeTabs && !v.querySelector('.v2-stepper')) {
+    const stepNames = ['كلمات','قواعد','جمل','حوار','تدريب'];
+    const tabBtns = Array.from(nativeTabs.querySelectorAll('button'));
+    const st = document.createElement('div');
+    st.className = 'v2-stepper';
+    st.setAttribute('role', 'tablist');
+    st.innerHTML = tabBtns.map(function(tb, idx){
+      const act = tb.getAttribute('aria-pressed') === 'true';
+      return '<button type="button" class="v2-step'+(act?' active':'')+'" data-idx="'+idx+'"><b>'+(idx+1)+'</b><span>'+stepNames[idx]+'</span></button>';
+    }).join('');
+    st.querySelectorAll('.v2-step').forEach(function(sb){
+      sb.onclick = function(){ tabBtns[+sb.dataset.idx].click(); };
+    });
+    nativeTabs.parentNode.insertBefore(st, nativeTabs);
+  }
+
+  /* Fold secondary completion/review buttons so ONE primary CTA dominates */
+  const actBox = v.querySelector('#lessonActions');
+  if (actBox && !actBox.dataset.v2Folded) {
+    const row = actBox.querySelector('.tab-row');
+    if (row) {
+      const btns = Array.from(row.querySelectorAll('button'));
+      const retBtn = btns.find(function(b){ return b.textContent.includes('اختبار تثبيت'); });
+      const others = btns.filter(function(b){ return b !== retBtn; });
+      if (retBtn) {
+        retBtn.className = 'v2-cta full';
+        actBox.insertBefore(retBtn, row);
+      }
+      if (others.length) {
+        const det = document.createElement('details');
+        det.className = 'v2-fold';
+        det.innerHTML = '<summary><span>خيارات الإكمال والمراجعة</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="v2-fold-body"></div>';
+        const body = det.querySelector('.v2-fold-body');
+        others.forEach(function(b){ body.appendChild(b); });
+        const note = actBox.querySelector('.honest');
+        if (note) body.appendChild(note);
+        row.replaceWith(det);
+      }
+    }
+    actBox.dataset.v2Folded = '1';
+  }
+
+  /* Interactive Hanzi Stage (C's soul) on the Words tab */
+  const wordsTabActive = nativeTabs && nativeTabs.querySelector('button') && nativeTabs.querySelector('button').getAttribute('aria-pressed') === 'true';
+  if (wordsTabActive && !v.querySelector('.v2-studio') && typeof dataByLevel !== 'undefined' && dataByLevel[lv]) {
+    const words = (dataByLevel[lv].vocab || []).filter(function(x){ return x.lesson === n; });
+    if (words.length) {
+      if (lastLessonKey !== key) { stageWordIdx = 0; lastLessonKey = key; }
+      if (stageWordIdx >= words.length) stageWordIdx = 0;
+      const studio = document.createElement('div');
+      studio.className = 'v2-studio';
+      studio.innerHTML = '<div class="v2-strip" role="listbox" aria-label="كلمات الدرس"></div><div class="v2-stage"></div>';
+      function renderStage(idx){
+        stageWordIdx = idx;
+        const w = words[idx];
+        const mTxt = typeof window.__masteryText === 'function' ? window.__masteryText(w.uid) : 'الإتقان: لم تبدأ';
+        let favOn = false;
+        try { favOn = !!JSON.parse(localStorage.getItem('learnhsk_favorites')||'{}')[w.uid]; } catch(e){}
+        studio.querySelectorAll('.v2-strip-btn').forEach(function(b, j){ b.classList.toggle('active', j===idx); });
+        studio.querySelector('.v2-stage').innerHTML =
+          '<div class="v2-stage-hz hz">'+esc(w.hanzi)+'</div>'+
+          '<div class="v2-stage-py py">'+esc(w.pinyin)+'</div>'+
+          '<div class="v2-stage-ar">'+esc(w.arabic)+'</div>'+
+          '<div class="v2-stage-mastery">'+esc(mTxt)+'</div>'+
+          '<div class="v2-stage-acts">'+
+            '<button type="button" class="v2-stage-btn" data-act="speak"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>استمع</button>'+
+            '<button type="button" class="v2-stage-btn" data-act="study"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3z"/></svg>خطوات وشرح</button>'+
+            '<button type="button" class="v2-stage-btn" data-act="fav" aria-pressed="'+favOn+'"><svg viewBox="0 0 24 24" width="18" height="18" fill="'+(favOn?'var(--v2-amber)':'none')+'" stroke="'+(favOn?'var(--v2-amber)':'currentColor')+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9-4.3-4.1 5.9-.9z"/></svg>'+(favOn?'مفضلة':'حفظ')+'</button>'+
+          '</div>';
+        studio.querySelector('[data-act="speak"]').onclick = function(){ speakText(w.hanzi); };
+        studio.querySelector('[data-act="study"]').onclick = function(){ openStudyModalByUid(w.uid); };
+        studio.querySelector('[data-act="fav"]').onclick = function(){ window.toggleFavorite(w.uid); renderStage(idx); };
+      }
+      const strip = studio.querySelector('.v2-strip');
+      strip.innerHTML = words.map(function(w, i){
+        return '<button type="button" class="v2-strip-btn'+(i===stageWordIdx?' active':'')+'" data-i="'+i+'"><span class="zh">'+esc(w.hanzi)+'</span><span class="ar-mini">'+esc(w.arabic)+'</span></button>';
+      }).join('');
+      strip.querySelectorAll('.v2-strip-btn').forEach(function(b){ b.onclick = function(){ renderStage(+b.dataset.i); }; });
+      renderStage(stageWordIdx);
+      const targetAfter = v.querySelector('.v2-stepper') || nativeTabs;
+      targetAfter.after(studio);
+    }
+  }
+}
+
+/* ---------- 6) Topics & Domain Motifs (All 17) ---------- */
+function decorateTopics(){
+  const v = document.getElementById('topicsView');
+  if (!v) return;
+  const topics = window.__TOPICS || [];
+  v.querySelectorAll('.topic-card').forEach(function(card){
+    if (card.dataset.v2Done === '1') return;
+    const m = (card.getAttribute('onclick') || '').match(/'([^']+)'/);
+    if (!m) return;
+    const id = m[1];
+    const dm = domMeta(id);
+    card.style.setProperty('--dom-c', dm.c);
+    card.style.setProperty('--dom-bg', dm.bg);
+    const oldSvg = card.querySelector('svg');
+    if (oldSvg) {
+      const ico = document.createElement('span');
+      ico.className = 'v2-dom-ico';
+      ico.innerHTML = domIconSvg(id);
+      oldSvg.replaceWith(ico);
+    }
+    card.insertAdjacentHTML('afterbegin', domMotifSvg(id));
+    card.dataset.v2Done = '1';
+  });
+  v.querySelectorAll('.path-node').forEach(function(node){
+    if (node.dataset.v2Done === '1') return;
+    const m = (node.getAttribute('onclick') || '').match(/'([^']+)'/);
+    if (!m) return;
+    const dm = domMeta(m[1]);
+    node.style.setProperty('--dom-c', dm.c);
+    node.style.setProperty('--dom-bg', dm.bg);
+    node.dataset.v2Done = '1';
+  });
+
+  const tv = document.getElementById('topicView');
+  if (tv && !tv.querySelector('.v2-dom-banner')) {
+    const h2 = tv.querySelector('.back-bar h2');
+    const t = h2 ? topics.find(function(x){ return x.title === h2.textContent; }) : null;
+    if (t) {
+      const dm = domMeta(t.id);
+      const bn = document.createElement('div');
+      bn.className = 'v2-dom-banner';
+      bn.style.cssText = '--dom-c:'+dm.c+';--dom-bg:'+dm.bg;
+      bn.innerHTML = domMotifSvg(t.id)+
+        '<span class="v2-dom-ico">'+domIconSvg(t.id)+'</span>'+
+        '<div style="flex:1;min-width:0;position:relative;z-index:1"><strong style="font-size:1.05rem">'+esc(t.title)+'</strong><div class="honest" style="margin:2px 0 0">'+esc(t.desc)+'</div></div>';
+      tv.querySelector('.back-bar').after(bn);
+    }
+  }
+}
+
+/* ---------- 7) Story Covers + Screen Motifs ---------- */
+function decorateStoriesAndBanners(){
+  const sv = document.getElementById('storiesLibView');
+  if (sv) {
+    sv.querySelectorAll('.story-card').forEach(function(card){
+      if (card.dataset.v2Done === '1') return;
+      const btn = card.querySelector('[onclick*="openTopicStory"]');
+      const m = btn ? btn.getAttribute('onclick').match(/'([^']+)'/) : null;
+      if (m) {
+        const dm = domMeta(m[1]);
+        const cov = card.querySelector('.story-cover');
+        if (cov) {
+          cov.style.setProperty('--dom-c', dm.c);
+          cov.innerHTML = domIconSvg(m[1]);
+        }
+      }
+      card.dataset.v2Done = '1';
+    });
+  }
+  const pv = document.getElementById('practiceView');
+  if (pv && !pv.querySelector('.v2-screen-banner')) {
+    const back = pv.querySelector('.back-bar');
+    if (back) {
+      back.insertAdjacentHTML('afterend', '<div class="v2-screen-banner" style="--bn-c:var(--v2-amber);--bn-bg:var(--v2-amber-soft)"><span class="bn-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg></span><div><strong>مركز التدريب والمهارات</strong><small>بنك الاستماع (851 عنصرًا)، مدرب ترتيب الخطوات (655 رمزًا)، النغمات، والنطق.</small></div></div>');
+    }
+  }
+  const stv = document.getElementById('statsView');
+  if (stv && !stv.querySelector('.v2-screen-banner')) {
+    const top = stv.firstElementChild;
+    if (top) {
+      stv.insertAdjacentHTML('afterbegin', '<div class="v2-screen-banner" style="--bn-c:var(--v2-jade);--bn-bg:var(--v2-jade-soft)"><span class="bn-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div><strong>تقدمك الحقيقي</strong><small>كل رقم هنا من محاولاتك الفعلية فقط، مع نسخ احتياطي واستعادة آمنة محليًا.</small></div></div>');
+    }
+  }
+  const brv = document.getElementById('browseView');
+  if (brv && !brv.querySelector('.v2-screen-banner')) {
+    brv.insertAdjacentHTML('afterbegin', '<div class="v2-screen-banner" style="--bn-c:var(--v2-sky);--bn-bg:var(--v2-sky-soft)"><span class="bn-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><div><strong>القاموس والبحث من بيانات LearnHSK</strong><small>ابحث بالهانزي أو البينيين (بدون نغمات) أو المعنى العربي عبر HSK 1–3.</small></div></div>');
+  }
+  const chv = document.getElementById('chatView');
+  if (chv && !chv.querySelector('.v2-screen-banner')) {
+    const chBack = chv.querySelector('.back-bar');
+    if (chBack) {
+      chBack.insertAdjacentHTML('afterend', '<div class="v2-screen-banner" style="--bn-c:var(--v2-rose);--bn-bg:var(--v2-rose-soft)"><span class="bn-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/></svg></span><div><strong>محادثة تبادل الأدوار</strong><small>رد بالاختيارات أو الكتابة أو الميكروفون الاختياري مع تصحيح فوري صادق.</small></div></div>');
+    }
+  }
+  const sev = document.getElementById('settingsView');
+  if (sev && !sev.querySelector('.v2-screen-banner')) {
+    const seBack = sev.querySelector('.back-bar');
+    if (seBack) {
+      seBack.insertAdjacentHTML('afterend', '<div class="v2-screen-banner" style="--bn-c:var(--v2-plum);--bn-bg:var(--v2-plum-soft)"><span class="bn-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><div><strong>تخصيص LearnHSK</strong><small>المستوى، إظهار البينيين، المظهر الليلي والنهاري، خط الرموز، والتذكير اليومي.</small></div></div>');
+    }
+  }
+  const ntv = document.getElementById('notesView');
+  if (ntv && !ntv.querySelector('.v2-screen-banner')) {
+    const ntBack = ntv.querySelector('.back-bar');
+    if (ntBack) {
+      ntBack.insertAdjacentHTML('afterend', '<div class="v2-screen-banner" style="--bn-c:var(--v2-amber);--bn-bg:var(--v2-amber-soft)"><span class="bn-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg></span><div><strong>مذكراتي المحلية</strong><small>ملاحظاتك الخاصة تُحفظ على جهازك وتدخل ضمن النسخ الاحتياطي.</small></div></div>');
+    }
+  }
+}
+
+/* ---------- 8) Observe & Run Cleanly ---------- */
+let rafPending = false;
+function scheduleEnhance(){
+  if (rafPending) return;
+  rafPending = true;
+  requestAnimationFrame(function(){
+    rafPending = false;
+    enhancePortal(false);
+    enhanceLevel();
+    enhanceLesson();
+    decorateTopics();
+    decorateStoriesAndBanners();
+  });
+}
+
+/* Re-render portal whenever showPortal / enterLevel / completeLesson finishes */
+if (typeof window.showPortal === 'function') {
+  const _origPortal = window.showPortal;
+  window.showPortal = function(){
+    _origPortal();
+    const pv = document.getElementById('portalView');
+    if (pv) pv.dataset.v2Done = '0';
+    enhancePortal(true);
+    window.__syncBottomNav('portalView');
+  };
+}
+if (typeof window.enterLevel === 'function') {
+  const _origEnter = window.enterLevel;
+  window.enterLevel = function(l){
+    _origEnter(l);
+    const pv = document.getElementById('portalView');
+    if (pv) pv.dataset.v2Done = '0';
+    enhanceLevel();
+    window.__syncBottomNav('levelView');
+  };
+}
+
+const mc = document.getElementById('mainContent');
+if (mc && window.MutationObserver) {
+  new MutationObserver(scheduleEnhance).observe(mc, { childList: true, subtree: true });
+  new MutationObserver(syncActiveViewNav).observe(mc, { attributes: true, attributeFilter: ['class', 'style'], subtree: true });
+}
+const ds = document.getElementById('dataStatus');
+if (ds && window.MutationObserver) {
+  new MutationObserver(function(){
+    const pv = document.getElementById('portalView');
+    if (pv) pv.dataset.v2Done = '0';
+    scheduleEnhance();
+  }).observe(ds, { childList: true, characterData: true, subtree: true });
+}
+setTimeout(function(){
+  enhancePortal(true);
+  enhanceLevel();
+  enhanceLesson();
+  decorateTopics();
+  decorateStoriesAndBanners();
+  window.__syncBottomNav('portalView');
+}, 40);
+})();
+
+</script>
 </body>
 </html>
