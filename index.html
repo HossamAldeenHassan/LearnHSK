@@ -813,6 +813,9 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  <button class="btn btn-secondary" onclick="startReview('today')"> مراجعة اليوم</button>
  <button class="btn btn-secondary" onclick="startReview('mistakes')"> الأخطاء السابقة</button>
  <button class="btn btn-secondary" onclick="startReview('difficult')"> العناصر الصعبة</button>
+ <button class="btn btn-secondary" onclick="startTenWordTest()">اختبار 10 كلمات</button>
+ <button class="btn btn-secondary" onclick="startListeningExam()">امتحان استماع مصغر</button>
+ <button class="btn btn-secondary" onclick="startDialoguePractice()">حوار تفاعلي</button>
  </div>
  </div>
 
@@ -822,7 +825,15 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  </div>
  </div>
 
- <!-- GRAMMAR & STUDY GUIDE VIEW -->
+ <div class="view" id="extraView">
+ <div class="session-header" style="margin-bottom:16px">
+ <span class="session-title" id="extraTitle">تدريب إضافي</span>
+ <button class="btn btn-ghost btn-sm" onclick="stopExtraTimer();showHome()">← الرئيسية</button>
+ </div>
+ <div class="card" id="extraBody"></div>
+</div>
+
+<!-- GRAMMAR & STUDY GUIDE VIEW -->
  <div class="view" id="guideView">
  <div class="session-header" style="margin-bottom:16px">
  <span class="session-title"> دليل شروحات القواعد والدروس</span>
@@ -1086,7 +1097,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  </div>
 
  <div class="backup-row">
- <button type="button" class="btn btn-secondary" onclick="exportProgress()">تصدير نسخة من التقدم</button>
+ <button type="button" class="btn btn-secondary" onclick="exportProgress()">تصدير نسخة من التقدم</button><p style="font-size:.85rem;color:var(--text2);margin-top:8px">تنبيه: ملف النسخة الاحتياطية غير مشفر؛ احفظه في مكان آمن ولا ترسله لأحد. الاستيراد يتحقق من صحة الملف قبل استبدال تقدمك.</p>
  <label class="btn btn-ghost" for="progressImportInput">استيراد نسخة تقدم</label>
  <input id="progressImportInput" type="file" accept="application/json,.json" hidden onchange="importProgress(event)">
  </div>
@@ -1127,6 +1138,9 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  <div style="display:flex; gap:8px; justify-content:center;">
  <button class="btn btn-ghost btn-sm" onclick="clearCanvas()">مسح الرسم</button>
  <button class="btn btn-ghost btn-sm" onclick="toggleGhostGuide()">تبديل الشفافية</button>
+ <button class="btn btn-ghost btn-sm" onclick="undoCanvasStroke()">تراجع</button>
+ <button class="btn btn-secondary btn-sm" onclick="checkCanvasShape()">فحص شكلي</button>
+ <span id="canvasCheckResult" role="status" style="font-size:.9rem"></span>
  </div>
  </div>
 
@@ -3242,7 +3256,7 @@ function renderGuideView() {
 
  btnContainer.innerHTML = relevantGuides.map((g, i) => `
  <button class="btn btn-secondary btn-sm" onclick="showGuideItem(${i})">
- HSK ${g.level} - درس ${g.lesson}: ${g.title.slice(0, 18)}...
+ HSK ${g.level} - درس ${g.lesson}: ${g.title}
  </button>
  `).join('');
 
@@ -3269,6 +3283,7 @@ function showGuideItem(idx) {
  <div style="font-size:0.8rem; color:var(--gold); font-weight:700; margin-bottom:4px;">مثال تطبيقي:</div>
  <div class="chinese-text" style="font-family:'Noto Serif SC',serif; font-size:1.35rem; color:var(--red-light);">${g.example.split('(')[0]}</div>
  <div class="arabic-text" style="font-size:0.95rem; color:var(--text); margin-top:2px;">(${g.example.split('(')[1] || ''}</div>
+ <button type="button" class="btn btn-secondary btn-sm" style="margin-top:8px" onclick="speakText('${g.example.split('(')[0].replace(/'/g,'')}')">استمع للمثال</button>
  </div>
  </div>
  `;
@@ -3292,7 +3307,7 @@ function recordItemProgress(item, isCorrect, explicitStatus) {
  if (isCorrect) cur.correct++;
  if (explicitStatus) cur.status = explicitStatus;
  else if (cur.correct >= 2 && cur.correct / cur.attempts >= 0.75) cur.status = 'known';
- else if ((cur.attempts - cur.correct) >= 2) cur.status = 'difficult';
+ else if (!isCorrect) cur.status = 'difficult';
  cur.lastSeen = Date.now();
  userProgress.studied[item.uid] = cur;
  saveProgress();
@@ -3437,6 +3452,79 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 window.addEventListener('DOMContentLoaded', init);
+
+// --- APK-inspired patterns, rebuilt with LearnHSK data ---
+let extraTimer = null;
+function stopExtraTimer(){ if(extraTimer){clearInterval(extraTimer); extraTimer=null;} }
+function startTenWordTest(){
+  document.getElementById('countSelect').value='10';
+  document.querySelectorAll('.nav-tab').forEach(t=>{const on=t.dataset.mode==='quiz_ar_zh';t.classList.toggle('active',on);t.setAttribute('aria-pressed',String(on));});
+  currentMode='quiz_ar_zh';
+  showToast('اختبار سريع: 10 عناصر من اختيارك الحالي');
+  startSession();
+}
+let examState=null;
+function startListeningExam(){
+  const pool=shuffleArray([...allSentences]).slice(0,10);
+  if(pool.length<4){showToast('لا توجد جمل كافية في المستوى الحالي');return;}
+  examState={qs:pool.map(item=>({item,choices:shuffleArray([item,...shuffleArray(allSentences.filter(x=>x.uid!==item.uid)).slice(0,3)]),plays:0,answer:null})),left:300,done:false};
+  document.getElementById('extraTitle').textContent='امتحان استماع مصغر (10 أسئلة)';
+  showView('extraView'); renderExam();
+  stopExtraTimer();
+  extraTimer=setInterval(()=>{if(!examState||examState.done){stopExtraTimer();return;} examState.left--; const el=document.getElementById('examTimer'); if(el)el.textContent=examTime(); if(examState.left<=0)finishExam();},1000);
+}
+function examTime(){const m=Math.floor(examState.left/60),s=examState.left%60;return m+':'+String(s).padStart(2,'0');}
+function playExam(i){const q=examState.qs[i]; if(q.plays>=2){showToast('انتهت مرتا التشغيل لهذا السؤال');return;} q.plays++; speakText(q.item.hanzi,0.85); renderExam();}
+function answerExam(i,uid){examState.qs[i].answer=uid; renderExam();}
+function renderExam(){
+  const b=document.getElementById('extraBody');
+  if(examState.done){
+    const score=examState.qs.filter(q=>q.answer===q.item.uid).length;
+    b.innerHTML='<h3>نتيجتك: '+score+' / '+examState.qs.length+'</h3>'+examState.qs.map((q,i)=>
+      '<div style="border-top:1px solid var(--border);padding:12px 0"><strong>'+(q.answer===q.item.uid?'صح':'خطأ')+' — سؤال '+(i+1)+'</strong>'+
+      '<div class="chinese-text" style="font-size:1.3rem">'+q.item.hanzi+'</div><div class="pinyin-text">'+q.item.pinyin+'</div>'+
+      '<div>'+q.item.arabic+'</div><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(examState.qs['+i+'].item.hanzi)">استمع</button></div>').join('')+
+      '<button type="button" class="btn btn-primary" onclick="startListeningExam()">امتحان جديد</button>';
+    return;
+  }
+  b.innerHTML='<p>الوقت المتبقي: <strong id="examTimer">'+examTime()+'</strong> · كل سؤال يُشغَّل مرتين كحد أقصى، والنطق بصوت جهازك.</p>'+
+   examState.qs.map((q,i)=>'<fieldset style="border:1px solid var(--border);border-radius:12px;padding:12px;margin:12px 0"><legend>سؤال '+(i+1)+'</legend>'+
+    '<button type="button" class="btn btn-secondary" onclick="playExam('+i+')">تشغيل الصوت ('+q.plays+'/2)</button>'+
+    q.choices.map(c=>'<label style="display:block;padding:10px;cursor:pointer"><input type="radio" name="exam'+i+'" '+(q.answer===c.uid?'checked':'')+' onchange="answerExam('+i+',\''+c.uid+'\')"> '+c.arabic+'</label>').join('')+
+    '</fieldset>').join('')+
+   '<button type="button" class="btn btn-primary btn-lg" onclick="finishExam()">إنهاء وعرض النتيجة والمراجعة</button>';
+}
+function finishExam(){ if(!examState||examState.done)return; examState.done=true; stopExtraTimer();
+  examState.qs.forEach(q=>recordItemProgress(q.item,q.answer===q.item.uid)); renderExam(); }
+let dlgState=null;
+function startDialoguePractice(){
+  const lines=[...allDialogues];
+  if(lines.length<4){showToast('لا توجد حوارات كافية بعد؛ جرّب بعد اكتمال التحميل');return;}
+  const idx=Math.floor(Math.random()*(lines.length-1));
+  const prompt=lines[idx], answer=lines[idx+1];
+  const distract=shuffleArray(lines.filter(x=>x.uid!==answer.uid&&x.speaker===answer.speaker)).slice(0,2);
+  dlgState={prompt,answer,choices:shuffleArray([answer,...distract]),showPinyin:false,picked:null};
+  document.getElementById('extraTitle').textContent='حوار تفاعلي';
+  showView('extraView'); renderDialoguePractice();
+}
+function renderDialoguePractice(){
+  const d=dlgState,b=document.getElementById('extraBody');
+  b.innerHTML='<p>اختر الرد المناسب:</p><div class="chinese-text" style="font-size:1.6rem">'+d.prompt.hanzi+'</div>'+
+   (d.showPinyin?'<div class="pinyin-text">'+d.prompt.pinyin+'</div><div>'+d.prompt.arabic+'</div>':'')+
+   '<div style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0"><button type="button" class="btn btn-secondary" onclick="speakText(dlgState.prompt.hanzi)">استمع</button>'+
+   '<button type="button" class="btn btn-ghost" onclick="dlgState.showPinyin=!dlgState.showPinyin;renderDialoguePractice()">'+(d.showPinyin?'إخفاء البينيين والمعنى':'إظهار البينيين والمعنى')+'</button></div>'+
+   d.choices.map(c=>'<button type="button" class="btn btn-secondary" style="display:block;width:100%;margin:8px 0;min-height:52px" onclick="pickDialogue(\''+c.uid+'\')"><span class="chinese-text">'+c.hanzi+'</span>'+(d.showPinyin?'<br><span class="pinyin-text">'+c.pinyin+'</span>':'')+'</button>').join('')+
+   (d.picked?'<p role="status">'+(d.picked===d.answer.uid?'أحسنت، هذا هو الرد الصحيح.':'ليس هذا الرد. الصحيح: '+d.answer.hanzi+' — '+d.answer.arabic)+'</p><button type="button" class="btn btn-primary" onclick="startDialoguePractice()">حوار آخر</button>':'');
+}
+function pickDialogue(uid){dlgState.picked=uid; recordItemProgress(dlgState.answer,uid===dlgState.answer.uid); renderDialoguePractice();}
+function undoCanvasStroke(){const c=document.getElementById('strokeCanvas'); if(!c||!window._canvasHistory||!window._canvasHistory.length)return; c.getContext('2d').putImageData(window._canvasHistory.pop(),0,0);}
+function checkCanvasShape(){
+  const c=document.getElementById('strokeCanvas'),out=document.getElementById('canvasCheckResult'); if(!c||!out)return;
+  const data=c.getContext('2d').getImageData(0,0,c.width,c.height).data; let ink=0;
+  for(let i=3;i<data.length;i+=4) if(data[i]>0) ink++;
+  const pct=Math.round(ink/(c.width*c.height)*100);
+  out.textContent = ink===0 ? 'ارسم الرمز أولًا فوق الظل.' : ('فحص شكلي تقريبي: غطيت نحو '+pct+'% من اللوحة. قارن رسمك بالظل؛ هذا ليس تصحيحًا لترتيب الخطوات.');
+}
 </script>
 </body>
 </html>
