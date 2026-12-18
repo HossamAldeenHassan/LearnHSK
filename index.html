@@ -3784,14 +3784,14 @@ window.explainSentence=function(uid){
   if(m){parts.push(m);i+=m.hanzi.length;}else i++;}
  var grams=[];
  if(window.__CORE){var pts=(window.__CORE.levels[String(lv)]||{}).grammar||[];
-  grams=pts.filter(function(g){return g.lesson===it.lesson&&g.title;});}
+  grams=pts.filter(function(g){return +g.lesson===it.lesson&&(g.title_zh||g.title);});}
  var el=document.getElementById('storyWordSheet');
  if(!el){el=document.createElement('div');el.id='storyWordSheet';el.className='word-sheet';document.body.appendChild(el);}
  el.innerHTML='<button type="button" class="btn btn-ghost btn-sm" style="float:left" onclick="document.getElementById(\'storyWordSheet\').remove()">إغلاق</button>'+
  '<strong>شرح تركيب الجملة</strong><div class="hz" style="font-size:1.5rem">'+esc(it.hanzi)+'</div><div class="py">'+esc(it.pinyin)+'</div><div class="ar">'+esc(it.arabic)+'</div>'+
  '<p class="honest">الصينية ترتب غالبًا: فاعل + زمان/مكان + فعل + مفعول، والصفة قبل الموصوف بـ 的، والظرف قبل الفعل. تفكيك كلمات هذه الجملة بترتيبها:</p>'+
  '<div>'+parts.map(function(w){return '<span class="lvl-badge" style="display:inline-block;margin:3px"><span class="hz">'+esc(w.hanzi)+'</span> '+esc(w.pinyin)+' · '+esc(w.arabic)+' (درس '+w.lesson+')</span>';}).join('')+'</div>'+
- (grams.length?'<p class="honest"><strong>قواعد هذا الدرس الأساسية:</strong> '+grams.map(function(g){return esc(g.title);}).join(' · ')+'</p>':'')+
+ (grams.length?'<p class="honest"><strong>قواعد هذا الدرس الأساسية:</strong> '+grams.map(function(g){return esc(g.title_zh||g.title);}).join(' · ')+'</p>':'')+
  '<button type="button" class="btn btn-secondary" onclick="speakText('+JSON.stringify(it.hanzi).replace(/"/g,'&quot;')+')">استمع للجملة</button>';
  el.scrollIntoView({block:'nearest'});
 };
