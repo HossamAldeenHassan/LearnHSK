@@ -5102,5 +5102,111 @@ new MutationObserver(enhanceOverview2).observe(document.getElementById('mainCont
 })();
 </script>
 
+<script>
+/* Conversation topics by level + custom topic, recommendation not hard lock */
+(function(){
+'use strict';
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+var main=document.getElementById('mainContent');
+var convV=document.createElement('div');convV.className='view';convV.id='convTopicsView';main.insertBefore(convV,main.firstChild);
+var CONV=[
+ {level:1,title:'عرّف عن نفسك',desc:'اسمك وبلدك وعملك بجمل قصيرة',topic:'greetings'},
+ {level:1,title:'عائلتك',desc:'أفراد عائلتك وبيتك',topic:'family'},
+ {level:1,title:'الأرقام والوقت',desc:'الساعة والأيام والمواعيد البسيطة',topic:'time'},
+ {level:1,title:'الطعام والشراب',desc:'طلب أكل وشرب في مكان بسيط',topic:'food'},
+ {level:1,title:'روتينك اليومي',desc:'يومك من الاستيقاظ إلى النوم',topic:'daily'},
+ {level:1,title:'التسوق البسيط',desc:'السعر والشراء والمساومة الخفيفة',topic:'shopping'},
+ {level:1,title:'هواياتك',desc:'رياضة ولعب وما تحبه',topic:'sport'},
+ {level:1,title:'التحية والتعارف',desc:'لقاء شخص جديد والترحيب به',topic:'everyday'},
+ {level:2,title:'الاتجاهات',desc:'اسأل عن الطريق وافهم اليسار واليمين',topic:'places'},
+ {level:2,title:'الطقس والفصول',desc:'حار وبارد ومطر وخطط بحسب الطقس',topic:'weather'},
+ {level:2,title:'في المطعم',desc:'قائمة وطلب وحساب',topic:'food'},
+ {level:2,title:'ترتيب المواعيد',desc:'اتفق على وقت ومكان للقاء',topic:'time'},
+ {level:2,title:'الصحة',desc:'مرض وطبيب ودواء',topic:'health'},
+ {level:2,title:'رحلة قصيرة',desc:'سفر وفندق ومواصلات',topic:'travel'},
+ {level:2,title:'المنزل والسكن',desc:'غرف البيت والحياة اليومية فيه',topic:'family'},
+ {level:2,title:'مكالمة هاتفية',desc:'اتصال وترتيب واعتذار',topic:'everyday'},
+ {level:3,title:'العمل والدراسة',desc:'اجتماع ومهام وتحسين المستوى',topic:'workplace'},
+ {level:3,title:'تجارب من الماضي',desc:'احكِ ما حدث من قبل بترتيب واضح',topic:'feelings',
+  example:[['去年我去北京旅游。','qùnián wǒ qù Běijīng lǚyóu.','العام الماضي سافرت إلى بكين.'],['我看了很多地方。','wǒ kàn le hěn duō dìfang.','زرت أماكن كثيرة.'],['那次旅行让我很难忘。','nà cì lǚxíng ràng wǒ hěn nánwàng.','تلك الرحلة لا تُنسى بالنسبة لي.']]},
+ {level:3,title:'حياة المدينة',desc:'سكن ومواصلات وأماكن المدينة',topic:'places'},
+ {level:3,title:'التسوق والاستبدال',desc:'شراء واستبدال واختيار مناسب',topic:'shopping'},
+ {level:3,title:'هواية تحبها',desc:'رياضة وموسيقى واهتمامات',topic:'sport'},
+ {level:3,title:'الأصدقاء',desc:'صداقة ولقاء واهتمام متبادل',topic:'relationships'},
+ {level:3,title:'التكنولوجيا اليومية',desc:'هاتف وإنترنت وبريد في يومك',topic:'study'},
+ {level:3,title:'خطط المستقبل',desc:'نوايا وخطط قادمة وأسبابها',topic:'daily',
+  example:[['明年我想去中国学习。','míngnián wǒ xiǎng qù Zhōngguó xuéxí.','العام القادم أريد الدراسة في الصين.'],['我打算先提高中文水平。','wǒ dǎsuàn xiān tígāo Zhōngwén shuǐpíng.','أخطط أولًا لتحسين مستواي في الصينية.'],['我相信我会越来越好。','wǒ xiāngxìn wǒ huì yuèláiyuè hǎo.','أثق أني سأتحسن أكثر فأكثر.']]}
+];
+function loadCustom(){try{return JSON.parse(localStorage.getItem('learnhsk_custom_topics')||'[]');}catch(e){return[];}}
+window.showConvTopics=function(){
+ var done=(window.completedTopics?window.completedTopics().length:0), total=(window.__TOPICS||[]).length;
+ var cur=parseInt(selectedHSKLevel,10)||1;
+ convV.innerHTML='<div class="back-bar"><button type="button" class="btn btn-ghost" onclick="showPractice()">مركز التدريب</button><h2>مواضيع المحادثة</h2></div>'+
+ '<p class="honest">مواضيع مرتبة بالمستوى مع مثال ثم تدريب تبادلي. التدرج توصية لا قفل صارم: افتح أي مستوى بحرية. '+
+ (done?('تقدمك الحقيقي: '+done+' من '+total+' مجالًا منجزًا.'):'ابدأ بأول موضوع يناسبك، وسيظهر تقدمك الحقيقي هنا.')+' مواضيع HSK4 (البحث عن عمل، التعبير عن الرأي، البيئة) خارطة مستقبلية فقط حتى مصدر مفردات موثوق، لا قسم محتوى وهمي.</p>'+
+ [1,2,3].map(function(l){
+  return '<h3>HSK '+l+(l===cur?' · مستواك الحالي':(l===cur+1?' · التالي المقترح':''))+'</h3>'+
+  CONV.filter(function(c){return c.level===l;}).map(function(c){
+   var idx=CONV.indexOf(c);
+   return '<div class="item-row"><div class="grow"><strong>'+esc(c.title)+'</strong> <span class="lvl-badge">HSK '+l+'</span>'+
+   '<div class="ar">'+esc(c.desc)+'</div></div>'+
+   '<button type="button" class="btn btn-secondary btn-sm" onclick="convExample('+idx+')">اقرأ مثالًا</button>'+
+   '<button type="button" class="btn btn-ghost btn-sm" onclick="openTopic(\''+c.topic+'\');setTopicTab(\'dialogue\')">تدرّب</button></div>';
+  }).join('');
+ }).join('')+
+ '<div id="convExample"></div>'+
+ '<h3>أنشئ موضوعك الخاص</h3>'+
+ '<label for="customTitle">عنوان الموضوع</label><input class="field" id="customTitle" placeholder="مثال: كلمات عملي">'+
+ '<label for="customWords">كلمات هانزي من مفرداتك، مفصولة بمسافة</label><input class="field" id="customWords" placeholder="朋友 学校 茶">'+
+ '<div class="tab-row"><button type="button" onclick="createCustomTopic()">حفظ الموضوع محليًا</button></div>'+
+ '<div id="customList">'+loadCustom().map(function(c,i){
+  return '<div class="item-row"><div class="grow"><strong>'+esc(c.title)+'</strong><div class="ar">'+c.uids.length+' كلمة من مفرداتنا</div></div>'+
+  '<button type="button" class="btn btn-secondary btn-sm" onclick="trainCustomTopic('+i+')">تدرّب</button></div>';
+ }).join('')+'</div>';
+ showView('convTopicsView');window.scrollTo(0,0);
+};
+window.convExample=function(idx){
+ var c=CONV[idx], box=document.getElementById('convExample'); if(!box)return;
+ var lines=c.example;
+ if(!lines){
+  var t=(window.__TOPICS||[]).find(function(x){return x.id===c.topic;});
+  lines=t?t.dialogue.map(function(d){return [d[1].hanzi,d[1].pinyin,d[1].arabic];}):[];
+ }
+ box.innerHTML='<div class="card"><h3>مثال: '+esc(c.title)+'</h3>'+
+ lines.map(function(l){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(l[0])+'</div><div class="py">'+esc(l[1])+'</div><div class="ar">'+esc(l[2])+'</div></div>'+
+ '<button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(l[0]).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('')+
+ '<div class="tab-row"><button type="button" onclick="openTopic(\''+c.topic+'\');setTopicTab(\'dialogue\')">ابدأ التدريب التبادلي</button></div></div>';
+ box.scrollIntoView({behavior:'smooth'});
+};
+window.createCustomTopic=function(){
+ var title=document.getElementById('customTitle').value.trim();
+ var words=document.getElementById('customWords').value.trim().split(/[\s,،]+/).filter(Boolean);
+ if(!title||!words.length){showToast('اكتب عنوانًا وكلمة هانزي واحدة على الأقل');return;}
+ var all=[].concat(dataByLevel[1].vocab,dataByLevel[2].vocab,dataByLevel[3].vocab);
+ var uids=all.filter(function(w){return words.indexOf(w.hanzi)>=0;}).map(function(w){return w.uid;});
+ if(!uids.length){showToast('لم نجد هذه الكلمات في مفردات HSK1-3 عندنا؛ جرّب كلمات من مجالاتك');return;}
+ var list=loadCustom();list.push({title:title,uids:uids,ts:Date.now()});
+ try{localStorage.setItem('learnhsk_custom_topics',JSON.stringify(list));}catch(e){}
+ showToast('حُفظ موضوعك محليًا بـ'+uids.length+' كلمة');window.showConvTopics();
+};
+window.trainCustomTopic=function(i){
+ var c=loadCustom()[i];if(!c)return;
+ var all=[].concat(dataByLevel[1].vocab,dataByLevel[2].vocab,dataByLevel[3].vocab);
+ var items=all.filter(function(w){return c.uids.indexOf(w.uid)>=0;});
+ launchSessionWithItems(shuffleArray(items),'flashcard');
+};
+function injectConv(){
+ var v=document.getElementById('practiceView');
+ if(v&&v.querySelector('#practiceBody')&&!v.querySelector('#convEntry')){
+  var b=document.createElement('button');b.type='button';b.className='sec-btn';b.id='convEntry';
+  b.innerHTML='<strong>مواضيع المحادثة</strong><span>مواضيع بالمستوى مع مثال وتدريب وموضوعك الخاص</span>';
+  b.onclick=window.showConvTopics;
+  var grid=v.querySelector('.sec-grid');if(grid)grid.appendChild(b);
+ }
+}
+new MutationObserver(injectConv).observe(document.getElementById('mainContent'),{childList:true,subtree:true});
+})();
+</script>
+
 </body>
 </html>
