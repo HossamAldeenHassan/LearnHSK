@@ -5208,5 +5208,148 @@ new MutationObserver(injectConv).observe(document.getElementById('mainContent'),
 })();
 </script>
 
+<script>
+/* Ask-teacher ready questions, pronunciation modes + paste text, review browser */
+(function(){
+'use strict';
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+var QA=[
+ {q:'كيف أقول: أين الحمّام؟',keys:['حمام','洗手间'],a:['请问，洗手间在哪儿？','qǐngwèn, xǐshǒujiān zài nǎr?','من فضلك، أين الحمّام؟']},
+ {q:'كيف أطلب القهوة بأدب؟',keys:['قهوة','咖啡'],a:['请给我一杯咖啡，谢谢。','qǐng gěi wǒ yì bēi kāfēi, xièxie.','من فضلك أعطني كوب قهوة، شكرًا.']},
+ {q:'ما الفرق بين 你好 و您好؟',keys:['您好','你好','الفرق'],a:['你好 للعام، 您好 أكثر احترامًا لكبار السن والمعلمين.','nǐ hǎo / nín hǎo','الأولى عادية، والثانية مهذبة محترمة.']},
+ {q:'كيف أسأل عن السعر؟',keys:['سعر','多少钱'],a:['这个多少钱？','zhè gè duōshao qián?','بكم هذا؟']},
+ {q:'كيف أعتذر عن التأخير؟',keys:['اعتذر','تأخير','对不起'],a:['对不起，我来晚了。','duìbuqǐ, wǒ lái wǎn le.','آسف، تأخرت.']},
+ {q:'كيف أطلب المساعدة؟',keys:['مساعدة','帮'],a:['请帮我一下，好吗？','qǐng bāng wǒ yíxià, hǎo ma?','ساعدني قليلًا من فضلك، هل ينفع؟']}
+];
+function loadQHist(){try{return JSON.parse(localStorage.getItem('learnhsk_q_history')||'[]');}catch(e){return[];}}
+window.askReady=function(i){
+ var item=QA[i];if(!item)return;
+ var el=document.getElementById('faqInput');if(el)el.value=item.q;
+ window.askLocalTeacher();
+};
+var _ask=window.askLocalTeacher;
+window.askLocalTeacher=function(){
+ var el=document.getElementById('faqInput'), out=document.getElementById('faqOut');
+ if(!el||!out){if(_ask)_ask();return;}
+ var q=el.value.trim();
+ var hit=QA.find(function(x){return x.q===q||x.keys.some(function(k){return q.indexOf(k)>=0;});});
+ var hist=loadQHist(); if(q){hist.unshift({q:q,ts:Date.now()});hist=hist.slice(0,20);
+  try{localStorage.setItem('learnhsk_q_history',JSON.stringify(hist));}catch(e){}}
+ if(hit){
+  out.innerHTML='<div class="item-row"><div class="grow"><strong>'+esc(hit.q)+'</strong>'+
+  '<div class="hz">'+esc(hit.a[0])+'</div><div class="py">'+esc(hit.a[1])+'</div><div class="ar">'+esc(hit.a[2])+'</div></div>'+
+  '<button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(hit.a[0]).replace(/"/g,'&quot;')+')">استمع</button></div>'+
+  qHistoryHtml();
+ }else{
+  _ask();
+  if(out.textContent.indexOf('لا شرح محلي مطابق')>=0)
+   out.innerHTML='<p class="honest">لا أعرف إجابة موثوقة من محتوى دروسنا لهذا السؤال، ولن أخترعها. جرّب سؤالًا جاهزًا أو كلمة/مجالًا من التطبيق.</p>'+qHistoryHtml();
+  else out.innerHTML+=qHistoryHtml();
+ }
+};
+function qHistoryHtml(){
+ var hist=loadQHist(); if(!hist.length)return '';
+ return '<h3>سجل أسئلتي المحلي</h3>'+hist.slice(0,6).map(function(h){
+  return '<div class="item-row"><div class="grow">'+esc(h.q)+'<div class="ar">'+new Date(h.ts).toLocaleString('ar-EG')+'</div></div></div>';}).join('');
+}
+window.askMic=function(){
+ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SR){showToast('التعرف الصوتي غير متاح هنا؛ اكتب سؤالك');return;}
+ var rec=new SR();rec.lang='ar-EG';showToast('اسأل بصوتك…');
+ rec.onresult=function(e){var el=document.getElementById('faqInput');if(el)el.value=e.results[0][0].transcript;window.askLocalTeacher();};
+ rec.onerror=function(){showToast('لم يصل صوت واضح أو رُفض الإذن');};
+ try{rec.start();}catch(e){showToast('تعذر بدء الميكروفون');}
+};
+/* Pronunciation modes + paste text */
+window.readPasted=function(){
+ var el=document.getElementById('pasteText'), out=document.getElementById('pasteOut');
+ if(!el||!out)return;
+ var text=el.value.trim();
+ if(!text){out.textContent='الصق نصًا صينيًا أولًا.';return;}
+ if(!/[\u4e00-\u9fff]/.test(text)){out.textContent='النص لا يحتوي رموزًا صينية ظاهرة؛ تحقق منه.';return;}
+ out.innerHTML='<div class="hz" style="font-size:1.4rem;line-height:1.9">'+esc(text)+'</div>'+
+ '<div class="tab-row"><button type="button" onclick="speakText('+JSON.stringify(text).replace(/"/g,'&quot;')+',0.75)">استمع وكرر</button>'+
+ '<button type="button" onclick="speakText('+JSON.stringify(text).replace(/"/g,'&quot;')+',0.5)">استمع ببطء</button></div>'+
+ '<p class="honest">النص يبقى في صفحتك محليًا ولا يُرسل لخادم من التطبيق. استخراج النص من صورة OCR مؤجل بلا زر وهمي حتى خدمة مجانية بخصوصية واضحة.</p>';
+};
+/* Review browser with real filters */
+var revLevel=1, revFilter='all', revMode='cards', revCat='levels';
+window.setRev=function(k,v){if(k==='level')revLevel=v;if(k==='filter')revFilter=v;if(k==='mode')revMode=v;if(k==='cat')revCat=v;renderReview();};
+function revItems(){
+ var items;
+ if(revCat==='conv'){
+  items=[];
+  (window.__TOPICS||[]).forEach(function(t){items=items.concat(window.__topicWords(t,revLevel));});
+  var seen={};items=items.filter(function(w){if(seen[w.uid])return false;seen[w.uid]=1;return true;});
+ }else items=dataByLevel[revLevel].vocab.slice();
+ return items.filter(function(w){
+  var p=(typeof userProgress!=='undefined'&&userProgress.studied)?userProgress.studied[w.uid]:null;
+  if(revFilter==='new')return !p||!p.attempts;
+  if(revFilter==='review')return p&&p.attempts&&p.status!=='known';
+  if(revFilter==='known')return p&&p.status==='known';
+  if(revFilter==='hard')return p&&p.status==='difficult';
+  return true;
+ });
+}
+function revCounts(){
+ var all=dataByLevel[revLevel].vocab;
+ function n(f){return all.filter(function(w){var p=userProgress.studied[w.uid];
+  if(f==='new')return !p||!p.attempts;
+  if(f==='review')return p&&p.attempts&&p.status!=='known';
+  if(f==='known')return p&&p.status==='known';
+  if(f==='hard')return p&&p.status==='difficult';
+  return true;}).length;}
+ return{all:all.length,review:n('review'),new:n('new'),known:n('known'),hard:n('hard')};
+}
+window.renderReview=function(){
+ var box=document.getElementById('reviewBrowser');if(!box)return;
+ var c=revCounts(), items=revItems();
+ var known=c.known;
+ box.innerHTML='<h3>بطاقات مراجعة HSK '+revLevel+'</h3>'+
+ '<p class="honest">'+(known?('تعرف فعليًا '+known+' من '+c.all+' كلمة في هذا المستوى بحسب تدريبك.'):'ابدأ التدريب لتظهر معرفتك الحقيقية من '+c.all+' كلمة، بلا أصفار إنجاز.')+' مستوياتنا الفعلية HSK1-3 فقط.</p>'+
+ '<div class="tab-row" role="group" aria-label="فئة المراجعة">'+
+ '<button type="button" aria-pressed="'+(revCat==='levels')+'" onclick="setRev(\'cat\',\'levels\')">مستويات HSK</button>'+
+ '<button type="button" aria-pressed="'+(revCat==='conv')+'" onclick="setRev(\'cat\',\'conv\')">محادثة وقراءة</button>'+
+ '<button type="button" aria-pressed="'+(revMode==='cards')+'" onclick="setRev(\'mode\',\'cards\')">بطاقات</button>'+
+ '<button type="button" aria-pressed="'+(revMode==='list')+'" onclick="setRev(\'mode\',\'list\')">قائمة</button></div>'+
+ '<div class="tab-row" role="group" aria-label="مستوى المراجعة">'+[1,2,3].map(function(l){
+  return '<button type="button" aria-pressed="'+(revLevel===l)+'" onclick="setRev(\'level\','+l+')">HSK '+l+'</button>';}).join('')+'</div>'+
+ '<div class="tab-row" role="group" aria-label="فلتر المراجعة">'+
+ [['all','الكل',c.all],['review','للمراجعة',c.review],['new','جديدة',c.new],['known','أتقنتها',c.known],['hard','صعبة',c.hard]].map(function(f){
+  return '<button type="button" aria-pressed="'+(revFilter===f[0])+'" onclick="setRev(\'filter\',\''+f[0]+'\')">'+f[1]+' ('+f[2]+')</button>';}).join('')+'</div>'+
+ (items.length?(revMode==='cards'
+  ?'<div class="story-grid">'+items.slice(0,24).map(function(w){
+     return '<div class="story-card"><div class="meta"><div class="hz" style="font-size:1.6rem">'+esc(w.hanzi)+'</div>'+
+     '<div class="py">'+esc(w.pinyin)+'</div><div class="ar">'+esc(w.arabic)+'</div>'+
+     '<div class="mastery">'+window.__masteryText(w.uid)+'</div>'+
+     '<button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(w.hanzi).replace(/"/g,'&quot;')+')">استمع</button></div></div>';}).join('')+'</div>'
+  :items.slice(0,60).map(function(w){
+     return '<div class="item-row"><div class="grow"><div class="hz">'+esc(w.hanzi)+'</div><div class="py">'+esc(w.pinyin)+'</div><div class="ar">'+esc(w.arabic)+'</div><div class="mastery">'+window.__masteryText(w.uid)+'</div></div>'+
+     '<button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(w.hanzi).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join(''))
+ :'<p class="honest">لا عناصر في هذا الفلتر بعد. الخطوة الأولى: تدرّب على كلمات المستوى أو غيّر الفلتر.</p>');
+};
+function enhancePractice2(){
+ var v=document.getElementById('practiceView');if(!v||v.querySelector('#askTeacher'))return;
+ if(!v.querySelector('#teacherTools'))return;
+ var div=document.createElement('div');div.id='askTeacher';
+ div.innerHTML='<h3>اسأل المعلم</h3><p class="honest">أسئلة جاهزة أصلية من محتوى دروسنا، وإجابة محلية بمثال وصوت. الصورة مؤجلة بلا زر وهمي حتى تنفيذ بخصوصية واضحة.</p>'+
+ '<div class="tab-row">'+QA.map(function(x,i){return '<button type="button" onclick="askReady('+i+')">'+esc(x.q)+'</button>';}).join('')+'</div>'+
+ '<div class="tab-row"><button type="button" onclick="askMic()">اسأل بالميكروفون</button></div>'+
+ '<h3>تدريب النطق: اقرأ بصوت عال / استمع وكرر</h3>'+
+ '<p class="honest">من قصص مجالاتنا بحسب مستواك الفعلي HSK1-3 أو مبتدئ تمامًا من التحيات، وثقافة صينية أصلية في مجال الثقافة. لا HSK4-6 وهمية.</p>'+
+ '<div class="tab-row"><button type="button" onclick="openTopic(\'greetings\');setTopicTab(\'story\')">مبتدئ تمامًا: قصة تحيات</button>'+
+ '<button type="button" onclick="openTopic(\'culture\');setTopicTab(\'story\')">الثقافة الصينية</button>'+
+ '<button type="button" onclick="showStoriesLib()">قصص بحسب المجال والمستوى</button></div>'+
+ '<label for="pasteText">الصق نصًا صينيًا للقراءة والاستماع والتكرار</label>'+
+ '<textarea class="field" id="pasteText" placeholder="الصق النص هنا، يبقى محليًا في صفحتك"></textarea>'+
+ '<div class="tab-row"><button type="button" onclick="readPasted()">اعرض واستمع</button></div><div id="pasteOut"></div>'+
+ '<div id="reviewBrowser"></div>';
+ v.appendChild(div);
+ window.renderReview();
+}
+new MutationObserver(enhancePractice2).observe(document.getElementById('mainContent'),{childList:true,subtree:true});
+})();
+</script>
+
 </body>
 </html>
