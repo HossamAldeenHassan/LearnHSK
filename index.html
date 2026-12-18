@@ -3635,7 +3635,7 @@ function renderLevel(){
  var c=counts(curLevel);
  var lessons='';for(var n=1;n<=15;n++){var g=guideFor(curLevel,n);
   var w=lvlData(curLevel).vocab.filter(function(x){return x.lesson===n;}).length;
-  lessons+='<button type="button" class="lesson-row" onclick="openLesson('+n+')"><span class="lesson-num">'+n+'</span><span class="grow"><strong>الدرس '+n+'</strong><small>'+esc(g?g.title:'')+' · '+w+' كلمة</small></span><span aria-hidden="true">‹</span></button>';}
+  lessons+='<button type="button" class="lesson-row" onclick="openLesson('+n+')"><span class="lesson-num">'+n+'</span><span class="grow"><strong>الدرس '+n+'</strong><small>'+esc(g?g.title:'')+' · '+w+' كلمة</small></span><span class="lesson-state" data-ls="'+curLevel+'-'+n+'"></span><span aria-hidden="true">‹</span></button>';}
  levelV.innerHTML=backBar('HSK '+curLevel+' — صفحة المستوى','showPortal()','كل المستويات')+
  '<p class="honest">'+c.v+' كلمة · '+c.s+' جملة · '+c.d+' سطر حوار · 15 درسًا. كل قسم في مكانه، لا كل شيء تحت بعضه.</p>'+
  '<div class="sec-grid">'+
@@ -3815,6 +3815,8 @@ function renderSettings(){
  '<div class="set-row"><div class="grow"><strong>شكل خط الرموز</strong><small>كلاسيكي بخطوط واضحة أو حديث بسيط.</small></div>'+
  '<button type="button" class="btn '+(style==='serif'?'btn-primary':'btn-secondary')+'" onclick="setHanziStyle(\'serif\')">كلاسيكي</button>'+
  '<button type="button" class="btn '+(style==='sans'?'btn-primary':'btn-secondary')+'" onclick="setHanziStyle(\'sans\')">حديث</button></div>'+
+ '<div class="set-row"><div class="grow"><strong>إظهار البينيين</strong><small>إعداد عام لكل الشاشات؛ وعند إخفائه يمكنك كشف بينيين عنصر مؤقتًا بالضغط عليه.</small></div>'+
+ '<button type="button" class="btn btn-secondary" aria-pressed="'+(!document.body.classList.contains('hide-pinyin'))+'" onclick="setPinyinVisible(document.body.classList.contains(\'hide-pinyin\'));renderSettings()">'+(document.body.classList.contains('hide-pinyin')?'إظهار البينيين':'إخفاء البينيين')+'</button></div>'+
  '<div class="set-row"><div class="grow"><strong>تذكير يومي بالمذاكرة</strong><small>بصراحة: التذكير يعمل أثناء فتح الموقع، وإشعار النظام يحتاج إذنك ولا نضمن وصوله بعد إغلاق المتصفح تمامًا.</small></div>'+
  '<input type="time" class="field" style="width:auto" value="'+remTime+'" aria-label="وقت التذكير" onchange="setReminderTime(this.value)">'+
  '<button type="button" class="btn '+(remOn?'btn-primary':'btn-secondary')+'" aria-pressed="'+remOn+'" onclick="toggleReminder()">'+(remOn?'التذكير مفعّل':'تفعيل التذكير')+'</button></div>'+
@@ -4016,6 +4018,137 @@ var G=[
 [15,'注意 / 着急','注意 ينتبه، و着急 قلق/مستعجل.','请注意，车来了。']
 ];
 G.forEach(function(g){GRAMMAR_GUIDES.push({level:3,lesson:g[0],title:g[1],rules:[g[2]],example:g[3]});});
+})();
+</script>
+<style>
+body.hide-pinyin .py,body.hide-pinyin .pinyin-text,body.hide-pinyin .fc-pinyin{display:none!important}
+body.hide-pinyin .py.reveal-temp,body.hide-pinyin .pinyin-text.reveal-temp{display:block!important}
+.lesson-state{font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--border);white-space:nowrap}
+.lesson-state.completed{background:var(--jade,#1e7a5a);color:#fff}
+.lesson-state.proven{background:var(--red);color:#fff}
+</style>
+<script>
+/* Progress system: started/completed/proven lessons, retention test, cumulative review, global pinyin */
+(function(){
+'use strict';
+function loadLessons(){try{return JSON.parse(localStorage.getItem('learnhsk_lessons')||'{}');}catch(e){return{};}}
+function saveLessons(o){try{localStorage.setItem('learnhsk_lessons',JSON.stringify(o));}catch(e){}}
+window.lessonState=function(level,lesson){var o=loadLessons();return o[level+'-'+lesson]||null;};
+window.markLesson=function(level,lesson,state,score){
+ var o=loadLessons(),k=level+'-'+lesson,cur=o[k]||{};
+ var rank={started:1,completed:2,proven:3};
+ if(!cur.state||rank[state]>=rank[cur.state])cur.state=state;
+ cur.ts=Date.now(); if(score!=null)cur.score=score;
+ o[k]=cur;saveLessons(o);fillBadges();return cur;
+};
+window.completedLessons=function(){
+ var o=loadLessons(),out=[];
+ Object.keys(o).forEach(function(k){if(o[k].state==='completed'||o[k].state==='proven'){var p=k.split('-');out.push({level:+p[0],lesson:+p[1],state:o[k].state});}});
+ return out;
+};
+function badgeText(st){return st==='proven'?'أُثبت بالاختبار':st==='completed'?'مكتمل':'بدأته';}
+function fillBadges(){
+ document.querySelectorAll('.lesson-state').forEach(function(el){
+  var p=el.dataset.ls.split('-'),st=window.lessonState(+p[0],+p[1]);
+  el.textContent=st?badgeText(st.state):'لم تبدأه بعد';
+  el.className='lesson-state'+(st?' '+st.state:'');
+ });
+}
+window.__fillLessonBadges=fillBadges;
+/* mark started on open (not completion) */
+var _open=openLesson;
+openLesson=function(n){_open(n);window.markLesson(parseInt(selectedHSKLevel,10),n,'started');injectLessonActions(n);};
+function injectLessonActions(n){
+ var v=document.getElementById('lessonView'); if(!v||v.querySelector('#lessonActions'))return;
+ var level=parseInt(selectedHSKLevel,10),st=window.lessonState(level,n);
+ var bar=document.createElement('div');bar.id='lessonActions';bar.className='card';
+ bar.innerHTML='<strong>تقدم الدرس:</strong> '+(st?badgeText(st.state)+(st.score!=null?' · آخر تثبيت '+st.score+'%':''):'لم تبدأه بعد')+
+ '<div class="tab-row">'+
+ '<button type="button" onclick="completeLesson('+level+','+n+')">علّم الدرس كمكتمل</button>'+
+ '<button type="button" onclick="startRetention('+level+','+n+')">اختبار تثبيت الدرس</button>'+
+ '<button type="button" onclick="cumulativeReview('+level+','+n+',false)">مراجعة الدرس الحالي فقط</button>'+
+ '<button type="button" onclick="cumulativeReview('+level+','+n+',true)">مراجعة تراكمية من المنجز</button></div>'+
+ '<p class="honest">المراجعة التراكمية تسحب عشوائيًا من دروس علّمتها مكتملة أو أثبتّها فقط، مع الدرس الحالي؛ لا دروس مستقبلية ولا مستويات لم تنجزها.</p>';
+ v.insertBefore(bar,v.children[1]||null);
+}
+window.completeLesson=function(level,lesson){
+ window.markLesson(level,lesson,'completed');showToast('تم تعليم الدرس '+lesson+' كمكتمل');
+ if(typeof enterLevel==='function')enterLevel(level);
+};
+/* Retention test: 10 MC from lesson; weak -> difficult, strong -> spaced */
+var ret=null;
+window.startRetention=function(level,lesson){
+ var d=dataByLevel[level];
+ var pool=[].concat(d.vocab,d.sentences).filter(function(x){return x.lesson===lesson;});
+ if(pool.length<4){showToast('عناصر الدرس غير كافية بعد');return;}
+ var qs=shuffleArray(pool.slice()).slice(0,Math.min(10,pool.length)).map(function(item){
+  var distract=shuffleArray(pool.filter(function(x){return x.uid!==item.uid;})).slice(0,3);
+  return{item:item,choices:shuffleArray([item].concat(distract)),picked:null};
+ });
+ ret={level:level,lesson:lesson,qs:qs,i:0};
+ document.getElementById('extraTitle').textContent='اختبار تثبيت HSK '+level+' · الدرس '+lesson;
+ showView('extraView');renderRet();
+};
+function renderRet(){
+ var b=document.getElementById('extraBody');
+ if(ret.i>=ret.qs.length){
+  var correct=ret.qs.filter(function(q){return q.picked===q.item.uid;}).length;
+  var score=Math.round(correct/ret.qs.length*100);
+  ret.qs.forEach(function(q){recordItemProgress(q.item,q.picked===q.item.uid);});
+  if(score>=80)window.markLesson(ret.level,ret.lesson,'proven',score);
+  else window.markLesson(ret.level,ret.lesson,'completed',score);
+  var weak=ret.qs.filter(function(q){return q.picked!==q.item.uid;});
+  b.innerHTML='<h3>نتيجة التثبيت: '+score+'% ('+correct+'/'+ret.qs.length+')</h3>'+
+  '<p class="honest">'+(score>=80?'أثبتّ الدرس بالاختبار، وستتباعد مراجعة عناصره القوية.':'الضعيف دخل الكلمات الصعبة والمراجعات تلقائيًا؛ راجعه ثم أعد التثبيت.')+'</p>'+
+  (weak.length?weak.map(function(q){return '<div class="item-row"><div class="grow"><div class="hz">'+q.item.hanzi+'</div><div class="py">'+q.item.pinyin+'</div><div class="ar">'+q.item.arabic+'</div></div></div>';}).join(''):'')+
+  '<div class="tab-row"><button type="button" onclick="startRetention('+ret.level+','+ret.lesson+')">إعادة التثبيت</button>'+
+  '<button type="button" onclick="cumulativeReview('+ret.level+','+ret.lesson+',true)">مراجعة تراكمية</button>'+
+  '<button type="button" onclick="enterLevel('+ret.level+')">رجوع للمستوى</button></div>';
+  return;
+ }
+ var q=ret.qs[ret.i];
+ b.innerHTML='<p class="honest">سؤال '+(ret.i+1)+' من '+ret.qs.length+' — ما معنى:</p>'+
+ '<div class="hz" style="font-size:2rem;text-align:center">'+q.item.hanzi+'</div>'+
+ '<div class="tab-row" style="justify-content:center"><button type="button" onclick="speakText(\''+q.item.hanzi.replace(/'/g,"\\'")+'\')">استمع</button></div>'+
+ q.choices.map(function(c){return '<button type="button" class="btn btn-secondary" style="display:block;width:100%;margin:8px 0;min-height:52px" onclick="answerRet(\''+c.uid+'\')">'+c.arabic+'</button>';}).join('');
+}
+window.answerRet=function(uid){ret.qs[ret.i].picked=uid;ret.i++;renderRet();};
+/* Cumulative review: strict completed/proven only + current lesson */
+window.cumulativePool=function(level,lesson,cumulative){
+ var scopes=[{level:level,lesson:lesson}];
+ if(cumulative){
+  window.completedLessons().forEach(function(c){
+   if(!(c.level===level&&c.lesson===lesson))scopes.push(c);
+  });
+ }
+ var pool=[];
+ scopes.forEach(function(sc){
+  var d=dataByLevel[sc.level]; if(!d)return;
+  pool=pool.concat(d.vocab.filter(function(x){return x.lesson===sc.lesson;}),
+                   d.sentences.filter(function(x){return x.lesson===sc.lesson;}),
+                   d.dialogues.filter(function(x){return x.lesson===sc.lesson;}));
+ });
+ return shuffleArray(pool);
+};
+window.cumulativeReview=function(level,lesson,cumulative){
+ var pool=window.cumulativePool(level,lesson,cumulative);
+ if(!pool.length){showToast('لا عناصر للمراجعة بعد');return;}
+ if(cumulative&&window.completedLessons().length===0)showToast('لا دروس مكتملة بعد؛ المراجعة من الدرس الحالي فقط');
+ launchSessionWithItems(pool.slice(0,20),'flashcard');
+};
+/* Global pinyin toggle */
+window.setPinyinVisible=function(show){
+ document.body.classList.toggle('hide-pinyin',!show);
+ try{localStorage.setItem('learnhsk_pinyin',show?'1':'0');}catch(e){}
+};
+try{if(localStorage.getItem('learnhsk_pinyin')==='0')document.body.classList.add('hide-pinyin');}catch(e){}
+document.addEventListener('click',function(e){
+ var el=e.target.closest&&e.target.closest('.py,.pinyin-text');
+ if(el&&document.body.classList.contains('hide-pinyin'))el.classList.toggle('reveal-temp');
+});
+/* fill badges whenever level view renders */
+new MutationObserver(function(){fillBadges();}).observe(document.getElementById('levelView'),{childList:true});
+fillBadges();
 })();
 </script>
 </body>
