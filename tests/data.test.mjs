@@ -61,3 +61,10 @@ test('restructured navigation: separate levels, lessons, chat, notes, settings',
   }
   assert.match(html, /enterLevel\(3\)/);
 });
+
+test('topics track beside sequential lessons', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['topicsView','topicView','showTopics','openTopic','learnhsk_topics','topicCumulativePool','startTopicRetention','المجالات والمواضيع','التحيات والتعارف','الطقس والفصول']) {
+    assert.match(html, new RegExp(marker), marker);
+  }
+});
