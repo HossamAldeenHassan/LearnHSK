@@ -1872,7 +1872,7 @@ function speakText(text, rate = 0.85) {
     uttr.lang = 'zh-CN';
     uttr.rate = rate;
     const voice = window.speechSynthesis.getVoices().find(v => /^zh(-|_)/i.test(v.lang));
-    if (voice) uttr.voice = voice;
+    try { if (voice && window.SpeechSynthesisVoice && voice instanceof SpeechSynthesisVoice) uttr.voice = voice; } catch (e2) {}
     window.speechSynthesis.speak(uttr);
   } catch (e) { showToast('تعذر تشغيل النطق الصوتي'); }
 }
