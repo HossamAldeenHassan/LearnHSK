@@ -103,3 +103,39 @@ test('stroke order data subset, listening bank, mnemonics, reminder', () => {
   assert.equal(total, 655, 'all HSK1-3 data characters covered');
   assert.ok(fs.statSync(path.join(root, 'ARPHICPL.txt')).size > 1000, 'license text shipped');
 });
+
+test('all 9 JSON datasets are free of replacement/Ethiopic OCR garbage and key HSK3 shifts are fixed', () => {
+  for (const name of Object.keys(datasets)) {
+    const raw = fs.readFileSync(path.join(root, 'data', name), 'utf8');
+    assert.doesNotMatch(raw, /\uFFFD|[\u1200-\u137F]/, `corrupted char in ${name}`);
+  }
+  const v2 = readJson('vocab_hsk2.json');
+  const v2Long = v2.find((x) => x.id === 54);
+  const v2Grow = v2.find((x) => x.id === 154);
+  assert.notEqual(v2Long.arabic, v2Grow.arabic);
+  const v3 = readJson('vocab_hsk3.json');
+  assert.equal(v3.find((x) => x.id === 25).hanzi, '冰箱');
+  assert.doesNotMatch(v3.find((x) => x.id === 5).arabic, /المفعول به/);
+  assert.equal(v3.find((x) => x.id === 28).arabic, 'قائمة الطعام');
+  assert.doesNotMatch(v3.find((x) => x.id === 142).arabic, /دقيقة05/);
+  assert.equal(v3.find((x) => x.id === 287).arabic, 'اللغة الصينية');
+});
+
+test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup, safe badges & SW navigate-only fallback', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  assert.match(html, /http-equiv="Content-Security-Policy"/);
+  assert.match(html, /new DOMParser\(\)\.parseFromString/);
+  assert.match(html, /id="statAccuracy">لم تبدأ</);
+  assert.match(html, /if\(!el\|\|!el\.dataset\|\|!el\.dataset\.ls\)return;/);
+  assert.match(html, /BACKUP_EXTRA_KEYS/);
+  assert.match(html, /learnhsk_lessons/);
+  assert.match(html, /learnhsk_topics/);
+  assert.match(html, /learnhsk_favorites/);
+  assert.match(html, /learnhsk_reminder_on/);
+  assert.match(html, /<option value="3">HSK 3 فقط<\/option>/);
+  assert.match(html, /aria-label="استمع للنطق"/);
+  assert.match(sw, /mode === 'navigate'/);
+  assert.match(sw, /status: 504/);
+  assert.match(sw, /learnhsk-v2026-12-18-audit3/);
+});

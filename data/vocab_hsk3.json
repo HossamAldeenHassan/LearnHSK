@@ -1,2402 +1,2402 @@
 [
- {
-  "id": 1,
-  "lesson": 1,
-  "hanzi": "阿姨",
-  "pinyin": "āyí",
-  "arabic": "عمة؛ خالة",
-  "type": "word"
- },
- {
-  "id": 2,
-  "lesson": 1,
-  "hanzi": "啊",
-  "pinyin": "a",
-  "arabic": "تستخدم للدلالة على التعجب أو؛ الشك أو الاتفاق",
-  "type": "word"
- },
- {
-  "id": 3,
-  "lesson": 1,
-  "hanzi": "矮",
-  "pinyin": "ǎi",
-  "arabic": "قصير",
-  "type": "word"
- },
- {
-  "id": 4,
-  "lesson": 1,
-  "hanzi": "爱好",
-  "pinyin": "àihào",
-  "arabic": "هواية؛ اهتمام؛ يحب؛ يهتم بل؛ يولع بل",
-  "type": "word"
- },
- {
-  "id": 5,
-  "lesson": 1,
-  "hanzi": "安静",
-  "pinyin": "ānjìng",
-  "arabic": "هادئ؛ يهدأ؛ يلتزم الصمت؛ تستخدم قبل المفعول به ويأتي",
-  "type": "word"
- },
- {
-  "id": 6,
-  "lesson": 1,
-  "hanzi": "把",
-  "pinyin": "bǎ",
-  "arabic": "بعدهم الفعل للدلالة على كيفية؛ معالجة المفعول؛ كلمة كمية لكل ما له مقبض",
-  "type": "word"
- },
- {
-  "id": 7,
-  "lesson": 1,
-  "hanzi": "班",
-  "pinyin": "bān",
-  "arabic": "فصل",
-  "type": "word"
- },
- {
-  "id": 8,
-  "lesson": 1,
-  "hanzi": "搬",
-  "pinyin": "bān",
-  "arabic": "يحرك؛ يحمل",
-  "type": "word"
- },
- {
-  "id": 9,
-  "lesson": 1,
-  "hanzi": "办法",
-  "pinyin": "bànfǎ",
-  "arabic": "طريقة؛ وسيلة؛ أسلوب",
-  "type": "word"
- },
- {
-  "id": 10,
-  "lesson": 1,
-  "hanzi": "办公室",
-  "pinyin": "bàngōngshì",
-  "arabic": "مكتب؛ مقر؛ مركز",
-  "type": "word"
- },
- {
-  "id": 11,
-  "lesson": 1,
-  "hanzi": "半",
-  "pinyin": "bàn",
-  "arabic": "نصف",
-  "type": "word"
- },
- {
-  "id": 12,
-  "lesson": 1,
-  "hanzi": "帮忙",
-  "pinyin": "bāngmáng",
-  "arabic": "يساعد؛ يقدم يد المساعدة",
-  "type": "word"
- },
- {
-  "id": 13,
-  "lesson": 1,
-  "hanzi": "包",
-  "pinyin": "bāo",
-  "arabic": "حقيبة شنطة",
-  "type": "word"
- },
- {
-  "id": 14,
-  "lesson": 1,
-  "hanzi": "饱",
-  "pinyin": "bǎo",
-  "arabic": "شبعان؛ ممتلئ البطن",
-  "type": "word"
- },
- {
-  "id": 15,
-  "lesson": 1,
-  "hanzi": "北方",
-  "pinyin": "běifāng",
-  "arabic": "الشَمَال",
-  "type": "word"
- },
- {
-  "id": 16,
-  "lesson": 1,
-  "hanzi": "被",
-  "pinyin": "bèi",
-  "arabic": "تستخدم قبل الفعل ليكون مبني؛ للمجهول",
-  "type": "word"
- },
- {
-  "id": 17,
-  "lesson": 1,
-  "hanzi": "鼻子",
-  "pinyin": "bízi",
-  "arabic": "أنف",
-  "type": "word"
- },
- {
-  "id": 18,
-  "lesson": 1,
-  "hanzi": "比较",
-  "pinyin": "bǐjiào",
-  "arabic": "إلى حدٍ ما",
-  "type": "word"
- },
- {
-  "id": 19,
-  "lesson": 1,
-  "hanzi": "比赛",
-  "pinyin": "bǐsài",
-  "arabic": "مباراة؛ منافسة؛ ينافس؛ يباري",
-  "type": "word"
- },
- {
-  "id": 20,
-  "lesson": 1,
-  "hanzi": "笔记本",
-  "pinyin": "bǐjìběn",
-  "arabic": "مذكرة؛ مفكرة؛ لاب توب؛ كمبيوتر محمول",
-  "type": "word"
- },
- {
-  "id": 21,
-  "lesson": 2,
-  "hanzi": "必须",
-  "pinyin": "bìxū",
-  "arabic": "يجب؛ ينبغي لا بد من",
-  "type": "word"
- },
- {
-  "id": 22,
-  "lesson": 2,
-  "hanzi": "变化",
-  "pinyin": "biànhuà",
-  "arabic": "تغيُر؛ اختلاف؛ يتغير؛ يختلف",
-  "type": "word"
- },
- {
-  "id": 23,
-  "lesson": 2,
-  "hanzi": "别人",
-  "pinyin": "biéren",
-  "arabic": "الآخرون",
-  "type": "word"
- },
- {
-  "id": 24,
-  "lesson": 2,
-  "hanzi": "宾馆",
-  "pinyin": "bīnguǎn",
-  "arabic": "فندق",
-  "type": "word"
- },
- {
-  "id": 25,
-  "lesson": 2,
-  "hanzi": "冰箱不",
-  "pinyin": "bīngxiāng",
-  "arabic": "ثلاجة",
-  "type": "word"
- },
- {
-  "id": 26,
-  "lesson": 2,
-  "hanzi": "不但……而且……",
-  "pinyin": "búdàn… érqiě…",
-  "arabic": "ليس فقط… بل أيضًا",
-  "type": "word"
- },
- {
-  "id": 27,
-  "lesson": 2,
-  "hanzi": "才",
-  "pinyin": "cái",
-  "arabic": "تستخدم للدلالة على تأخر حدوث؛ الفعل؛ فقط (للدلالة على أنه الحل)",
-  "type": "word"
- },
- {
-  "id": 28,
-  "lesson": 2,
-  "hanzi": "菜单",
-  "pinyin": "càidān",
-  "arabic": "الوحيد؛ قائمة الطعام",
-  "type": "word"
- },
- {
-  "id": 29,
-  "lesson": 2,
-  "hanzi": "参加",
-  "pinyin": "cānjiā",
-  "arabic": "يشارك؛ يشترك في",
-  "type": "word"
- },
- {
-  "id": 30,
-  "lesson": 2,
-  "hanzi": "草",
-  "pinyin": "cǎo",
-  "arabic": "عشب",
-  "type": "word"
- },
- {
-  "id": 31,
-  "lesson": 2,
-  "hanzi": "层",
-  "pinyin": "céng",
-  "arabic": "طابق؛ دور؛ طبقة (كلمة كمية؛ للأشياء المتكونة من طبقات)",
-  "type": "word"
- },
- {
-  "id": 32,
-  "lesson": 2,
-  "hanzi": "差",
-  "pinyin": "chà",
-  "arabic": "سيء؛ رديء؛ ينقصه كذا؛ يعوزه كذا",
-  "type": "word"
- },
- {
-  "id": 33,
-  "lesson": 2,
-  "hanzi": "长",
-  "pinyin": "cháng",
-  "arabic": "طويل",
-  "type": "word"
- },
- {
-  "id": 34,
-  "lesson": 2,
-  "hanzi": "超市",
-  "pinyin": "chāoshì",
-  "arabic": "سوبر ماركت",
-  "type": "word"
- },
- {
-  "id": 35,
-  "lesson": 2,
-  "hanzi": "衬衫",
-  "pinyin": "chènshān",
-  "arabic": "قميص",
-  "type": "word"
- },
- {
-  "id": 36,
-  "lesson": 2,
-  "hanzi": "成绩",
-  "pinyin": "chéngjì",
-  "arabic": "نتيجة الامتحانات",
-  "type": "word"
- },
- {
-  "id": 37,
-  "lesson": 2,
-  "hanzi": "城市",
-  "pinyin": "chéngshì",
-  "arabic": "مدينة",
-  "type": "word"
- },
- {
-  "id": 38,
-  "lesson": 2,
-  "hanzi": "迟到",
-  "pinyin": "chídào",
-  "arabic": "يصل متأخرًا",
-  "type": "word"
- },
- {
-  "id": 39,
-  "lesson": 2,
-  "hanzi": "出现",
-  "pinyin": "chūxiàn",
-  "arabic": "يظهر، يحدث",
-  "type": "word"
- },
- {
-  "id": 40,
-  "lesson": 2,
-  "hanzi": "除了",
-  "pinyin": "chúle",
-  "arabic": "باستثاء؛ إلى جانب؛ بالإضافة إلى",
-  "type": "word"
- },
- {
-  "id": 41,
-  "lesson": 3,
-  "hanzi": "船",
-  "pinyin": "chuán",
-  "arabic": "مركب؛ قارب",
-  "type": "word"
- },
- {
-  "id": 42,
-  "lesson": 3,
-  "hanzi": "春",
-  "pinyin": "chūn",
-  "arabic": "الربيع",
-  "type": "word"
- },
- {
-  "id": 43,
-  "lesson": 3,
-  "hanzi": "词典",
-  "pinyin": "cídiǎn",
-  "arabic": "قاموس",
-  "type": "word"
- },
- {
-  "id": 44,
-  "lesson": 3,
-  "hanzi": "聪明",
-  "pinyin": "cōngming",
-  "arabic": "ذكي",
-  "type": "word"
- },
- {
-  "id": 45,
-  "lesson": 3,
-  "hanzi": "打扫",
-  "pinyin": "dǎsǎo",
-  "arabic": "يرتب؛ ينظف",
-  "type": "word"
- },
- {
-  "id": 46,
-  "lesson": 3,
-  "hanzi": "打算",
-  "pinyin": "dǎsuàn",
-  "arabic": "يخطط؛ يفكر؛ خطة",
-  "type": "word"
- },
- {
-  "id": 47,
-  "lesson": 3,
-  "hanzi": "带",
-  "pinyin": "dài",
-  "arabic": "يحمل؛ يأخذ؛ يحضر",
-  "type": "word"
- },
- {
-  "id": 48,
-  "lesson": 3,
-  "hanzi": "担心",
-  "pinyin": "dānxīn",
-  "arabic": "يقلق؛ يشعر بالقلق",
-  "type": "word"
- },
- {
-  "id": 49,
-  "lesson": 3,
-  "hanzi": "蛋糕",
-  "pinyin": "dàngāo",
-  "arabic": "كعكة؛ كيك",
-  "type": "word"
- },
- {
-  "id": 50,
-  "lesson": 3,
-  "hanzi": "当然",
-  "pinyin": "dāngrán",
-  "arabic": "طبعًا؛ بطبيعة الحال",
-  "type": "word"
- },
- {
-  "id": 51,
-  "lesson": 3,
-  "hanzi": "灯",
-  "pinyin": "dēng",
-  "arabic": "مصباح؛ لمبة",
-  "type": "word"
- },
- {
-  "id": 52,
-  "lesson": 3,
-  "hanzi": "地",
-  "pinyin": "de",
-  "arabic": "تستخدم بعد الحال للدلالة عليه",
-  "type": "word"
- },
- {
-  "id": 53,
-  "lesson": 3,
-  "hanzi": "地方",
-  "pinyin": "dìfang",
-  "arabic": "مكان",
-  "type": "word"
- },
- {
-  "id": 54,
-  "lesson": 3,
-  "hanzi": "地铁",
-  "pinyin": "dìtiě",
-  "arabic": "مترو الأنفاق",
-  "type": "word"
- },
- {
-  "id": 55,
-  "lesson": 3,
-  "hanzi": "地图",
-  "pinyin": "dìtú",
-  "arabic": "خريطة",
-  "type": "word"
- },
- {
-  "id": 56,
-  "lesson": 3,
-  "hanzi": "电梯",
-  "pinyin": "diàntī",
-  "arabic": "مصعد كهربائي",
-  "type": "word"
- },
- {
-  "id": 57,
-  "lesson": 3,
-  "hanzi": "电子邮件",
-  "pinyin": "diànzǐyóujiàn",
-  "arabic": "بريد إليكتروني",
-  "type": "word"
- },
- {
-  "id": 58,
-  "lesson": 3,
-  "hanzi": "东",
-  "pinyin": "dōng",
-  "arabic": "الشرق",
-  "type": "word"
- },
- {
-  "id": 59,
-  "lesson": 3,
-  "hanzi": "冬",
-  "pinyin": "dōng",
-  "arabic": "الشتاء",
-  "type": "word"
- },
- {
-  "id": 60,
-  "lesson": 3,
-  "hanzi": "动物园",
-  "pinyin": "dòngwùyuán",
-  "arabic": "حديقة الحيوانات",
-  "type": "word"
- },
- {
-  "id": 61,
-  "lesson": 4,
-  "hanzi": "短",
-  "pinyin": "duǎn",
-  "arabic": "قصير",
-  "type": "word"
- },
- {
-  "id": 62,
-  "lesson": 4,
-  "hanzi": "段",
-  "pinyin": "duàn",
-  "arabic": "فترة (من الزمان؛ فقرة (من)",
-  "type": "word"
- },
- {
-  "id": 63,
-  "lesson": 4,
-  "hanzi": "锻炼",
-  "pinyin": "duànliàn",
-  "arabic": "مقال؛ مسافة؛ يمارس تدريبات بدنية",
-  "type": "word"
- },
- {
-  "id": 64,
-  "lesson": 4,
-  "hanzi": "多么",
-  "pinyin": "duōme",
-  "arabic": "كم (تستخدم قبل الصفة للدلالة)",
-  "type": "word"
- },
- {
-  "id": 65,
-  "lesson": 4,
-  "hanzi": "饿",
-  "pinyin": "è",
-  "arabic": "على التعجب؛ جائع",
-  "type": "word"
- },
- {
-  "id": 66,
-  "lesson": 4,
-  "hanzi": "耳朵",
-  "pinyin": "ěrduo",
-  "arabic": "أذن",
-  "type": "word"
- },
- {
-  "id": 67,
-  "lesson": 4,
-  "hanzi": "发",
-  "pinyin": "fā",
-  "arabic": "يرسل",
-  "type": "word"
- },
- {
-  "id": 68,
-  "lesson": 4,
-  "hanzi": "发烧",
-  "pinyin": "fāshāo",
-  "arabic": "يصاب بالحمى؛ ترتفع حرارته",
-  "type": "word"
- },
- {
-  "id": 69,
-  "lesson": 4,
-  "hanzi": "发现",
-  "pinyin": "fāxiàn",
-  "arabic": "يكتشف؛ يستكشف، يجد",
-  "type": "word"
- },
- {
-  "id": 70,
-  "lesson": 4,
-  "hanzi": "方便",
-  "pinyin": "fāngbiàn",
-  "arabic": "سهل",
-  "type": "word"
- },
- {
-  "id": 71,
-  "lesson": 4,
-  "hanzi": "放",
-  "pinyin": "fàng",
-  "arabic": "يضع",
-  "type": "word"
- },
- {
-  "id": 72,
-  "lesson": 4,
-  "hanzi": "放心",
-  "pinyin": "fàngxīn",
-  "arabic": "يطمئن؛ دقيقة",
-  "type": "word"
- },
- {
-  "id": 73,
-  "lesson": 4,
-  "hanzi": "分",
-  "pinyin": "fēn",
-  "arabic": "درجة؛ علامة؛ مجموع؛ ينقسم؛ ينفصل",
-  "type": "word"
- },
- {
-  "id": 74,
-  "lesson": 4,
-  "hanzi": "附近",
-  "pinyin": "fùjìn",
-  "arabic": "قريب؛ بالجوار؛ مجاور",
-  "type": "word"
- },
- {
-  "id": 75,
-  "lesson": 4,
-  "hanzi": "复习",
-  "pinyin": "fùxí",
-  "arabic": "يراجع",
-  "type": "word"
- },
- {
-  "id": 76,
-  "lesson": 4,
-  "hanzi": "干净",
-  "pinyin": "gānjìng",
-  "arabic": "نظيف",
-  "type": "word"
- },
- {
-  "id": 77,
-  "lesson": 4,
-  "hanzi": "感冒",
-  "pinyin": "gǎnmào",
-  "arabic": "يصاب بالبرد",
-  "type": "word"
- },
- {
-  "id": 78,
-  "lesson": 4,
-  "hanzi": "感兴趣",
-  "pinyin": "gǎnxìngqù",
-  "arabic": "يهتم بل؛ يتعجب ب",
-  "type": "word"
- },
- {
-  "id": 79,
-  "lesson": 4,
-  "hanzi": "刚才",
-  "pinyin": "gāngcái",
-  "arabic": "منذ لحظات؛ قبل لحظات؛ الآن",
-  "type": "word"
- },
- {
-  "id": 80,
-  "lesson": 4,
-  "hanzi": "个子",
-  "pinyin": "gèzi",
-  "arabic": "قامة",
-  "type": "word"
- },
- {
-  "id": 81,
-  "lesson": 5,
-  "hanzi": "根据",
-  "pinyin": "gēnjù",
-  "arabic": "طبقًا لل؛ وفقًا لل؛ أسباب؛ أساس",
-  "type": "word"
- },
- {
-  "id": 82,
-  "lesson": 5,
-  "hanzi": "跟",
-  "pinyin": "gēn",
-  "arabic": "يرافق؛ يلاحق؛ مع",
-  "type": "word"
- },
- {
-  "id": 83,
-  "lesson": 5,
-  "hanzi": "更",
-  "pinyin": "gèng",
-  "arabic": "أكثر (صيغة تفضيل)",
-  "type": "word"
- },
- {
-  "id": 84,
-  "lesson": 5,
-  "hanzi": "公斤",
-  "pinyin": "gōngjīn",
-  "arabic": "كيلو جرام",
-  "type": "word"
- },
- {
-  "id": 85,
-  "lesson": 5,
-  "hanzi": "公园",
-  "pinyin": "gōngyuán",
-  "arabic": "حديقة؛ منتزه",
-  "type": "word"
- },
- {
-  "id": 86,
-  "lesson": 5,
-  "hanzi": "故事",
-  "pinyin": "gùshi",
-  "arabic": "قصة",
-  "type": "word"
- },
- {
-  "id": 87,
-  "lesson": 5,
-  "hanzi": "刮风",
-  "pinyin": "guāfēng",
-  "arabic": "هبوب الرياح",
-  "type": "word"
- },
- {
-  "id": 88,
-  "lesson": 5,
-  "hanzi": "关",
-  "pinyin": "guān",
-  "arabic": "يغلق،يطفئ (مصباحا)",
-  "type": "word"
- },
- {
-  "id": 89,
-  "lesson": 5,
-  "hanzi": "关系",
-  "pinyin": "guānxì",
-  "arabic": "علاقة",
-  "type": "word"
- },
- {
-  "id": 90,
-  "lesson": 5,
-  "hanzi": "关心",
-  "pinyin": "guānxīn",
-  "arabic": "يهتم بل؛ اهتمام؛ رعاية",
-  "type": "word"
- },
- {
-  "id": 91,
-  "lesson": 5,
-  "hanzi": "关于",
-  "pinyin": "guānyú",
-  "arabic": "يتعلق بل",
-  "type": "word"
- },
- {
-  "id": 92,
-  "lesson": 5,
-  "hanzi": "国家",
-  "pinyin": "guójiā",
-  "arabic": "دولة",
-  "type": "word"
- },
- {
-  "id": 93,
-  "lesson": 5,
-  "hanzi": "过",
-  "pinyin": "guò",
-  "arabic": "يمرّ؛ يقضي (وقتًا)",
-  "type": "word"
- },
- {
-  "id": 94,
-  "lesson": 5,
-  "hanzi": "过去",
-  "pinyin": "guòqù",
-  "arabic": "الماضي؛ مازال",
-  "type": "word"
- },
- {
-  "id": 95,
-  "lesson": 5,
-  "hanzi": "还是",
-  "pinyin": "háishì",
-  "arabic": "من الأفضل؛ أو (لعرض خيارات)",
-  "type": "word"
- },
- {
-  "id": 96,
-  "lesson": 5,
-  "hanzi": "害怕",
-  "pinyin": "hàipà",
-  "arabic": "يخاف",
-  "type": "word"
- },
- {
-  "id": 97,
-  "lesson": 5,
-  "hanzi": "航班",
-  "pinyin": "hángbān",
-  "arabic": "رقم الرحلة (لطائرة أو مركب)",
-  "type": "word"
- },
- {
-  "id": 98,
-  "lesson": 5,
-  "hanzi": "黑板",
-  "pinyin": "hēibǎn",
-  "arabic": "سبورة",
-  "type": "word"
- },
- {
-  "id": 99,
-  "lesson": 5,
-  "hanzi": "后来",
-  "pinyin": "hòulái",
-  "arabic": "في وقت لاحق؛ بعد ذلك",
-  "type": "word"
- },
- {
-  "id": 100,
-  "lesson": 5,
-  "hanzi": "护照",
-  "pinyin": "hùzhào",
-  "arabic": "جواز السفر",
-  "type": "word"
- },
- {
-  "id": 101,
-  "lesson": 6,
-  "hanzi": "花",
-  "pinyin": "huā",
-  "arabic": "ينفق (مالًا)؛ يقضي (وقتًا)",
-  "type": "word"
- },
- {
-  "id": 102,
-  "lesson": 6,
-  "hanzi": "花",
-  "pinyin": "huā",
-  "arabic": "زهور",
-  "type": "word"
- },
- {
-  "id": 103,
-  "lesson": 6,
-  "hanzi": "画",
-  "pinyin": "huà",
-  "arabic": "يرسم؛ لوحة؛ الرسم",
-  "type": "word"
- },
- {
-  "id": 104,
-  "lesson": 6,
-  "hanzi": "坏",
-  "pinyin": "huài",
-  "arabic": "فاسد",
-  "type": "word"
- },
- {
-  "id": 105,
-  "lesson": 6,
-  "hanzi": "还",
-  "pinyin": "huán",
-  "arabic": "يُعيد؛ يرجّع (الشيء)",
-  "type": "word"
- },
- {
-  "id": 106,
-  "lesson": 6,
-  "hanzi": "环境",
-  "pinyin": "huánjìng",
-  "arabic": "البيئة؛ الحالة؛ الظروف",
-  "type": "word"
- },
- {
-  "id": 107,
-  "lesson": 6,
-  "hanzi": "换",
-  "pinyin": "huàn",
-  "arabic": "يبدل؛ يصرف الأموال",
-  "type": "word"
- },
- {
-  "id": 108,
-  "lesson": 6,
-  "hanzi": "黄河",
-  "pinyin": "Huánghé",
-  "arabic": "النهر الأصفر",
-  "type": "word"
- },
- {
-  "id": 109,
-  "lesson": 6,
-  "hanzi": "会议",
-  "pinyin": "huìyì",
-  "arabic": "اجتماع",
-  "type": "word"
- },
- {
-  "id": 110,
-  "lesson": 6,
-  "hanzi": "或者",
-  "pinyin": "huòzhě",
-  "arabic": "أو",
-  "type": "word"
- },
- {
-  "id": 111,
-  "lesson": 6,
-  "hanzi": "几乎",
-  "pinyin": "jīhū",
-  "arabic": "تقريبًا؛ ما يقرب من",
-  "type": "word"
- },
- {
-  "id": 112,
-  "lesson": 6,
-  "hanzi": "机会",
-  "pinyin": "jīhuì",
-  "arabic": "فرصة",
-  "type": "word"
- },
- {
-  "id": 113,
-  "lesson": 6,
-  "hanzi": "极",
-  "pinyin": "jí",
-  "arabic": "لይ؛ غاية؛ إلى حد بعيد",
-  "type": "word"
- },
- {
-  "id": 114,
-  "lesson": 6,
-  "hanzi": "记得",
-  "pinyin": "jìde",
-  "arabic": "يتذكر",
-  "type": "word"
- },
- {
-  "id": 115,
-  "lesson": 6,
-  "hanzi": "季节",
-  "pinyin": "jìjié",
-  "arabic": "فصل؛ موسم",
-  "type": "word"
- },
- {
-  "id": 116,
-  "lesson": 6,
-  "hanzi": "检查",
-  "pinyin": "jiǎnchá",
-  "arabic": "يفحص؛ يختبر؛ يتفقد",
-  "type": "word"
- },
- {
-  "id": 117,
-  "lesson": 6,
-  "hanzi": "简单",
-  "pinyin": "jiǎndān",
-  "arabic": "بسيط",
-  "type": "word"
- },
- {
-  "id": 118,
-  "lesson": 6,
-  "hanzi": "见面",
-  "pinyin": "jiànmiàn",
-  "arabic": "يقابل",
-  "type": "word"
- },
- {
-  "id": 119,
-  "lesson": 6,
-  "hanzi": "健康",
-  "pinyin": "jiànkāng",
-  "arabic": "صحيح البدن؛ معافى",
-  "type": "word"
- },
- {
-  "id": 120,
-  "lesson": 6,
-  "hanzi": "讲",
-  "pinyin": "jiǎng",
-  "arabic": "يحكي",
-  "type": "word"
- },
- {
-  "id": 121,
-  "lesson": 7,
-  "hanzi": "降落",
-  "pinyin": "jiàngluò",
-  "arabic": "يهبط؛ ينحدر",
-  "type": "word"
- },
- {
-  "id": 122,
-  "lesson": 7,
-  "hanzi": "角",
-  "pinyin": "jiǎo",
-  "arabic": "عُشر اليوان الصيني",
-  "type": "word"
- },
- {
-  "id": 123,
-  "lesson": 7,
-  "hanzi": "脚",
-  "pinyin": "jiǎo",
-  "arabic": "قدم",
-  "type": "word"
- },
- {
-  "id": 124,
-  "lesson": 7,
-  "hanzi": "教",
-  "pinyin": "jiāo",
-  "arabic": "يدرِس؛ يعلم",
-  "type": "word"
- },
- {
-  "id": 125,
-  "lesson": 7,
-  "hanzi": "接",
-  "pinyin": "jiē",
-  "arabic": "يستلم؛ يتلقى؛ يستمر",
-  "type": "word"
- },
- {
-  "id": 126,
-  "lesson": 7,
-  "hanzi": "街道",
-  "pinyin": "jiēdào",
-  "arabic": "شارع",
-  "type": "word"
- },
- {
-  "id": 127,
-  "lesson": 7,
-  "hanzi": "节目",
-  "pinyin": "jiémù",
-  "arabic": "برنامج؛ عرض؛ تمثيل",
-  "type": "word"
- },
- {
-  "id": 128,
-  "lesson": 7,
-  "hanzi": "节日",
-  "pinyin": "jiérì",
-  "arabic": "عيد",
-  "type": "word"
- },
- {
-  "id": 129,
-  "lesson": 7,
-  "hanzi": "结婚",
-  "pinyin": "jiéhūn",
-  "arabic": "يتزوج",
-  "type": "word"
- },
- {
-  "id": 130,
-  "lesson": 7,
-  "hanzi": "结束",
-  "pinyin": "jiéshù",
-  "arabic": "ينهي",
-  "type": "word"
- },
- {
-  "id": 131,
-  "lesson": 7,
-  "hanzi": "解决",
-  "pinyin": "jiějué",
-  "arabic": "يحل مشكلة؛ يعالج قضية",
-  "type": "word"
- },
- {
-  "id": 132,
-  "lesson": 7,
-  "hanzi": "借",
-  "pinyin": "jiè",
-  "arabic": "يقترض؛ يُقرض؛ يستعير",
-  "type": "word"
- },
- {
-  "id": 133,
-  "lesson": 7,
-  "hanzi": "经常",
-  "pinyin": "jīngcháng",
-  "arabic": "غالبًا",
-  "type": "word"
- },
- {
-  "id": 134,
-  "lesson": 7,
-  "hanzi": "经过",
-  "pinyin": "jīngguò",
-  "arabic": "يمربل؛ يعبر؛ يجتاز؛ عن طريق؛ من خلال",
-  "type": "word"
- },
- {
-  "id": 135,
-  "lesson": 7,
-  "hanzi": "经理",
-  "pinyin": "jīnglǐ",
-  "arabic": "مدير",
-  "type": "word"
- },
- {
-  "id": 136,
-  "lesson": 7,
-  "hanzi": "久",
-  "pinyin": "jiǔ",
-  "arabic": "مدة طويلة",
-  "type": "word"
- },
- {
-  "id": 137,
-  "lesson": 7,
-  "hanzi": "旧",
-  "pinyin": "jiù",
-  "arabic": "ٍقديم؛ بال",
-  "type": "word"
- },
- {
-  "id": 138,
-  "lesson": 7,
-  "hanzi": "句子",
-  "pinyin": "jùzi",
-  "arabic": "جملة",
-  "type": "word"
- },
- {
-  "id": 139,
-  "lesson": 7,
-  "hanzi": "决定",
-  "pinyin": "juédìng",
-  "arabic": "يقرر؛ قرار",
-  "type": "word"
- },
- {
-  "id": 140,
-  "lesson": 7,
-  "hanzi": "可爱",
-  "pinyin": "kě’ài",
-  "arabic": "محبوب؛ لطيف",
-  "type": "word"
- },
- {
-  "id": 141,
-  "lesson": 8,
-  "hanzi": "渴",
-  "pinyin": "kě",
-  "arabic": "عطشان",
-  "type": "word"
- },
- {
-  "id": 142,
-  "lesson": 8,
-  "hanzi": "刻",
-  "pinyin": "kè",
-  "arabic": "دقيقة05 ربع ساعة",
-  "type": "word"
- },
- {
-  "id": 143,
-  "lesson": 8,
-  "hanzi": "客人",
-  "pinyin": "kèrén",
-  "arabic": "ضيف",
-  "type": "word"
- },
- {
-  "id": 144,
-  "lesson": 8,
-  "hanzi": "空调",
-  "pinyin": "kōngtiáo",
-  "arabic": "مكيف الهواء",
-  "type": "word"
- },
- {
-  "id": 145,
-  "lesson": 8,
-  "hanzi": "口",
-  "pinyin": "kǒu",
-  "arabic": "كلمة كمية لعدد الناس أو بعض",
-  "type": "word"
- },
- {
-  "id": 146,
-  "lesson": 8,
-  "hanzi": "哭",
-  "pinyin": "kū",
-  "arabic": "الحيوانات؛ يبكي",
-  "type": "word"
- },
- {
-  "id": 147,
-  "lesson": 8,
-  "hanzi": "裤子",
-  "pinyin": "kùzi",
-  "arabic": "بنطلون؛ سروال",
-  "type": "word"
- },
- {
-  "id": 148,
-  "lesson": 8,
-  "hanzi": "筷子",
-  "pinyin": "kuàizi",
-  "arabic": "عصا الطعام، العودان",
-  "type": "word"
- },
- {
-  "id": 149,
-  "lesson": 8,
-  "hanzi": "蓝",
-  "pinyin": "lán",
-  "arabic": "أزرق",
-  "type": "word"
- },
- {
-  "id": 150,
-  "lesson": 8,
-  "hanzi": "老",
-  "pinyin": "lǎo",
-  "arabic": "كبير في السن؛ مسن",
-  "type": "word"
- },
- {
-  "id": 151,
-  "lesson": 8,
-  "hanzi": "离开",
-  "pinyin": "líkāi",
-  "arabic": "يغادر؛ يترك المكان",
-  "type": "word"
- },
- {
-  "id": 152,
-  "lesson": 8,
-  "hanzi": "礼物",
-  "pinyin": "lǐwù",
-  "arabic": "هدية",
-  "type": "word"
- },
- {
-  "id": 153,
-  "lesson": 8,
-  "hanzi": "历史",
-  "pinyin": "lìshǐ",
-  "arabic": "التاريخ",
-  "type": "word"
- },
- {
-  "id": 154,
-  "lesson": 8,
-  "hanzi": "脸",
-  "pinyin": "liǎn",
-  "arabic": "وجه",
-  "type": "word"
- },
- {
-  "id": 155,
-  "lesson": 8,
-  "hanzi": "练习",
-  "pinyin": "liànxí",
-  "arabic": "يتدرب؛ تمرينات؛ تدريبات؛ تطبيقات (في)",
-  "type": "word"
- },
- {
-  "id": 156,
-  "lesson": 8,
-  "hanzi": "辆",
-  "pinyin": "liàng",
-  "arabic": "الدراسة؛ كلمة كمية لعدد السيارات",
-  "type": "word"
- },
- {
-  "id": 157,
-  "lesson": 8,
-  "hanzi": "聊天",
-  "pinyin": "liáotiān",
-  "arabic": "يدردش؛ يتحدث",
-  "type": "word"
- },
- {
-  "id": 158,
-  "lesson": 8,
-  "hanzi": "了解",
-  "pinyin": "liǎojiě",
-  "arabic": "يفهم؛ يدرك؛ يعرف",
-  "type": "word"
- },
- {
-  "id": 159,
-  "lesson": 8,
-  "hanzi": "邻居",
-  "pinyin": "línjū",
-  "arabic": "جيران",
-  "type": "word"
- },
- {
-  "id": 160,
-  "lesson": 8,
-  "hanzi": "留学",
-  "pinyin": "liúxué",
-  "arabic": "يدرس بالخارج",
-  "type": "word"
- },
- {
-  "id": 161,
-  "lesson": 9,
-  "hanzi": "楼",
-  "pinyin": "lóu",
-  "arabic": "مبنى",
-  "type": "word"
- },
- {
-  "id": 162,
-  "lesson": 9,
-  "hanzi": "绿",
-  "pinyin": "lǜ",
-  "arabic": "أخضر",
-  "type": "word"
- },
- {
-  "id": 163,
-  "lesson": 9,
-  "hanzi": "马",
-  "pinyin": "mǎ",
-  "arabic": "حصان",
-  "type": "word"
- },
- {
-  "id": 164,
-  "lesson": 9,
-  "hanzi": "马上",
-  "pinyin": "mǎshàng",
-  "arabic": "حالاً؛ فورًا؛ في الحال",
-  "type": "word"
- },
- {
-  "id": 165,
-  "lesson": 9,
-  "hanzi": "满意",
-  "pinyin": "mǎnyì",
-  "arabic": "يرضى",
-  "type": "word"
- },
- {
-  "id": 166,
-  "lesson": 9,
-  "hanzi": "帽子",
-  "pinyin": "màozi",
-  "arabic": "قبعة",
-  "type": "word"
- },
- {
-  "id": 167,
-  "lesson": 9,
-  "hanzi": "米",
-  "pinyin": "mǐ",
-  "arabic": "متر",
-  "type": "word"
- },
- {
-  "id": 168,
-  "lesson": 9,
-  "hanzi": "面包",
-  "pinyin": "miànbāo",
-  "arabic": "خبز",
-  "type": "word"
- },
- {
-  "id": 169,
-  "lesson": 9,
-  "hanzi": "面条",
-  "pinyin": "miàntiáo",
-  "arabic": "مكرونة",
-  "type": "word"
- },
- {
-  "id": 170,
-  "lesson": 9,
-  "hanzi": "明白",
-  "pinyin": "míngbai",
-  "arabic": "يفهم؛ واضح؛ سهل الفهم",
-  "type": "word"
- },
- {
-  "id": 171,
-  "lesson": 9,
-  "hanzi": "拿",
-  "pinyin": "ná",
-  "arabic": "يأخذ؛ يمسك",
-  "type": "word"
- },
- {
-  "id": 172,
-  "lesson": 9,
-  "hanzi": "奶奶",
-  "pinyin": "nǎinai",
-  "arabic": "الجدة من جهة الأب",
-  "type": "word"
- },
- {
-  "id": 173,
-  "lesson": 9,
-  "hanzi": "南",
-  "pinyin": "nán",
-  "arabic": "الجنوب",
-  "type": "word"
- },
- {
-  "id": 174,
-  "lesson": 9,
-  "hanzi": "难",
-  "pinyin": "nán",
-  "arabic": "صعب",
-  "type": "word"
- },
- {
-  "id": 175,
-  "lesson": 9,
-  "hanzi": "难过",
-  "pinyin": "nánguò",
-  "arabic": "يتألم قلبه؛ يقضي أوقات عصيبة",
-  "type": "word"
- },
- {
-  "id": 176,
-  "lesson": 9,
-  "hanzi": "年级",
-  "pinyin": "niánjí",
-  "arabic": "مرحلة دراسية، صفّ في المدرسة",
-  "type": "word"
- },
- {
-  "id": 177,
-  "lesson": 9,
-  "hanzi": "年轻",
-  "pinyin": "niánqīng",
-  "arabic": "في ريعان الشباب",
-  "type": "word"
- },
- {
-  "id": 178,
-  "lesson": 9,
-  "hanzi": "鸟",
-  "pinyin": "niǎo",
-  "arabic": "طائر",
-  "type": "word"
- },
- {
-  "id": 179,
-  "lesson": 9,
-  "hanzi": "努力",
-  "pinyin": "nǔlì",
-  "arabic": "مجتهد؛ مُجِد",
-  "type": "word"
- },
- {
-  "id": 180,
-  "lesson": 9,
-  "hanzi": "爬山",
-  "pinyin": "páshān",
-  "arabic": "يتسلق الجبال",
-  "type": "word"
- },
- {
-  "id": 181,
-  "lesson": 10,
-  "hanzi": "盘子",
-  "pinyin": "pánzi",
-  "arabic": "صحن؛ طبق؛ صينية",
-  "type": "word"
- },
- {
-  "id": 182,
-  "lesson": 10,
-  "hanzi": "胖",
-  "pinyin": "pàng",
-  "arabic": "سمين؛ بدين؛ يصبح سمينًا؛ يصبح بدينًا",
-  "type": "word"
- },
- {
-  "id": 183,
-  "lesson": 10,
-  "hanzi": "皮鞋",
-  "pinyin": "píxié",
-  "arabic": "حذاء جلدي",
-  "type": "word"
- },
- {
-  "id": 184,
-  "lesson": 10,
-  "hanzi": "啤酒",
-  "pinyin": "píjiǔ",
-  "arabic": "بيرة",
-  "type": "word"
- },
- {
-  "id": 185,
-  "lesson": 10,
-  "hanzi": "普通话",
-  "pinyin": "pǔtōnghuà",
-  "arabic": "بو تونغ هوا؛ الይ",
-  "type": "word"
- },
- {
-  "id": 186,
-  "lesson": 10,
-  "hanzi": "其实",
-  "pinyin": "qíshí",
-  "arabic": "في الواقع؛ حقيقة الأمر",
-  "type": "word"
- },
- {
-  "id": 187,
-  "lesson": 10,
-  "hanzi": "其他",
-  "pinyin": "qítā",
-  "arabic": "الآخرون",
-  "type": "word"
- },
- {
-  "id": 188,
-  "lesson": 10,
-  "hanzi": "奇怪",
-  "pinyin": "qíguài",
-  "arabic": "غريب؛ شاذ؛ غير معتاد",
-  "type": "word"
- },
- {
-  "id": 189,
-  "lesson": 10,
-  "hanzi": "骑",
-  "pinyin": "qí",
-  "arabic": "يركب دراجة؛ يمتطي ظهر حيوان",
-  "type": "word"
- },
- {
-  "id": 190,
-  "lesson": 10,
-  "hanzi": "起飞",
-  "pinyin": "qǐfēi",
-  "arabic": "تحلق؛ تقلع (الطائرة)",
-  "type": "word"
- },
- {
-  "id": 191,
-  "lesson": 10,
-  "hanzi": "清楚",
-  "pinyin": "qīngchu",
-  "arabic": "واضح؛ يفهم؛ يعرف",
-  "type": "word"
- },
- {
-  "id": 192,
-  "lesson": 10,
-  "hanzi": "秋",
-  "pinyin": "qiū",
-  "arabic": "الخريف",
-  "type": "word"
- },
- {
-  "id": 193,
-  "lesson": 10,
-  "hanzi": "裙子",
-  "pinyin": "qúnzi",
-  "arabic": "تنورة",
-  "type": "word"
- },
- {
-  "id": 194,
-  "lesson": 10,
-  "hanzi": "然后",
-  "pinyin": "ránhòu",
-  "arabic": "ثم؛ بعد ذلك",
-  "type": "word"
- },
- {
-  "id": 195,
-  "lesson": 10,
-  "hanzi": "热情",
-  "pinyin": "rèqíng",
-  "arabic": "حماسي، متحمس",
-  "type": "word"
- },
- {
-  "id": 196,
-  "lesson": 10,
-  "hanzi": "认为",
-  "pinyin": "rènwéi",
-  "arabic": "يعتقد؛ يرى",
-  "type": "word"
- },
- {
-  "id": 197,
-  "lesson": 10,
-  "hanzi": "认真",
-  "pinyin": "rènzhēn",
-  "arabic": "جاد؛ بجد",
-  "type": "word"
- },
- {
-  "id": 198,
-  "lesson": 10,
-  "hanzi": "容易",
-  "pinyin": "róngyì",
-  "arabic": "سهل",
-  "type": "word"
- },
- {
-  "id": 199,
-  "lesson": 10,
-  "hanzi": "如果",
-  "pinyin": "rúguǒ",
-  "arabic": "إذا؛ لو",
-  "type": "word"
- },
- {
-  "id": 200,
-  "lesson": 10,
-  "hanzi": "伞",
-  "pinyin": "sǎn",
-  "arabic": "مظلة",
-  "type": "word"
- },
- {
-  "id": 201,
-  "lesson": 11,
-  "hanzi": "上网",
-  "pinyin": "shàngwǎng",
-  "arabic": "الدخول على شبكة الإنترنت",
-  "type": "word"
- },
- {
-  "id": 202,
-  "lesson": 11,
-  "hanzi": "生气",
-  "pinyin": "shēng qì",
-  "arabic": "يغضب؛ يثور",
-  "type": "word"
- },
- {
-  "id": 203,
-  "lesson": 11,
-  "hanzi": "声音",
-  "pinyin": "shēngyīn",
-  "arabic": "صوت",
-  "type": "word"
- },
- {
-  "id": 204,
-  "lesson": 11,
-  "hanzi": "世界",
-  "pinyin": "shìjiè",
-  "arabic": "العالم؛ الدنيا",
-  "type": "word"
- },
- {
-  "id": 205,
-  "lesson": 11,
-  "hanzi": "试",
-  "pinyin": "shì",
-  "arabic": "يجرب",
-  "type": "word"
- },
- {
-  "id": 206,
-  "lesson": 11,
-  "hanzi": "瘦",
-  "pinyin": "shòu",
-  "arabic": "نحيف؛ رقيق؛ هزيل؛ رفيع؛ ًينحف؛ يصبح هزيلا",
-  "type": "word"
- },
- {
-  "id": 207,
-  "lesson": 11,
-  "hanzi": "叔叔",
-  "pinyin": "shūshu",
-  "arabic": "عم (لمناداة من هو أصغر من)",
-  "type": "word"
- },
- {
-  "id": 208,
-  "lesson": 11,
-  "hanzi": "舒服",
-  "pinyin": "shūfu",
-  "arabic": "الأب؛ مريح؛ مسرور",
-  "type": "word"
- },
- {
-  "id": 209,
-  "lesson": 11,
-  "hanzi": "树",
-  "pinyin": "shù",
-  "arabic": "شجرة",
-  "type": "word"
- },
- {
-  "id": 210,
-  "lesson": 11,
-  "hanzi": "数学",
-  "pinyin": "shùxué",
-  "arabic": "الرياضيات",
-  "type": "word"
- },
- {
-  "id": 211,
-  "lesson": 11,
-  "hanzi": "刷牙",
-  "pinyin": "shuāyá",
-  "arabic": "يفرش أسنانه",
-  "type": "word"
- },
- {
-  "id": 212,
-  "lesson": 11,
-  "hanzi": "双",
-  "pinyin": "shuāng",
-  "arabic": "زوج من...؛ زوجان",
-  "type": "word"
- },
- {
-  "id": 213,
-  "lesson": 11,
-  "hanzi": "水平",
-  "pinyin": "shuǐpíng",
-  "arabic": "مستوى",
-  "type": "word"
- },
- {
-  "id": 214,
-  "lesson": 11,
-  "hanzi": "司机",
-  "pinyin": "sījī",
-  "arabic": "سائق",
-  "type": "word"
- },
- {
-  "id": 215,
-  "lesson": 11,
-  "hanzi": "太阳",
-  "pinyin": "tàiyáng",
-  "arabic": "شمس",
-  "type": "word"
- },
- {
-  "id": 216,
-  "lesson": 11,
-  "hanzi": "特别",
-  "pinyin": "tèbié",
-  "arabic": "جدًا؛ خاصة؛ استثنائي؛ خصوصاً",
-  "type": "word"
- },
- {
-  "id": 217,
-  "lesson": 11,
-  "hanzi": "疼",
-  "pinyin": "téng",
-  "arabic": "لاسيما؛ يتألم",
-  "type": "word"
- },
- {
-  "id": 218,
-  "lesson": 11,
-  "hanzi": "提高",
-  "pinyin": "tígāo",
-  "arabic": "يرفع؛ يعزز؛ يحسن؛ التقدم؛ الزيادة؛ ارتفاع",
-  "type": "word"
- },
- {
-  "id": 219,
-  "lesson": 11,
-  "hanzi": "体育",
-  "pinyin": "tǐyù",
-  "arabic": "رياضة؛ أنشطة رياضية",
-  "type": "word"
- },
- {
-  "id": 220,
-  "lesson": 11,
-  "hanzi": "甜",
-  "pinyin": "tián",
-  "arabic": "حلو الطعم؛ لذيذ",
-  "type": "word"
- },
- {
-  "id": 221,
-  "lesson": 12,
-  "hanzi": "条",
-  "pinyin": "tiáo",
-  "arabic": "كلمة كمية لكل ما هو طويل؛ ونحيف",
-  "type": "word"
- },
- {
-  "id": 222,
-  "lesson": 12,
-  "hanzi": "同事",
-  "pinyin": "tóngshì",
-  "arabic": "زميل؛ رفيق",
-  "type": "word"
- },
- {
-  "id": 223,
-  "lesson": 12,
-  "hanzi": "同意",
-  "pinyin": "tóngyì",
-  "arabic": "يوافق",
-  "type": "word"
- },
- {
-  "id": 224,
-  "lesson": 12,
-  "hanzi": "头发",
-  "pinyin": "tóufa",
-  "arabic": "شعر الرأس",
-  "type": "word"
- },
- {
-  "id": 225,
-  "lesson": 12,
-  "hanzi": "突然",
-  "pinyin": "tūrán",
-  "arabic": "مفاجئ؛ غير متوقع؛ فجأة؛ بشكل غير متوقع",
-  "type": "word"
- },
- {
-  "id": 226,
-  "lesson": 12,
-  "hanzi": "图书馆",
-  "pinyin": "túshūguǎn",
-  "arabic": "مكتبة لمطالعة اللكتب",
-  "type": "word"
- },
- {
-  "id": 227,
-  "lesson": 12,
-  "hanzi": "腿",
-  "pinyin": "tuǐ",
-  "arabic": "رجل",
-  "type": "word"
- },
- {
-  "id": 228,
-  "lesson": 12,
-  "hanzi": "完成",
-  "pinyin": "wánchéng",
-  "arabic": "ينهي؛ ينجز؛ يحقق",
-  "type": "word"
- },
- {
-  "id": 229,
-  "lesson": 12,
-  "hanzi": "碗",
-  "pinyin": "wǎn",
-  "arabic": "سلطانية؛ زبدية؛ كلمة كمية لما يؤكل في السلطانيات",
-  "type": "word"
- },
- {
-  "id": 230,
-  "lesson": 12,
-  "hanzi": "万",
-  "pinyin": "wàn",
-  "arabic": "عشرة آلاف",
-  "type": "word"
- },
- {
-  "id": 231,
-  "lesson": 12,
-  "hanzi": "忘记",
-  "pinyin": "wàngjì",
-  "arabic": "ينسى",
-  "type": "word"
- },
- {
-  "id": 232,
-  "lesson": 12,
-  "hanzi": "为",
-  "pinyin": "wèi",
-  "arabic": "للكي؛ من أجل",
-  "type": "word"
- },
- {
-  "id": 233,
-  "lesson": 12,
-  "hanzi": "为了",
-  "pinyin": "wèile",
-  "arabic": "للكي؛ من أجل",
-  "type": "word"
- },
- {
-  "id": 234,
-  "lesson": 12,
-  "hanzi": "位",
-  "pinyin": "wèi",
-  "arabic": "كلمة كمية لعدد الأشخاص",
-  "type": "word"
- },
- {
-  "id": 235,
-  "lesson": 12,
-  "hanzi": "文化",
-  "pinyin": "wénhuà",
-  "arabic": "ثقافة",
-  "type": "word"
- },
- {
-  "id": 236,
-  "lesson": 12,
-  "hanzi": "西",
-  "pinyin": "xī",
-  "arabic": "الغرب",
-  "type": "word"
- },
- {
-  "id": 237,
-  "lesson": 12,
-  "hanzi": "习惯",
-  "pinyin": "xíguàn",
-  "arabic": "يعتاد على؛ يتكيف؛ عادات؛ تقاليد",
-  "type": "word"
- },
- {
-  "id": 238,
-  "lesson": 12,
-  "hanzi": "洗手间",
-  "pinyin": "xǐshǒujiān",
-  "arabic": "دورة مياة؛ حمام؛ تواليت",
-  "type": "word"
- },
- {
-  "id": 239,
-  "lesson": 12,
-  "hanzi": "洗澡",
-  "pinyin": "xǐzǎo",
-  "arabic": "يستحم",
-  "type": "word"
- },
- {
-  "id": 240,
-  "lesson": 12,
-  "hanzi": "夏",
-  "pinyin": "xià",
-  "arabic": "الصيف",
-  "type": "word"
- },
- {
-  "id": 241,
-  "lesson": 13,
-  "hanzi": "先",
-  "pinyin": "xiān",
-  "arabic": "أولًا",
-  "type": "word"
- },
- {
-  "id": 242,
-  "lesson": 13,
-  "hanzi": "相信",
-  "pinyin": "xiāngxìn",
-  "arabic": "يثق في؛ يؤمن",
-  "type": "word"
- },
- {
-  "id": 243,
-  "lesson": 13,
-  "hanzi": "香蕉",
-  "pinyin": "xiāngjiāo",
-  "arabic": "موز",
-  "type": "word"
- },
- {
-  "id": 244,
-  "lesson": 13,
-  "hanzi": "向",
-  "pinyin": "xiàng",
-  "arabic": "نحو؛ تجاه",
-  "type": "word"
- },
- {
-  "id": 245,
-  "lesson": 13,
-  "hanzi": "像",
-  "pinyin": "xiàng",
-  "arabic": "يشبه؛ مثل",
-  "type": "word"
- },
- {
-  "id": 246,
-  "lesson": 13,
-  "hanzi": "小心",
-  "pinyin": "xiǎoxīn",
-  "arabic": "ينتبه؛ يحذر؛ حَذِر",
-  "type": "word"
- },
- {
-  "id": 247,
-  "lesson": 13,
-  "hanzi": "校长",
-  "pinyin": "xiàozhǎng",
-  "arabic": "مدير المدرسة أو رئيس الجامعة",
-  "type": "word"
- },
- {
-  "id": 248,
-  "lesson": 13,
-  "hanzi": "新闻",
-  "pinyin": "xīnwén",
-  "arabic": "أخبار",
-  "type": "word"
- },
- {
-  "id": 249,
-  "lesson": 13,
-  "hanzi": "新鲜",
-  "pinyin": "xīnxiān",
-  "arabic": "طازج",
-  "type": "word"
- },
- {
-  "id": 250,
-  "lesson": 13,
-  "hanzi": "信用卡",
-  "pinyin": "xìnyòngkǎ",
-  "arabic": "بطاقة إئتمان",
-  "type": "word"
- },
- {
-  "id": 251,
-  "lesson": 13,
-  "hanzi": "行李箱",
-  "pinyin": "xínglixiāng",
-  "arabic": "حقائب؛ أمتعة",
-  "type": "word"
- },
- {
-  "id": 252,
-  "lesson": 13,
-  "hanzi": "熊猫",
-  "pinyin": "xióngmāo",
-  "arabic": "باندا؛ بندا",
-  "type": "word"
- },
- {
-  "id": 253,
-  "lesson": 13,
-  "hanzi": "需要",
-  "pinyin": "xūyào",
-  "arabic": "يحتاج؛ يريد",
-  "type": "word"
- },
- {
-  "id": 254,
-  "lesson": 13,
-  "hanzi": "选择",
-  "pinyin": "xuǎnzé",
-  "arabic": "يختار؛ ينتقي؛ اختيار؛ خيار",
-  "type": "word"
- },
- {
-  "id": 255,
-  "lesson": 13,
-  "hanzi": "要求",
-  "pinyin": "yāoqiú",
-  "arabic": "يطلب؛ يسأل؛ يطالب؛ طلب؛ سؤال",
-  "type": "word"
- },
- {
-  "id": 256,
-  "lesson": 13,
-  "hanzi": "爷爷",
-  "pinyin": "yéye",
-  "arabic": "الجد من جهة الأب؛ تستخدم",
-  "type": "word"
- },
- {
-  "id": 257,
-  "lesson": 13,
-  "hanzi": "一定",
-  "pinyin": "yídìng",
-  "arabic": "أيضاً لاحترام كبار السن؛ بالتأكيد؛ حتمًا",
-  "type": "word"
- },
- {
-  "id": 258,
-  "lesson": 13,
-  "hanzi": "一共",
-  "pinyin": "yígòng",
-  "arabic": "إجمالي",
-  "type": "word"
- },
- {
-  "id": 259,
-  "lesson": 13,
-  "hanzi": "一会儿",
-  "pinyin": "yíhuìr",
-  "arabic": "لحظة",
-  "type": "word"
- },
- {
-  "id": 260,
-  "lesson": 13,
-  "hanzi": "一样",
-  "pinyin": "yíyàng",
-  "arabic": "متماثل، نفسه",
-  "type": "word"
- },
- {
-  "id": 261,
-  "lesson": 14,
-  "hanzi": "一般",
-  "pinyin": "yìbān",
-  "arabic": "عادي؛ طبيعي",
-  "type": "word"
- },
- {
-  "id": 262,
-  "lesson": 14,
-  "hanzi": "一边",
-  "pinyin": "yìbiān",
-  "arabic": "تستخدم للدلالة على القيام بأكثر",
-  "type": "word"
- },
- {
-  "id": 263,
-  "lesson": 14,
-  "hanzi": "一直",
-  "pinyin": "yìzhí",
-  "arabic": "من فعل في وقت واحد؛ طوال الوقت",
-  "type": "word"
- },
- {
-  "id": 264,
-  "lesson": 14,
-  "hanzi": "以前",
-  "pinyin": "yǐqián",
-  "arabic": "من قبل؛ قبل ذلك؛ في وقت",
-  "type": "word"
- },
- {
-  "id": 265,
-  "lesson": 14,
-  "hanzi": "音乐",
-  "pinyin": "yīnyuè",
-  "arabic": "سابق؛ موسيقى",
-  "type": "word"
- },
- {
-  "id": 266,
-  "lesson": 14,
-  "hanzi": "银行",
-  "pinyin": "yínháng",
-  "arabic": "بنك",
-  "type": "word"
- },
- {
-  "id": 267,
-  "lesson": 14,
-  "hanzi": "饮料",
-  "pinyin": "yǐnliào",
-  "arabic": "مشروبات",
-  "type": "word"
- },
- {
-  "id": 268,
-  "lesson": 14,
-  "hanzi": "应该",
-  "pinyin": "yīnggāi",
-  "arabic": "يجب؛ ينبغي",
-  "type": "word"
- },
- {
-  "id": 269,
-  "lesson": 14,
-  "hanzi": "影响",
-  "pinyin": "yǐngxiǎng",
-  "arabic": "يؤثر في؛ أثر؛ تأثير",
-  "type": "word"
- },
- {
-  "id": 270,
-  "lesson": 14,
-  "hanzi": "用",
-  "pinyin": "yòng",
-  "arabic": "يستخدم",
-  "type": "word"
- },
- {
-  "id": 271,
-  "lesson": 14,
-  "hanzi": "游戏",
-  "pinyin": "yóuxì",
-  "arabic": "لعبة",
-  "type": "word"
- },
- {
-  "id": 272,
-  "lesson": 14,
-  "hanzi": "有名",
-  "pinyin": "yǒumíng",
-  "arabic": "مشهور",
-  "type": "word"
- },
- {
-  "id": 273,
-  "lesson": 14,
-  "hanzi": "又",
-  "pinyin": "yòu",
-  "arabic": "مرة أخرى",
-  "type": "word"
- },
- {
-  "id": 274,
-  "lesson": 14,
-  "hanzi": "遇到",
-  "pinyin": "yùdào",
-  "arabic": "يقابل",
-  "type": "word"
- },
- {
-  "id": 275,
-  "lesson": 14,
-  "hanzi": "元",
-  "pinyin": "yuán",
-  "arabic": "يوان؛ وحدة لይ؛ عملة الصينية",
-  "type": "word"
- },
- {
-  "id": 276,
-  "lesson": 14,
-  "hanzi": "愿意",
-  "pinyin": "yuànyì",
-  "arabic": "يريد؛ يأمل؛ يرجو",
-  "type": "word"
- },
- {
-  "id": 277,
-  "lesson": 14,
-  "hanzi": "月亮",
-  "pinyin": "yuèliang",
-  "arabic": "قمر",
-  "type": "word"
- },
- {
-  "id": 278,
-  "lesson": 14,
-  "hanzi": "越",
-  "pinyin": "yuè",
-  "arabic": "كلما...، كلما... (تستخدم للدلالة؛ على زيادة الدرجة مع تطور؛ الظروف)",
-  "type": "word"
- },
- {
-  "id": 279,
-  "lesson": 14,
-  "hanzi": "站",
-  "pinyin": "zhàn",
-  "arabic": "يقف؛ المسافة بين محطتين",
-  "type": "word"
- },
- {
-  "id": 280,
-  "lesson": 14,
-  "hanzi": "张",
-  "pinyin": "zhāng",
-  "arabic": "كلمة كمية للورق والسرير والفم؛ والوجه؛ يفتح",
-  "type": "word"
- },
- {
-  "id": 281,
-  "lesson": 15,
-  "hanzi": "照顾",
-  "pinyin": "zhàogù",
-  "arabic": "يهتم؛ يرعى؛ يعتني بل",
-  "type": "word"
- },
- {
-  "id": 282,
-  "lesson": 15,
-  "hanzi": "照片",
-  "pinyin": "zhàopiàn",
-  "arabic": "صورة فوتوغرافية",
-  "type": "word"
- },
- {
-  "id": 283,
-  "lesson": 15,
-  "hanzi": "照相机",
-  "pinyin": "zhàoxiàngjī",
-  "arabic": "كاميرا",
-  "type": "word"
- },
- {
-  "id": 284,
-  "lesson": 15,
-  "hanzi": "只",
-  "pinyin": "zhī",
-  "arabic": "كلمة كمية لزوج من الأشياء؛ المكونة من زوجين أو لبعض؛ الحيوانات أو الأدوات",
-  "type": "word"
- },
- {
-  "id": 285,
-  "lesson": 15,
-  "hanzi": "只",
-  "pinyin": "zhǐ",
-  "arabic": "فقط",
-  "type": "word"
- },
- {
-  "id": 286,
-  "lesson": 15,
-  "hanzi": "中间",
-  "pinyin": "zhōngjiān",
-  "arabic": "الوسط؛ المنتصف",
-  "type": "word"
- },
- {
-  "id": 287,
-  "lesson": 15,
-  "hanzi": "中文",
-  "pinyin": "Zhōngwén",
-  "arabic": "الይ؛ غة الصينية",
-  "type": "word"
- },
- {
-  "id": 288,
-  "lesson": 15,
-  "hanzi": "终于",
-  "pinyin": "zhōngyú",
-  "arabic": "أخيرًا؛ في النهاية",
-  "type": "word"
- },
- {
-  "id": 289,
-  "lesson": 15,
-  "hanzi": "种",
-  "pinyin": "zhǒng",
-  "arabic": "نوع؛ صنف؛ طراز",
-  "type": "word"
- },
- {
-  "id": 290,
-  "lesson": 15,
-  "hanzi": "重要",
-  "pinyin": "zhòngyào",
-  "arabic": "مهم",
-  "type": "word"
- },
- {
-  "id": 291,
-  "lesson": 15,
-  "hanzi": "周末",
-  "pinyin": "zhōumò",
-  "arabic": "نهاية الأسبوع",
-  "type": "word"
- },
- {
-  "id": 292,
-  "lesson": 15,
-  "hanzi": "主要",
-  "pinyin": "zhǔyào",
-  "arabic": "أساسي؛ رئيسي",
-  "type": "word"
- },
- {
-  "id": 293,
-  "lesson": 15,
-  "hanzi": "注意",
-  "pinyin": "zhùyì",
-  "arabic": "يولي اهتمامًا لل؛ ينتبه لل",
-  "type": "word"
- },
- {
-  "id": 294,
-  "lesson": 15,
-  "hanzi": "着急",
-  "pinyin": "zháojí",
-  "arabic": "يقلق؛ يشعر بالقلق",
-  "type": "word"
- },
- {
-  "id": 295,
-  "lesson": 15,
-  "hanzi": "自己",
-  "pinyin": "zìjǐ",
-  "arabic": "بنفسه",
-  "type": "word"
- },
- {
-  "id": 296,
-  "lesson": 15,
-  "hanzi": "总是",
-  "pinyin": "zǒngshì",
-  "arabic": "دائمًا",
-  "type": "word"
- },
- {
-  "id": 297,
-  "lesson": 15,
-  "hanzi": "嘴",
-  "pinyin": "zuǐ",
-  "arabic": "فم",
-  "type": "word"
- },
- {
-  "id": 298,
-  "lesson": 15,
-  "hanzi": "最近",
-  "pinyin": "zuìjìn",
-  "arabic": "مؤخرًا؛ في الآونة الأخيرة",
-  "type": "word"
- },
- {
-  "id": 299,
-  "lesson": 15,
-  "hanzi": "作业",
-  "pinyin": "zuòyè",
-  "arabic": "واجب منزلي",
-  "type": "word"
- },
- {
-  "id": 300,
-  "lesson": 15,
-  "hanzi": "作用",
-  "pinyin": "zuòyòng",
-  "arabic": "دور؛ أثر",
-  "type": "word"
- }
+  {
+    "id": 1,
+    "lesson": 1,
+    "hanzi": "阿姨",
+    "pinyin": "āyí",
+    "arabic": "عمة؛ خالة",
+    "type": "word"
+  },
+  {
+    "id": 2,
+    "lesson": 1,
+    "hanzi": "啊",
+    "pinyin": "a",
+    "arabic": "أداة للتعجب أو الشك أو التأكيد",
+    "type": "word"
+  },
+  {
+    "id": 3,
+    "lesson": 1,
+    "hanzi": "矮",
+    "pinyin": "ǎi",
+    "arabic": "قصير",
+    "type": "word"
+  },
+  {
+    "id": 4,
+    "lesson": 1,
+    "hanzi": "爱好",
+    "pinyin": "àihào",
+    "arabic": "هواية؛ اهتمام؛ يحب؛ يولع بـ",
+    "type": "word"
+  },
+  {
+    "id": 5,
+    "lesson": 1,
+    "hanzi": "安静",
+    "pinyin": "ānjìng",
+    "arabic": "هادئ؛ يهدأ؛ يلتزم الصمت",
+    "type": "word"
+  },
+  {
+    "id": 6,
+    "lesson": 1,
+    "hanzi": "把",
+    "pinyin": "bǎ",
+    "arabic": "أداة تسبق المفعول به لبيان كيفية معالجته؛ كلمة قياس لما له مقبض",
+    "type": "word"
+  },
+  {
+    "id": 7,
+    "lesson": 1,
+    "hanzi": "班",
+    "pinyin": "bān",
+    "arabic": "فصل",
+    "type": "word"
+  },
+  {
+    "id": 8,
+    "lesson": 1,
+    "hanzi": "搬",
+    "pinyin": "bān",
+    "arabic": "يحرك؛ يحمل",
+    "type": "word"
+  },
+  {
+    "id": 9,
+    "lesson": 1,
+    "hanzi": "办法",
+    "pinyin": "bànfǎ",
+    "arabic": "طريقة؛ وسيلة؛ أسلوب",
+    "type": "word"
+  },
+  {
+    "id": 10,
+    "lesson": 1,
+    "hanzi": "办公室",
+    "pinyin": "bàngōngshì",
+    "arabic": "مكتب؛ مقر؛ مركز",
+    "type": "word"
+  },
+  {
+    "id": 11,
+    "lesson": 1,
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "arabic": "نصف",
+    "type": "word"
+  },
+  {
+    "id": 12,
+    "lesson": 1,
+    "hanzi": "帮忙",
+    "pinyin": "bāngmáng",
+    "arabic": "يساعد؛ يقدم يد المساعدة",
+    "type": "word"
+  },
+  {
+    "id": 13,
+    "lesson": 1,
+    "hanzi": "包",
+    "pinyin": "bāo",
+    "arabic": "حقيبة شنطة",
+    "type": "word"
+  },
+  {
+    "id": 14,
+    "lesson": 1,
+    "hanzi": "饱",
+    "pinyin": "bǎo",
+    "arabic": "شبعان؛ ممتلئ البطن",
+    "type": "word"
+  },
+  {
+    "id": 15,
+    "lesson": 1,
+    "hanzi": "北方",
+    "pinyin": "běifāng",
+    "arabic": "الشَمَال",
+    "type": "word"
+  },
+  {
+    "id": 16,
+    "lesson": 1,
+    "hanzi": "被",
+    "pinyin": "bèi",
+    "arabic": "أداة للمبني للمجهول",
+    "type": "word"
+  },
+  {
+    "id": 17,
+    "lesson": 1,
+    "hanzi": "鼻子",
+    "pinyin": "bízi",
+    "arabic": "أنف",
+    "type": "word"
+  },
+  {
+    "id": 18,
+    "lesson": 1,
+    "hanzi": "比较",
+    "pinyin": "bǐjiào",
+    "arabic": "إلى حدٍ ما",
+    "type": "word"
+  },
+  {
+    "id": 19,
+    "lesson": 1,
+    "hanzi": "比赛",
+    "pinyin": "bǐsài",
+    "arabic": "مباراة؛ منافسة؛ ينافس؛ يباري",
+    "type": "word"
+  },
+  {
+    "id": 20,
+    "lesson": 1,
+    "hanzi": "笔记本",
+    "pinyin": "bǐjìběn",
+    "arabic": "مذكرة؛ مفكرة؛ لاب توب؛ كمبيوتر محمول",
+    "type": "word"
+  },
+  {
+    "id": 21,
+    "lesson": 2,
+    "hanzi": "必须",
+    "pinyin": "bìxū",
+    "arabic": "يجب؛ ينبغي؛ لا بد من",
+    "type": "word"
+  },
+  {
+    "id": 22,
+    "lesson": 2,
+    "hanzi": "变化",
+    "pinyin": "biànhuà",
+    "arabic": "تغيُر؛ اختلاف؛ يتغير؛ يختلف",
+    "type": "word"
+  },
+  {
+    "id": 23,
+    "lesson": 2,
+    "hanzi": "别人",
+    "pinyin": "biéren",
+    "arabic": "الآخرون",
+    "type": "word"
+  },
+  {
+    "id": 24,
+    "lesson": 2,
+    "hanzi": "宾馆",
+    "pinyin": "bīnguǎn",
+    "arabic": "فندق",
+    "type": "word"
+  },
+  {
+    "id": 25,
+    "lesson": 2,
+    "hanzi": "冰箱",
+    "pinyin": "bīngxiāng",
+    "arabic": "ثلاجة",
+    "type": "word"
+  },
+  {
+    "id": 26,
+    "lesson": 2,
+    "hanzi": "不但……而且……",
+    "pinyin": "búdàn… érqiě…",
+    "arabic": "ليس فقط… بل أيضًا",
+    "type": "word"
+  },
+  {
+    "id": 27,
+    "lesson": 2,
+    "hanzi": "才",
+    "pinyin": "cái",
+    "arabic": "تدل على تأخر حدوث الفعل؛ فقط (للدلالة على الشرط أو الحل الوحيد)",
+    "type": "word"
+  },
+  {
+    "id": 28,
+    "lesson": 2,
+    "hanzi": "菜单",
+    "pinyin": "càidān",
+    "arabic": "قائمة الطعام",
+    "type": "word"
+  },
+  {
+    "id": 29,
+    "lesson": 2,
+    "hanzi": "参加",
+    "pinyin": "cānjiā",
+    "arabic": "يشارك؛ يشترك في",
+    "type": "word"
+  },
+  {
+    "id": 30,
+    "lesson": 2,
+    "hanzi": "草",
+    "pinyin": "cǎo",
+    "arabic": "عشب",
+    "type": "word"
+  },
+  {
+    "id": 31,
+    "lesson": 2,
+    "hanzi": "层",
+    "pinyin": "céng",
+    "arabic": "طابق؛ دور؛ طبقة (كلمة قياس للأدوار والطبقات)",
+    "type": "word"
+  },
+  {
+    "id": 32,
+    "lesson": 2,
+    "hanzi": "差",
+    "pinyin": "chà",
+    "arabic": "سيء؛ رديء؛ ينقصه كذا؛ يعوزه كذا",
+    "type": "word"
+  },
+  {
+    "id": 33,
+    "lesson": 2,
+    "hanzi": "长",
+    "pinyin": "cháng",
+    "arabic": "طويل",
+    "type": "word"
+  },
+  {
+    "id": 34,
+    "lesson": 2,
+    "hanzi": "超市",
+    "pinyin": "chāoshì",
+    "arabic": "سوبر ماركت",
+    "type": "word"
+  },
+  {
+    "id": 35,
+    "lesson": 2,
+    "hanzi": "衬衫",
+    "pinyin": "chènshān",
+    "arabic": "قميص",
+    "type": "word"
+  },
+  {
+    "id": 36,
+    "lesson": 2,
+    "hanzi": "成绩",
+    "pinyin": "chéngjì",
+    "arabic": "نتيجة الامتحانات",
+    "type": "word"
+  },
+  {
+    "id": 37,
+    "lesson": 2,
+    "hanzi": "城市",
+    "pinyin": "chéngshì",
+    "arabic": "مدينة",
+    "type": "word"
+  },
+  {
+    "id": 38,
+    "lesson": 2,
+    "hanzi": "迟到",
+    "pinyin": "chídào",
+    "arabic": "يصل متأخرًا",
+    "type": "word"
+  },
+  {
+    "id": 39,
+    "lesson": 2,
+    "hanzi": "出现",
+    "pinyin": "chūxiàn",
+    "arabic": "يظهر، يحدث",
+    "type": "word"
+  },
+  {
+    "id": 40,
+    "lesson": 2,
+    "hanzi": "除了",
+    "pinyin": "chúle",
+    "arabic": "باستثناء؛ إلى جانب؛ بالإضافة إلى",
+    "type": "word"
+  },
+  {
+    "id": 41,
+    "lesson": 3,
+    "hanzi": "船",
+    "pinyin": "chuán",
+    "arabic": "مركب؛ قارب",
+    "type": "word"
+  },
+  {
+    "id": 42,
+    "lesson": 3,
+    "hanzi": "春",
+    "pinyin": "chūn",
+    "arabic": "الربيع",
+    "type": "word"
+  },
+  {
+    "id": 43,
+    "lesson": 3,
+    "hanzi": "词典",
+    "pinyin": "cídiǎn",
+    "arabic": "قاموس",
+    "type": "word"
+  },
+  {
+    "id": 44,
+    "lesson": 3,
+    "hanzi": "聪明",
+    "pinyin": "cōngming",
+    "arabic": "ذكي",
+    "type": "word"
+  },
+  {
+    "id": 45,
+    "lesson": 3,
+    "hanzi": "打扫",
+    "pinyin": "dǎsǎo",
+    "arabic": "يرتب؛ ينظف",
+    "type": "word"
+  },
+  {
+    "id": 46,
+    "lesson": 3,
+    "hanzi": "打算",
+    "pinyin": "dǎsuàn",
+    "arabic": "يخطط؛ يفكر؛ خطة",
+    "type": "word"
+  },
+  {
+    "id": 47,
+    "lesson": 3,
+    "hanzi": "带",
+    "pinyin": "dài",
+    "arabic": "يحمل؛ يأخذ؛ يحضر",
+    "type": "word"
+  },
+  {
+    "id": 48,
+    "lesson": 3,
+    "hanzi": "担心",
+    "pinyin": "dānxīn",
+    "arabic": "يقلق؛ يشعر بالقلق",
+    "type": "word"
+  },
+  {
+    "id": 49,
+    "lesson": 3,
+    "hanzi": "蛋糕",
+    "pinyin": "dàngāo",
+    "arabic": "كعكة؛ كيك",
+    "type": "word"
+  },
+  {
+    "id": 50,
+    "lesson": 3,
+    "hanzi": "当然",
+    "pinyin": "dāngrán",
+    "arabic": "طبعًا؛ بطبيعة الحال",
+    "type": "word"
+  },
+  {
+    "id": 51,
+    "lesson": 3,
+    "hanzi": "灯",
+    "pinyin": "dēng",
+    "arabic": "مصباح؛ لمبة",
+    "type": "word"
+  },
+  {
+    "id": 52,
+    "lesson": 3,
+    "hanzi": "地",
+    "pinyin": "de",
+    "arabic": "تستخدم بعد الحال للدلالة عليه",
+    "type": "word"
+  },
+  {
+    "id": 53,
+    "lesson": 3,
+    "hanzi": "地方",
+    "pinyin": "dìfang",
+    "arabic": "مكان",
+    "type": "word"
+  },
+  {
+    "id": 54,
+    "lesson": 3,
+    "hanzi": "地铁",
+    "pinyin": "dìtiě",
+    "arabic": "مترو الأنفاق",
+    "type": "word"
+  },
+  {
+    "id": 55,
+    "lesson": 3,
+    "hanzi": "地图",
+    "pinyin": "dìtú",
+    "arabic": "خريطة",
+    "type": "word"
+  },
+  {
+    "id": 56,
+    "lesson": 3,
+    "hanzi": "电梯",
+    "pinyin": "diàntī",
+    "arabic": "مصعد كهربائي",
+    "type": "word"
+  },
+  {
+    "id": 57,
+    "lesson": 3,
+    "hanzi": "电子邮件",
+    "pinyin": "diànzǐyóujiàn",
+    "arabic": "بريد إلكتروني",
+    "type": "word"
+  },
+  {
+    "id": 58,
+    "lesson": 3,
+    "hanzi": "东",
+    "pinyin": "dōng",
+    "arabic": "الشرق",
+    "type": "word"
+  },
+  {
+    "id": 59,
+    "lesson": 3,
+    "hanzi": "冬",
+    "pinyin": "dōng",
+    "arabic": "الشتاء",
+    "type": "word"
+  },
+  {
+    "id": 60,
+    "lesson": 3,
+    "hanzi": "动物园",
+    "pinyin": "dòngwùyuán",
+    "arabic": "حديقة الحيوانات",
+    "type": "word"
+  },
+  {
+    "id": 61,
+    "lesson": 4,
+    "hanzi": "短",
+    "pinyin": "duǎn",
+    "arabic": "قصير",
+    "type": "word"
+  },
+  {
+    "id": 62,
+    "lesson": 4,
+    "hanzi": "段",
+    "pinyin": "duàn",
+    "arabic": "فترة (من الزمان)؛ فقرة (من مقال)؛ مسافة",
+    "type": "word"
+  },
+  {
+    "id": 63,
+    "lesson": 4,
+    "hanzi": "锻炼",
+    "pinyin": "duànliàn",
+    "arabic": "يمارس التمارين الرياضية",
+    "type": "word"
+  },
+  {
+    "id": 64,
+    "lesson": 4,
+    "hanzi": "多么",
+    "pinyin": "duōme",
+    "arabic": "كم (تستخدم قبل الصفة للدلالة على التعجب)",
+    "type": "word"
+  },
+  {
+    "id": 65,
+    "lesson": 4,
+    "hanzi": "饿",
+    "pinyin": "è",
+    "arabic": "جائع",
+    "type": "word"
+  },
+  {
+    "id": 66,
+    "lesson": 4,
+    "hanzi": "耳朵",
+    "pinyin": "ěrduo",
+    "arabic": "أذن",
+    "type": "word"
+  },
+  {
+    "id": 67,
+    "lesson": 4,
+    "hanzi": "发",
+    "pinyin": "fā",
+    "arabic": "يرسل",
+    "type": "word"
+  },
+  {
+    "id": 68,
+    "lesson": 4,
+    "hanzi": "发烧",
+    "pinyin": "fāshāo",
+    "arabic": "يصاب بالحمى؛ ترتفع حرارته",
+    "type": "word"
+  },
+  {
+    "id": 69,
+    "lesson": 4,
+    "hanzi": "发现",
+    "pinyin": "fāxiàn",
+    "arabic": "يكتشف؛ يستكشف، يجد",
+    "type": "word"
+  },
+  {
+    "id": 70,
+    "lesson": 4,
+    "hanzi": "方便",
+    "pinyin": "fāngbiàn",
+    "arabic": "سهل",
+    "type": "word"
+  },
+  {
+    "id": 71,
+    "lesson": 4,
+    "hanzi": "放",
+    "pinyin": "fàng",
+    "arabic": "يضع",
+    "type": "word"
+  },
+  {
+    "id": 72,
+    "lesson": 4,
+    "hanzi": "放心",
+    "pinyin": "fàngxīn",
+    "arabic": "يطمئن؛ يرتاح باله",
+    "type": "word"
+  },
+  {
+    "id": 73,
+    "lesson": 4,
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "arabic": "دقيقة؛ درجة؛ علامة؛ ينقسم؛ ينفصل",
+    "type": "word"
+  },
+  {
+    "id": 74,
+    "lesson": 4,
+    "hanzi": "附近",
+    "pinyin": "fùjìn",
+    "arabic": "قريب؛ بالجوار؛ مجاور",
+    "type": "word"
+  },
+  {
+    "id": 75,
+    "lesson": 4,
+    "hanzi": "复习",
+    "pinyin": "fùxí",
+    "arabic": "يراجع",
+    "type": "word"
+  },
+  {
+    "id": 76,
+    "lesson": 4,
+    "hanzi": "干净",
+    "pinyin": "gānjìng",
+    "arabic": "نظيف",
+    "type": "word"
+  },
+  {
+    "id": 77,
+    "lesson": 4,
+    "hanzi": "感冒",
+    "pinyin": "gǎnmào",
+    "arabic": "يصاب بالبرد",
+    "type": "word"
+  },
+  {
+    "id": 78,
+    "lesson": 4,
+    "hanzi": "感兴趣",
+    "pinyin": "gǎnxìngqù",
+    "arabic": "يهتم بـ؛ يشعر بالاهتمام تجاه",
+    "type": "word"
+  },
+  {
+    "id": 79,
+    "lesson": 4,
+    "hanzi": "刚才",
+    "pinyin": "gāngcái",
+    "arabic": "منذ لحظات؛ قبل لحظات؛ الآن",
+    "type": "word"
+  },
+  {
+    "id": 80,
+    "lesson": 4,
+    "hanzi": "个子",
+    "pinyin": "gèzi",
+    "arabic": "قامة",
+    "type": "word"
+  },
+  {
+    "id": 81,
+    "lesson": 5,
+    "hanzi": "根据",
+    "pinyin": "gēnjù",
+    "arabic": "طبقًا لـ؛ وفقًا لـ؛ أساس",
+    "type": "word"
+  },
+  {
+    "id": 82,
+    "lesson": 5,
+    "hanzi": "跟",
+    "pinyin": "gēn",
+    "arabic": "يرافق؛ يلاحق؛ مع",
+    "type": "word"
+  },
+  {
+    "id": 83,
+    "lesson": 5,
+    "hanzi": "更",
+    "pinyin": "gèng",
+    "arabic": "أكثر (صيغة تفضيل)",
+    "type": "word"
+  },
+  {
+    "id": 84,
+    "lesson": 5,
+    "hanzi": "公斤",
+    "pinyin": "gōngjīn",
+    "arabic": "كيلو جرام",
+    "type": "word"
+  },
+  {
+    "id": 85,
+    "lesson": 5,
+    "hanzi": "公园",
+    "pinyin": "gōngyuán",
+    "arabic": "حديقة؛ منتزه",
+    "type": "word"
+  },
+  {
+    "id": 86,
+    "lesson": 5,
+    "hanzi": "故事",
+    "pinyin": "gùshi",
+    "arabic": "قصة",
+    "type": "word"
+  },
+  {
+    "id": 87,
+    "lesson": 5,
+    "hanzi": "刮风",
+    "pinyin": "guāfēng",
+    "arabic": "هبوب الرياح",
+    "type": "word"
+  },
+  {
+    "id": 88,
+    "lesson": 5,
+    "hanzi": "关",
+    "pinyin": "guān",
+    "arabic": "يغلق،يطفئ (مصباحا)",
+    "type": "word"
+  },
+  {
+    "id": 89,
+    "lesson": 5,
+    "hanzi": "关系",
+    "pinyin": "guānxì",
+    "arabic": "علاقة",
+    "type": "word"
+  },
+  {
+    "id": 90,
+    "lesson": 5,
+    "hanzi": "关心",
+    "pinyin": "guānxīn",
+    "arabic": "يهتم بـ؛ اهتمام؛ رعاية",
+    "type": "word"
+  },
+  {
+    "id": 91,
+    "lesson": 5,
+    "hanzi": "关于",
+    "pinyin": "guānyú",
+    "arabic": "حول؛ يتعلق بـ؛ بخصوص",
+    "type": "word"
+  },
+  {
+    "id": 92,
+    "lesson": 5,
+    "hanzi": "国家",
+    "pinyin": "guójiā",
+    "arabic": "دولة",
+    "type": "word"
+  },
+  {
+    "id": 93,
+    "lesson": 5,
+    "hanzi": "过",
+    "pinyin": "guò",
+    "arabic": "يمرّ؛ يقضي (وقتًا)",
+    "type": "word"
+  },
+  {
+    "id": 94,
+    "lesson": 5,
+    "hanzi": "过去",
+    "pinyin": "guòqù",
+    "arabic": "الماضي؛ يمرّ",
+    "type": "word"
+  },
+  {
+    "id": 95,
+    "lesson": 5,
+    "hanzi": "还是",
+    "pinyin": "háishì",
+    "arabic": "ما زال؛ من الأفضل؛ أو (لعرض خيارات)",
+    "type": "word"
+  },
+  {
+    "id": 96,
+    "lesson": 5,
+    "hanzi": "害怕",
+    "pinyin": "hàipà",
+    "arabic": "يخاف",
+    "type": "word"
+  },
+  {
+    "id": 97,
+    "lesson": 5,
+    "hanzi": "航班",
+    "pinyin": "hángbān",
+    "arabic": "رقم الرحلة (لطائرة أو مركب)",
+    "type": "word"
+  },
+  {
+    "id": 98,
+    "lesson": 5,
+    "hanzi": "黑板",
+    "pinyin": "hēibǎn",
+    "arabic": "سبورة",
+    "type": "word"
+  },
+  {
+    "id": 99,
+    "lesson": 5,
+    "hanzi": "后来",
+    "pinyin": "hòulái",
+    "arabic": "في وقت لاحق؛ بعد ذلك",
+    "type": "word"
+  },
+  {
+    "id": 100,
+    "lesson": 5,
+    "hanzi": "护照",
+    "pinyin": "hùzhào",
+    "arabic": "جواز السفر",
+    "type": "word"
+  },
+  {
+    "id": 101,
+    "lesson": 6,
+    "hanzi": "花",
+    "pinyin": "huā",
+    "arabic": "ينفق (مالًا)؛ يقضي (وقتًا)",
+    "type": "word"
+  },
+  {
+    "id": 102,
+    "lesson": 6,
+    "hanzi": "花",
+    "pinyin": "huā",
+    "arabic": "زهور",
+    "type": "word"
+  },
+  {
+    "id": 103,
+    "lesson": 6,
+    "hanzi": "画",
+    "pinyin": "huà",
+    "arabic": "يرسم؛ لوحة؛ الرسم",
+    "type": "word"
+  },
+  {
+    "id": 104,
+    "lesson": 6,
+    "hanzi": "坏",
+    "pinyin": "huài",
+    "arabic": "فاسد",
+    "type": "word"
+  },
+  {
+    "id": 105,
+    "lesson": 6,
+    "hanzi": "还",
+    "pinyin": "huán",
+    "arabic": "يُعيد؛ يرجّع (الشيء)",
+    "type": "word"
+  },
+  {
+    "id": 106,
+    "lesson": 6,
+    "hanzi": "环境",
+    "pinyin": "huánjìng",
+    "arabic": "البيئة؛ الحالة؛ الظروف",
+    "type": "word"
+  },
+  {
+    "id": 107,
+    "lesson": 6,
+    "hanzi": "换",
+    "pinyin": "huàn",
+    "arabic": "يبدل؛ يصرف الأموال",
+    "type": "word"
+  },
+  {
+    "id": 108,
+    "lesson": 6,
+    "hanzi": "黄河",
+    "pinyin": "Huánghé",
+    "arabic": "النهر الأصفر",
+    "type": "word"
+  },
+  {
+    "id": 109,
+    "lesson": 6,
+    "hanzi": "会议",
+    "pinyin": "huìyì",
+    "arabic": "اجتماع",
+    "type": "word"
+  },
+  {
+    "id": 110,
+    "lesson": 6,
+    "hanzi": "或者",
+    "pinyin": "huòzhě",
+    "arabic": "أو",
+    "type": "word"
+  },
+  {
+    "id": 111,
+    "lesson": 6,
+    "hanzi": "几乎",
+    "pinyin": "jīhū",
+    "arabic": "تقريبًا؛ ما يقرب من",
+    "type": "word"
+  },
+  {
+    "id": 112,
+    "lesson": 6,
+    "hanzi": "机会",
+    "pinyin": "jīhuì",
+    "arabic": "فرصة",
+    "type": "word"
+  },
+  {
+    "id": 113,
+    "lesson": 6,
+    "hanzi": "极",
+    "pinyin": "jí",
+    "arabic": "للغاية؛ إلى أقصى حد",
+    "type": "word"
+  },
+  {
+    "id": 114,
+    "lesson": 6,
+    "hanzi": "记得",
+    "pinyin": "jìde",
+    "arabic": "يتذكر",
+    "type": "word"
+  },
+  {
+    "id": 115,
+    "lesson": 6,
+    "hanzi": "季节",
+    "pinyin": "jìjié",
+    "arabic": "فصل؛ موسم",
+    "type": "word"
+  },
+  {
+    "id": 116,
+    "lesson": 6,
+    "hanzi": "检查",
+    "pinyin": "jiǎnchá",
+    "arabic": "يفحص؛ يختبر؛ يتفقد",
+    "type": "word"
+  },
+  {
+    "id": 117,
+    "lesson": 6,
+    "hanzi": "简单",
+    "pinyin": "jiǎndān",
+    "arabic": "بسيط",
+    "type": "word"
+  },
+  {
+    "id": 118,
+    "lesson": 6,
+    "hanzi": "见面",
+    "pinyin": "jiànmiàn",
+    "arabic": "يقابل",
+    "type": "word"
+  },
+  {
+    "id": 119,
+    "lesson": 6,
+    "hanzi": "健康",
+    "pinyin": "jiànkāng",
+    "arabic": "صحيح البدن؛ معافى",
+    "type": "word"
+  },
+  {
+    "id": 120,
+    "lesson": 6,
+    "hanzi": "讲",
+    "pinyin": "jiǎng",
+    "arabic": "يحكي",
+    "type": "word"
+  },
+  {
+    "id": 121,
+    "lesson": 7,
+    "hanzi": "降落",
+    "pinyin": "jiàngluò",
+    "arabic": "يهبط؛ ينحدر",
+    "type": "word"
+  },
+  {
+    "id": 122,
+    "lesson": 7,
+    "hanzi": "角",
+    "pinyin": "jiǎo",
+    "arabic": "عُشر اليوان الصيني",
+    "type": "word"
+  },
+  {
+    "id": 123,
+    "lesson": 7,
+    "hanzi": "脚",
+    "pinyin": "jiǎo",
+    "arabic": "قدم",
+    "type": "word"
+  },
+  {
+    "id": 124,
+    "lesson": 7,
+    "hanzi": "教",
+    "pinyin": "jiāo",
+    "arabic": "يدرِس؛ يعلم",
+    "type": "word"
+  },
+  {
+    "id": 125,
+    "lesson": 7,
+    "hanzi": "接",
+    "pinyin": "jiē",
+    "arabic": "يستلم؛ يتلقى؛ يستمر",
+    "type": "word"
+  },
+  {
+    "id": 126,
+    "lesson": 7,
+    "hanzi": "街道",
+    "pinyin": "jiēdào",
+    "arabic": "شارع",
+    "type": "word"
+  },
+  {
+    "id": 127,
+    "lesson": 7,
+    "hanzi": "节目",
+    "pinyin": "jiémù",
+    "arabic": "برنامج؛ عرض؛ تمثيل",
+    "type": "word"
+  },
+  {
+    "id": 128,
+    "lesson": 7,
+    "hanzi": "节日",
+    "pinyin": "jiérì",
+    "arabic": "عيد",
+    "type": "word"
+  },
+  {
+    "id": 129,
+    "lesson": 7,
+    "hanzi": "结婚",
+    "pinyin": "jiéhūn",
+    "arabic": "يتزوج",
+    "type": "word"
+  },
+  {
+    "id": 130,
+    "lesson": 7,
+    "hanzi": "结束",
+    "pinyin": "jiéshù",
+    "arabic": "ينهي",
+    "type": "word"
+  },
+  {
+    "id": 131,
+    "lesson": 7,
+    "hanzi": "解决",
+    "pinyin": "jiějué",
+    "arabic": "يحل مشكلة؛ يعالج قضية",
+    "type": "word"
+  },
+  {
+    "id": 132,
+    "lesson": 7,
+    "hanzi": "借",
+    "pinyin": "jiè",
+    "arabic": "يقترض؛ يُقرض؛ يستعير",
+    "type": "word"
+  },
+  {
+    "id": 133,
+    "lesson": 7,
+    "hanzi": "经常",
+    "pinyin": "jīngcháng",
+    "arabic": "غالبًا",
+    "type": "word"
+  },
+  {
+    "id": 134,
+    "lesson": 7,
+    "hanzi": "经过",
+    "pinyin": "jīngguò",
+    "arabic": "يمرّ بـ؛ يعبر؛ من خلال",
+    "type": "word"
+  },
+  {
+    "id": 135,
+    "lesson": 7,
+    "hanzi": "经理",
+    "pinyin": "jīnglǐ",
+    "arabic": "مدير",
+    "type": "word"
+  },
+  {
+    "id": 136,
+    "lesson": 7,
+    "hanzi": "久",
+    "pinyin": "jiǔ",
+    "arabic": "مدة طويلة",
+    "type": "word"
+  },
+  {
+    "id": 137,
+    "lesson": 7,
+    "hanzi": "旧",
+    "pinyin": "jiù",
+    "arabic": "قديم؛ بالٍ",
+    "type": "word"
+  },
+  {
+    "id": 138,
+    "lesson": 7,
+    "hanzi": "句子",
+    "pinyin": "jùzi",
+    "arabic": "جملة",
+    "type": "word"
+  },
+  {
+    "id": 139,
+    "lesson": 7,
+    "hanzi": "决定",
+    "pinyin": "juédìng",
+    "arabic": "يقرر؛ قرار",
+    "type": "word"
+  },
+  {
+    "id": 140,
+    "lesson": 7,
+    "hanzi": "可爱",
+    "pinyin": "kě’ài",
+    "arabic": "محبوب؛ لطيف",
+    "type": "word"
+  },
+  {
+    "id": 141,
+    "lesson": 8,
+    "hanzi": "渴",
+    "pinyin": "kě",
+    "arabic": "عطشان",
+    "type": "word"
+  },
+  {
+    "id": 142,
+    "lesson": 8,
+    "hanzi": "刻",
+    "pinyin": "kè",
+    "arabic": "ربع ساعة (15 دقيقة)",
+    "type": "word"
+  },
+  {
+    "id": 143,
+    "lesson": 8,
+    "hanzi": "客人",
+    "pinyin": "kèrén",
+    "arabic": "ضيف",
+    "type": "word"
+  },
+  {
+    "id": 144,
+    "lesson": 8,
+    "hanzi": "空调",
+    "pinyin": "kōngtiáo",
+    "arabic": "مكيف الهواء",
+    "type": "word"
+  },
+  {
+    "id": 145,
+    "lesson": 8,
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "arabic": "فم؛ كلمة قياس لأفراد الأسرة أو بعض الحيوانات",
+    "type": "word"
+  },
+  {
+    "id": 146,
+    "lesson": 8,
+    "hanzi": "哭",
+    "pinyin": "kū",
+    "arabic": "يبكي",
+    "type": "word"
+  },
+  {
+    "id": 147,
+    "lesson": 8,
+    "hanzi": "裤子",
+    "pinyin": "kùzi",
+    "arabic": "بنطلون؛ سروال",
+    "type": "word"
+  },
+  {
+    "id": 148,
+    "lesson": 8,
+    "hanzi": "筷子",
+    "pinyin": "kuàizi",
+    "arabic": "عصا الطعام، العودان",
+    "type": "word"
+  },
+  {
+    "id": 149,
+    "lesson": 8,
+    "hanzi": "蓝",
+    "pinyin": "lán",
+    "arabic": "أزرق",
+    "type": "word"
+  },
+  {
+    "id": 150,
+    "lesson": 8,
+    "hanzi": "老",
+    "pinyin": "lǎo",
+    "arabic": "كبير في السن؛ مسن",
+    "type": "word"
+  },
+  {
+    "id": 151,
+    "lesson": 8,
+    "hanzi": "离开",
+    "pinyin": "líkāi",
+    "arabic": "يغادر؛ يترك المكان",
+    "type": "word"
+  },
+  {
+    "id": 152,
+    "lesson": 8,
+    "hanzi": "礼物",
+    "pinyin": "lǐwù",
+    "arabic": "هدية",
+    "type": "word"
+  },
+  {
+    "id": 153,
+    "lesson": 8,
+    "hanzi": "历史",
+    "pinyin": "lìshǐ",
+    "arabic": "التاريخ",
+    "type": "word"
+  },
+  {
+    "id": 154,
+    "lesson": 8,
+    "hanzi": "脸",
+    "pinyin": "liǎn",
+    "arabic": "وجه",
+    "type": "word"
+  },
+  {
+    "id": 155,
+    "lesson": 8,
+    "hanzi": "练习",
+    "pinyin": "liànxí",
+    "arabic": "يتدرب؛ تمرينات؛ تدريبات (في الدراسة)",
+    "type": "word"
+  },
+  {
+    "id": 156,
+    "lesson": 8,
+    "hanzi": "辆",
+    "pinyin": "liàng",
+    "arabic": "كلمة قياس للسيارات والمركبات",
+    "type": "word"
+  },
+  {
+    "id": 157,
+    "lesson": 8,
+    "hanzi": "聊天",
+    "pinyin": "liáotiān",
+    "arabic": "يدردش؛ يتحدث",
+    "type": "word"
+  },
+  {
+    "id": 158,
+    "lesson": 8,
+    "hanzi": "了解",
+    "pinyin": "liǎojiě",
+    "arabic": "يفهم؛ يدرك؛ يعرف",
+    "type": "word"
+  },
+  {
+    "id": 159,
+    "lesson": 8,
+    "hanzi": "邻居",
+    "pinyin": "línjū",
+    "arabic": "جيران",
+    "type": "word"
+  },
+  {
+    "id": 160,
+    "lesson": 8,
+    "hanzi": "留学",
+    "pinyin": "liúxué",
+    "arabic": "يدرس بالخارج",
+    "type": "word"
+  },
+  {
+    "id": 161,
+    "lesson": 9,
+    "hanzi": "楼",
+    "pinyin": "lóu",
+    "arabic": "مبنى",
+    "type": "word"
+  },
+  {
+    "id": 162,
+    "lesson": 9,
+    "hanzi": "绿",
+    "pinyin": "lǜ",
+    "arabic": "أخضر",
+    "type": "word"
+  },
+  {
+    "id": 163,
+    "lesson": 9,
+    "hanzi": "马",
+    "pinyin": "mǎ",
+    "arabic": "حصان",
+    "type": "word"
+  },
+  {
+    "id": 164,
+    "lesson": 9,
+    "hanzi": "马上",
+    "pinyin": "mǎshàng",
+    "arabic": "حالاً؛ فورًا؛ في الحال",
+    "type": "word"
+  },
+  {
+    "id": 165,
+    "lesson": 9,
+    "hanzi": "满意",
+    "pinyin": "mǎnyì",
+    "arabic": "يرضى",
+    "type": "word"
+  },
+  {
+    "id": 166,
+    "lesson": 9,
+    "hanzi": "帽子",
+    "pinyin": "màozi",
+    "arabic": "قبعة",
+    "type": "word"
+  },
+  {
+    "id": 167,
+    "lesson": 9,
+    "hanzi": "米",
+    "pinyin": "mǐ",
+    "arabic": "متر",
+    "type": "word"
+  },
+  {
+    "id": 168,
+    "lesson": 9,
+    "hanzi": "面包",
+    "pinyin": "miànbāo",
+    "arabic": "خبز",
+    "type": "word"
+  },
+  {
+    "id": 169,
+    "lesson": 9,
+    "hanzi": "面条",
+    "pinyin": "miàntiáo",
+    "arabic": "مكرونة",
+    "type": "word"
+  },
+  {
+    "id": 170,
+    "lesson": 9,
+    "hanzi": "明白",
+    "pinyin": "míngbai",
+    "arabic": "يفهم؛ واضح؛ سهل الفهم",
+    "type": "word"
+  },
+  {
+    "id": 171,
+    "lesson": 9,
+    "hanzi": "拿",
+    "pinyin": "ná",
+    "arabic": "يأخذ؛ يمسك",
+    "type": "word"
+  },
+  {
+    "id": 172,
+    "lesson": 9,
+    "hanzi": "奶奶",
+    "pinyin": "nǎinai",
+    "arabic": "الجدة من جهة الأب",
+    "type": "word"
+  },
+  {
+    "id": 173,
+    "lesson": 9,
+    "hanzi": "南",
+    "pinyin": "nán",
+    "arabic": "الجنوب",
+    "type": "word"
+  },
+  {
+    "id": 174,
+    "lesson": 9,
+    "hanzi": "难",
+    "pinyin": "nán",
+    "arabic": "صعب",
+    "type": "word"
+  },
+  {
+    "id": 175,
+    "lesson": 9,
+    "hanzi": "难过",
+    "pinyin": "nánguò",
+    "arabic": "يتألم قلبه؛ يقضي أوقات عصيبة",
+    "type": "word"
+  },
+  {
+    "id": 176,
+    "lesson": 9,
+    "hanzi": "年级",
+    "pinyin": "niánjí",
+    "arabic": "مرحلة دراسية، صفّ في المدرسة",
+    "type": "word"
+  },
+  {
+    "id": 177,
+    "lesson": 9,
+    "hanzi": "年轻",
+    "pinyin": "niánqīng",
+    "arabic": "في ريعان الشباب",
+    "type": "word"
+  },
+  {
+    "id": 178,
+    "lesson": 9,
+    "hanzi": "鸟",
+    "pinyin": "niǎo",
+    "arabic": "طائر",
+    "type": "word"
+  },
+  {
+    "id": 179,
+    "lesson": 9,
+    "hanzi": "努力",
+    "pinyin": "nǔlì",
+    "arabic": "مجتهد؛ مُجِد",
+    "type": "word"
+  },
+  {
+    "id": 180,
+    "lesson": 9,
+    "hanzi": "爬山",
+    "pinyin": "páshān",
+    "arabic": "يتسلق الجبال",
+    "type": "word"
+  },
+  {
+    "id": 181,
+    "lesson": 10,
+    "hanzi": "盘子",
+    "pinyin": "pánzi",
+    "arabic": "صحن؛ طبق؛ صينية",
+    "type": "word"
+  },
+  {
+    "id": 182,
+    "lesson": 10,
+    "hanzi": "胖",
+    "pinyin": "pàng",
+    "arabic": "سمين؛ بدين؛ يصبح سمينًا؛ يصبح بدينًا",
+    "type": "word"
+  },
+  {
+    "id": 183,
+    "lesson": 10,
+    "hanzi": "皮鞋",
+    "pinyin": "píxié",
+    "arabic": "حذاء جلدي",
+    "type": "word"
+  },
+  {
+    "id": 184,
+    "lesson": 10,
+    "hanzi": "啤酒",
+    "pinyin": "píjiǔ",
+    "arabic": "بيرة",
+    "type": "word"
+  },
+  {
+    "id": 185,
+    "lesson": 10,
+    "hanzi": "普通话",
+    "pinyin": "pǔtōnghuà",
+    "arabic": "اللغة الصينية الفصحى (بوتونغهوا)",
+    "type": "word"
+  },
+  {
+    "id": 186,
+    "lesson": 10,
+    "hanzi": "其实",
+    "pinyin": "qíshí",
+    "arabic": "في الواقع؛ حقيقة الأمر",
+    "type": "word"
+  },
+  {
+    "id": 187,
+    "lesson": 10,
+    "hanzi": "其他",
+    "pinyin": "qítā",
+    "arabic": "الآخرون",
+    "type": "word"
+  },
+  {
+    "id": 188,
+    "lesson": 10,
+    "hanzi": "奇怪",
+    "pinyin": "qíguài",
+    "arabic": "غريب؛ شاذ؛ غير معتاد",
+    "type": "word"
+  },
+  {
+    "id": 189,
+    "lesson": 10,
+    "hanzi": "骑",
+    "pinyin": "qí",
+    "arabic": "يركب دراجة؛ يمتطي ظهر حيوان",
+    "type": "word"
+  },
+  {
+    "id": 190,
+    "lesson": 10,
+    "hanzi": "起飞",
+    "pinyin": "qǐfēi",
+    "arabic": "تحلق؛ تقلع (الطائرة)",
+    "type": "word"
+  },
+  {
+    "id": 191,
+    "lesson": 10,
+    "hanzi": "清楚",
+    "pinyin": "qīngchu",
+    "arabic": "واضح؛ يفهم؛ يعرف",
+    "type": "word"
+  },
+  {
+    "id": 192,
+    "lesson": 10,
+    "hanzi": "秋",
+    "pinyin": "qiū",
+    "arabic": "الخريف",
+    "type": "word"
+  },
+  {
+    "id": 193,
+    "lesson": 10,
+    "hanzi": "裙子",
+    "pinyin": "qúnzi",
+    "arabic": "تنورة",
+    "type": "word"
+  },
+  {
+    "id": 194,
+    "lesson": 10,
+    "hanzi": "然后",
+    "pinyin": "ránhòu",
+    "arabic": "ثم؛ بعد ذلك",
+    "type": "word"
+  },
+  {
+    "id": 195,
+    "lesson": 10,
+    "hanzi": "热情",
+    "pinyin": "rèqíng",
+    "arabic": "حماسي، متحمس",
+    "type": "word"
+  },
+  {
+    "id": 196,
+    "lesson": 10,
+    "hanzi": "认为",
+    "pinyin": "rènwéi",
+    "arabic": "يعتقد؛ يرى",
+    "type": "word"
+  },
+  {
+    "id": 197,
+    "lesson": 10,
+    "hanzi": "认真",
+    "pinyin": "rènzhēn",
+    "arabic": "جاد؛ بجد",
+    "type": "word"
+  },
+  {
+    "id": 198,
+    "lesson": 10,
+    "hanzi": "容易",
+    "pinyin": "róngyì",
+    "arabic": "سهل",
+    "type": "word"
+  },
+  {
+    "id": 199,
+    "lesson": 10,
+    "hanzi": "如果",
+    "pinyin": "rúguǒ",
+    "arabic": "إذا؛ لو",
+    "type": "word"
+  },
+  {
+    "id": 200,
+    "lesson": 10,
+    "hanzi": "伞",
+    "pinyin": "sǎn",
+    "arabic": "مظلة",
+    "type": "word"
+  },
+  {
+    "id": 201,
+    "lesson": 11,
+    "hanzi": "上网",
+    "pinyin": "shàngwǎng",
+    "arabic": "الدخول على شبكة الإنترنت",
+    "type": "word"
+  },
+  {
+    "id": 202,
+    "lesson": 11,
+    "hanzi": "生气",
+    "pinyin": "shēng qì",
+    "arabic": "يغضب؛ يثور",
+    "type": "word"
+  },
+  {
+    "id": 203,
+    "lesson": 11,
+    "hanzi": "声音",
+    "pinyin": "shēngyīn",
+    "arabic": "صوت",
+    "type": "word"
+  },
+  {
+    "id": 204,
+    "lesson": 11,
+    "hanzi": "世界",
+    "pinyin": "shìjiè",
+    "arabic": "العالم؛ الدنيا",
+    "type": "word"
+  },
+  {
+    "id": 205,
+    "lesson": 11,
+    "hanzi": "试",
+    "pinyin": "shì",
+    "arabic": "يجرب",
+    "type": "word"
+  },
+  {
+    "id": 206,
+    "lesson": 11,
+    "hanzi": "瘦",
+    "pinyin": "shòu",
+    "arabic": "نحيف؛ رفيع؛ ينحف",
+    "type": "word"
+  },
+  {
+    "id": 207,
+    "lesson": 11,
+    "hanzi": "叔叔",
+    "pinyin": "shūshu",
+    "arabic": "عم (أو لمناداة رجل أصغر من الأب)",
+    "type": "word"
+  },
+  {
+    "id": 208,
+    "lesson": 11,
+    "hanzi": "舒服",
+    "pinyin": "shūfu",
+    "arabic": "مريح؛ يشعر بالراحة",
+    "type": "word"
+  },
+  {
+    "id": 209,
+    "lesson": 11,
+    "hanzi": "树",
+    "pinyin": "shù",
+    "arabic": "شجرة",
+    "type": "word"
+  },
+  {
+    "id": 210,
+    "lesson": 11,
+    "hanzi": "数学",
+    "pinyin": "shùxué",
+    "arabic": "الرياضيات",
+    "type": "word"
+  },
+  {
+    "id": 211,
+    "lesson": 11,
+    "hanzi": "刷牙",
+    "pinyin": "shuāyá",
+    "arabic": "يفرش أسنانه",
+    "type": "word"
+  },
+  {
+    "id": 212,
+    "lesson": 11,
+    "hanzi": "双",
+    "pinyin": "shuāng",
+    "arabic": "زوج من...؛ زوجان",
+    "type": "word"
+  },
+  {
+    "id": 213,
+    "lesson": 11,
+    "hanzi": "水平",
+    "pinyin": "shuǐpíng",
+    "arabic": "مستوى",
+    "type": "word"
+  },
+  {
+    "id": 214,
+    "lesson": 11,
+    "hanzi": "司机",
+    "pinyin": "sījī",
+    "arabic": "سائق",
+    "type": "word"
+  },
+  {
+    "id": 215,
+    "lesson": 11,
+    "hanzi": "太阳",
+    "pinyin": "tàiyáng",
+    "arabic": "شمس",
+    "type": "word"
+  },
+  {
+    "id": 216,
+    "lesson": 11,
+    "hanzi": "特别",
+    "pinyin": "tèbié",
+    "arabic": "جدًا؛ خاصة؛ استثنائي؛ لا سيما",
+    "type": "word"
+  },
+  {
+    "id": 217,
+    "lesson": 11,
+    "hanzi": "疼",
+    "pinyin": "téng",
+    "arabic": "يتألم؛ يؤلم",
+    "type": "word"
+  },
+  {
+    "id": 218,
+    "lesson": 11,
+    "hanzi": "提高",
+    "pinyin": "tígāo",
+    "arabic": "يرفع؛ يعزز؛ يحسن؛ التقدم؛ الزيادة؛ ارتفاع",
+    "type": "word"
+  },
+  {
+    "id": 219,
+    "lesson": 11,
+    "hanzi": "体育",
+    "pinyin": "tǐyù",
+    "arabic": "رياضة؛ أنشطة رياضية",
+    "type": "word"
+  },
+  {
+    "id": 220,
+    "lesson": 11,
+    "hanzi": "甜",
+    "pinyin": "tián",
+    "arabic": "حلو الطعم؛ لذيذ",
+    "type": "word"
+  },
+  {
+    "id": 221,
+    "lesson": 12,
+    "hanzi": "条",
+    "pinyin": "tiáo",
+    "arabic": "كلمة قياس للأشياء الطويلة والنحيفة",
+    "type": "word"
+  },
+  {
+    "id": 222,
+    "lesson": 12,
+    "hanzi": "同事",
+    "pinyin": "tóngshì",
+    "arabic": "زميل؛ رفيق",
+    "type": "word"
+  },
+  {
+    "id": 223,
+    "lesson": 12,
+    "hanzi": "同意",
+    "pinyin": "tóngyì",
+    "arabic": "يوافق",
+    "type": "word"
+  },
+  {
+    "id": 224,
+    "lesson": 12,
+    "hanzi": "头发",
+    "pinyin": "tóufa",
+    "arabic": "شعر الرأس",
+    "type": "word"
+  },
+  {
+    "id": 225,
+    "lesson": 12,
+    "hanzi": "突然",
+    "pinyin": "tūrán",
+    "arabic": "مفاجئ؛ غير متوقع؛ فجأة؛ بشكل غير متوقع",
+    "type": "word"
+  },
+  {
+    "id": 226,
+    "lesson": 12,
+    "hanzi": "图书馆",
+    "pinyin": "túshūguǎn",
+    "arabic": "مكتبة لمطالعة الكتب",
+    "type": "word"
+  },
+  {
+    "id": 227,
+    "lesson": 12,
+    "hanzi": "腿",
+    "pinyin": "tuǐ",
+    "arabic": "رجل",
+    "type": "word"
+  },
+  {
+    "id": 228,
+    "lesson": 12,
+    "hanzi": "完成",
+    "pinyin": "wánchéng",
+    "arabic": "ينهي؛ ينجز؛ يحقق",
+    "type": "word"
+  },
+  {
+    "id": 229,
+    "lesson": 12,
+    "hanzi": "碗",
+    "pinyin": "wǎn",
+    "arabic": "سلطانية؛ زبدية؛ كلمة كمية لما يؤكل في السلطانيات",
+    "type": "word"
+  },
+  {
+    "id": 230,
+    "lesson": 12,
+    "hanzi": "万",
+    "pinyin": "wàn",
+    "arabic": "عشرة آلاف",
+    "type": "word"
+  },
+  {
+    "id": 231,
+    "lesson": 12,
+    "hanzi": "忘记",
+    "pinyin": "wàngjì",
+    "arabic": "ينسى",
+    "type": "word"
+  },
+  {
+    "id": 232,
+    "lesson": 12,
+    "hanzi": "为",
+    "pinyin": "wèi",
+    "arabic": "لـ؛ من أجل",
+    "type": "word"
+  },
+  {
+    "id": 233,
+    "lesson": 12,
+    "hanzi": "为了",
+    "pinyin": "wèile",
+    "arabic": "لكي؛ من أجل",
+    "type": "word"
+  },
+  {
+    "id": 234,
+    "lesson": 12,
+    "hanzi": "位",
+    "pinyin": "wèi",
+    "arabic": "كلمة كمية لعدد الأشخاص",
+    "type": "word"
+  },
+  {
+    "id": 235,
+    "lesson": 12,
+    "hanzi": "文化",
+    "pinyin": "wénhuà",
+    "arabic": "ثقافة",
+    "type": "word"
+  },
+  {
+    "id": 236,
+    "lesson": 12,
+    "hanzi": "西",
+    "pinyin": "xī",
+    "arabic": "الغرب",
+    "type": "word"
+  },
+  {
+    "id": 237,
+    "lesson": 12,
+    "hanzi": "习惯",
+    "pinyin": "xíguàn",
+    "arabic": "يعتاد على؛ يتكيف؛ عادات؛ تقاليد",
+    "type": "word"
+  },
+  {
+    "id": 238,
+    "lesson": 12,
+    "hanzi": "洗手间",
+    "pinyin": "xǐshǒujiān",
+    "arabic": "دورة مياه؛ حمام",
+    "type": "word"
+  },
+  {
+    "id": 239,
+    "lesson": 12,
+    "hanzi": "洗澡",
+    "pinyin": "xǐzǎo",
+    "arabic": "يستحم",
+    "type": "word"
+  },
+  {
+    "id": 240,
+    "lesson": 12,
+    "hanzi": "夏",
+    "pinyin": "xià",
+    "arabic": "الصيف",
+    "type": "word"
+  },
+  {
+    "id": 241,
+    "lesson": 13,
+    "hanzi": "先",
+    "pinyin": "xiān",
+    "arabic": "أولًا",
+    "type": "word"
+  },
+  {
+    "id": 242,
+    "lesson": 13,
+    "hanzi": "相信",
+    "pinyin": "xiāngxìn",
+    "arabic": "يثق في؛ يؤمن",
+    "type": "word"
+  },
+  {
+    "id": 243,
+    "lesson": 13,
+    "hanzi": "香蕉",
+    "pinyin": "xiāngjiāo",
+    "arabic": "موز",
+    "type": "word"
+  },
+  {
+    "id": 244,
+    "lesson": 13,
+    "hanzi": "向",
+    "pinyin": "xiàng",
+    "arabic": "نحو؛ تجاه",
+    "type": "word"
+  },
+  {
+    "id": 245,
+    "lesson": 13,
+    "hanzi": "像",
+    "pinyin": "xiàng",
+    "arabic": "يشبه؛ مثل",
+    "type": "word"
+  },
+  {
+    "id": 246,
+    "lesson": 13,
+    "hanzi": "小心",
+    "pinyin": "xiǎoxīn",
+    "arabic": "ينتبه؛ يحذر؛ حَذِر",
+    "type": "word"
+  },
+  {
+    "id": 247,
+    "lesson": 13,
+    "hanzi": "校长",
+    "pinyin": "xiàozhǎng",
+    "arabic": "مدير المدرسة أو رئيس الجامعة",
+    "type": "word"
+  },
+  {
+    "id": 248,
+    "lesson": 13,
+    "hanzi": "新闻",
+    "pinyin": "xīnwén",
+    "arabic": "أخبار",
+    "type": "word"
+  },
+  {
+    "id": 249,
+    "lesson": 13,
+    "hanzi": "新鲜",
+    "pinyin": "xīnxiān",
+    "arabic": "طازج",
+    "type": "word"
+  },
+  {
+    "id": 250,
+    "lesson": 13,
+    "hanzi": "信用卡",
+    "pinyin": "xìnyòngkǎ",
+    "arabic": "بطاقة ائتمان",
+    "type": "word"
+  },
+  {
+    "id": 251,
+    "lesson": 13,
+    "hanzi": "行李箱",
+    "pinyin": "xínglixiāng",
+    "arabic": "حقائب؛ أمتعة",
+    "type": "word"
+  },
+  {
+    "id": 252,
+    "lesson": 13,
+    "hanzi": "熊猫",
+    "pinyin": "xióngmāo",
+    "arabic": "باندا؛ بندا",
+    "type": "word"
+  },
+  {
+    "id": 253,
+    "lesson": 13,
+    "hanzi": "需要",
+    "pinyin": "xūyào",
+    "arabic": "يحتاج؛ يريد",
+    "type": "word"
+  },
+  {
+    "id": 254,
+    "lesson": 13,
+    "hanzi": "选择",
+    "pinyin": "xuǎnzé",
+    "arabic": "يختار؛ ينتقي؛ اختيار؛ خيار",
+    "type": "word"
+  },
+  {
+    "id": 255,
+    "lesson": 13,
+    "hanzi": "要求",
+    "pinyin": "yāoqiú",
+    "arabic": "يطلب؛ يسأل؛ يطالب؛ طلب؛ سؤال",
+    "type": "word"
+  },
+  {
+    "id": 256,
+    "lesson": 13,
+    "hanzi": "爷爷",
+    "pinyin": "yéye",
+    "arabic": "الجد من جهة الأب (وتستخدم أيضًا لاحترام كبار السن)",
+    "type": "word"
+  },
+  {
+    "id": 257,
+    "lesson": 13,
+    "hanzi": "一定",
+    "pinyin": "yídìng",
+    "arabic": "بالتأكيد؛ حتمًا",
+    "type": "word"
+  },
+  {
+    "id": 258,
+    "lesson": 13,
+    "hanzi": "一共",
+    "pinyin": "yígòng",
+    "arabic": "إجمالي",
+    "type": "word"
+  },
+  {
+    "id": 259,
+    "lesson": 13,
+    "hanzi": "一会儿",
+    "pinyin": "yíhuìr",
+    "arabic": "لحظة",
+    "type": "word"
+  },
+  {
+    "id": 260,
+    "lesson": 13,
+    "hanzi": "一样",
+    "pinyin": "yíyàng",
+    "arabic": "متماثل، نفسه",
+    "type": "word"
+  },
+  {
+    "id": 261,
+    "lesson": 14,
+    "hanzi": "一般",
+    "pinyin": "yìbān",
+    "arabic": "عادي؛ طبيعي",
+    "type": "word"
+  },
+  {
+    "id": 262,
+    "lesson": 14,
+    "hanzi": "一边",
+    "pinyin": "yìbiān",
+    "arabic": "في الوقت نفسه (للقيام بأكثر من فعل معًا)",
+    "type": "word"
+  },
+  {
+    "id": 263,
+    "lesson": 14,
+    "hanzi": "一直",
+    "pinyin": "yìzhí",
+    "arabic": "طوال الوقت؛ باستمرار؛ مباشرة للأمام",
+    "type": "word"
+  },
+  {
+    "id": 264,
+    "lesson": 14,
+    "hanzi": "以前",
+    "pinyin": "yǐqián",
+    "arabic": "من قبل؛ قبل ذلك؛ في وقت سابق",
+    "type": "word"
+  },
+  {
+    "id": 265,
+    "lesson": 14,
+    "hanzi": "音乐",
+    "pinyin": "yīnyuè",
+    "arabic": "موسيقى",
+    "type": "word"
+  },
+  {
+    "id": 266,
+    "lesson": 14,
+    "hanzi": "银行",
+    "pinyin": "yínháng",
+    "arabic": "بنك",
+    "type": "word"
+  },
+  {
+    "id": 267,
+    "lesson": 14,
+    "hanzi": "饮料",
+    "pinyin": "yǐnliào",
+    "arabic": "مشروبات",
+    "type": "word"
+  },
+  {
+    "id": 268,
+    "lesson": 14,
+    "hanzi": "应该",
+    "pinyin": "yīnggāi",
+    "arabic": "يجب؛ ينبغي",
+    "type": "word"
+  },
+  {
+    "id": 269,
+    "lesson": 14,
+    "hanzi": "影响",
+    "pinyin": "yǐngxiǎng",
+    "arabic": "يؤثر في؛ أثر؛ تأثير",
+    "type": "word"
+  },
+  {
+    "id": 270,
+    "lesson": 14,
+    "hanzi": "用",
+    "pinyin": "yòng",
+    "arabic": "يستخدم",
+    "type": "word"
+  },
+  {
+    "id": 271,
+    "lesson": 14,
+    "hanzi": "游戏",
+    "pinyin": "yóuxì",
+    "arabic": "لعبة",
+    "type": "word"
+  },
+  {
+    "id": 272,
+    "lesson": 14,
+    "hanzi": "有名",
+    "pinyin": "yǒumíng",
+    "arabic": "مشهور",
+    "type": "word"
+  },
+  {
+    "id": 273,
+    "lesson": 14,
+    "hanzi": "又",
+    "pinyin": "yòu",
+    "arabic": "مرة أخرى",
+    "type": "word"
+  },
+  {
+    "id": 274,
+    "lesson": 14,
+    "hanzi": "遇到",
+    "pinyin": "yùdào",
+    "arabic": "يقابل",
+    "type": "word"
+  },
+  {
+    "id": 275,
+    "lesson": 14,
+    "hanzi": "元",
+    "pinyin": "yuán",
+    "arabic": "يوان (وحدة العملة الصينية)",
+    "type": "word"
+  },
+  {
+    "id": 276,
+    "lesson": 14,
+    "hanzi": "愿意",
+    "pinyin": "yuànyì",
+    "arabic": "يريد؛ يأمل؛ يرجو",
+    "type": "word"
+  },
+  {
+    "id": 277,
+    "lesson": 14,
+    "hanzi": "月亮",
+    "pinyin": "yuèliang",
+    "arabic": "قمر",
+    "type": "word"
+  },
+  {
+    "id": 278,
+    "lesson": 14,
+    "hanzi": "越",
+    "pinyin": "yuè",
+    "arabic": "كلما... كلما... (للدلالة على زيادة الدرجة)",
+    "type": "word"
+  },
+  {
+    "id": 279,
+    "lesson": 14,
+    "hanzi": "站",
+    "pinyin": "zhàn",
+    "arabic": "يقف؛ المسافة بين محطتين",
+    "type": "word"
+  },
+  {
+    "id": 280,
+    "lesson": 14,
+    "hanzi": "张",
+    "pinyin": "zhāng",
+    "arabic": "كلمة قياس للورق والسرير والطاولات؛ يفتح",
+    "type": "word"
+  },
+  {
+    "id": 281,
+    "lesson": 15,
+    "hanzi": "照顾",
+    "pinyin": "zhàogù",
+    "arabic": "يهتم بـ؛ يرعى؛ يعتني بـ",
+    "type": "word"
+  },
+  {
+    "id": 282,
+    "lesson": 15,
+    "hanzi": "照片",
+    "pinyin": "zhàopiàn",
+    "arabic": "صورة فوتوغرافية",
+    "type": "word"
+  },
+  {
+    "id": 283,
+    "lesson": 15,
+    "hanzi": "照相机",
+    "pinyin": "zhàoxiàngjī",
+    "arabic": "كاميرا",
+    "type": "word"
+  },
+  {
+    "id": 284,
+    "lesson": 15,
+    "hanzi": "只",
+    "pinyin": "zhī",
+    "arabic": "كلمة قياس لبعض الحيوانات أو لفردة واحدة من زوج وبعض الأدوات",
+    "type": "word"
+  },
+  {
+    "id": 285,
+    "lesson": 15,
+    "hanzi": "只",
+    "pinyin": "zhǐ",
+    "arabic": "فقط",
+    "type": "word"
+  },
+  {
+    "id": 286,
+    "lesson": 15,
+    "hanzi": "中间",
+    "pinyin": "zhōngjiān",
+    "arabic": "الوسط؛ المنتصف",
+    "type": "word"
+  },
+  {
+    "id": 287,
+    "lesson": 15,
+    "hanzi": "中文",
+    "pinyin": "Zhōngwén",
+    "arabic": "اللغة الصينية",
+    "type": "word"
+  },
+  {
+    "id": 288,
+    "lesson": 15,
+    "hanzi": "终于",
+    "pinyin": "zhōngyú",
+    "arabic": "أخيرًا؛ في النهاية",
+    "type": "word"
+  },
+  {
+    "id": 289,
+    "lesson": 15,
+    "hanzi": "种",
+    "pinyin": "zhǒng",
+    "arabic": "نوع؛ صنف؛ طراز",
+    "type": "word"
+  },
+  {
+    "id": 290,
+    "lesson": 15,
+    "hanzi": "重要",
+    "pinyin": "zhòngyào",
+    "arabic": "مهم",
+    "type": "word"
+  },
+  {
+    "id": 291,
+    "lesson": 15,
+    "hanzi": "周末",
+    "pinyin": "zhōumò",
+    "arabic": "نهاية الأسبوع",
+    "type": "word"
+  },
+  {
+    "id": 292,
+    "lesson": 15,
+    "hanzi": "主要",
+    "pinyin": "zhǔyào",
+    "arabic": "أساسي؛ رئيسي",
+    "type": "word"
+  },
+  {
+    "id": 293,
+    "lesson": 15,
+    "hanzi": "注意",
+    "pinyin": "zhùyì",
+    "arabic": "ينتبه لـ؛ يولي اهتمامًا لـ",
+    "type": "word"
+  },
+  {
+    "id": 294,
+    "lesson": 15,
+    "hanzi": "着急",
+    "pinyin": "zháojí",
+    "arabic": "يقلق؛ يشعر بالقلق",
+    "type": "word"
+  },
+  {
+    "id": 295,
+    "lesson": 15,
+    "hanzi": "自己",
+    "pinyin": "zìjǐ",
+    "arabic": "بنفسه",
+    "type": "word"
+  },
+  {
+    "id": 296,
+    "lesson": 15,
+    "hanzi": "总是",
+    "pinyin": "zǒngshì",
+    "arabic": "دائمًا",
+    "type": "word"
+  },
+  {
+    "id": 297,
+    "lesson": 15,
+    "hanzi": "嘴",
+    "pinyin": "zuǐ",
+    "arabic": "فم",
+    "type": "word"
+  },
+  {
+    "id": 298,
+    "lesson": 15,
+    "hanzi": "最近",
+    "pinyin": "zuìjìn",
+    "arabic": "مؤخرًا؛ في الآونة الأخيرة",
+    "type": "word"
+  },
+  {
+    "id": 299,
+    "lesson": 15,
+    "hanzi": "作业",
+    "pinyin": "zuòyè",
+    "arabic": "واجب منزلي",
+    "type": "word"
+  },
+  {
+    "id": 300,
+    "lesson": 15,
+    "hanzi": "作用",
+    "pinyin": "zuòyòng",
+    "arabic": "دور؛ أثر",
+    "type": "word"
+  }
 ]
