@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://en.wiktionary.org https://api.tatoeba.org; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; media-src 'self' data: blob: https://upload.wikimedia.org; connect-src 'self' https://en.wiktionary.org https://api.tatoeba.org; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Learn HSK – تعلّم الصينية HSK 1 وHSK 2 وHSK 3</title>
 <meta name="description" content="منصة عربية تفاعلية لتعلّم مفردات وجمل وحوارات HSK 1 وHSK 2 وHSK 3 بالهانزي والبينيين والمعنى العربي، مع دروس واختبارات ومحادثة وقصص ومراجعة تراكمية.">
@@ -584,6 +584,16 @@ body.dark-mode .level-badge.hsk3 { color: var(--gold-light); }
 }
 
 /* Toast & Custom Modal */
+
+/* learnhsk-zh-voice-help */
+.zh-voice-help{max-height:calc(100vh - 120px);overflow:auto;position:fixed;inset-inline:12px;bottom:86px;z-index:1200;max-width:560px;margin:auto;background:var(--bg2);color:var(--text);border:2px solid var(--gold);border-radius:16px;padding:16px;box-shadow:var(--shadow);line-height:1.7}
+.zh-voice-help h3{margin:0 0 8px;font-size:1.05rem}
+.zh-voice-help ol{margin:8px 18px}
+.zh-voice-help .tab-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.zh-voice-help button{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--border);background:var(--bg3);color:var(--text);font-weight:700;cursor:pointer}
+.zh-voice-help .primary{background:var(--gold);color:#111;border-color:var(--gold)}
+@media(min-width:641px){.zh-voice-help{bottom:24px}}
+
 .toast {
  position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px);
  background: var(--bg4); color: var(--text); border: 1px solid var(--gold);
@@ -1967,23 +1977,103 @@ window.__audioDiagnosis=function(){
   const hasSR=!!(window.SpeechRecognition||window.webkitSpeechRecognition);
   return {hasTTS,voiceCount:voices.length,zhVoices:zh.map(v=>v.name+' ('+v.lang+')'),hasSR,secure:location.protocol==='https:'||location.hostname==='localhost'};
 };
+window.__zhVoicePlatform=function(){
+  const ua=navigator.userAgent||'';
+  if(/Android/i.test(ua))return 'android';
+  if(/iPhone|iPad|iPod/i.test(ua))return 'ios';
+  if(/Edg\//i.test(ua))return 'edge';
+  if(/Windows/i.test(ua))return 'windows';
+  if(/Chrome|Chromium/i.test(ua))return 'chrome';
+  return 'other';
+};
+window.__zhVoiceSteps=function(){
+  const p=window.__zhVoicePlatform();
+  if(p==='android')return ['افتح إعدادات الهاتف ← النظام أو إمكانية الوصول ← اللغات والإدخال ← إخراج تحويل النص إلى كلام.','اختر محرك Google ← تثبيت بيانات الصوت ← الصينية، ونزّل الصوت. في Samsung: الإدارة العامة ← تحويل النص إلى كلام.','ارجع للموقع واضغط «اختبر الصوت الآن».'];
+  if(p==='ios')return ['افتح الإعدادات ← تسهيلات الاستخدام ← المحتوى المنطوق ← الأصوات ← الصينية.','نزّل صوتًا صينيًا، ثم ارجع للموقع.','اضغط «اختبر الصوت الآن».'];
+  if(p==='edge')return ['Edge غالبًا يوفر أصواتًا صينية أونلاين، فحدّثه وأعد تشغيله ثم جرّب.','إن لم يعمل: إعدادات Windows ← الوقت واللغة ← الكلام أو اللغة والمنطقة ← إضافة الصينية المبسطة وتثبيت حزمة الكلام.','ارجع للموقع واضغط «اختبر الصوت الآن».'];
+  if(p==='windows')return ['افتح إعدادات Windows ← الوقت واللغة ← الكلام، أو اللغة والمنطقة ← إضافة لغة ← الصينية المبسطة.','ثبّت حزمة الكلام/الصوت إن ظهرت، ثم أعد تشغيل المتصفح.','أو جرّب Microsoft Edge، فغالبًا يوفر صوتًا صينيًا أونلاين. ثم اضغط «اختبر الصوت الآن».'];
+  if(p==='chrome')return ['Chrome يعتمد غالبًا على أصوات نظام التشغيل: ثبّت صوتًا صينيًا من إعدادات النظام (Windows: الوقت واللغة ← الكلام/الصينية المبسطة؛ macOS: تسهيلات الاستخدام ← المحتوى المنطوق ← صوت النظام ← إدارة الأصوات ← الصينية).','حدّث Chrome وأعد تشغيله بعد التثبيت.','أو جرّب Microsoft Edge. ثم اضغط «اختبر الصوت الآن».'];
+  return ['ثبّت صوتًا صينيًا (zh-CN) من إعدادات تحويل النص إلى كلام في جهازك أو نظام التشغيل.','أعد تشغيل المتصفح بعد التثبيت، أو جرّب Microsoft Edge أو Chrome محدثًا.','ارجع واضغط «اختبر الصوت الآن».'];
+};
+window.__closeZhVoiceHelp=function(){const el=document.getElementById('zhVoiceHelp');if(el)el.remove();};
+window.__showZhVoiceHelp=function(text){
+  window.__closeZhVoiceHelp();
+  const d=document.createElement('section');
+  d.id='zhVoiceHelp';d.className='zh-voice-help';d.setAttribute('role','alertdialog');d.setAttribute('aria-label','لا يوجد صوت صيني على هذا الجهاز');
+  const steps=window.__zhVoiceSteps().map(x=>'<li>'+x+'</li>').join('');
+  const short=text&&String(text).replace(/[^\u4e00-\u9fff]/g,'').length<=6;
+  d.innerHTML='<h3>لا يوجد صوت صيني ظاهر على هذا الجهاز</h3>'+
+   '<p>الموقع نفسه شغال، لكن نطق الويب يأتي من أصوات جهازك ومتصفحك، لا من ملف صوت داخل الموقع. عشان كده ممكن يشتغل على موبايل وما يشتغلش على جهاز تاني.</p>'+
+   '<ol>'+steps+'</ol>'+
+   '<p id="zhVoiceHelpStatus"></p>'+
+   '<div class="tab-row"><button type="button" class="primary" id="zhVoiceTest">اختبر الصوت الآن</button>'+
+   (short?'<button type="button" id="zhVoiceRecording">جرّب تسجيل الكلمة من Wiktionary</button>':'')+
+   '<button type="button" id="zhVoiceClose">إغلاق</button></div>'+
+   (short?'<p style="font-size:.85rem">زر التسجيل يرسل الكلمة الصينية فقط إلى Wiktionary للبحث عن تسجيل مرخص في Wikimedia Commons إن وُجد؛ لا يرسل تقدمك أو بياناتك. التسجيلات ليست موجودة لكل كلمة.</p>':'<p style="font-size:.85rem">تسجيلات Wiktionary بديل للكلمات القصيرة فقط إن وُجدت، وليست بديلًا كاملًا عن صوت صيني للجمل.</p>');
+  document.body.appendChild(d);
+  d.querySelector('#zhVoiceClose').onclick=window.__closeZhVoiceHelp;
+  d.querySelector('#zhVoiceTest').onclick=function(){
+    const st=d.querySelector('#zhVoiceHelpStatus');
+    const voices=('speechSynthesis' in window)?window.speechSynthesis.getVoices():[];
+    const zh=voices.filter(v=>/^zh(-|_)/i.test(v.lang));
+    if(zh.length){st.textContent='وجدنا صوتًا صينيًا: '+zh.map(v=>v.name+' ('+v.lang+')').join('، ');speakText(text||'你好，我学习中文。');}
+    else{st.textContent='لسه لا يوجد صوت صيني ظاهر للمتصفح. ثبّت الصوت ثم أعد تشغيل المتصفح وجرّب تاني، أو افتح الموقع في Edge.';}
+  };
+  const rb=d.querySelector('#zhVoiceRecording');
+  if(rb)rb.onclick=function(){window.__playWiktionaryRecording(text,d.querySelector('#zhVoiceHelpStatus'));};
+};
+window.__playWiktionaryRecording=async function(text,statusEl){
+  const word=String(text||'').replace(/[^\u4e00-\u9fff]/g,'');
+  const say=m=>{if(statusEl)statusEl.textContent=m;else showToast(m);};
+  if(!word||word.length>6){say('تسجيل Wiktionary للكلمات القصيرة فقط.');return;}
+  say('بندور على تسجيل مرخص للكلمة…');
+  try{
+    const api='https://en.wiktionary.org/w/api.php?action=query&format=json&origin=*&prop=images&imlimit=50&titles='+encodeURIComponent(word);
+    const r=await fetch(api,{headers:{'Accept':'application/json'}});
+    if(!r.ok)throw new Error('api');
+    const j=await r.json();
+    const imgs=Object.values((j.query&&j.query.pages)||{}).flatMap(p=>p.images||[]).map(i=>i.title);
+    const file=imgs.find(t=>/^File:(Zh[ -]|LL-Q9186-)/i.test(t)&&/\.(ogg|opus|mp3|wav)$/i.test(t)&&!/yue|cdo/i.test(t));
+    if(!file){say('لا يوجد تسجيل صيني لهذه الكلمة في Wiktionary. ثبّت صوتًا صينيًا على الجهاز أو جرّب Edge.');return;}
+    const api2='https://en.wiktionary.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=url|extmetadata&titles='+encodeURIComponent(file);
+    const r2=await fetch(api2,{headers:{'Accept':'application/json'}});
+    const j2=await r2.json();
+    const info=Object.values((j2.query&&j2.query.pages)||{}).map(p=>(p.imageinfo||[])[0]).find(Boolean);
+    if(!info||!info.url)throw new Error('file');
+    const meta=info.extmetadata||{};
+    const strip=v=>String((v&&v.value)||'').replace(/<[^>]+>/g,'').trim();
+    const artist=strip(meta.Artist), license=strip(meta.LicenseShortName)||strip(meta.UsageTerms);
+    const audio=new Audio(info.url);
+    await audio.play();
+    say('تشغيل تسجيل من Wikimedia Commons'+(artist?' · '+artist:'')+(license?' · '+license:'')+'. المصدر: '+info.descriptionurl);
+  }catch(e){say('تعذر جلب تسجيل Wiktionary الآن. ثبّت صوتًا صينيًا على الجهاز أو جرّب Edge.');}
+};
 function speakText(text, rate = 0.85) {
   if (!text) return;
-  if (!('speechSynthesis' in window)) { showToast('هذا المتصفح لا يوفر نطقًا صوتيًا. جرّب Chrome أو Edge، واقرأ البينيين بصوتك. لا تحتاج APK.'); return; }
+  if (!('speechSynthesis' in window)) { window.__showZhVoiceHelp(text); return; }
   try {
+    const voices=window.speechSynthesis.getVoices();
+    const voice=voices.find(v=>/^zh(-|_)/i.test(v.lang)&&/CN|Hans/i.test(v.lang))||voices.find(v=>/^zh(-|_)/i.test(v.lang));
+    if(voices.length&&!voice){window.__showZhVoiceHelp(text);return;}
     window.speechSynthesis.cancel();
     const uttr = new SpeechSynthesisUtterance(text);
     uttr.lang = 'zh-CN';
     uttr.rate = rate;
-    const voices=window.speechSynthesis.getVoices();
-    const voice = voices.find(v => /^zh(-|_)/i.test(v.lang));
     try { if (voice && window.SpeechSynthesisVoice && voice instanceof SpeechSynthesisVoice) uttr.voice = voice; } catch (e2) {}
-    if(voices.length&&!voice&&!window.__noZhVoiceWarned){window.__noZhVoiceWarned=true;showToast('لا يوجد صوت صيني مثبت على جهازك؛ قد يُنطق النص بصوت آخر. ثبّت صوتًا صينيًا من إعدادات تحويل النص إلى كلام في الهاتف.');}
-    uttr.onerror=function(e){showToast('تعذر تشغيل الصوت ('+((e&&e.error)||'خطأ')+'). ارفع صوت الوسائط وتأكد من تثبيت صوت صيني، ثم جرّب «استمع» مرة أخرى.');};
+    uttr.onerror=function(e){if(!e||e.error!=='canceled'&&e.error!=='interrupted')window.__showZhVoiceHelp(text);};
     window.speechSynthesis.speak(uttr);
-  } catch (e) { showToast('تعذر تشغيل النطق الصوتي في هذا المتصفح؛ جرّب متصفحًا آخر أو اقرأ البينيين.'); }
+    if(!voices.length){
+      setTimeout(function(){
+        const v2=window.speechSynthesis.getVoices();
+        if(v2.length&&!v2.some(v=>/^zh(-|_)/i.test(v.lang))&&!window.speechSynthesis.speaking)window.__showZhVoiceHelp(text);
+      },1200);
+    }
+  } catch (e) { window.__showZhVoiceHelp(text); }
 }
-if('speechSynthesis' in window&&window.speechSynthesis.addEventListener)window.speechSynthesis.addEventListener('voiceschanged',function(){});
+if('speechSynthesis' in window&&window.speechSynthesis.addEventListener)window.speechSynthesis.addEventListener('voiceschanged',function(){
+  const voices=window.speechSynthesis.getVoices();
+  if(voices.some(v=>/^zh(-|_)/i.test(v.lang)))window.__closeZhVoiceHelp&&window.__closeZhVoiceHelp();
+});
 
 function speakCurrentCard() {
  const item = session.items[session.index];

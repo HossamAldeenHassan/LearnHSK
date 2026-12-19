@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-responsive1/);
+  assert.match(sw, /learnhsk-v2026-12-19-voice1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -453,7 +453,7 @@ test('general writing board page: pick word or free write, recognise, steps, att
   for (const marker of ['boardView', 'السبورة العامة', 'showBoard', 'boardSetMode', 'boardSetLevel', 'boardSetLesson', 'boardSetWord', 'boardUseFree', 'boardRecognize', 'boardCheck', 'boardSteps', 'boardUndo', 'boardClear', 'boardToggleGhost', 'learnhsk_board_attempts', 'learnhsk_board_state', "v==='boardView'", 'bdNavBtn', 'تعرّف شكلي تقريبي']) {
     assert.ok(html.includes(marker), `board marker missing: ${marker}`);
   }
-  assert.ok(sw.includes('responsive1'), 'service worker cache bumped for responsive screens');
+  assert.ok(sw.includes('voice1'), 'service worker cache bumped');
 });
 
 test('responsive three screens: mobile tablet PC breakpoints and layouts', () => {
@@ -461,4 +461,13 @@ test('responsive three screens: mobile tablet PC breakpoints and layouts', () =>
   for (const marker of ['learnhsk-responsive-3screens','@media(max-width:640px)','@media(min-width:641px) and (max-width:1024px)','@media(min-width:1025px)','grid-template-columns:repeat(6,minmax(0,1fr))','Side rail navigation on PC','#boardView.active{display:grid']) {
     assert.ok(html.includes(marker), `responsive marker missing: ${marker}`);
   }
+});
+
+test('zh voice help: detection, platform steps, licensed recording fallback', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  for (const marker of ['learnhsk-zh-voice-help','__showZhVoiceHelp','__zhVoiceSteps','لا يوجد صوت صيني ظاهر على هذا الجهاز','إخراج تحويل النص إلى كلام','الصينية المبسطة','Microsoft Edge','المحتوى المنطوق','__playWiktionaryRecording','Wikimedia Commons','upload.wikimedia.org','اختبر الصوت الآن']) {
+    assert.ok(html.includes(marker), `voice marker missing: ${marker}`);
+  }
+  assert.ok(sw.includes('voice1'), 'service worker cache bumped for voice help');
 });
