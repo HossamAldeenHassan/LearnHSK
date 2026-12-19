@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-hsk3sent1/);
+  assert.match(sw, /learnhsk-v2026-12-19-chat1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -399,4 +399,13 @@ test('HSK3 sentences: one short unique sentence per word, no future multi-char v
   assert.equal(dlg.length, 445, 'HSK3 dialogues are exactly the 80 guide texts, split into lines');
   assert.ok(dlg.every((x) => x.dialogue >= 1 && x.dialogue <= 4), 'no invented extra dialogue lines');
   assert.ok(dlg.some((x) => x.lesson === 20 && x.hanzi === '不过，我们一定要相信，多么难的问题，都会被解决的。'));
+});
+
+
+test('chat redesign: comfortable bubbles, word chips, compact choices, clear input', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['chat-shell', 'word-chips', 'chatNewWords', 'chat-choices', 'chat-choice', 'chat-input-row', 'send-btn', 'كلمات الدرس في هذه المحادثة', 'دورك الآن — اختر ردّك']) {
+    assert.ok(html.includes(marker), `chat marker missing: ${marker}`);
+  }
+  assert.doesNotMatch(html, /دورك الآن — اختر ردّك أو اكتبه/, 'giant oval choices removed');
 });

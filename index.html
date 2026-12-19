@@ -3714,6 +3714,45 @@ body.hanzi-sans .hz{font-family:'Noto Sans SC',sans-serif}
 .item-row{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--border);border-radius:14px;margin:10px 0;background:var(--card,var(--bg2))}
 .item-row .grow{flex:1;min-width:0}.item-row .py{color:var(--gold,#b8860b)}.item-row .ar{color:var(--text2)}
 .chat-log{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+#chatView .chat-shell{max-width:720px;margin:0 auto}
+#chatView .chat-top{background:var(--card,var(--bg2));border:1px solid var(--border);border-radius:20px;padding:14px 16px;margin:0 0 14px}
+#chatView .chat-top p{margin:0 0 10px;color:var(--text2);line-height:1.7;font-size:.95rem}
+#chatView .chat-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#chatView .chat-controls select{width:auto;min-height:44px;margin:0;padding:8px 12px}
+#chatView .chat-controls button{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-weight:700;cursor:pointer}
+#chatView .chat-controls button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+#chatView .chat-words{margin:0 0 14px}
+#chatView .chat-words h3{margin:0 0 4px;font-size:1rem}
+#chatView .chat-words p{margin:0 0 10px;color:var(--text2);font-size:.9rem;line-height:1.6}
+#chatView .word-chips{display:flex;flex-wrap:wrap;gap:8px}
+#chatView .word-chip{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--border);background:var(--card,var(--bg2));color:var(--text);cursor:pointer;font-weight:700}
+#chatView .word-chip .wc-hz{font-size:1.05rem}
+#chatView .word-chip .wc-ar{color:var(--text2);font-weight:600;font-size:.9rem}
+#chatView .word-chip:active{transform:scale(.97)}
+#chatView .bubble{max-width:86%;padding:12px 16px;border-radius:20px;border:1px solid var(--border);background:var(--card,var(--bg2));box-shadow:0 2px 10px rgba(0,0,0,.05)}
+#chatView .bubble.app{align-self:flex-start;border-start-start-radius:6px}
+#chatView .bubble.me{align-self:flex-end;border-start-end-radius:6px;border-color:var(--red)}
+#chatView .bubble .who{color:var(--text2);font-size:.8rem;font-weight:700;margin-bottom:4px}
+#chatView .bubble .hz{font-size:1.35rem;line-height:1.65;text-align:left}
+#chatView .bubble .py{direction:ltr;text-align:left;color:var(--gold);font-size:.95rem;line-height:1.6;margin-top:2px}
+#chatView .bubble .ar{color:var(--text2);line-height:1.7;margin-top:4px}
+#chatView .bubble .speak-chip{margin-top:8px;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-weight:700;cursor:pointer}
+#chatView .chat-feedback{border:1px solid var(--border);border-radius:16px;padding:12px 16px;background:var(--card,var(--bg2));line-height:1.8;margin:14px 0}
+#chatView .chat-turn h3{margin:18px 0 10px;font-size:1.05rem}
+#chatView .chat-choices{display:flex;flex-direction:column;gap:10px}
+#chatView .chat-choice{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;padding:12px 16px;border-radius:18px;border:1px solid var(--border);background:var(--card,var(--bg2));color:var(--text);cursor:pointer}
+#chatView .chat-choice:active{border-color:var(--red)}
+#chatView .chat-choice .num{flex:0 0 auto;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--border);font-weight:800;font-size:.85rem;margin-top:2px}
+#chatView .chat-choice .grow{flex:1;min-width:0}
+#chatView .chat-choice .hz{display:block;font-size:1.2rem;line-height:1.6;text-align:left}
+#chatView .chat-choice .py{display:block;direction:ltr;text-align:left;color:var(--gold);font-size:.92rem;line-height:1.55;margin-top:2px}
+#chatView .chat-choice .ar{display:block;color:var(--text2);font-size:.92rem;line-height:1.6;margin-top:2px}
+#chatView .chat-input-row{display:flex;gap:8px;align-items:stretch;margin-top:14px}
+#chatView .chat-input-row input{flex:1;min-width:0;min-height:52px;margin:0;padding:12px 16px;border-radius:16px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:1rem}
+#chatView .chat-input-row button{min-height:52px;padding:10px 18px;border-radius:16px;border:1px solid var(--border);background:var(--card,var(--bg2));color:var(--text);font-weight:800;cursor:pointer;white-space:nowrap}
+#chatView .chat-input-row .send-btn{background:var(--red);border-color:var(--red);color:#fff}
+#chatView .chat-hint{color:var(--text2);font-size:.88rem;line-height:1.7;margin:8px 0 0}
+@media(max-width:400px){#chatView .bubble{max-width:92%}#chatView .chat-input-row button{padding:10px 12px}}
 .bubble{max-width:88%;padding:14px 16px;border-radius:18px;border:1px solid var(--border);background:var(--card,var(--bg2))}
 .bubble.me{align-self:flex-start;border-color:var(--red)}
 .bubble.app{align-self:flex-end}
@@ -3843,7 +3882,7 @@ window.explainSentence=function(uid){
  el.innerHTML='<button type="button" class="btn btn-ghost btn-sm" style="float:left" onclick="document.getElementById(\'storyWordSheet\').remove()">إغلاق</button>'+
  '<strong>شرح تركيب الجملة</strong><div class="hz" style="font-size:1.5rem">'+esc(it.hanzi)+'</div><div class="py">'+esc(it.pinyin)+'</div><div class="ar">'+esc(it.arabic)+'</div>'+
  '<p class="honest">الصينية ترتب غالبًا: فاعل + زمان/مكان + فعل + مفعول، والصفة قبل الموصوف بـ 的، والظرف قبل الفعل. تفكيك كلمات هذه الجملة بترتيبها:</p>'+
- '<div>'+parts.map(function(w){return '<span class="lvl-badge" style="display:inline-block;margin:3px"><span class="hz">'+esc(w.hanzi)+'</span> '+esc(w.pinyin)+' · '+esc(w.arabic)+' (درس '+w.lesson+')</span>';}).join('')+'</div>'+
+ '<div>'+parts.map(function(w){return '<span class="lvl-badge" style="display:inline-block;margin:3px"><span class="hz">'+esc(w.hanzi)+'</span> '+esc(w.pinyin)+' · '+esc(String(w.arabic).split(/[؛،]/)[0])+' (درس '+w.lesson+')</span>';}).join('')+'</div>'+
  (grams.length?'<p class="honest"><strong>قواعد هذا الدرس:</strong> '+grams.map(function(g){return esc(g.title_zh||g.title);}).join(' · ')+'</p>':'')+
  '<button type="button" class="btn btn-secondary" onclick="speakText('+JSON.stringify(it.hanzi).replace(/"/g,'&quot;')+')">استمع للجملة</button>';
  el.scrollIntoView({block:'nearest'});
@@ -3952,6 +3991,13 @@ window.chatMic=function(){
 };
 window.chatToggleRole=function(){if(chat)chat.meFirst=!chat.meFirst;startChat(chat?chat.lesson:undefined);};
 window.chatTogglePy=function(){showPy=!showPy;renderChat();};
+function chatNewWords(){
+ var seen={},out=[],text=chat.lines.map(function(l){return l.hanzi;}).join('');
+ lvlData(curLevel).vocab.filter(function(w){return w.lesson===chat.lesson;}).forEach(function(w){
+  if(!seen[w.hanzi]&&text.indexOf(w.hanzi.replace(/……/g,''))>=0){seen[w.hanzi]=1;out.push(w);}
+ });
+ return out.slice(0,8);
+}
 function renderChat(){
  var exp=chat&&!chat.done?chatExpected():null;
  if(exp){
@@ -3960,22 +4006,30 @@ function renderChat(){
   chat.choices=shuffleArray([exp].concat(shuffleArray(pool).slice(0,2)));
  }
  var lessonOpts='';for(var ln=1;ln<=window.lessonCount(curLevel);ln++)lessonOpts+='<option value="'+ln+'"'+(ln===chat.lesson?' selected':'')+'>الدرس '+ln+'</option>';
+ var words=chatNewWords();
  chatV.innerHTML=backBar('محادثة HSK '+curLevel+' · الدرس '+chat.lesson,'enterLevel('+curLevel+')','رجوع للمستوى')+
- '<p class="honest">محادثة من حوارات <strong>الدرس '+chat.lesson+' فقط</strong> في HSK '+curLevel+' — كلماته وقواعده، لا مواضيع من دروس لاحقة. غيّر الدرس إن أردت: <select class="field" style="width:auto;display:inline-block" aria-label="اختر درس المحادثة" onchange="startChat(+this.value)">'+lessonOpts+'</select><br>تبادل أدوار: '+(chat.meFirst?'أنت تبدأ الكلام والتطبيق يرد عليك.':'التطبيق يبدأ ويسألك وأنت ترد.')+' ردّ باختيار أو كتابة هانزي/بينيين أو ميكروفون. التصحيح مقارنة بالرد المتوقع في الحوار، لا تحليل نغمات متخصص، والتعرف الصوتي قد يعمل بخدمة جهازك/متصفحك فلا ندّعي أنه محلي بالكامل.</p>'+
- '<div class="tab-row"><button type="button" onclick="chatToggleRole()">'+(chat.meFirst?'اجعل التطبيق يبدأ':'أنا أبدأ الكلام')+'</button>'+
+ '<div class="chat-shell">'+
+ '<div class="chat-top"><p>محادثة من حوارات <strong>الدرس '+chat.lesson+' فقط</strong> — '+(chat.meFirst?'أنت تبدأ والتطبيق يرد عليك.':'التطبيق يسألك وأنت ترد.')+' اختر ردًا أو اكتبه أو قله بالميكروفون.</p>'+
+ '<div class="chat-controls"><select class="field" aria-label="اختر درس المحادثة" onchange="startChat(+this.value)">'+lessonOpts+'</select>'+
+ '<button type="button" onclick="chatToggleRole()">'+(chat.meFirst?'التطبيق يبدأ':'أنا أبدأ')+'</button>'+
  '<button type="button" aria-pressed="'+showPy+'" onclick="chatTogglePy()">'+(showPy?'إخفاء البينيين والمعنى':'إظهار البينيين والمعنى')+'</button>'+
- '<button type="button" onclick="startChat(chat.lesson)">محادثة جديدة من الدرس</button></div>'+
+ '<button type="button" onclick="startChat(chat.lesson)">محادثة جديدة</button></div></div>'+
+ (words.length?'<div class="chat-words"><h3>كلمات الدرس في هذه المحادثة</h3><p>اضغط أي كلمة تسمع نطقها:</p><div class="word-chips">'+words.map(function(w){
+   return '<button type="button" class="word-chip" onclick="speakText('+JSON.stringify(w.hanzi.replace(/……/g,'')).replace(/"/g,'&quot;')+')" title="'+esc(w.pinyin)+'"><span class="wc-hz">'+esc(w.hanzi)+'</span><span class="wc-ar">'+esc(String(w.arabic).split(/[؛،]/)[0])+'</span></button>';
+ }).join('')+'</div></div>':'')+
  '<div class="chat-log">'+chat.log.map(function(m){
-   return '<div class="bubble '+m.who+'"><small>'+(m.who==='app'?'التطبيق':'أنت')+'</small><div class="hz">'+esc(m.item.hanzi)+'</div>'+
+   return '<div class="bubble '+m.who+'"><div class="who">'+(m.who==='app'?'التطبيق':'أنت')+'</div><div class="hz">'+esc(m.item.hanzi)+'</div>'+
    (showPy&&m.item.pinyin?'<div class="py">'+esc(m.item.pinyin)+'</div><div class="ar">'+esc(m.item.arabic)+'</div>':'')+
-   (m.who==='app'?'<button type="button" class="btn btn-ghost btn-sm" onclick="speakText('+JSON.stringify(m.item.hanzi).replace(/"/g,'&quot;')+')">استمع وكرر</button>':'')+'</div>';
+   (m.who==='app'?'<button type="button" class="speak-chip" onclick="speakText('+JSON.stringify(m.item.hanzi).replace(/"/g,'&quot;')+')">استمع وكرر</button>':'')+'</div>';
  }).join('')+'</div>'+
- (chat.feedback?'<p role="status" class="honest"><strong>'+esc(chat.feedback)+'</strong></p>':'')+
- (chat.done?'<p class="honest">انتهت هذه المحادثة.</p><div class="tab-row"><button type="button" onclick="startChat(chat.lesson)">محادثة أخرى من الدرس</button><button type="button" onclick="enterLevel('+curLevel+')">رجوع للمستوى</button></div>'
- :'<h3>دورك الآن — اختر ردّك أو اكتبه</h3><div class="tab-row">'+chat.choices.map(function(c){
-   return '<button type="button" onclick="chatPick(\''+c.uid+'\')"><span class="hz">'+esc(c.hanzi)+'</span>'+(showPy?'<br><small>'+esc(c.pinyin)+'</small>':'')+'</button>';}).join('')+'</div>'+
- '<label for="chatInput">أو اكتب ردّك بالهانزي أو البينيين</label><input class="field" id="chatInput" autocomplete="off" placeholder="اكتب ردّك هنا">'+
- '<div class="tab-row"><button type="button" onclick="chatSend()">إرسال الرد</button><button type="button" onclick="chatMic()">رد بالميكروفون</button></div>');
+ (chat.feedback?'<div role="status" class="chat-feedback"><strong>'+esc(chat.feedback)+'</strong></div>':'')+
+ (chat.done?'<p class="honest">انتهت هذه المحادثة. أحسنت!</p><div class="tab-row"><button type="button" onclick="startChat(chat.lesson)">محادثة أخرى من الدرس</button><button type="button" onclick="enterLevel('+curLevel+')">رجوع للمستوى</button></div>'
+ :'<div class="chat-turn"><h3>دورك الآن — اختر ردّك</h3><div class="chat-choices">'+chat.choices.map(function(c,ci){
+   return '<button type="button" class="chat-choice" onclick="chatPick(\''+c.uid+'\')"><span class="num">'+(ci+1)+'</span><span class="grow"><span class="hz">'+esc(c.hanzi)+'</span>'+(showPy?'<span class="py">'+esc(c.pinyin)+'</span><span class="ar">'+esc(c.arabic)+'</span>':'')+'</span></button>';
+ }).join('')+'</div>'+
+ '<div class="chat-input-row"><input id="chatInput" autocomplete="off" placeholder="اكتب ردّك هنا…" aria-label="اكتب ردّك" onkeydown="if(event.key===\'Enter\')chatSend()"><button type="button" onclick="chatMic()" aria-label="رد بالميكروفون">ميكروفون</button><button type="button" class="send-btn" onclick="chatSend()">أرسل</button></div>'+
+ '<p class="chat-hint">التصحيح مقارنة بالرد المتوقع في حوار الدرس، لا تحليل نغمات متخصص. التعرف الصوتي قد يعمل بخدمة جهازك أو متصفحك.</p></div>')+
+ '</div>';
 }
 /* ---- Notes ---- */
 function loadNotes(){try{return JSON.parse(localStorage.getItem('learnhsk_notes')||'[]');}catch(e){return[];}}
@@ -4173,7 +4227,7 @@ window.storyWordSheet=function(uid,lv){
  var el=document.getElementById('storyWordSheet');
  if(!el){el=document.createElement('div');el.id='storyWordSheet';el.className='word-sheet';document.body.appendChild(el);}
  el.innerHTML='<button type="button" class="btn btn-ghost btn-sm" style="float:left" onclick="document.getElementById(\'storyWordSheet\').remove()">إغلاق</button>'+
- '<div class="hz" style="font-size:2rem">'+esc(w.hanzi)+'</div><div class="py">'+esc(w.pinyin)+'</div><div class="ar" style="font-size:1.15rem;font-weight:700">'+esc(w.arabic)+'</div>'+
+ '<div class="hz" style="font-size:2rem">'+esc(w.hanzi)+'</div><div class="py">'+esc(w.pinyin)+'</div><div class="ar" style="font-size:1.15rem;font-weight:700">'+esc(String(w.arabic).split(/[؛،]/)[0])+'</div>'+
  '<p class="honest">HSK '+w.level+' · الدرس '+w.lesson+''+(gram?'<br>'+esc(gram):'')+'</p>'+
  '<button type="button" class="btn btn-secondary" onclick="speakText('+JSON.stringify(w.hanzi).replace(/"/g,'&quot;')+')">استمع للكلمة</button>';
  el.scrollIntoView({block:'nearest'});
@@ -4192,7 +4246,7 @@ function renderStory(){
  '<button type="button" aria-pressed="'+storyState.hard+'" onclick="storyHardToggle()">'+(storyState.hard?'إخفاء الكلمات الصعبة':'إظهار الكلمات الصعبة')+'</button>'+
  '<button type="button" onclick="speakText('+JSON.stringify(s.lines.map(function(l){return l[0];}).join('')).replace(/"/g,'&quot;')+',0.75)">استمع للقصة</button></div>'+
  (storyState.hard?'<div class="study-section"><div class="study-section-title">الكلمات الصعبة في القصة</div>'+hard.map(function(w){
-   return '<button type="button" class="story-hard-row" onclick="storyWordSheet(\''+w.uid+'\','+s.level+')"><span class="hz">'+esc(w.hanzi)+'</span><span class="py">'+esc(w.pinyin)+'</span><span class="ar">'+esc(w.arabic)+'</span><small>درس '+w.lesson+'</small></button>';}).join('')+'</div>':'')+
+   return '<button type="button" class="story-hard-row" onclick="storyWordSheet(\''+w.uid+'\','+s.level+')"><span class="hz">'+esc(w.hanzi)+'</span><span class="py">'+esc(w.pinyin)+'</span><span class="ar">'+esc(String(w.arabic).split(/[؛،]/)[0])+'</span><small>درس '+w.lesson+'</small></button>';}).join('')+'</div>':'')+
  s.lines.map(function(l){return '<div class="item-row"><div class="grow"><div class="hz story-line">'+tappableLine(s,l[0])+'</div>'+(storyState.show?'<div class="py">'+esc(l[1])+'</div><div class="ar">'+esc(l[2])+'</div>':'')+'</div><button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(l[0]).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('')+
  '<h3>سؤال فهم: '+esc(s.q)+'</h3><div class="tab-row">'+storyState.opts.map(function(x,i){return '<button type="button" onclick="storyAnswer('+i+')"><span class="hz">'+esc(x.o)+'</span></button>';}).join('')+'</div>'+
  (storyState.picked!==null?'<p role="status" class="honest"><strong>'+(storyState.opts[storyState.picked].ok?'أحسنت، إجابة صحيحة.':'ليست الصحيحة. الصحيحة: '+esc(s.opts[s.a]))+'</strong></p>':'');
@@ -5049,7 +5103,7 @@ window.showCollection=function(kind){
   var all=[].concat(dataByLevel[1].vocab,dataByLevel[2].vocab,dataByLevel[3].vocab);
   var items=all.filter(function(w){return uids.indexOf(w.uid)>=0;});
   html='<h3>مفضّلتي بالنجمة</h3>'+(items.length?items.map(function(w){
-   return '<div class="item-row"><div class="grow"><div class="hz">'+esc(w.hanzi)+' <span class="lvl-badge">HSK '+w.hsk+'</span></div><div class="py">'+esc(w.pinyin)+'</div><div class="ar">'+esc(w.arabic)+'</div><div class="mastery">'+masteryText(w.uid)+'</div></div>'+
+   return '<div class="item-row"><div class="grow"><div class="hz">'+esc(w.hanzi)+' <span class="lvl-badge">HSK '+w.hsk+'</span></div><div class="py">'+esc(w.pinyin)+'</div><div class="ar">'+esc(String(w.arabic).split(/[؛،]/)[0])+'</div><div class="mastery">'+masteryText(w.uid)+'</div></div>'+
    '<button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(w.hanzi).replace(/"/g,'&quot;')+')">استمع</button></div>';}).join('')
    :'<p class="honest">لا مفضلة بعد. الخطوة الأولى: افتح أي مجال واضغط نجمة كلمة تعجبك.</p><div class="tab-row"><button type="button" onclick="showTopics(0)">افتح المجالات</button></div>');
  }else if(kind==='words'){
@@ -5730,11 +5784,11 @@ window.renderReview=function(){
  (items.length?(revMode==='cards'
   ?'<div class="story-grid">'+items.slice(revPage*24,revPage*24+24).map(function(w){
      return '<div class="story-card"><div class="meta"><div class="hz" style="font-size:1.6rem">'+esc(w.hanzi)+'</div>'+
-     '<div class="py">'+esc(w.pinyin)+'</div><div class="ar">'+esc(w.arabic)+'</div>'+
+     '<div class="py">'+esc(w.pinyin)+'</div><div class="ar">'+esc(String(w.arabic).split(/[؛،]/)[0])+'</div>'+
      '<div class="mastery">'+window.__masteryText(w.uid)+'</div>'+
      '<button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(w.hanzi).replace(/"/g,'&quot;')+')">استمع</button> <button type="button" class="btn btn-ghost btn-sm" aria-label="مفضلة" onclick="toggleFav(\''+w.uid+'\');renderReview()">'+(window.isFav&&window.isFav(w.uid)?'★':'☆')+'</button></div></div>';}).join('')+'</div>'
   :items.slice(revPage*60,revPage*60+60).map(function(w){
-     return '<div class="item-row"><div class="grow"><div class="hz">'+esc(w.hanzi)+'</div><div class="py">'+esc(w.pinyin)+'</div><div class="ar">'+esc(w.arabic)+'</div><div class="mastery">'+window.__masteryText(w.uid)+'</div></div>'+
+     return '<div class="item-row"><div class="grow"><div class="hz">'+esc(w.hanzi)+'</div><div class="py">'+esc(w.pinyin)+'</div><div class="ar">'+esc(String(w.arabic).split(/[؛،]/)[0])+'</div><div class="mastery">'+window.__masteryText(w.uid)+'</div></div>'+
      '<button type="button" class="btn btn-secondary btn-sm" onclick="speakText('+JSON.stringify(w.hanzi).replace(/"/g,'&quot;')+')">استمع</button> <button type="button" class="btn btn-ghost btn-sm" aria-label="مفضلة" onclick="toggleFav(\''+w.uid+'\');renderReview()">'+(window.isFav&&window.isFav(w.uid)?'★':'☆')+'</button></div>';}).join(''))
  :'<p class="honest">لا عناصر في هذا الفلتر بعد. الخطوة الأولى: تدرّب على كلمات المستوى أو غيّر الفلتر.</p>')
  +'<div class="tab-row"><button type="button" '+(revPage<=0?'disabled':'')+' onclick="setRev(\'page\','+(revPage-1)+')">السابق</button><span>صفحة '+(revPage+1)+' من '+Math.max(1,Math.ceil(items.length/(revMode==='cards'?24:60)))+'</span><button type="button" '+(((revPage+1)*(revMode==='cards'?24:60)>=items.length)?'disabled':'')+' onclick="setRev(\'page\','+(revPage+1)+')">التالي</button></div>';
@@ -7717,7 +7771,7 @@ function enhanceLesson(){
         studio.querySelector('.v2-stage').innerHTML =
           '<div class="v2-stage-hz hz">'+esc(w.hanzi)+'</div>'+
           '<div class="v2-stage-py py">'+esc(w.pinyin)+'</div>'+
-          '<div class="v2-stage-ar">'+esc(w.arabic)+'</div>'+
+          '<div class="v2-stage-ar">'+esc(String(w.arabic).split(/[؛،]/)[0])+'</div>'+
           '<div class="v2-stage-mastery">'+esc(mTxt)+'</div>'+
           '<div class="v2-stage-acts">'+
             '<button type="button" class="v2-stage-btn" data-act="speak"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>استمع</button>'+
@@ -7730,7 +7784,7 @@ function enhanceLesson(){
       }
       const strip = studio.querySelector('.v2-strip');
       strip.innerHTML = words.map(function(w, i){
-        return '<button type="button" class="v2-strip-btn'+(i===stageWordIdx?' active':'')+'" data-i="'+i+'"><span class="zh">'+esc(w.hanzi)+'</span><span class="ar-mini">'+esc(w.arabic)+'</span></button>';
+        return '<button type="button" class="v2-strip-btn'+(i===stageWordIdx?' active':'')+'" data-i="'+i+'"><span class="zh">'+esc(w.hanzi)+'</span><span class="ar-mini">'+esc(String(w.arabic).split(/[؛،]/)[0])+'</span></button>';
       }).join('');
       strip.querySelectorAll('.v2-strip-btn').forEach(function(b){ b.onclick = function(){ renderStage(+b.dataset.i); }; });
       renderStage(stageWordIdx);
