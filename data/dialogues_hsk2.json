@@ -6,9 +6,8 @@
   "speaker": "A",
   "hanzi": "我要去北京旅游，你觉得什么时候去最好？",
   "pinyin": "wǒ yào qù běi jīng lǚ yóu， nǐ jué de shén me shí hou qù zuì hǎo？",
-  "arabic": "أريد الذهاب إلى بكين للس ياحة، ما هو أفضل وقت في رأيك؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أريد السفر إلى بكين، متى ترى أن أفضل وقت للذهاب؟",
+  "type": "dialogue"
  },
  {
   "id": 2,
@@ -17,9 +16,8 @@
   "speaker": "B",
   "hanzi": "九月去北京旅游最好。",
   "pinyin": "jiǔ yuè qù běi jīng lǚ yóu zuì hǎo。",
-  "arabic": "س بتمرب هو أفضل وقت للذهاب للس ياحة في بكين.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "السفر إلى بكين في شهر سبتمبر هو الأفضل.",
+  "type": "dialogue"
  },
  {
   "id": 3,
@@ -29,8 +27,7 @@
   "hanzi": "为什么？",
   "pinyin": "wèi shén me？",
   "arabic": "لماذا؟",
-  "type": "dialogue",
-  "source": "core"
+  "type": "dialogue"
  },
  {
   "id": 4,
@@ -39,9 +36,8 @@
   "speaker": "B",
   "hanzi": "九月的北京天气不冷也不热。",
   "pinyin": "jiǔ yuè de běi jīng tiān qì bù lěng yě bù rè。",
-  "arabic": ".جو بكين في س بتمرب معتدل ل بارد ول حار",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "طقس بكين في سبتمبر ليس باردًا ولا حارًا.",
+  "type": "dialogue"
  },
  {
   "id": 5,
@@ -50,9 +46,8 @@
   "speaker": "A",
   "hanzi": "你喜欢什么运动？",
   "pinyin": "nǐ xǐ huan shén me yùn dòng？",
-  "arabic": "أي رياضة ُتُِبُّ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ما الرياضة التي تحبها؟",
+  "type": "dialogue"
  },
  {
   "id": 6,
@@ -61,9 +56,8 @@
   "speaker": "B",
   "hanzi": "我最喜欢踢足球。",
   "pinyin": "wǒ zuì xǐ huan tī zú qiú.",
-  "arabic": "أحب لعب كرة القدم أكثر شيء.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أحب لعب كرة القدم أكثر من أي شيء آخر.",
+  "type": "dialogue"
  },
  {
   "id": 7,
@@ -72,9 +66,8 @@
   "speaker": "A",
   "hanzi": "下午我们一起去踢足球吧。",
   "pinyin": "xià wǔ wǒ men yī qǐ qù tī zú qiú ba。",
-  "arabic": "لنذهب للعب كرة القدم معاً بعد الظهر.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لنلعب كرة القدم معًا بعد الظهر.",
+  "type": "dialogue"
  },
  {
   "id": 8,
@@ -83,9 +76,8 @@
   "speaker": "B",
   "hanzi": "好啊！",
   "pinyin": "hǎo a！",
-  "arabic": ".ًحس نا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا!",
+  "type": "dialogue"
  },
  {
   "id": 9,
@@ -94,9 +86,8 @@
   "speaker": "A",
   "hanzi": "我们要不要买几个新的椅子？",
   "pinyin": "wǒ men yào bù yào mǎi jǐ gè xīn de yǐ zi？",
-  "arabic": ". مىت نذهبُ لرشاهئا؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل نشتري بضعة كراسٍ جديدة؟",
+  "type": "dialogue"
  },
  {
   "id": 10,
@@ -105,9 +96,8 @@
   "speaker": "B",
   "hanzi": "好啊。什么时候去买？",
   "pinyin": "hǎo a。 shén me shí hou qù mǎi？",
-  "arabic": "غداً بعد",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا! متى نذهب للشراء؟",
+  "type": "dialogue"
  },
  {
   "id": 11,
@@ -116,9 +106,8 @@
   "speaker": "A",
   "hanzi": "明天下午怎么样？你明天几点能回来？",
   "pinyin": "míng tiān xià wǔ zěn me yàng？ nǐ míng tiān jǐ diǎn néng huí lái？",
-  "arabic": "الظهر، ما رأيكَ؟ مىت سرتجعُ غداً؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ما رأيك في بعد ظهر الغد؟ في أي ساعة تستطيع العودة غدًا؟",
+  "type": "dialogue"
  },
  {
   "id": 12,
@@ -127,9 +116,8 @@
   "speaker": "B",
   "hanzi": "三点多。",
   "pinyin": "sān diǎn duō。",
-  "arabic": ".بعد الساعة الثالثة",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "بعد الساعة الثالثة بقليل.",
+  "type": "dialogue"
  },
  {
   "id": 13,
@@ -138,9 +126,8 @@
   "speaker": "A",
   "hanzi": "桌子下面有个猫。",
   "pinyin": "zhuō zi xià miàn yǒu gè māo。",
-  "arabic": "ا هنا قطيت، اسمها هوا هوا.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "توجد قطة تحت الطاولة.",
+  "type": "dialogue"
  },
  {
   "id": 14,
@@ -149,9 +136,8 @@
   "speaker": "B",
   "hanzi": "那是我的猫，它叫花花。",
   "pinyin": "nà shì wǒ de māo， tā jiào huā hua。",
-  "arabic": "ًا هنا مجيةل جدا.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "تلك قطتي، واسمها هوا هوا.",
+  "type": "dialogue"
  },
  {
   "id": 15,
@@ -160,9 +146,8 @@
   "speaker": "A",
   "hanzi": "它很漂亮。",
   "pinyin": "tā hěn piào liang。",
-  "arabic": "نعم، أعتقد أن عينهيا يه",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "إنه جميل جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 16,
@@ -171,9 +156,8 @@
   "speaker": "B",
   "hanzi": "是啊，我觉得它的眼睛最漂亮。",
   "pinyin": "shì a， wǒ jué de tā de yǎn jing zuì piào liang。",
-  "arabic": "الأمجل من بني كل القطط .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، أرى أن عينيه هما الأجمل.",
+  "type": "dialogue"
  },
  {
   "id": 17,
@@ -182,9 +166,8 @@
   "speaker": "A",
   "hanzi": "它多大了？",
   "pinyin": "tā duō dà le？",
-  "arabic": "كم معرها؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كم عمره؟",
+  "type": "dialogue"
  },
  {
   "id": 18,
@@ -193,9 +176,8 @@
   "speaker": "B",
   "hanzi": "六个多月。",
   "pinyin": "liù gè duō yuè。",
-  "arabic": "أكثر من س تة أشهر .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أكثر من ستة أشهر.",
+  "type": "dialogue"
  },
  {
   "id": 19,
@@ -204,9 +186,8 @@
   "speaker": "A",
   "hanzi": "你很少生病，是不是喜欢运动？",
   "pinyin": "nǐ hěn shǎo shēng bìng， shì bù shì xǐ huan yùn dòng？",
-  "arabic": "اندراً ما مترض، هل ُتُِبُّ ممارسة الرياضة؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نادرًا ما تمرض، هل تحب ممارسة الرياضة؟",
+  "type": "dialogue"
  },
  {
   "id": 20,
@@ -215,9 +196,8 @@
   "speaker": "B",
   "hanzi": "是啊，我每天早上都要出去跑步。",
   "pinyin": "shì a， wǒ měi tiān zǎo shang dōu yào chū qù pǎo bù。",
-  "arabic": "،نعم أخرج للجري صباح كل يوم .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، أخرج للجري كل صباح.",
+  "type": "dialogue"
  },
  {
   "id": 21,
@@ -226,9 +206,8 @@
   "speaker": "A",
   "hanzi": "你每天几点起床？",
   "pinyin": "nǐ měi tiān jǐ diǎn qǐ chuáng？",
-  "arabic": "متى تستيقظ كل يوم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "في أي ساعة تستيقظ كل يوم؟",
+  "type": "dialogue"
  },
  {
   "id": 22,
@@ -237,9 +216,8 @@
   "speaker": "B",
   "hanzi": "我每天六点起床。",
   "pinyin": "wǒ měi tiān liù diǎn qǐ chuáng。",
-  "arabic": ".أستيقظ الساعة السادسة كل يوم",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أستيقظ كل يوم في الساعة السادسة.",
+  "type": "dialogue"
  },
  {
   "id": 23,
@@ -248,9 +226,8 @@
   "speaker": "A",
   "hanzi": "吃药了吗？现在身体怎么样？",
   "pinyin": "chī yào le ma？ xiàn zài shēn tǐ zěn me yàng？",
-  "arabic": "أخذته، أفضل بكثري الآن .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل تناولت الدواء؟ كيف حال صحتك الآن؟",
+  "type": "dialogue"
  },
  {
   "id": 24,
@@ -259,9 +236,8 @@
   "speaker": "B",
   "hanzi": "好了。现在好多了。",
   "pinyin": "hǎo le。 xiàn zài hǎo duō le。",
-  "arabic": "مىت يكمنكِ اخلروج من",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا. الآن أفضل بكثير.",
+  "type": "dialogue"
  },
  {
   "id": 25,
@@ -270,9 +246,8 @@
   "speaker": "A",
   "hanzi": "什么时候能出院？",
   "pinyin": "shén me shí hou néng chū yuàn？",
-  "arabic": "المستشفى؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "متى يمكنني مغادرة المستشفى؟",
+  "type": "dialogue"
  },
  {
   "id": 26,
@@ -281,9 +256,8 @@
   "speaker": "B",
   "hanzi": "医生说下个星期。",
   "pinyin": "yī shēng shuō xià gè xīng qī。",
-  "arabic": ".قال ادكلتور الأسبوع القادم",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "قال الطبيب: الأسبوع القادم.",
+  "type": "dialogue"
  },
  {
   "id": 27,
@@ -292,9 +266,8 @@
   "speaker": "A",
   "hanzi": "大卫今年多大？",
   "pinyin": "dà wèi jīn nián duō dà？",
-  "arabic": "كم معر ديفيد هذا العام؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كم عمر دا وي هذا العام؟",
+  "type": "dialogue"
  },
  {
   "id": 28,
@@ -303,9 +276,8 @@
   "speaker": "B",
   "hanzi": "二十多岁。",
   "pinyin": "èr shí duō suì。",
-  "arabic": "ًجتاوز العرشين عاما .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أكثر من عشرين سنة.",
+  "type": "dialogue"
  },
  {
   "id": 29,
@@ -314,9 +286,8 @@
   "speaker": "A",
   "hanzi": "他多高？",
   "pinyin": "tā duō gāo？",
-  "arabic": "كم طوهل؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كم طوله؟",
+  "type": "dialogue"
  },
  {
   "id": 30,
@@ -325,9 +296,8 @@
   "speaker": "B",
   "hanzi": "一米八几。",
   "pinyin": "yī mǐ bā jǐ。",
-  "arabic": "أكثر من مرت ومثانني .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "متر وثمانون سنتيمترًا وبضعة سنتيمترات.",
+  "type": "dialogue"
  },
  {
   "id": 31,
@@ -336,9 +306,8 @@
   "speaker": "A",
   "hanzi": "你怎么知道这么多啊？",
   "pinyin": "nǐ zěn me zhī dào zhè me duō a？",
-  "arabic": "كفي تعرف عنه كل هذه المعلومات؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كيف تعرف كل هذا؟",
+  "type": "dialogue"
  },
  {
   "id": 32,
@@ -347,9 +316,8 @@
   "speaker": "B",
   "hanzi": "他是我同学。",
   "pinyin": "tā shì wǒ tóng xué。",
-  "arabic": "إنه .زمييل",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هو زميلي في الدراسة.",
+  "type": "dialogue"
  },
  {
   "id": 33,
@@ -358,9 +326,8 @@
   "speaker": "A",
   "hanzi": "张老师星期六也不休息啊？",
   "pinyin": "zhāng lǎo shī xīng qī liù yě bù xiū xi a？",
-  "arabic": "حتى يوم السبت ل يسرتحي فيه الأس تاذ تشانغ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ألا يستريح المعلّم تشانغ يوم السبت أيضًا؟",
+  "type": "dialogue"
  },
  {
   "id": 34,
@@ -369,9 +336,8 @@
   "speaker": "B",
   "hanzi": "是啊，他这几天很忙，没有时间休息。",
   "pinyin": "shì a， tā zhè jǐ tiān hěn máng， méi yǒu shí jiān xiū xi。",
-  "arabic": "نعم، إنه مشغول جداً هذه الأايم، ليس دليه وقت للراحة .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، هو مشغول جدًا هذه الأيام، وليس لديه وقت للراحة.",
+  "type": "dialogue"
  },
  {
   "id": 35,
@@ -380,9 +346,8 @@
   "speaker": "A",
   "hanzi": "那会很累吧？",
   "pinyin": "nà huì hěn lèi ba？",
-  "arabic": "لبد انه مرهق جدا، حصيح؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ألن يكون ذلك مرهقًا جدًا؟",
+  "type": "dialogue"
  },
  {
   "id": 36,
@@ -391,9 +356,8 @@
   "speaker": "A",
   "hanzi": "他每天回来都很累。",
   "pinyin": "tā měi tiān huí lái dōu hěn lèi。",
-  "arabic": ".نعم، يرجع مرهقاً كل يوم",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "يعود كل يوم متعبًا جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 37,
@@ -402,9 +366,8 @@
   "speaker": "A",
   "hanzi": "这块手表是你的吗？",
   "pinyin": "zhè kuài shǒu biǎo shì nǐ de ma？",
-  "arabic": "هل هذه ساعتكَ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل هذه الساعة لك؟",
+  "type": "dialogue"
  },
  {
   "id": 38,
@@ -413,9 +376,8 @@
   "speaker": "B",
   "hanzi": "不是我的。是我爸爸的。",
   "pinyin": "bù shì wǒ de。 shì wǒ bà ba de。",
-  "arabic": "ليست ساعيت، ا هنا ساعة أيب .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ليس لي، بل لوالدي.",
+  "type": "dialogue"
  },
  {
   "id": 39,
@@ -424,9 +386,8 @@
   "speaker": "A",
   "hanzi": "多少钱买的？",
   "pinyin": "duō shao qián mǎi de？",
-  "arabic": "بكم اشرتاها؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "بكم اشتريته؟",
+  "type": "dialogue"
  },
  {
   "id": 40,
@@ -435,9 +396,8 @@
   "speaker": "B",
   "hanzi": "三千多块。",
   "pinyin": "sān qiān duō kuài。",
-  "arabic": ".بأكثر من ثالثة أ لف",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أكثر من ثلاثة آلاف يوان.",
+  "type": "dialogue"
  },
  {
   "id": 41,
@@ -446,9 +406,8 @@
   "speaker": "A",
   "hanzi": "这是今天早上的报纸吗？",
   "pinyin": "zhè shì jīn tiān zǎo shang de bào zhǐ ma？",
-  "arabic": "هل هذه حصيفة اليوم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل هذه صحيفة صباح اليوم؟",
+  "type": "dialogue"
  },
  {
   "id": 42,
@@ -457,9 +416,8 @@
   "speaker": "B",
   "hanzi": "不是，是昨天的。",
   "pinyin": "bù shì， shì zuó tiān de。",
-  "arabic": "ل، ا هنا حصيفة أمس .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا، إنه من أمس.",
+  "type": "dialogue"
  },
  {
   "id": 43,
@@ -468,9 +426,8 @@
   "speaker": "A",
   "hanzi": "你听，是不是送报纸的来了？",
   "pinyin": "nǐ tīng， shì bù shì sòng bào zhǐ de lái le？",
-  "arabic": "اسمعي، أليس هذا صوت ابئع الصحف؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "اسمع، هل جاء موزّع الصحف؟",
+  "type": "dialogue"
  },
  {
   "id": 44,
@@ -478,10 +435,9 @@
   "dialogue": 2,
   "speaker": "B",
   "hanzi": "我看一下。不是，是送牛奶的。",
-  "pinyin": "wǒ kàn yī xià。 bù shì， shì sòng niú nǎi de。",
-  "arabic": ".س ألقي نظرة. ل، إنه ابئع اللنب",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "wǒ kàn yíxià。 bù shì， shì sòng niú nǎi de。",
+  "arabic": "دعني أرى. لا، إنه موزّع الحليب.",
+  "type": "dialogue"
  },
  {
   "id": 45,
@@ -490,9 +446,8 @@
   "speaker": "A",
   "hanzi": "这是谁的房间？",
   "pinyin": "zhè shì shéi de fáng jiān？",
-  "arabic": "غرفة من هذه؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "غرفة مَن هذه؟",
+  "type": "dialogue"
  },
  {
   "id": 46,
@@ -501,9 +456,8 @@
   "speaker": "B",
   "hanzi": "这是我和我丈夫的，旁边那个小的房间是我女儿的。",
   "pinyin": "zhè shì wǒ hé wǒ zhàng fu de， páng biān nà gè xiǎo de fáng jiān shì wǒ nǚ ér de。",
-  "arabic": "هذه غرفتي أنا وزويج، أما الغرفة اجملاورة الصغيرة فغرفة ابنتي .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هذه غرفتي أنا وزوجي، والغرفة الصغيرة المجاورة غرفة ابنتي.",
+  "type": "dialogue"
  },
  {
   "id": 47,
@@ -512,9 +466,8 @@
   "speaker": "A",
   "hanzi": "你女儿的房间真漂亮！都是粉色的。",
   "pinyin": "nǐ nǚ ér de fáng jiān zhēn piào liang！ dōu shì fěn sè de。",
-  "arabic": "إن غرفة ابنتك حقا مجيةل. كل يشء فهيا وردي اللون .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "غرفة ابنتك جميلة حقًا! كلها باللون الوردي.",
+  "type": "dialogue"
  },
  {
   "id": 48,
@@ -523,9 +476,8 @@
   "speaker": "B",
   "hanzi": "是啊，粉色是我女儿最喜欢的颜色。",
   "pinyin": "shì a， fěn sè shì wǒ nǚ ér zuì xǐ huan de yán sè。",
-  "arabic": ".نعم، إن اللون الوردي هو أكثر لون ُتُِبُّه ابنتنا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، اللون الوردي هو اللون المفضل لدى ابنتي.",
+  "type": "dialogue"
  },
  {
   "id": 49,
@@ -534,9 +486,8 @@
   "speaker": "A",
   "hanzi": "你看见我的杯子了吗？",
   "pinyin": "nǐ kàn jiàn wǒ de bēi zi le ma？",
-  "arabic": "هل رأيتَ كوبي؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل رأيت كوبي؟",
+  "type": "dialogue"
  },
  {
   "id": 50,
@@ -545,9 +496,8 @@
   "speaker": "B",
   "hanzi": "这里有几个杯子，哪个是你的？",
   "pinyin": "zhè li yǒu jǐ gè bēi zi， nǎ gè shì nǐ de？",
-  "arabic": "يوجد هنا عدة أأكواب، أهيم كوبكِ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هنا عدة أكواب، أيها لك؟",
+  "type": "dialogue"
  },
  {
   "id": 51,
@@ -556,9 +506,8 @@
   "speaker": "A",
   "hanzi": "左边那个红色的是我的。",
   "pinyin": "zuǒ bian nà gè hóng sè de shì wǒ de。",
-  "arabic": "ذكل اكلوب الأمحر الموجود على اجلانب الأيرس يل.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "الشيء الأحمر على اليسار لي.",
+  "type": "dialogue"
  },
  {
   "id": 52,
@@ -567,9 +516,8 @@
   "speaker": "B",
   "hanzi": "给你。",
   "pinyin": "gěi nǐ。",
-  "arabic": ".ِتَفَضَّيل",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "تفضّل، هذا لك.",
+  "type": "dialogue"
  },
  {
   "id": 53,
@@ -578,9 +526,8 @@
   "speaker": "A",
   "hanzi": "生日快乐！这是送给你的！",
   "pinyin": "shēng rì kuài lè！ zhè shì sòng gěi nǐ de！",
-  "arabic": "َعيد ميالد سعيد! هذه هدية كل !",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "عيد ميلاد سعيد! هذه هدية لك!",
+  "type": "dialogue"
  },
  {
   "id": 54,
@@ -589,9 +536,8 @@
   "speaker": "B",
   "hanzi": "是什么？是一本书吗？",
   "pinyin": "shì shén me？ shì yī běn shū ma？",
-  "arabic": "ما هذا؟ أهذا كتاب؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ما هذا؟ هل هو كتاب؟",
+  "type": "dialogue"
  },
  {
   "id": 55,
@@ -600,9 +546,8 @@
   "speaker": "A",
   "hanzi": "对，这本书是我写的。",
   "pinyin": "duì， zhè běn shū shì wǒ xiě de。",
-  "arabic": "نعم، أنا من أَلَّفْتُ هذا اكلتاب .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "صحيح، أنا كتبت هذا الكتاب.",
+  "type": "dialogue"
  },
  {
   "id": 56,
@@ -611,9 +556,8 @@
   "speaker": "B",
   "hanzi": "太谢谢你了！",
   "pinyin": "tài xiè xie nǐ le！",
-  "arabic": "!ِشكراً جزيالً كل",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "شكرًا جزيلًا لك!",
+  "type": "dialogue"
  },
  {
   "id": 57,
@@ -622,9 +566,8 @@
   "speaker": "A",
   "hanzi": "早上有你一个电话。",
   "pinyin": "zǎo shang yǒu nǐ yī gè diàn huà。",
-  "arabic": "جاءتكَ ماكملة هاتفية في الصباح .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كان هناك اتصال هاتفي لك في الصباح.",
+  "type": "dialogue"
  },
  {
   "id": 58,
@@ -633,9 +576,8 @@
   "speaker": "B",
   "hanzi": "电话是谁打的？",
   "pinyin": "diàn huà shì shéi dǎ de？",
-  "arabic": "من اِتَّصَلَ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "من اتصل هاتفيًا؟",
+  "type": "dialogue"
  },
  {
   "id": 59,
@@ -644,9 +586,8 @@
   "speaker": "A",
   "hanzi": "不知道，是儿子接的。",
   "pinyin": "bù zhī dào， shì ér zi jiē de。",
-  "arabic": "ل أعرف، ابنكَ هو من رَدَّ علهيا .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا أعرف، ابني هو من ردّ على الهاتف.",
+  "type": "dialogue"
  },
  {
   "id": 60,
@@ -654,10 +595,9 @@
   "dialogue": 2,
   "speaker": "B",
   "hanzi": "好，晚上我问一下儿子。",
-  "pinyin": "hǎo， wǎn shang wǒ wèn yī xià ér zi。",
-  "arabic": ".حس ناً، س أس أهلًا في المساء",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "hǎo， wǎn shang wǒ wèn yíxià ér zi。",
+  "arabic": "حسنًا، سأسأل ابني في المساء.",
+  "type": "dialogue"
  },
  {
   "id": 61,
@@ -666,9 +606,8 @@
   "speaker": "A",
   "hanzi": "你喜欢踢足球吗？",
   "pinyin": "nǐ xǐ huan tī zú qiú ma？",
-  "arabic": "ًأُحُِّبُّا جدا!",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل تحب لعب كرة القدم؟",
+  "type": "dialogue"
  },
  {
   "id": 62,
@@ -677,9 +616,8 @@
   "speaker": "B",
   "hanzi": "非常喜欢。",
   "pinyin": "fēi cháng xǐ huan。",
-  "arabic": "مىت بدأت تلعب كرة القدم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أحبه كثيرًا جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 63,
@@ -688,9 +626,8 @@
   "speaker": "A",
   "hanzi": "你是什么时候开始踢足球的？",
   "pinyin": "nǐ shì shén me shí hou kāi shǐ tī zú qiú de？",
-  "arabic": "منذ كنت في سن االادية عرشة، ألعُّبا منذ10",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "متى بدأت لعب كرة القدم؟",
+  "type": "dialogue"
  },
  {
   "id": 64,
@@ -699,9 +636,8 @@
   "speaker": "B",
   "hanzi": "我十一岁的时候开始踢足球，已经踢了十年了。",
   "pinyin": "wǒ shí yī suì de shí hou kāi shǐ tī zú qiú， yǐ jīng tī le shí nián le。",
-  "arabic": ".س نوات",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "بدأت لعب كرة القدم عندما كان عمري أحد عشر عامًا، وقد لعبتها منذ عشر سنوات.",
+  "type": "dialogue"
  },
  {
   "id": 65,
@@ -710,9 +646,8 @@
   "speaker": "A",
   "hanzi": "你在这儿工作多长时间了？",
   "pinyin": "nǐ zài zhèr gōng zuò duō zhǎng shí jiān le？",
-  "arabic": "منذ مىت وأنت تعمل هنا؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "منذ متى وأنت تعمل هنا؟",
+  "type": "dialogue"
  },
  {
   "id": 66,
@@ -721,9 +656,8 @@
   "speaker": "B",
   "hanzi": "已经两年多了，我是 2011 年来的。",
   "pinyin": "yǐ jīng liǎng nián duō le， wǒ shì 2 0 1 1 nián lái de。",
-  "arabic": "منذ أكثر من عامني، جئت في عام2011",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "مرّ أكثر من عامين، جئت في عام 2011.",
+  "type": "dialogue"
  },
  {
   "id": 67,
@@ -732,9 +666,8 @@
   "speaker": "A",
   "hanzi": "你认识谢先生吗？",
   "pinyin": "nǐ rèn shi xiè xiān sheng ma？",
-  "arabic": "هل تعرف الس يد ش يه؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل تعرف السيد شيه؟",
+  "type": "dialogue"
  },
  {
   "id": 68,
@@ -743,9 +676,8 @@
   "speaker": "B",
   "hanzi": "认识，我们是大学同学，这个工作是他帮我介绍的。",
   "pinyin": "rèn shi， wǒ men shì dà xué tóng xué， zhè gè gōng zuò shì tā bāng wǒ jiè shào de。",
-  "arabic": ".أعرفه، كنا زمالء في اجلامعة، هو من رَشَّحني لهذه الوظيفة",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أعرفه، نحن زميلا دراسة في الجامعة، وهو من ساعدني في الحصول على هذا العمل.",
+  "type": "dialogue"
  },
  {
   "id": 69,
@@ -754,9 +686,8 @@
   "speaker": "A",
   "hanzi": "晚上我们去饭馆吃饭，怎么样？",
   "pinyin": "wǎn shang wǒ men qù fàn guǎn chī fàn， zěn me yàng？",
-  "arabic": "تَعَشَّيْنَا في مطعم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ما رأيك أن نذهب الليلة إلى مطعم لتناول الطعام؟",
+  "type": "dialogue"
  },
  {
   "id": 70,
@@ -765,9 +696,8 @@
   "speaker": "B",
   "hanzi": "我不想去外面吃，我想在家吃。",
   "pinyin": "wǒ bù xiǎng qù wài miàn chī， wǒ xiǎng zài jiā chī。",
-  "arabic": "ل أريد أن أآكل في اخلارج، أود أن أآكل في البيت .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا أريد الأكل خارجًا، أريد الأكل في البيت.",
+  "type": "dialogue"
  },
  {
   "id": 71,
@@ -776,9 +706,8 @@
   "speaker": "A",
   "hanzi": "那你准备做什么呢？",
   "pinyin": "nà nǐ zhǔn bèi zuò shén me ne？",
-  "arabic": "ماذا س تطبخني ا ذن؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "إذًا، ماذا تنوي أن تفعل؟",
+  "type": "dialogue"
  },
  {
   "id": 72,
@@ -787,9 +716,8 @@
   "speaker": "B",
   "hanzi": "就做你爱吃的鱼吧。",
   "pinyin": "jiù zuò nǐ ài chī de yú ba。",
-  "arabic": ".ًالسكم الذي ُتُِبُّه طبعا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لنطبخ السمك الذي تحب أكله.",
+  "type": "dialogue"
  },
  {
   "id": 73,
@@ -797,10 +725,9 @@
   "dialogue": 2,
   "speaker": "A",
   "hanzi": "帮我看一下这件衣服怎么样。",
-  "pinyin": "bāng wǒ kàn yī xià zhè jiàn yī fu zěn me yàng。",
-  "arabic": "ما رأيكِ في قطعة المالبس هذه؟ هل تناسبين؟",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "bāng wǒ kàn yíxià zhè jiàn yī fu zěn me yàng。",
+  "arabic": "ساعدني في إلقاء نظرة على هذه الملابس، ما رأيك فيها؟",
+  "type": "dialogue"
  },
  {
   "id": 74,
@@ -809,9 +736,8 @@
   "speaker": "B",
   "hanzi": "颜色还可以，就是有点儿大。",
   "pinyin": "yán sè huán kě yǐ， jiù shì yǒu diǎn r dà。",
-  "arabic": "ًلوهنا جيد، كلهنا كبرية قليال .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "اللون مقبول، لكنه كبير قليلًا.",
+  "type": "dialogue"
  },
  {
   "id": 75,
@@ -820,9 +746,8 @@
   "speaker": "A",
   "hanzi": "这件小的怎么样？",
   "pinyin": "zhè jiàn xiǎo de zěn me yàng？",
-  "arabic": "وماذا عن القطعة الصغيرة؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ما رأيك في هذه القطعة الصغيرة؟",
+  "type": "dialogue"
  },
  {
   "id": 76,
@@ -831,9 +756,8 @@
   "speaker": "B",
   "hanzi": "这件不错，就买这件吧。",
   "pinyin": "zhè jiàn bù cuò， jiù mǎi zhè jiàn ba。",
-  "arabic": ".هذه القطعة جيدة، هيا اِشْرتَِهيا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هذه القطعة جيدة، فلنشترِ هذه.",
+  "type": "dialogue"
  },
  {
   "id": 77,
@@ -842,9 +766,8 @@
   "speaker": "A",
   "hanzi": "今天去不去打球？",
   "pinyin": "jīn tiān qù bù qù dǎ qiú？",
-  "arabic": "أنا مرهقةٌ قليالً هذه الأايم، لن أذهب .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل سنلعب الكرة اليوم أم لا؟",
+  "type": "dialogue"
  },
  {
   "id": 78,
@@ -853,9 +776,8 @@
   "speaker": "B",
   "hanzi": "这两天有点儿累，不去打球了。",
   "pinyin": "zhè liǎng tiān yǒu diǎn r lèi， bù qù dǎ qiú le。",
-  "arabic": "ماذا تفعلني؟ تُفَكِّرِينَ في امتحان أمس؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أنا متعب قليلًا هذين اليومين، لن أذهب للعب الكرة.",
+  "type": "dialogue"
  },
  {
   "id": 79,
@@ -864,9 +786,8 @@
   "speaker": "A",
   "hanzi": "你在做什么呢？是在想昨天的考试吗？",
   "pinyin": "nǐ zài zuò shén me ne？ shì zài xiǎng zuó tiān de kǎo shì ma？",
-  "arabic": "نعم، جزء الاس امتع واحملادثة اكن جيداً، كلن القراءة واكلتابة لم يكن",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ماذا تفعل؟ هل تفكر في امتحان أمس؟",
+  "type": "dialogue"
  },
  {
   "id": 80,
@@ -875,9 +796,8 @@
   "speaker": "B",
   "hanzi": "是啊，我觉得听和说还可以，读和写不好，很多字我都不知道是什么意思。",
   "pinyin": "shì a， wǒ jué de tīng hé shuō huán kě yǐ， dú hé xiě bù hǎo， hěn duō zì wǒ dōu bù zhī dào shì shén me yì si。",
-  "arabic": ".جيداً، اكن هناك رموز كثرية لم أعرف معناها",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، أرى أن الاستماع والتحدث لا بأس بهما، أما القراءة والكتابة فليستا جيدتين، وكثير من الحروف لا أعرف معناها.",
+  "type": "dialogue"
  },
  {
   "id": 81,
@@ -885,10 +805,9 @@
   "dialogue": 4,
   "speaker": "A",
   "hanzi": "休息一下吧，喝咖啡吗？",
-  "pinyin": "xiū xi yī xià ba， hē kā fēi ma？",
-  "arabic": "اِسْرتَِحْ قليالً، هل ترشب قهوة؟",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "xiū xi yíxià ba， hē kā fēi ma？",
+  "arabic": "خذ قسطًا من الراحة، هل تشرب القهوة؟",
+  "type": "dialogue"
  },
  {
   "id": 82,
@@ -897,9 +816,8 @@
   "speaker": "B",
   "hanzi": "不喝了，我已经喝两杯了。",
   "pinyin": "bù hē le， wǒ yǐ jīng hē liǎng bēi le。",
-  "arabic": "رشبت كوبني، لن أرشب أكثر من ذكل .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لن أشرب أكثر، فقد شربت كوبين بالفعل.",
+  "type": "dialogue"
  },
  {
   "id": 83,
@@ -908,9 +826,8 @@
   "speaker": "A",
   "hanzi": "是啊，咖啡喝多了对身体不好。",
   "pinyin": "shì a， kā fēi hē duō le duì shēn tǐ bù hǎo。",
-  "arabic": "نعم، الاكثار من رشب القهوة يُّضُِّ ابلصحة .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، شرب الكثير من القهوة مضرّ بالصحة.",
+  "type": "dialogue"
  },
  {
   "id": 84,
@@ -918,10 +835,9 @@
   "dialogue": 4,
   "speaker": "B",
   "hanzi": "以后我少喝一点儿，每天喝一杯。",
-  "pinyin": "yǐ hòu wǒ shǎo hē (num-m) yī diǎnr， měi tiān hē yī bēi。",
-  "arabic": ".سأُقَلِّلُ منها بعد ذكل، س أرشب كوابً واحداً كل يوم",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "yǐ hòu wǒ shǎo hē yìdiǎnr， měi tiān hē yī bēi。",
+  "arabic": "سأشرب أقل فيما بعد، كوبًا واحدًا كل يوم.",
+  "type": "dialogue"
  },
  {
   "id": 85,
@@ -930,9 +846,8 @@
   "speaker": "A",
   "hanzi": "你知道小王今天什么时候来学校吗？",
   "pinyin": "nǐ zhī dào xiǎo Wáng jīn tiān shén me shí hou lái xué xiào ma？",
-  "arabic": "هل تعرف متى س ي أيت شياو وانغ إلى المدرسة اليوم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل تعرف متى سيأتي شياو وانغ إلى المدرسة اليوم؟",
+  "type": "dialogue"
  },
  {
   "id": 86,
@@ -941,9 +856,8 @@
   "speaker": "B",
   "hanzi": "他已经来了。",
   "pinyin": "tā yǐ jīng lái le。",
-  "arabic": "لقد أىت ابلفعل .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لقد وصل بالفعل.",
+  "type": "dialogue"
  },
  {
   "id": 87,
@@ -952,9 +866,8 @@
   "speaker": "A",
   "hanzi": "你怎么知道他来了？",
   "pinyin": "nǐ zěn me zhī dào tā lái le？",
-  "arabic": "كفي عرفت أنه أىت؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كيف عرفت أنه جاء؟",
+  "type": "dialogue"
  },
  {
   "id": 88,
@@ -963,9 +876,8 @@
   "speaker": "B",
   "hanzi": "我在门外看见他的自行车了。",
   "pinyin": "wǒ zài mén wài kàn jiàn tā de zì xíng chē le。",
-  "arabic": ".رأيت دراجته خارج ابب المدرسة",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "رأيت دراجته خارج الباب.",
+  "type": "dialogue"
  },
  {
   "id": 89,
@@ -974,9 +886,8 @@
   "speaker": "A",
   "hanzi": "今天的羊肉很好吃，你怎么不吃了？",
   "pinyin": "jīn tiān de yáng ròu hěn hǎo chī， nǐ zěn me bù chī le？",
-  "arabic": "الم اخلروف ذليذ جداً اليوم، لماذا ل تأأكل؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لحم الضأن اليوم لذيذ جدًا، لماذا توقفت عن الأكل؟",
+  "type": "dialogue"
  },
  {
   "id": 90,
@@ -985,9 +896,8 @@
   "speaker": "B",
   "hanzi": "这个星期天天都吃羊肉，不想吃了。",
   "pinyin": "zhè gè xīng qī tiān tiān dōu chī yáng ròu， bù xiǎng chī le。",
-  "arabic": "أآكل الم اخلروف طوال الأسبوع، مَلَلْتُ منه .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أكلت لحم الضأن كل يوم هذا الأسبوع، لا أريد أكله بعد الآن.",
+  "type": "dialogue"
  },
  {
   "id": 91,
@@ -996,9 +906,8 @@
   "speaker": "A",
   "hanzi": "那你还想吃什么？",
   "pinyin": "nà nǐ huán xiǎng chī shén me？",
-  "arabic": "ماذا تود أن تأأكل ا ذن؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "إذن ماذا تريد أن تأكل أيضًا؟",
+  "type": "dialogue"
  },
  {
   "id": 92,
@@ -1006,10 +915,9 @@
   "dialogue": 2,
   "speaker": "B",
   "hanzi": "来一点儿面条吧。",
-  "pinyin": "lái (num-m) yī diǎnr miàn tiáo ba。",
-  "arabic": ".اُطْلُبِي قليال من الشعرية",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "lái yìdiǎnr miàn tiáo ba。",
+  "arabic": "هات قليلًا من النودلز.",
+  "type": "dialogue"
  },
  {
   "id": 93,
@@ -1018,9 +926,8 @@
   "speaker": "A",
   "hanzi": "昨天你们怎么都没去打篮球？",
   "pinyin": "zuó tiān nǐ men zěn me dōu méi qù dǎ lán qiú？",
-  "arabic": "ذَهَبْتُ للس باحة.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لماذا لم يذهب أيّ منكم للعب كرة السلة أمس؟",
+  "type": "dialogue"
  },
  {
   "id": 94,
@@ -1029,9 +936,8 @@
   "speaker": "B",
   "hanzi": "因为昨天下雨，所以我们都没去。",
   "pinyin": "yīn wèi zuó tiān xià yǔ， suǒ yǐ wǒ men dōu méi qù。",
-  "arabic": "هل تذهب",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لأنها أمطرت أمس، لم يذهب أيٌّ منا.",
+  "type": "dialogue"
  },
  {
   "id": 95,
@@ -1040,9 +946,8 @@
   "speaker": "A",
   "hanzi": "我去游泳了。",
   "pinyin": "wǒ qù yóu yǒng le。",
-  "arabic": "للس باحة دائمًاً؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ذهبت للسباحة.",
+  "type": "dialogue"
  },
  {
   "id": 96,
@@ -1052,8 +957,7 @@
   "hanzi": "你经常游泳吗？",
   "pinyin": "nǐ jīng cháng yóu yǒng ma?",
   "arabic": "هل تسبح كثيرًا؟",
-  "type": "dialogue",
-  "source": "core"
+  "type": "dialogue"
  },
  {
   "id": 97,
@@ -1062,9 +966,8 @@
   "speaker": "A",
   "hanzi": "这个月我天天游泳，我现在七十公斤了。",
   "pinyin": "zhè gè yuè wǒ tiān tiān yóu yǒng， wǒ xiàn zài qī shí gōng jīn le。",
-  "arabic": ".كجم",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هذا الشهر أسبح كل يوم، ووزني الآن سبعون كيلوغرامًا.",
+  "type": "dialogue"
  },
  {
   "id": 98,
@@ -1073,9 +976,8 @@
   "speaker": "A",
   "hanzi": "这两天怎么没看见小张？",
   "pinyin": "zhè liǎng tiān zěn me méi kàn jiàn xiǎo zhāng？",
-  "arabic": "لماذا لم أر شياو تشانغ هذه الأايم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لماذا لم نرَ شياو تشانغ في اليومين الماضيين؟",
+  "type": "dialogue"
  },
  {
   "id": 99,
@@ -1084,9 +986,8 @@
   "speaker": "B",
   "hanzi": "他去北京了。",
   "pinyin": "tā qù běi jīng le。",
-  "arabic": "ذهب إلى بكين .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ذهب إلى بكين.",
+  "type": "dialogue"
  },
  {
   "id": 100,
@@ -1095,9 +996,8 @@
   "speaker": "A",
   "hanzi": "去北京了？是去旅游吗？",
   "pinyin": "qù běi jīng le？ shì qù lǚ yóu ma？",
-  "arabic": "ذهب إلى بكين؟ هل ذهب للس ياحة؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ذهبت إلى بكين؟ هل ذهبت للسياحة؟",
+  "type": "dialogue"
  },
  {
   "id": 101,
@@ -1106,9 +1006,8 @@
   "speaker": "B",
   "hanzi": "不是，听说是去看他姐姐。",
   "pinyin": "bù shì， tīng shuō shì qù kàn tā jiě jie。",
-  "arabic": "ل، سمعت أنه ذهب .لزايرة أخته اكلبرية",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا، سمعت أنه ذهب لزيارة أخته الكبرى.",
+  "type": "dialogue"
  },
  {
   "id": 102,
@@ -1117,9 +1016,8 @@
   "speaker": "A",
   "hanzi": "大卫回来了吗？",
   "pinyin": "dà wèi huí lái le ma？",
-  "arabic": "ليس بعد، ل يزال يذاكر في الفصل .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل عاد دا وي؟",
+  "type": "dialogue"
  },
  {
   "id": 103,
@@ -1128,9 +1026,8 @@
   "speaker": "B",
   "hanzi": "没有，他还在教室学习呢。",
   "pinyin": "méi yǒu， tā huán zài jiào shì xué xí ne。",
-  "arabic": "الساعة جتاوزت التاسعة، لماذا يذاكر",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا، ما زال يدرس في الفصل.",
+  "type": "dialogue"
  },
  {
   "id": 104,
@@ -1139,9 +1036,8 @@
   "speaker": "A",
   "hanzi": "已经九点多了，他怎么还在学习？",
   "pinyin": "yǐ jīng jiǔ diǎn duō le， tā zěn me huán zài xué xí？",
-  "arabic": "إلى الآن؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لقد تجاوزت الساعة التاسعة، فلماذا ما زال يدرس؟",
+  "type": "dialogue"
  },
  {
   "id": 105,
@@ -1150,9 +1046,8 @@
   "speaker": "B",
   "hanzi": "明天有考试，他说今天要好好准备。",
   "pinyin": "míng tiān yǒu kǎo shì， tā shuō jīn tiān yào hǎo hǎo zhǔn bèi。",
-  "arabic": ".دليه امتحان غداً، قال ب أنه يريد أن يَس ْتَعِدَّ جيداً اليوم",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "غدًا هناك امتحان، وقال إنه يجب أن يستعد جيدًا اليوم.",
+  "type": "dialogue"
  },
  {
   "id": 106,
@@ -1161,9 +1056,8 @@
   "speaker": "A",
   "hanzi": "你现在在哪儿呢？",
   "pinyin": "nǐ xiàn zài zài nǎr ne？",
-  "arabic": "في الطريق إلى المطار. هل وصلتِ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أين أنت الآن؟",
+  "type": "dialogue"
  },
  {
   "id": 107,
@@ -1172,9 +1066,8 @@
   "speaker": "B",
   "hanzi": "在去机场的路上。你已经到了吗？",
   "pinyin": "zài qù jī chǎng de lù shàng。 nǐ yǐ jīng dào le ma？",
-  "arabic": "هبطت من الطائرة. كم",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أنا في الطريق إلى المطار. هل وصلت بالفعل؟",
+  "type": "dialogue"
  },
  {
   "id": 108,
@@ -1182,10 +1075,9 @@
   "dialogue": 2,
   "speaker": "A",
   "hanzi": "我下飞机了。你还有多长时间能到这儿？",
-  "pinyin": "wǒ xià fēi jī le。 nǐ huán yǒu duō zhǎng shí jiān néng dào zhèr？",
-  "arabic": "س ت أخذ من الوقت لتصل هنا؟",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "wǒ xià fēi jī le。 nǐ hái yǒu duō zhǎng shí jiān néng dào zhèr？",
+  "arabic": "نزلت من الطائرة. كم من الوقت تحتاج لتصل إلى هنا؟",
+  "type": "dialogue"
  },
  {
   "id": 109,
@@ -1194,9 +1086,8 @@
   "speaker": "B",
   "hanzi": "二十分钟就到。",
   "pinyin": "èr shí fēn zhōng jiù dào。",
-  "arabic": ".دقيقة فقط",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "سأصل خلال عشرين دقيقة.",
+  "type": "dialogue"
  },
  {
   "id": 110,
@@ -1205,9 +1096,8 @@
   "speaker": "A",
   "hanzi": "你家离公司远吗？",
   "pinyin": "nǐ jiā lí gōng sī yuǎn ma？",
-  "arabic": "بعيدٌ جداً، ي أخذ أكثر من ساعة ابلأتوبيس .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل بيتك بعيد عن الشركة؟",
+  "type": "dialogue"
  },
  {
   "id": 111,
@@ -1216,9 +1106,8 @@
   "speaker": "B",
   "hanzi": "很远，坐公共汽车要一个多小时呢！",
   "pinyin": "hěn yuǎn， zuò gōng gòng qì chē yào yī gè duō xiǎo shí ne！",
-  "arabic": "الأتوبيس بطيء جداً، لماذا ل ت أتني",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "إنه بعيد جدًا، فالحافلة تستغرق أكثر من ساعة!",
+  "type": "dialogue"
  },
  {
   "id": 112,
@@ -1227,9 +1116,8 @@
   "speaker": "A",
   "hanzi": "坐公共汽车太慢了，你怎么不开车？",
   "pinyin": "zuò gōng gòng qì chē tài màn le， nǐ zěn me bù kāi chē？",
-  "arabic": "بس يارتكِ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ركوب الحافلة بطيء جدًا، لماذا لا تقود السيارة؟",
+  "type": "dialogue"
  },
  {
   "id": 113,
@@ -1238,9 +1126,8 @@
   "speaker": "B",
   "hanzi": "开车也不快，路上车太多了！",
   "pinyin": "kāi chē yě bù kuài， lù shàng chē tài duō le！",
-  "arabic": "!س أس تغرق نفس الوقت، فالطريق مزدمح جداً ابلس يارات",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "القيادة ليست سريعة أيضًا، فالسيارات كثيرة جدًا في الطريق!",
+  "type": "dialogue"
  },
  {
   "id": 114,
@@ -1249,9 +1136,8 @@
   "speaker": "A",
   "hanzi": "今天晚上我们一起吃饭吧，给你过生日。",
   "pinyin": "jīn tiān wǎn shang wǒ men yī qǐ chī fàn ba， gěi nǐ guò shēng rì。",
-  "arabic": "على عيد ميالدي.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لنتناول العشاء معًا الليلة ونحتفل بعيد ميلادك.",
+  "type": "dialogue"
  },
  {
   "id": 115,
@@ -1259,10 +1145,9 @@
   "dialogue": 4,
   "speaker": "B",
   "hanzi": "今天？离我的生日还有一个多星期呢！",
-  "pinyin": "jīn tiān？ lí wǒ de shēng rì huán yǒu yī gè duō xīng qī ne！",
-  "arabic": "سأذهب إلى بكين الأسبوع القادم، لنحتفل به اليوم.",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "jīn tiān？ lí wǒ de shēng rì hái yǒu yī gè duō xīng qī ne！",
+  "arabic": "اليوم؟ ما زال يفصلنا عن عيد ميلادي أكثر من أسبوع!",
+  "type": "dialogue"
  },
  {
   "id": 116,
@@ -1271,9 +1156,8 @@
   "speaker": "A",
   "hanzi": "下个星期我要去北京，今天过吧。",
   "pinyin": "xià gè xīng qī wǒ yào qù běi jīng， jīn tiān guò ba。",
-  "arabic": "حس ناً، يوجد مطعم صيين قريب من هنا، يس تغرق بضعة دقائق",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "سأذهب إلى بكين الأسبوع المقبل، فلنحتفل اليوم.",
+  "type": "dialogue"
  },
  {
   "id": 117,
@@ -1282,9 +1166,8 @@
   "speaker": "B",
   "hanzi": "好吧，离这儿不远有一个中国饭馆，走几分钟就到了。",
   "pinyin": "hǎo ba， lí zhèr bù yuǎn yǒu yī gè zhōng guó fàn guǎn， zǒu jǐ fēn zhōng jiù dào le。",
-  "arabic": "مش ياً على الأقدام.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا، يوجد مطعم صيني ليس بعيدًا عن هنا، نصل إليه بعد بضع دقائق من المشي.",
+  "type": "dialogue"
  },
  {
   "id": 118,
@@ -1293,9 +1176,8 @@
   "speaker": "A",
   "hanzi": "我们下午去看电影，好吗？",
   "pinyin": "wǒ men xià wǔ qù kàn diàn yǐng， hǎo ma？",
-  "arabic": "ما رأيكِ لو ذهبنا إلى الس ينما بعد الظهر؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نذهب بعد الظهر لمشاهدة فيلم، ما رأيك؟",
+  "type": "dialogue"
  },
  {
   "id": 119,
@@ -1304,9 +1186,8 @@
   "speaker": "B",
   "hanzi": "今天下午我没有时间，明天下午再去吧。",
   "pinyin": "jīn tiān xià wǔ wǒ méi yǒu shí jiān， míng tiān xià wǔ zài qù ba。",
-  "arabic": "اليوم ليس دلى وقت بعد الظهر، لنذهب غداً بعد الظهر.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ليس لدي وقت بعد ظهر اليوم، فلنذهب بعد ظهر الغد.",
+  "type": "dialogue"
  },
  {
   "id": 120,
@@ -1315,9 +1196,8 @@
   "speaker": "A",
   "hanzi": "你想看什么电影？",
   "pinyin": "nǐ xiǎng kàn shén me diàn yǐng？",
-  "arabic": "أي فيمل تريدين مشاهدته؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ما الفيلم الذي تريد مشاهدته؟",
+  "type": "dialogue"
  },
  {
   "id": 121,
@@ -1326,9 +1206,8 @@
   "speaker": "B",
   "hanzi": "让我想想再告诉你。",
   "pinyin": "ràng wǒ xiǎng xiǎng zài gào su nǐ。",
-  "arabic": ".َسأُفَكِّرُ وأخربك",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "دعني أفكر ثم أخبرك.",
+  "type": "dialogue"
  },
  {
   "id": 122,
@@ -1337,9 +1216,8 @@
   "speaker": "A",
   "hanzi": "外边天气很好，我们出去运动运动吧！",
   "pinyin": "wài biān tiān qì hěn hǎo， wǒ men chū qù yùn dòng yùn dòng ba！",
-  "arabic": "انتظرين قليالً، طلب مني الأس تاذ وانغ التصال بديفيد.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "الطقس في الخارج جميل جدًا، لنخرج لممارسة الرياضة!",
+  "type": "dialogue"
  },
  {
   "id": 123,
@@ -1348,9 +1226,8 @@
   "speaker": "B",
   "hanzi": "你等等我，好吗？王老师让我给大卫打个电话。",
   "pinyin": "nǐ děng děng wǒ， hǎo ma？ Wáng lǎo shī ràng wǒ gěi dà wèi dǎ gè diàn huà。",
-  "arabic": "اِتَّصِلْ به عندما ترجع. في أي أمر تريد ديفيد؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "انتظرني قليلًا، حسنًا؟ طلب مني المعلّم وانغ أن أتصل بدا وي.",
+  "type": "dialogue"
  },
  {
   "id": 124,
@@ -1359,9 +1236,8 @@
   "speaker": "A",
   "hanzi": "回来再打吧。找大卫有什么事情吗？",
   "pinyin": "huí lái zài dǎ ba。 zhǎo dà wèi yǒu shén me shì qing ma？",
-  "arabic": "سمعت أن ديفيد مريض، أريد أن أذهب لزايرته عندما يسمح",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "اتصل مرة أخرى بعد أن تعود. هل لديك أمر ما تريد دا وي بشأنه؟",
+  "type": "dialogue"
  },
  {
   "id": 125,
@@ -1370,9 +1246,8 @@
   "speaker": "B",
   "hanzi": "听说大卫病了，我想找时间去看看他。",
   "pinyin": "tīng shuō dà wèi bìng le， wǒ xiǎng zhǎo shí jiān qù kàn kàn tā。",
-  "arabic": ".الوقت",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "سمعت أن دافيد مريض، وأريد أن أجد وقتًا لزيارته.",
+  "type": "dialogue"
  },
  {
   "id": 126,
@@ -1381,9 +1256,8 @@
   "speaker": "A",
   "hanzi": "服务员，我房间的门打不开了。",
   "pinyin": "fú wù yuán， wǒ fáng jiān de mén dǎ bù kāi le。",
-  "arabic": "النص الثالث، عند مُوظَّف اس تقبال الفندق",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أيها النادل، باب غرفتي لا يفتح.",
+  "type": "dialogue"
  },
  {
   "id": 127,
@@ -1392,9 +1266,8 @@
   "speaker": "B",
   "hanzi": "您在哪个房间？",
   "pinyin": "nín zài nǎ gè fáng jiān？",
-  "arabic": "لو مسحت، ابب غرفيت ل فيتح .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "في أي غرفة أنت؟",
+  "type": "dialogue"
  },
  {
   "id": 128,
@@ -1403,9 +1276,8 @@
   "speaker": "A",
   "hanzi": "317。",
   "pinyin": "3 1 7。",
-  "arabic": "حّضتكِ في أي غرفة؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "317.",
+  "type": "dialogue"
  },
  {
   "id": 129,
@@ -1414,9 +1286,8 @@
   "speaker": "B",
   "hanzi": "好的，我叫人去看看。",
   "pinyin": "hǎo de， wǒ jiào rén qù kàn kàn。",
-  "arabic": ".حس ناً، س أطلب من النادةل ا لقاء نظرة",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا، سأطلب من شخص أن يذهب ويلقي نظرة.",
+  "type": "dialogue"
  },
  {
   "id": 130,
@@ -1425,9 +1296,8 @@
   "speaker": "A",
   "hanzi": "你看看这几件衣服怎么样。",
   "pinyin": "nǐ kàn kàn zhè jǐ jiàn yī fu zěn me yàng。",
-  "arabic": "هال تَفَرَّجْتِ على قطع المالبس هذه؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "انظر إلى هذه القطع من الملابس، كيف تبدو؟",
+  "type": "dialogue"
  },
  {
   "id": 131,
@@ -1436,9 +1306,8 @@
   "speaker": "B",
   "hanzi": "这件白的有点儿长，那件黑的有点儿贵。",
   "pinyin": "zhè jiàn bái de yǒu diǎn r zhǎng， nà jiàn hēi de yǒu diǎn r guì。",
-  "arabic": "ًهذه القطعة البيضاء طويةل قليالً، تكل القطعة السوداء غالية قليال .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هذا الأبيض طويل قليلًا، وذلك الأسود غالٍ قليلًا.",
+  "type": "dialogue"
  },
  {
   "id": 132,
@@ -1447,9 +1316,8 @@
   "speaker": "A",
   "hanzi": "这件红的呢？这是今天新来的。",
   "pinyin": "zhè jiàn hóng de ne？ zhè shì jīn tiān xīn lái de。",
-  "arabic": "وماذا عن القطعة امالراء هذه؟ وصلتنا اليوم للتو.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "وماذا عن هذه الحمراء؟ هذه وصلت اليوم حديثًا.",
+  "type": "dialogue"
  },
  {
   "id": 133,
@@ -1458,9 +1326,8 @@
   "speaker": "B",
   "hanzi": "让我再看看。",
   "pinyin": "ràng wǒ zài kàn kàn。",
-  "arabic": ".دعيين أَتَفَرَّجُ علهيا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "دعني أنظر مرة أخرى.",
+  "type": "dialogue"
  },
  {
   "id": 134,
@@ -1469,9 +1336,8 @@
   "speaker": "A",
   "hanzi": "你好！请问张欢在吗？",
   "pinyin": "nǐ hǎo！ qǐng wèn zhāng huan zài ma？",
-  "arabic": "اِتَّصَلْتَ ابلرمق اخلط أ، ل يوجد عندان خشص اسمه",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "مرحبًا! هل تشانغ هوان موجود من فضلك؟",
+  "type": "dialogue"
  },
  {
   "id": 135,
@@ -1480,9 +1346,8 @@
   "speaker": "B",
   "hanzi": "你打错了，我们这儿没有叫张欢的。",
   "pinyin": "nǐ dǎ cuò le， wǒ men zhèr méi yǒu jiào zhāng huan de。",
-  "arabic": "تشانغ هوان.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "اتصلت بالرقم الخطأ، فلا يوجد لدينا شخص اسمه تشانغ هوان.",
+  "type": "dialogue"
  },
  {
   "id": 136,
@@ -1491,9 +1356,8 @@
   "speaker": "A",
   "hanzi": "对不起。",
   "pinyin": "duì bu qǐ。",
-  "arabic": "!أآسف",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "آسف.",
+  "type": "dialogue"
  },
  {
   "id": 137,
@@ -1502,9 +1366,8 @@
   "speaker": "A",
   "hanzi": "您从几岁开始学习跳舞？",
   "pinyin": "nín cóng jǐ suì kāi shǐ xué xí tiào wǔ？",
-  "arabic": "رقصت أول مرة عندما كنت في سن السابعة .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "من أي عمر بدأت تعلّم الرقص؟",
+  "type": "dialogue"
  },
  {
   "id": 138,
@@ -1513,9 +1376,8 @@
   "speaker": "B",
   "hanzi": "我第一次跳舞是在七岁的时候。",
   "pinyin": "wǒ dì yī cì tiào wǔ shì zài qī suì de shí hou。",
-  "arabic": "سن ابنيت هذا العام س بع س نوات ،أيضاً. أمتىن أن تُعَلِّمِهيا الرقص",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "رقصت لأول مرة عندما كان عمري سبع سنوات.",
+  "type": "dialogue"
  },
  {
   "id": 139,
@@ -1524,9 +1386,8 @@
   "speaker": "A",
   "hanzi": "我女儿今年也七岁了。我希望她能跟您学跳舞，可以吗？",
   "pinyin": "wǒ nǚ ér jīn nián yě qī suì le。 wǒ xī wàng tā néng gēn nín xué tiào wǔ， kě yǐ ma？",
-  "arabic": "مكمن؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ابنتي أيضًا عمرها سبع سنوات هذا العام. أتمنى أن تتعلم الرقص معك، هل يمكن ذلك؟",
+  "type": "dialogue"
  },
  {
   "id": 140,
@@ -1535,9 +1396,8 @@
   "speaker": "B",
   "hanzi": "没问题，非常欢迎。",
   "pinyin": "méi wèn tí， fēi cháng huān yíng。",
-  "arabic": "!ل توجد مشكلة، مرحباً هبا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا مشكلة، أهلًا وسهلًا بك جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 141,
@@ -1546,9 +1406,8 @@
   "speaker": "A",
   "hanzi": "你知道吗？大卫找到工作了。",
   "pinyin": "nǐ zhī dào ma？ dà wèi zhǎo dào gōng zuò le。",
-  "arabic": "هل تعرفني أن ديفيد وجد معالً؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أتعلم؟ وجد دا وي عملًا.",
+  "type": "dialogue"
  },
  {
   "id": 142,
@@ -1557,9 +1416,8 @@
   "speaker": "B",
   "hanzi": "太好了！他从什么时候开始上班？",
   "pinyin": "tài hǎo le！ tā cóng shén me shí hou kāi shǐ shàng bān？",
-  "arabic": "رائع! مىت سيبدأ العمل؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "رائع جدًا! من متى يبدأ العمل؟",
+  "type": "dialogue"
  },
  {
   "id": 143,
@@ -1568,9 +1426,8 @@
   "speaker": "A",
   "hanzi": "从下个星期一开始。",
   "pinyin": "cóng xià gè xīng qī yī kāi shǐ。",
-  "arabic": "من الثنني القادم.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "بدءًا من يوم الاثنين المقبل.",
+  "type": "dialogue"
  },
  {
   "id": 144,
@@ -1579,9 +1436,8 @@
   "speaker": "B",
   "hanzi": "这是他的第一个工作，希望他能喜欢。",
   "pinyin": "zhè shì tā de dì yī gè gōng zuò， xī wàng tā néng xǐ huan。",
-  "arabic": "هذه أول .مرة يعمل، أمتىن أن ُيُِبَّ هذا العمل",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هذه أول وظيفة له، آمل أن تعجبه.",
+  "type": "dialogue"
  },
  {
   "id": 145,
@@ -1590,9 +1446,8 @@
   "speaker": "A",
   "hanzi": "昨天的考试怎么样？你都听懂了吗？",
   "pinyin": "zuó tiān de kǎo shì zěn me yàng？ nǐ dōu tīng dǒng le ma？",
-  "arabic": "كفي اكن امتحان أمس؟ هل فهمتِ كل الأس ئةل؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كيف كان امتحان أمس؟ هل فهمت كل ما سمعته؟",
+  "type": "dialogue"
  },
  {
   "id": 146,
@@ -1601,9 +1456,8 @@
   "speaker": "B",
   "hanzi": "听懂了。",
   "pinyin": "tīng dǒng le。",
-  "arabic": "نعم، فهمهتا.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "فهمت ما سمعته.",
+  "type": "dialogue"
  },
  {
   "id": 147,
@@ -1612,9 +1466,8 @@
   "speaker": "A",
   "hanzi": "你都做完了没有？",
   "pinyin": "nǐ dōu zuò wán le méi yǒu？",
-  "arabic": "هل انتهيتِ من ال جابة علهيا كلها؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل أنهيت كل شيء؟",
+  "type": "dialogue"
  },
  {
   "id": 148,
@@ -1623,9 +1476,8 @@
   "speaker": "B",
   "hanzi": "题太多，我没 做完。",
   "pinyin": "tí tài duō， wǒ méi zuò wán。",
-  "arabic": ".الأس ئةل اكنت كثرية جداً، لم أنته منها كلها",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "الأسئلة كثيرة جدًا، ولم أنتهِ من حلها.",
+  "type": "dialogue"
  },
  {
   "id": 149,
@@ -1633,10 +1485,9 @@
   "dialogue": 1,
   "speaker": "A",
   "hanzi": "不要看电视了，明天上午还有汉语课呢。",
-  "pinyin": "bù yào kàn diàn shì le， míng tiān shàng wǔ huán yǒu hàn yǔ kè ne。",
-  "arabic": "ًيكفي مشاهدة التلفاز، دليك حمارضة لغة صينية غدا .",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "bù yào kàn diàn shì le， míng tiān shàng wǔ hái yǒu hàn yǔ kè ne。",
+  "arabic": "لا تشاهد التلفاز بعد الآن، فغدًا صباحًا لديك درس لغة صينية أيضًا.",
+  "type": "dialogue"
  },
  {
   "id": 150,
@@ -1645,9 +1496,8 @@
   "speaker": "B",
   "hanzi": "看电视对学汉语有帮助。",
   "pinyin": "kàn diàn shì duì xué hàn yǔ yǒu bāng zhù。",
-  "arabic": "مشاهدة التلفاز تساعدين في دراسة اللغة الصينية .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "مشاهدة التلفاز تساعد على تعلم الصينية.",
+  "type": "dialogue"
  },
  {
   "id": 151,
@@ -1656,9 +1506,8 @@
   "speaker": "A",
   "hanzi": "明天的课你都准备好了吗？",
   "pinyin": "míng tiān de kè nǐ dōu zhǔn bèi hǎo le ma？",
-  "arabic": "هل حَّضَّْتَ جيداً حملارضة غدٍ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل جهّزت كل شيء لدرس الغد؟",
+  "type": "dialogue"
  },
  {
   "id": 152,
@@ -1667,9 +1516,8 @@
   "speaker": "B",
   "hanzi": "都准备好了。",
   "pinyin": "dōu zhǔn bèi hǎo le。",
-  "arabic": ".ًنعم حَّضَّْتُ جيدا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كل شيء جاهز.",
+  "type": "dialogue"
  },
  {
   "id": 153,
@@ -1678,9 +1526,8 @@
   "speaker": "A",
   "hanzi": "别看报纸了，医生说你要多休息。",
   "pinyin": "bié kàn bào zhǐ le， yī shēng shuō nǐ yào duō xiū xi。",
-  "arabic": "ُتتاج إلى الراحة .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "توقف عن قراءة الجريدة، فقد قال الطبيب إن عليك أن ترتاح أكثر.",
+  "type": "dialogue"
  },
  {
   "id": 154,
@@ -1689,9 +1536,8 @@
   "speaker": "B",
   "hanzi": "好，不看了。给我一杯茶吧。",
   "pinyin": "hǎo， bù kàn le。 gěi wǒ yī bēi chá ba。",
-  "arabic": "حس ناً، لن أقرأ. اعطيين كوابً من الشا .ي",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا، لن أشاهد أكثر. أعطني كوبًا من الشاي.",
+  "type": "dialogue"
  },
  {
   "id": 155,
@@ -1700,9 +1546,8 @@
   "speaker": "A",
   "hanzi": "医生说吃药后两个小时不要喝茶。",
   "pinyin": "yī shēng shuō chī yào hòu liǎng gè xiǎo shí bù yào hē chá。",
-  "arabic": "منع ادكلتور عنك رشب الشاي خالل ساعتني من تناول ادلواء .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "قال الطبيب: لا تشرب الشاي لمدة ساعتين بعد تناول الدواء.",
+  "type": "dialogue"
  },
  {
   "id": 156,
@@ -1711,9 +1556,8 @@
   "speaker": "B",
   "hanzi": "医生还说什么了？",
   "pinyin": "yī shēng huán shuō shén me le？",
-  "arabic": "وماذا قال الطبيب أيضاً؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ماذا قال الطبيب أيضًا؟",
+  "type": "dialogue"
  },
  {
   "id": 157,
@@ -1722,9 +1566,8 @@
   "speaker": "A",
   "hanzi": "医生让你听我的。",
   "pinyin": "yī shēng ràng nǐ tīng wǒ de。",
-  "arabic": ".طلب منك أن تسمع اكليم",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "الطبيب قال لك أن تستمع إليّ.",
+  "type": "dialogue"
  },
  {
   "id": 158,
@@ -1733,9 +1576,8 @@
   "speaker": "A",
   "hanzi": "你怎么买了这么多东西啊？",
   "pinyin": "nǐ zěn me mǎi le zhè me duō dōng xi a？",
-  "arabic": "سريجع أخوان اكلبري اليوم لتناول الغداء معنا .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لماذا اشتريت كل هذه الأشياء؟",
+  "type": "dialogue"
  },
  {
   "id": 159,
@@ -1744,9 +1586,8 @@
   "speaker": "B",
   "hanzi": "哥哥今天中午回来吃饭。",
   "pinyin": "gē ge jīn tiān zhōng wǔ huí lái chī fàn。",
-  "arabic": "دعين أرى ماذا اشرتيت. الم خاروف، بيض، شعرية، بطيخ، حقا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "سيعود أخي الأكبر اليوم ظهرًا لتناول الطعام.",
+  "type": "dialogue"
  },
  {
   "id": 160,
@@ -1755,9 +1596,8 @@
   "speaker": "A",
   "hanzi": "我看看买什么了。羊肉，鸡蛋，面条，西瓜。。真不少！妈妈呢？",
   "pinyin": "wǒ kàn kàn mǎi shén me le。 yáng ròu， jī dàn， miàn tiáo， xī guā。。 zhēn bù shǎo！ mā ma ne？",
-  "arabic": "ليست ابلقليةل! أين أيم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "دعني أرى ماذا اشتريتَ. لحم ضأن، وبيض، ونودلز، وبطيخ.. كثير حقًا! وأين أمي؟",
+  "type": "dialogue"
  },
  {
   "id": 161,
@@ -1766,9 +1606,8 @@
   "speaker": "B",
   "hanzi": "正在准备午饭呢！",
   "pinyin": "zhèng zài zhǔn bèi wǔ fàn ne！",
-  "arabic": ".ا هنا تطبخ الغداء الآن",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أنا أُعدّ الغداء الآن!",
+  "type": "dialogue"
  },
  {
   "id": 162,
@@ -1777,9 +1616,8 @@
   "speaker": "A",
   "hanzi": "你在找什么？",
   "pinyin": "nǐ zài zhǎo shén me？",
-  "arabic": "عن ماذا تبحث؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "عمّ تبحث؟",
+  "type": "dialogue"
  },
  {
   "id": 163,
@@ -1788,9 +1626,8 @@
   "speaker": "B",
   "hanzi": "你看见我的手机了吗？白色的。",
   "pinyin": "nǐ kàn jiàn wǒ de shǒu jī le ma？ bái sè de。",
-  "arabic": "هل رأيتِ هاتفي احملمول؟ لونه أبيض .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل رأيت هاتفي؟ الأبيض.",
+  "type": "dialogue"
  },
  {
   "id": 164,
@@ -1799,9 +1636,8 @@
   "speaker": "A",
   "hanzi": "别找了，手机在桌子上呢，电脑旁边。",
   "pinyin": "bié zhǎo le， shǒu jī zài zhuō zi shàng ne， diàn nǎo páng biān。",
-  "arabic": "ل تبحث، إنه فوق الطاوةل جبانب الحاسوب .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا تبحث، الهاتف على الطاولة، بجانب الحاسوب.",
+  "type": "dialogue"
  },
  {
   "id": 165,
@@ -1810,9 +1646,8 @@
   "speaker": "B",
   "hanzi": "你看见我的衣服了吗？红色的那件。",
   "pinyin": "nǐ kàn jiàn wǒ de yī fu le ma？ hóng sè de nà jiàn。",
-  "arabic": "هل رأيتِ مالبسي؟ قطعة المالبس امالراء تكل .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل رأيت ملابسي؟ القطعة الحمراء.",
+  "type": "dialogue"
  },
  {
   "id": 166,
@@ -1821,9 +1656,8 @@
   "speaker": "A",
   "hanzi": "那件衣服我帮你洗了，在外边呢。",
   "pinyin": "nà jiàn yī fu wǒ bāng nǐ xǐ le， zài wài biān ne。",
-  "arabic": ".غسلهتا كل، على المَنرشَ الآن",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "غسلتُ لك تلك القطعة من الملابس، وهي في الخارج.",
+  "type": "dialogue"
  },
  {
   "id": 167,
@@ -1832,9 +1666,8 @@
   "speaker": "A",
   "hanzi": "王方，昨天和你一起唱歌的人是谁？",
   "pinyin": "Wáng fāng， zuó tiān hé nǐ yī qǐ chàng gē de rén shì shéi？",
-  "arabic": "من الذي اكن يرقص يغني معكِ أمس اي وانغ فانغ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "وانغ فانغ، من الشخص الذي كان يغني معك أمس؟",
+  "type": "dialogue"
  },
  {
   "id": 168,
@@ -1843,9 +1676,8 @@
   "speaker": "B",
   "hanzi": "一个朋友。",
   "pinyin": "yī gè péng you。",
-  "arabic": ".أحد الأصدقاء",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "صديق واحد.",
+  "type": "dialogue"
  },
  {
   "id": 169,
@@ -1854,9 +1686,8 @@
   "speaker": "A",
   "hanzi": "什么朋友？是不是男朋友？",
   "pinyin": "shén me péng you？ shì bù shì nán péng you？",
-  "arabic": "أي نوع من الأصدقاء؟ حبيبكِ؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أي صديق؟ هل هو صديقك الحميم؟",
+  "type": "dialogue"
  },
  {
   "id": 170,
@@ -1865,9 +1696,8 @@
   "speaker": "B",
   "hanzi": "不是不是，我同学介绍的，昨天第一次见。",
   "pinyin": "bù shì bù shì， wǒ tóng xué jiè shào de， zuó tiān dì yī cì jiàn。",
-  "arabic": "ل ل، أحد زماليئ عَرَّفَني به، أمس اكن أول لقاء به",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا لا، عرّفني عليه زميلي، ورأيته أمس لأول مرة.",
+  "type": "dialogue"
  },
  {
   "id": 171,
@@ -1876,9 +1706,8 @@
   "speaker": "A",
   "hanzi": "左边这个看报纸的女孩子是你姐姐吗？",
   "pinyin": "zuǒ bian zhè gè kàn bào zhǐ de nǚ hái zi shì nǐ jiě jie ma？",
-  "arabic": "اليت جتلس على اليسار وتقرأ الصحيفة أختك اكلبرية؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل الفتاة التي تقرأ الجريدة على اليسار هي أختك الكبرى؟",
+  "type": "dialogue"
  },
  {
   "id": 172,
@@ -1887,9 +1716,8 @@
   "speaker": "B",
   "hanzi": "是，右边写字的那个人是我哥哥。",
   "pinyin": "shì， yòu bian xiě zì de nà gè rén shì wǒ gē ge。",
-  "arabic": "نعم، وأيخ اكلبري هو من جيلس على اليمني ويكتب الرموز .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، الشخص الذي يكتب على اليمين هو أخي الأكبر.",
+  "type": "dialogue"
  },
  {
   "id": 173,
@@ -1898,9 +1726,8 @@
   "speaker": "A",
   "hanzi": "你哥哥多大？",
   "pinyin": "nǐ gē ge duō dà？",
-  "arabic": "كم معر أخيك اكلبري؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كم عمر أخيك الأكبر؟",
+  "type": "dialogue"
  },
  {
   "id": 174,
@@ -1909,9 +1736,8 @@
   "speaker": "B",
   "hanzi": "二十五岁，他比我大三岁。",
   "pinyin": "èr shí wǔ suì， tā bǐ wǒ dà sān suì。",
-  "arabic": ".عاما، أأكرب مين بثالث س نوات",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "خمسة وعشرون عامًا، هو أكبر مني بثلاث سنوات.",
+  "type": "dialogue"
  },
  {
   "id": 175,
@@ -1920,9 +1746,8 @@
   "speaker": "A",
   "hanzi": "今天的西瓜怎么卖？",
   "pinyin": "jīn tiān de xī guā zěn me mài？",
-  "arabic": "كواي لنصف اكليلو.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "بكم يُباع البطيخ اليوم؟",
+  "type": "dialogue"
  },
  {
   "id": 176,
@@ -1931,9 +1756,8 @@
   "speaker": "B",
   "hanzi": "三块五一斤。",
   "pinyin": "sān kuài wǔ yī 斤。",
-  "arabic": "أرخص من أمس.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ثلاثة يوانات ونصف للجين الواحد.",
+  "type": "dialogue"
  },
  {
   "id": 177,
@@ -1942,9 +1766,8 @@
   "speaker": "A",
   "hanzi": "比昨天便宜。",
   "pinyin": "bǐ zuó tiān pián yi。",
-  "arabic": "نعم، التفاح أيضاً أرخص قليالً من أمس. يكمن الّضتك أن تشرتي",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أرخص من أمس.",
+  "type": "dialogue"
  },
  {
   "id": 178,
@@ -1953,9 +1776,8 @@
   "speaker": "B",
   "hanzi": "是，苹果也比昨天便宜一些。您来点儿吧。",
   "pinyin": "shì， píng guǒ yě bǐ zuó tiān pián yi yī xiē。 nín lái diǎn r ba。",
-  "arabic": ".قليالً منه",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، التفاح أيضًا أرخص قليلًا من أمس. خذ قليلًا يا حضرة السيد.",
+  "type": "dialogue"
  },
  {
   "id": 179,
@@ -1964,9 +1786,8 @@
   "speaker": "A",
   "hanzi": "前边说话的那个人就是我的汉语老师。你可能不认识她。",
   "pinyin": "qián biān shuō huà de nà gè rén jiù shì wǒ de hàn yǔ lǎo shī。 nǐ kě néng bù rèn shi tā。",
-  "arabic": "هل يه أس تاذة جديدة للغة الصينية؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "الشخص الذي يتحدث في الأمام هو معلمة اللغة الصينية الخاصة بي. ربما لا تعرفها.",
+  "type": "dialogue"
  },
  {
   "id": 180,
@@ -1975,9 +1796,8 @@
   "speaker": "B",
   "hanzi": "是新来的汉语老师吗？",
   "pinyin": "shì xīn lái de hàn yǔ lǎo shī ma？",
-  "arabic": "جاءت العام المايض، لقُّبا وانغ، معرها28",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل هو معلم الصينية الجديد؟",
+  "type": "dialogue"
  },
  {
   "id": 181,
@@ -1986,9 +1806,8 @@
   "speaker": "A",
   "hanzi": "是去年来的，她姓王，二十八岁。",
   "pinyin": "shì qù nián lái de， tā xìng Wáng， èr shí bā suì。",
-  "arabic": "ًعاما .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "جاءت العام الماضي، واسم عائلتها وانغ، وعمرها ثمانية وعشرون عامًا.",
+  "type": "dialogue"
  },
  {
   "id": 182,
@@ -1997,9 +1816,8 @@
   "speaker": "B",
   "hanzi": "她比我们老师小两岁。",
   "pinyin": "tā bǐ wǒ men lǎo shī xiǎo liǎng suì。",
-  "arabic": ".ا هنا أصغر من أس تاذتنا بعامني",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هي أصغر من معلمنا بسنتين.",
+  "type": "dialogue"
  },
  {
   "id": 183,
@@ -2008,9 +1826,8 @@
   "speaker": "A",
   "hanzi": "你每天早上几点起床？",
   "pinyin": "nǐ měi tiān zǎo shang jǐ diǎn qǐ chuáng？",
-  "arabic": ".بعد الساعة السادسة",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "في أي ساعة تستيقظ كل صباح؟",
+  "type": "dialogue"
  },
  {
   "id": 184,
@@ -2019,9 +1836,8 @@
   "speaker": "B",
   "hanzi": "六点多。",
   "pinyin": "liù diǎn duō。",
-  "arabic": ".تستيقظني قبيل بساعة",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "بعد الساعة السادسة بقليل.",
+  "type": "dialogue"
  },
  {
   "id": 185,
@@ -2030,9 +1846,8 @@
   "speaker": "A",
   "hanzi": "你比我早起一个小时。",
   "pinyin": "nǐ bǐ wǒ zǎo qǐ yī gè xiǎo shí。",
-  "arabic": "أنام أيضاً مبكرًاً في العارشة مساء كل يوم. النوم مبكرًاً والاستيقاظ",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أنت تستيقظ قبلي بساعة.",
+  "type": "dialogue"
  },
  {
   "id": 186,
@@ -2041,9 +1856,8 @@
   "speaker": "B",
   "hanzi": "我睡得也早，我每天晚上十点就睡觉。早睡早起身体好。",
   "pinyin": "wǒ shuì de yě zǎo， wǒ měi tiān wǎn shang shí diǎn jiù shuì jiào。 zǎo shuì zǎo qǐ shēn tǐ hǎo。",
-  "arabic": "مبكرًاً جيد للصحة",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أنا أيضًا أنام مبكرًا، أنام كل ليلة في الساعة العاشرة. النوم مبكرًا والاستيقاظ مبكرًا مفيدان للصحة.",
+  "type": "dialogue"
  },
  {
   "id": 187,
@@ -2052,9 +1866,8 @@
   "speaker": "A",
   "hanzi": "再来点儿米饭吧，你吃得太少了。",
   "pinyin": "zài lái diǎn r mǐ fàn ba， nǐ chī de tài shǎo le。",
-  "arabic": "ًدعين أغرف كلَ قليالً من الأرز، لم تأأكل كثريا .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "خذ قليلًا آخر من الأرز، لقد أكلت قليلًا جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 188,
@@ -2063,9 +1876,8 @@
   "speaker": "B",
   "hanzi": "不少了，今天吃得很好，太谢谢你了。",
   "pinyin": "bù shǎo le， jīn tiān chī de hěn hǎo， tài xiè xie nǐ le。",
-  "arabic": "ِأكلت كثرياً، الطعام اليوم ذليذ جداً، شكراً جزيالً كل!",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هذا كثير، لقد أكلت جيدًا اليوم، شكرًا جزيلًا لك.",
+  "type": "dialogue"
  },
  {
   "id": 189,
@@ -2074,9 +1886,8 @@
   "speaker": "A",
   "hanzi": "你做饭做得怎么样？",
   "pinyin": "nǐ zuò fàn zuò de zěn me yàng？",
-  "arabic": "كفي طبخك؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ما مدى إجادتك للطبخ؟",
+  "type": "dialogue"
  },
  {
   "id": 190,
@@ -2085,9 +1896,8 @@
   "speaker": "B",
   "hanzi": "不怎么样，我妻子比我做得好。",
   "pinyin": "bù zěn me yàng， wǒ qī zi bǐ wǒ zuò de hǎo。",
-  "arabic": ".لستُ جيداً في الطبخ، زوجيت أفضل مني بكثري",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ليس جيدًا جدًا، زوجتي تطبخه أفضل مني.",
+  "type": "dialogue"
  },
  {
   "id": 191,
@@ -2096,9 +1906,8 @@
   "speaker": "A",
   "hanzi": "下雪了，今天真冷。",
   "pinyin": "xià xuě le， jīn tiān zhēn lěng。",
-  "arabic": "وصلت درجة االرارة10",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "تساقط الثلج، واليوم بارد حقًا.",
+  "type": "dialogue"
  },
  {
   "id": 192,
@@ -2107,9 +1916,8 @@
   "speaker": "B",
   "hanzi": "有零下十度吧？",
   "pinyin": "yǒu líng xià shí dù ba？",
-  "arabic": "ُتت الصفر؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "الحرارة عشر درجات تحت الصفر، أليس كذلك؟",
+  "type": "dialogue"
  },
  {
   "id": 193,
@@ -2118,9 +1926,8 @@
   "speaker": "A",
   "hanzi": "是啊，你穿得太少了，我们进房间吧。",
   "pinyin": "shì a， nǐ chuān de tài shǎo le， wǒ men jìn fáng jiān ba。",
-  "arabic": "نعم، مالبسك خفيفة جداً، هيإندخل الغرفة .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، ملابسك خفيفة جدًا، لندخل الغرفة.",
+  "type": "dialogue"
  },
  {
   "id": 194,
@@ -2129,9 +1936,8 @@
   "speaker": "B",
   "hanzi": "好吧。",
   "pinyin": "hǎo ba。",
-  "arabic": ".ًحس نا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا.",
+  "type": "dialogue"
  },
  {
   "id": 195,
@@ -2140,9 +1946,8 @@
   "speaker": "A",
   "hanzi": "你在忙什么呢？",
   "pinyin": "nǐ zài máng shén me ne？",
-  "arabic": "ٌطلب أيخ الصغير مين أن أحبث هل عن شقة، شقته االالية بعيدة",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "بمَ أنت مشغول؟",
+  "type": "dialogue"
  },
  {
   "id": 196,
@@ -2151,9 +1956,8 @@
   "speaker": "B",
   "hanzi": "我弟弟让我帮他找个房子，现在他家离公司有点儿远。",
   "pinyin": "wǒ dì di ràng wǒ bāng tā zhǎo gè fáng zi， xiàn zài tā jiā lí gōng sī yǒu diǎn r yuǎn。",
-  "arabic": "قليالً عن الرشكة.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "طلب مني أخي الأصغر أن أساعده في العثور على بيت، فبيته الآن بعيد قليلًا عن الشركة.",
+  "type": "dialogue"
  },
  {
   "id": 197,
@@ -2162,9 +1966,8 @@
   "speaker": "A",
   "hanzi": "住得远真的很累！",
   "pinyin": "zhù de yuǎn zhēn de hěn lèi！",
-  "arabic": "ًالسكن بعيداً عن العمل حقاً مرهق جدا !",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "السكن بعيدًا مرهق حقًا!",
+  "type": "dialogue"
  },
  {
   "id": 198,
@@ -2172,10 +1975,9 @@
   "dialogue": 4,
   "speaker": "B",
   "hanzi": "是啊，他也希望能住得近 一点儿。",
-  "pinyin": "shì a， tā yě xī wàng néng zhù de jìn (num-m) yī diǎnr。",
-  "arabic": "نعم، وهو أيضا .يتمنى أن يسكن قريباً من العمل",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "shì a， tā yě xī wàng néng zhù de jìn yìdiǎnr。",
+  "arabic": "نعم، هو أيضًا يأمل أن يسكن أقرب قليلًا.",
+  "type": "dialogue"
  },
  {
   "id": 199,
@@ -2184,9 +1986,8 @@
   "speaker": "A",
   "hanzi": "门开着呢，请进。",
   "pinyin": "mén kāi zhe ne， qǐng jìn。",
-  "arabic": "ِالباب مفتوح، تَفَضَّيلِ اُدْخُيل .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "الباب مفتوح، تفضّل بالدخول.",
+  "type": "dialogue"
  },
  {
   "id": 200,
@@ -2195,9 +1996,8 @@
   "speaker": "B",
   "hanzi": "请问，张先生在吗？",
   "pinyin": "qǐng wèn， zhāng xiān sheng zài ma？",
-  "arabic": "لو سمحتِ، هل الس يد تشانغ موجود؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "من فضلك، هل السيد تشانغ موجود؟",
+  "type": "dialogue"
  },
  {
   "id": 201,
@@ -2206,9 +2006,8 @@
   "speaker": "A",
   "hanzi": "他出去了。你下午再来吧。",
   "pinyin": "tā chū qù le。 nǐ xià wǔ zài lái ba。",
-  "arabic": "خرج. تَعَايلَْ بعد الظهر .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لقد خرج. تعال مرة أخرى بعد الظهر.",
+  "type": "dialogue"
  },
  {
   "id": 202,
@@ -2217,9 +2016,8 @@
   "speaker": "B",
   "hanzi": "好的，谢谢！",
   "pinyin": "hǎo de， xiè xie！",
-  "arabic": "!ًحس ناً، شكرا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا، شكرًا!",
+  "type": "dialogue"
  },
  {
   "id": 203,
@@ -2228,9 +2026,8 @@
   "speaker": "A",
   "hanzi": "那个正在说话的女孩儿是谁？",
   "pinyin": "nà gè zhèng zài shuō huà de nǚ hái r shì shéi？",
-  "arabic": "زميلتي.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "من تلك الفتاة التي تتحدث الآن؟",
+  "type": "dialogue"
  },
  {
   "id": 204,
@@ -2239,9 +2036,8 @@
   "speaker": "B",
   "hanzi": "我知道她的名字，她姓杨，叫杨笑笑，她姐姐是我同学。",
   "pinyin": "wǒ zhī dào tā de míng zi， tā xìng 杨， jiào yáng xiào xiao， tā jiě jie shì wǒ tóng xué。",
-  "arabic": "ًوماذا عن تكل اليت ُتمل قلام",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أعرف اسمها، اسم عائلتها يانغ، واسمها يانغ شياوشياو، وأختها الكبرى زميلتي في الدراسة.",
+  "type": "dialogue"
  },
  {
   "id": 205,
@@ -2250,9 +2046,8 @@
   "speaker": "A",
   "hanzi": "那个手里拿着铅笔的呢？",
   "pinyin": "nà gè shǒu li ná zhe qiān bǐ de ne？",
-  "arabic": "رصاصاً في يدها؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "وماذا عن ذلك الذي يمسك قلم رصاص في يده؟",
+  "type": "dialogue"
  },
  {
   "id": 206,
@@ -2261,9 +2056,8 @@
   "speaker": "B",
   "hanzi": "我不认识。",
   "pinyin": "wǒ bù rèn shi。",
-  "arabic": ".ل أعرفها",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا أعرفه.",
+  "type": "dialogue"
  },
  {
   "id": 207,
@@ -2272,9 +2066,8 @@
   "speaker": "A",
   "hanzi": "听说你有女朋友了？我认识她吗？",
   "pinyin": "tīng shuō nǐ yǒu nǚ péng you le？ wǒ rèn shi tā ma？",
-  "arabic": "سمعت أنه أصبح دليك صديقة، هل أعرفها؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "سمعت أن لديك صديقة الآن؟ هل أعرفها؟",
+  "type": "dialogue"
  },
  {
   "id": 208,
@@ -2283,9 +2076,8 @@
   "speaker": "B",
   "hanzi": "就是我们班那个长着两个大眼睛，非常爱笑的女孩儿。",
   "pinyin": "jiù shì wǒ men bān nà gè zhǎng zhe liǎng gè dà yǎn jing， fēi cháng ài xiào de nǚ hái r。",
-  "arabic": "ًا هنا زميلتنا ذات العينني اكلبريتني اليت تبتسم كثريا .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "إنها تلك الفتاة في فصلنا ذات العينين الكبيرتين، والتي تحب الضحك كثيرًا.",
+  "type": "dialogue"
  },
  {
   "id": 209,
@@ -2294,9 +2086,8 @@
   "speaker": "A",
   "hanzi": "她不是有男朋友吗？",
   "pinyin": "tā bù shì yǒu nán péng you ma？",
-  "arabic": "أليس دلهيا صديق؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أليس لديها صديق؟",
+  "type": "dialogue"
  },
  {
   "id": 210,
@@ -2305,9 +2096,8 @@
   "speaker": "B",
   "hanzi": "那个已经是她的前男友了。",
   "pinyin": "nà gè yǐ jīng shì tā de qián nán you le。",
-  "arabic": "لقد .انفصال",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ذلك أصبح صديقها السابق بالفعل.",
+  "type": "dialogue"
  },
  {
   "id": 211,
@@ -2316,9 +2106,8 @@
   "speaker": "A",
   "hanzi": "请问，这儿离新京宾馆远吗？",
   "pinyin": "qǐng wèn， zhèr lí xīn jīng bīn guǎn yuǎn ma？",
-  "arabic": "،ًليس بعيدا20",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "عفوًا، هل فندق شينجينغ بعيد من هنا؟",
+  "type": "dialogue"
  },
  {
   "id": 212,
@@ -2327,9 +2116,8 @@
   "speaker": "B",
   "hanzi": "不远，走路二十分钟就到。",
   "pinyin": "bù yuǎn， zǒu lù èr shí fēn zhōng jiù dào。",
-  "arabic": "دقيقة مش ياً على الأقدام .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ليس بعيدًا، تصل في عشرين دقيقة سيرًا.",
+  "type": "dialogue"
  },
  {
   "id": 213,
@@ -2338,9 +2126,8 @@
   "speaker": "A",
   "hanzi": "你能告诉我怎么走吗？",
   "pinyin": "nǐ néng gào su wǒ zěn me zǒu ma？",
-  "arabic": "هل ميكن أن ختربين كفي أذهب هناك؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل يمكنك أن تخبرني كيف أذهب؟",
+  "type": "dialogue"
  },
  {
   "id": 214,
@@ -2348,10 +2135,9 @@
   "dialogue": 4,
   "speaker": "B",
   "hanzi": "从这儿一直往前走，到了前面的路口再往右走。",
-  "pinyin": "cóng zhèr yī zhí wǎng qián zǒu， dào le qián miàn de lù kǒu zài wǎng yòu zǒu。",
-  "arabic": ".ًاِمْشِ دُغرِي، وعندما تصل إلى التقاطع اجته يمينا",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "cóng zhèr yìzhí wǎng qián zǒu， dào le qián miàn de lù kǒu zài wǎng yòu zǒu。",
+  "arabic": "امشِ من هنا إلى الأمام مباشرة، وعندما تصل إلى التقاطع في الأمام انعطف يمينًا.",
+  "type": "dialogue"
  },
  {
   "id": 215,
@@ -2360,9 +2146,8 @@
   "speaker": "A",
   "hanzi": "你看过那个电影 没有？",
   "pinyin": "nǐ kàn guò nà gè diàn yǐng méi yǒu？",
-  "arabic": "هل شاهدتَ ذكل الفيلم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل شاهدت ذلك الفيلم من قبل أم لا؟",
+  "type": "dialogue"
  },
  {
   "id": 216,
@@ -2371,9 +2156,8 @@
   "speaker": "B",
   "hanzi": "没看过，听说 很有意思。",
   "pinyin": "méi kàn guò， tīng shuō hěn Yǒu yì si。",
-  "arabic": "مل أشاهده، كلن مسعت أنه ًش َيِّقٌ جدا.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لم أشاهده، سمعت أنه ممتع جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 217,
@@ -2382,9 +2166,8 @@
   "speaker": "A",
   "hanzi": "那我们下个星期一起去看吧？",
   "pinyin": "nà wǒ men xià gè xīng qī yī qǐ qù kàn ba？",
-  "arabic": "ما رأيك لو ذهبنا ملشاهدته معاً الأسبوع القادم؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "إذن لنذهب لمشاهدته معًا الأسبوع المقبل، اتفقنا؟",
+  "type": "dialogue"
  },
  {
   "id": 218,
@@ -2393,9 +2176,8 @@
   "speaker": "B",
   "hanzi": "可以，但是我女朋友也想去。",
   "pinyin": "kě yǐ， dàn shì wǒ nǚ péng you yě xiǎng qù。",
-  "arabic": ".ًمكمن، كلن صديقتي تريد الذهاب أيضا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "يمكن، لكن صديقتي تريد الذهاب أيضًا.",
+  "type": "dialogue"
  },
  {
   "id": 219,
@@ -2404,9 +2186,8 @@
   "speaker": "A",
   "hanzi": "听说 你去过中国，还想去吗？",
   "pinyin": "tīng shuō nǐ qù guò zhōng guó， huán xiǎng qù ma？",
-  "arabic": "اثنيةً؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "سمعت أنك ذهبت إلى الصين من قبل، هل ما زلت تريد الذهاب؟",
+  "type": "dialogue"
  },
  {
   "id": 220,
@@ -2415,9 +2196,8 @@
   "speaker": "B",
   "hanzi": "我虽然去过好几次，但是还想再去玩儿玩儿。",
   "pinyin": "wǒ suī rán qù guò hǎo jǐ cì， dàn shì huán xiǎng zài qù wánr wánr。",
-  "arabic": "رمغ أين ذهبتُ عدة مرات، كلن لزلت أرغب في الذهاب للزنهة .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "رغم أنني ذهبت مرات كثيرة، ما زلت أريد الذهاب للعب مرة أخرى.",
+  "type": "dialogue"
  },
  {
   "id": 221,
@@ -2426,9 +2206,8 @@
   "speaker": "A",
   "hanzi": "那 我们一起去吧。",
   "pinyin": "nà wǒ men yī qǐ qù ba。",
-  "arabic": "ما رأيكِ لو ذهبنا معا؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "إذًا، لنذهب معًا.",
+  "type": "dialogue"
  },
  {
   "id": 222,
@@ -2437,9 +2216,8 @@
   "speaker": "B",
   "hanzi": "好啊，到时候我给你打电话。",
   "pinyin": "hǎo a， dào shí hou wǒ gěi nǐ dǎ diàn huà。",
-  "arabic": ".رائع، س أتصل بكَ حيهنا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا، سأتصل بك في ذلك الوقت.",
+  "type": "dialogue"
  },
  {
   "id": 223,
@@ -2448,9 +2226,8 @@
   "speaker": "A",
   "hanzi": "明天天气怎么样？",
   "pinyin": "míng tiān tiān qì zěn me yàng？",
-  "arabic": "كفي الطقس غداً؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "كيف سيكون الطقس غدًا؟",
+  "type": "dialogue"
  },
  {
   "id": 224,
@@ -2459,9 +2236,8 @@
   "speaker": "B",
   "hanzi": "虽然是晴天，但是很冷。",
   "pinyin": "suī rán shì qíng tiān， dàn shì hěn lěng。",
-  "arabic": "،ٍرمغ أنه طقس صاف ًكلنه ل يزال بارداً جدا .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "رغم أنه يوم مشمس، إلا أنه بارد جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 225,
@@ -2470,9 +2246,8 @@
   "speaker": "A",
   "hanzi": "那还能去跑步吗？",
   "pinyin": "nà huán néng qù pǎo bù ma？",
-  "arabic": "هل لزال اب ماكننا أن جنري؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "إذن هل ما زال بإمكاننا الذهاب للجري؟",
+  "type": "dialogue"
  },
  {
   "id": 226,
@@ -2480,10 +2255,9 @@
   "dialogue": 3,
   "speaker": "B",
   "hanzi": "可以，但是你自己去吧，我还有很多事情要做。",
-  "pinyin": "kě yǐ， dàn shì nǐ zì jǐ qù ba， wǒ huán yǒu hěn duō shì qing yào zuò。",
-  "arabic": ".نعم، كلن اذهب أنت، دلى اكلثري من الأمور اليت جيب أن أقوم هبا",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "kě yǐ， dàn shì nǐ zì jǐ qù ba， wǒ hái yǒu hěn duō shì qing yào zuò。",
+  "arabic": "يمكن، لكن اذهب وحدك، فلديّ أمور كثيرة يجب أن أفعلها.",
+  "type": "dialogue"
  },
  {
   "id": 227,
@@ -2492,9 +2266,8 @@
   "speaker": "A",
   "hanzi": "你在这个 商店买过东西 没有？",
   "pinyin": "nǐ zài zhè gè shāng diàn mǎi guò dōng xi méi yǒu？",
-  "arabic": "هذا المتجر؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل اشتريت شيئًا من هذا المتجر من قبل أم لا؟",
+  "type": "dialogue"
  },
  {
   "id": 228,
@@ -2503,9 +2276,8 @@
   "speaker": "B",
   "hanzi": "买过一次，这儿的东西还可以，就是不便宜。",
   "pinyin": "mǎi guò yī cì， zhèr de dōng xi huán kě yǐ， jiù shì bù pián yi。",
-  "arabic": "اشرتيت مرة، الأش ياء هنا ل ب أس هبا، كلهنا غالية.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "اشتريت مرة واحدة، الأشياء هنا لا بأس بها، لكنها ليست رخيصة.",
+  "type": "dialogue"
  },
  {
   "id": 229,
@@ -2514,9 +2286,8 @@
   "speaker": "A",
   "hanzi": "我喜欢这件衣服，但是觉得有点儿贵。",
   "pinyin": "wǒ xǐ huan zhè jiàn yī fu， dàn shì jué de yǒu diǎn r guì。",
-  "arabic": "ًتعجبين قطعة المالبس هذه، كلن أعتقد أهنا غالية قليال .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "تعجبني هذه الملابس، لكنني أراها غالية قليلًا.",
+  "type": "dialogue"
  },
  {
   "id": 230,
@@ -2525,9 +2296,8 @@
   "speaker": "B",
   "hanzi": "两百块还可以，喜欢就买吧。",
   "pinyin": "liǎng bǎi kuài huán kě yǐ， xǐ huan jiù mǎi ba。",
-  "arabic": "كواي السعر معقول، طالما تعجبك اِشْرتَِهيا.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "مئتا يوان سعر مقبول، إذا أعجبك فاشتره.",
+  "type": "dialogue"
  },
  {
   "id": 231,
@@ -2536,9 +2306,8 @@
   "speaker": "A",
   "hanzi": "今天是12 月20 日，新年就要到了。",
   "pinyin": "jīn tiān shì 1 2 yuè 2 0 rì， xīn nián jiù yào dào le。",
-  "arabic": "ماذا س تفعل خالل أجازة رأس الس نة؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "اليوم 20 ديسمبر، والعام الجديد على وشك أن يأتي.",
+  "type": "dialogue"
  },
  {
   "id": 232,
@@ -2547,9 +2316,8 @@
   "speaker": "B",
   "hanzi": "新年你准备做什么？",
   "pinyin": "xīn nián nǐ zhǔn bèi zuò shén me？",
-  "arabic": "أريد أن أذهب للس ياحة في بكين، بكين ماكن جيد جداً، س بق",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "ماذا تنوي أن تفعل في العام الجديد؟",
+  "type": "dialogue"
  },
  {
   "id": 233,
@@ -2558,9 +2326,8 @@
   "speaker": "A",
   "hanzi": "我想去北京旅游，北京很不错，我去过一次。",
   "pinyin": "wǒ xiǎng qù běi jīng lǚ yóu， běi jīng hěn bù cuò， wǒ qù guò yī cì。",
-  "arabic": "وزرهتا مرة .",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أريد السفر إلى بكين للسياحة؛ بكين رائعة جدًا، وقد زرتها مرة من قبل.",
+  "type": "dialogue"
  },
  {
   "id": 234,
@@ -2569,9 +2336,8 @@
   "speaker": "B",
   "hanzi": "你买票了吗？",
   "pinyin": "nǐ mǎi piào le ma？",
-  "arabic": "هل اشرتيت التذكرة؟",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "هل اشتريت التذكرة؟",
+  "type": "dialogue"
  },
  {
   "id": 235,
@@ -2579,10 +2345,9 @@
   "dialogue": 1,
   "speaker": "A",
   "hanzi": "还没有呢，明天就去火车站买票。",
-  "pinyin": "huán méi yǒu ne， míng tiān jiù qù huǒ chē zhàn mǎi piào。",
-  "arabic": ".ليس بعد، سأذهب إلى حمطة القطار غداً لأشرتهيا",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "hái méi yǒu ne， míng tiān jiù qù huǒ chē zhàn mǎi piào。",
+  "arabic": "ليس بعد، غدًا سأذهب إلى محطة القطار لشراء التذكرة.",
+  "type": "dialogue"
  },
  {
   "id": 236,
@@ -2591,9 +2356,8 @@
   "speaker": "A",
   "hanzi": "时间过得真快，新的一年快要到了！",
   "pinyin": "shí jiān guò de zhēn kuài， xīn de yī nián kuài yào dào le！",
-  "arabic": "الوقت مَرَّ برسعة حقاً، العام اجلديد على الأبواب !",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "الوقت يمر بسرعة حقًا، وسيأتي عام جديد قريبًا!",
+  "type": "dialogue"
  },
  {
   "id": 237,
@@ -2602,9 +2366,8 @@
   "speaker": "B",
   "hanzi": "是啊，谢谢大家这一年对我的帮助！",
   "pinyin": "shì a， xiè xie dà jiā zhè yī nián duì wǒ de bāng zhù！",
-  "arabic": "نعم، أشكركم على مساعدتكم يل طوال العام !",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "نعم، شكرًا لكم جميعًا على مساعدتكم لي هذا العام!",
+  "type": "dialogue"
  },
  {
   "id": 238,
@@ -2613,9 +2376,8 @@
   "speaker": "C",
   "hanzi": "希望我们的公司明年更好！",
   "pinyin": "xī wàng wǒ men de gōng sī míng nián gèng hǎo！",
-  "arabic": "أتمىن أن .تصبح رشكتنا أفضل وأفضل العام القادم",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "آمل أن تكون شركتنا أفضل في العام المقبل!",
+  "type": "dialogue"
  },
  {
   "id": 239,
@@ -2623,10 +2385,9 @@
   "dialogue": 3,
   "speaker": "A",
   "hanzi": "你妹妹怎么还没来？都八点四十了。",
-  "pinyin": "nǐ mèi mei zěn me huán méi lái？ dōu bā diǎn sì shí le。",
-  "arabic": "دقيقة.",
-  "type": "dialogue",
-  "source": "core"
+  "pinyin": "nǐ mèi mei zěn me hái méi lái？ dōu bā diǎn sì shí le。",
+  "arabic": "لماذا لم تأتِ أختك الصغرى بعد؟ أصبحت الساعة الثامنة وأربعين دقيقة.",
+  "type": "dialogue"
  },
  {
   "id": 240,
@@ -2635,9 +2396,8 @@
   "speaker": "B",
   "hanzi": "我们再等她几分钟吧。",
   "pinyin": "wǒ men zài děng tā jǐ fēn zhōng ba。",
-  "arabic": "لننتظرها بضع دقائق.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لننتظرها بضع دقائق أخرى.",
+  "type": "dialogue"
  },
  {
   "id": 241,
@@ -2646,9 +2406,8 @@
   "speaker": "A",
   "hanzi": "都等她半个小时了。",
   "pinyin": "dōu děng tā bàn gè xiǎo shí le。",
-  "arabic": "لقد انتظرانهإنصف ساعة.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لقد انتظرناها نصف ساعة بالفعل.",
+  "type": "dialogue"
  },
  {
   "id": 242,
@@ -2657,9 +2416,8 @@
   "speaker": "B",
   "hanzi": "她来了，我听见她说话了。",
   "pinyin": "tā lái le， wǒ tīng jiàn tā shuō huà le。",
-  "arabic": "،وصلت .سمعت صوهتا",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لقد جاءت، سمعتها تتحدث.",
+  "type": "dialogue"
  },
  {
   "id": 243,
@@ -2668,9 +2426,8 @@
   "speaker": "A",
   "hanzi": "天阴了，我要回去了。",
   "pinyin": "tiān yīn le， wǒ yào huí qù le。",
-  "arabic": "ل ب أس، س أركب الأتوبيس العام.",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "أصبح الجو غائمًا، سأعود.",
+  "type": "dialogue"
  },
  {
   "id": 244,
@@ -2679,9 +2436,8 @@
   "speaker": "B",
   "hanzi": "好的。快要下雨了，你路上慢点儿。",
   "pinyin": "hǎo de。 kuài yào xià yǔ le， nǐ lù shàng màn diǎn r。",
-  "arabic": "!حس ناً، إلى اللقاء",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا. ستمطر قريبًا، تمهّل في الطريق.",
+  "type": "dialogue"
  },
  {
   "id": 245,
@@ -2690,9 +2446,8 @@
   "speaker": "A",
   "hanzi": "没关系，我坐公共汽车。",
   "pinyin": "méi guān xi， wǒ zuò gōng gòng qì chē。",
-  "arabic": "اجلزء الث",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "لا بأس، سأركب الحافلة.",
+  "type": "dialogue"
  },
  {
   "id": 246,
@@ -2701,9 +2456,8 @@
   "speaker": "B",
   "hanzi": "好的。再见。",
   "pinyin": "hǎo de。 zài jiàn。",
-  "arabic": "الث : القواعد",
-  "type": "dialogue",
-  "source": "core"
+  "arabic": "حسنًا. إلى اللقاء.",
+  "type": "dialogue"
  },
  {
   "id": 247,
@@ -2714,8 +2468,7 @@
   "hanzi": "你为什么喜欢旅游？",
   "pinyin": "nǐ wèi shén me xǐ huan lǚ yóu?",
   "arabic": "لماذا تحب السفر؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 248,
@@ -2726,8 +2479,7 @@
   "hanzi": "我觉得旅游很有意思。",
   "pinyin": "wǒ jué de lǚ yóu hěn yǒu yì si.",
   "arabic": "أرى أن السفر ممتع جدًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 249,
@@ -2738,8 +2490,7 @@
   "hanzi": "你最喜欢什么运动？",
   "pinyin": "nǐ zuì xǐ huan shén me yùn dòng?",
   "arabic": "ما رياضتك المفضلة؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 250,
@@ -2750,8 +2501,7 @@
   "hanzi": "你今天怎么了？",
   "pinyin": "nǐ jīn tiān zěn me le?",
   "arabic": "ما بك اليوم؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 251,
@@ -2761,9 +2511,8 @@
   "speaker": "B",
   "hanzi": "我生病了，身体不舒服。",
   "pinyin": "wǒ shēng bìng le, shēn tǐ bù shū fu.",
-  "arabic": "أنا مريض، وجسمي غير مرتاح.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "أنا مريض، وأشعر بتوعك.",
+  "type": "dialogue"
  },
  {
   "id": 252,
@@ -2773,9 +2522,8 @@
   "speaker": "A",
   "hanzi": "你吃药了吗？",
   "pinyin": "nǐ chī yào le ma?",
-  "arabic": "هل أخذت الدواء؟",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "هل تناولت الدواء؟",
+  "type": "dialogue"
  },
  {
   "id": 253,
@@ -2784,10 +2532,9 @@
   "line_index": 4,
   "speaker": "B",
   "hanzi": "吃了，我想休息一下。",
-  "pinyin": "chī le, wǒ xiǎng xiū xi yī xià.",
-  "arabic": "أخذته، وأريد أن أستريح قليلًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "pinyin": "chī le, wǒ xiǎng xiū xi yíxià.",
+  "arabic": "أكلت، وأريد أن أستريح قليلًا.",
+  "type": "dialogue"
  },
  {
   "id": 254,
@@ -2798,8 +2545,7 @@
   "hanzi": "你的房间在哪儿？",
   "pinyin": "nǐ de fáng jiān zài nǎr?",
   "arabic": "أين غرفتك؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 255,
@@ -2809,9 +2555,8 @@
   "speaker": "B",
   "hanzi": "在左边，旁边是客厅。",
   "pinyin": "zài zuǒ biān, páng biān shì kè tīng.",
-  "arabic": "على اليسار، وبجانبها غرفة المعيشة.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "على اليسار، وبجانبه غرفة المعيشة.",
+  "type": "dialogue"
  },
  {
   "id": 256,
@@ -2821,9 +2566,8 @@
   "speaker": "A",
   "hanzi": "这件衣服是什么颜色？",
   "pinyin": "zhè jiàn yī fu shì shén me yán sè?",
-  "arabic": "ما لون هذه الملابس؟",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "ما لون هذه القطعة من الملابس؟",
+  "type": "dialogue"
  },
  {
   "id": 257,
@@ -2833,9 +2577,8 @@
   "speaker": "B",
   "hanzi": "是粉色的，真漂亮。",
   "pinyin": "shì fěn sè de, zhēn piào liang.",
-  "arabic": "وردية، جميلة حقًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "إنه وردي اللون، جميل حقًا.",
+  "type": "dialogue"
  },
  {
   "id": 258,
@@ -2846,8 +2589,7 @@
   "hanzi": "今天是你的生日吗？",
   "pinyin": "jīn tiān shì nǐ de shēng rì ma?",
   "arabic": "هل اليوم عيد ميلادك؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 259,
@@ -2857,9 +2599,8 @@
   "speaker": "B",
   "hanzi": "是的，谢谢你来帮我。",
   "pinyin": "shì de, xiè xie nǐ lái bāng wǒ.",
-  "arabic": "نعم، شكرًا لمجيئك لمساعدتي.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "نعم، شكرًا لك على مجيئك لمساعدتي.",
+  "type": "dialogue"
  },
  {
   "id": 260,
@@ -2870,8 +2611,7 @@
   "hanzi": "生日快乐！这是给你的。",
   "pinyin": "shēng rì kuài lè! zhè shì gěi nǐ de.",
   "arabic": "عيد ميلاد سعيد! هذا لك.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 261,
@@ -2882,8 +2622,7 @@
   "hanzi": "太好了，我非常高兴。",
   "pinyin": "tài hǎo le, wǒ fēi cháng gāo xìng.",
   "arabic": "رائع، أنا سعيد جدًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 262,
@@ -2894,8 +2633,7 @@
   "hanzi": "考试难不难？",
   "pinyin": "kǎo shì nán bù nán?",
   "arabic": "هل الامتحان صعب؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 263,
@@ -2906,8 +2644,7 @@
   "hanzi": "还可以，不太难。",
   "pinyin": "hái kě yǐ, bù tài nán.",
   "arabic": "لا بأس، ليس صعبًا جدًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 264,
@@ -2918,8 +2655,7 @@
   "hanzi": "这个词是什么意思？",
   "pinyin": "zhè ge cí shì shén me yì si?",
   "arabic": "ما معنى هذه الكلمة؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 265,
@@ -2930,8 +2666,7 @@
   "hanzi": "以后我告诉你。",
   "pinyin": "yǐ hòu wǒ gào su nǐ.",
   "arabic": "سأخبرك لاحقًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 266,
@@ -2942,8 +2677,7 @@
   "hanzi": "我经常打篮球，也游泳。",
   "pinyin": "wǒ jīng cháng dǎ lán qiú, yě yóu yǒng.",
   "arabic": "ألعب كرة السلة كثيرًا، وأسبح أيضًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 267,
@@ -2954,8 +2688,7 @@
   "hanzi": "你为什么骑自行车？",
   "pinyin": "nǐ wèi shén me qí zì xíng chē?",
   "arabic": "لماذا تركب الدراجة؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 268,
@@ -2965,9 +2698,8 @@
   "speaker": "B",
   "hanzi": "因为自行车很方便。",
   "pinyin": "yīn wèi zì xíng chē hěn fāng biàn.",
-  "arabic": "لأن الدراجة مريحة.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "لأن الدراجة عملية جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 269,
@@ -2978,8 +2710,7 @@
   "hanzi": "机场离这儿远吗？",
   "pinyin": "jī chǎng lí zhèr yuǎn ma?",
   "arabic": "هل المطار بعيد عن هنا؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 270,
@@ -2989,9 +2720,8 @@
   "speaker": "B",
   "hanzi": "不远，坐公共汽车一个小时。",
   "pinyin": "bù yuǎn, zuò gōng gòng qì chē yī gè xiǎo shí.",
-  "arabic": "ليس بعيدًا، ساعة بالحافلة.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "ليس بعيدًا، ساعة واحدة بالحافلة.",
+  "type": "dialogue"
  },
  {
   "id": 271,
@@ -3000,10 +2730,9 @@
   "line_index": 3,
   "speaker": "A",
   "hanzi": "我们走快一点儿吧。",
-  "pinyin": "wǒ men zǒu kuài yī diǎnr ba.",
+  "pinyin": "wǒ men zǒu kuài yìdiǎnr ba.",
   "arabic": "لنمشِ أسرع قليلًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 272,
@@ -3013,9 +2742,8 @@
   "speaker": "B",
   "hanzi": "好，马上到。",
   "pinyin": "hǎo, mǎ shàng dào.",
-  "arabic": "حسنًا، سنصل فورًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "حسنًا، سأصل فورًا.",
+  "type": "dialogue"
  },
  {
   "id": 273,
@@ -3025,9 +2753,8 @@
   "speaker": "A",
   "hanzi": "服务员，这件衣服多少钱？",
   "pinyin": "fú wù yuán, zhè jiàn yī fu duō shao qián?",
-  "arabic": "أيها النادل/البائع، كم ثمن هذه الملابس؟",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "أيها النادل، بكم هذه القطعة من الملابس؟",
+  "type": "dialogue"
  },
  {
   "id": 274,
@@ -3036,10 +2763,9 @@
   "line_index": 2,
   "speaker": "B",
   "hanzi": "白的贵一点儿，黑的便宜。",
-  "pinyin": "bái de guì yī diǎnr, hēi de pián yi.",
-  "arabic": "البيضاء أغلى قليلًا، والسوداء أرخص.",
-  "type": "dialogue",
-  "source": "addition"
+  "pinyin": "bái de guì yìdiǎnr, hēi de pián yi.",
+  "arabic": "الأبيض أغلى قليلًا، والأسود رخيص.",
+  "type": "dialogue"
  },
  {
   "id": 275,
@@ -3048,10 +2774,9 @@
   "line_index": 3,
   "speaker": "A",
   "hanzi": "请等一下，我再看看。",
-  "pinyin": "qǐng děng yī xià, wǒ zài kàn kan.",
-  "arabic": "انتظر قليلًا، سأنظر مرة أخرى.",
-  "type": "dialogue",
-  "source": "addition"
+  "pinyin": "qǐng děng yíxià, wǒ zài kàn kan.",
+  "arabic": "انتظر قليلًا من فضلك، سأنظر مرة أخرى.",
+  "type": "dialogue"
  },
  {
   "id": 276,
@@ -3061,9 +2786,8 @@
   "speaker": "B",
   "hanzi": "好的，有事情告诉我。",
   "pinyin": "hǎo de, yǒu shì qing gào su wǒ.",
-  "arabic": "حسنًا، أخبرني إن احتجت شيئًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "حسنًا، أخبرني إذا حدث شيء.",
+  "type": "dialogue"
  },
  {
   "id": 277,
@@ -3073,9 +2797,8 @@
   "speaker": "A",
   "hanzi": "这道题我做错了。",
   "pinyin": "zhè dào tí wǒ zuò cuò le.",
-  "arabic": "أخطأت في هذا السؤال.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "أخطأت في حل هذا السؤال.",
+  "type": "dialogue"
  },
  {
   "id": 278,
@@ -3086,8 +2809,7 @@
   "hanzi": "没关系，你懂了吗？",
   "pinyin": "méi guān xi, nǐ dǒng le ma?",
   "arabic": "لا بأس، هل فهمت؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 279,
@@ -3097,9 +2819,8 @@
   "speaker": "A",
   "hanzi": "现在懂了，谢谢。",
   "pinyin": "xiàn zài dǒng le, xiè xie.",
-  "arabic": "الآن فهمت، شكرًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "فهمت الآن، شكرًا.",
+  "type": "dialogue"
  },
  {
   "id": 280,
@@ -3109,9 +2830,8 @@
   "speaker": "B",
   "hanzi": "希望你明天考试顺利。",
   "pinyin": "xī wàng nǐ míng tiān kǎo shì shùn lì.",
-  "arabic": "أتمنى أن يمر امتحانك غدًا بسلاسة.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "أتمنى لك التوفيق في امتحان الغد.",
+  "type": "dialogue"
  },
  {
   "id": 281,
@@ -3122,8 +2842,7 @@
   "hanzi": "你在做什么？",
   "pinyin": "nǐ zài zuò shén me?",
   "arabic": "ماذا تفعل؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 282,
@@ -3134,8 +2853,7 @@
   "hanzi": "我正在洗鸡蛋。",
   "pinyin": "wǒ zhèng zài xǐ jī dàn.",
   "arabic": "أنا أغسل البيض الآن.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 283,
@@ -3146,8 +2864,7 @@
   "hanzi": "别忘了买西瓜。",
   "pinyin": "bié wàng le mǎi xī guā.",
   "arabic": "لا تنسَ شراء البطيخ.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 284,
@@ -3156,10 +2873,9 @@
   "line_index": 4,
   "speaker": "B",
   "hanzi": "好，我用手机记一下。",
-  "pinyin": "hǎo, wǒ yòng shǒu jī jì yī xià.",
-  "arabic": "حسنًا، سأسجل ذلك في الهاتف.",
-  "type": "dialogue",
-  "source": "addition"
+  "pinyin": "hǎo, wǒ yòng shǒu jī jì yíxià.",
+  "arabic": "حسنًا، سأسجله بهاتفي.",
+  "type": "dialogue"
  },
  {
   "id": 285,
@@ -3170,8 +2886,7 @@
   "hanzi": "你会唱歌吗？",
   "pinyin": "nǐ huì chàng gē ma?",
   "arabic": "هل تستطيع الغناء؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 286,
@@ -3180,10 +2895,9 @@
   "line_index": 2,
   "speaker": "B",
   "hanzi": "会一点儿，我去年学的。",
-  "pinyin": "huì yī diǎnr, wǒ qù nián xué de.",
-  "arabic": "أستطيع قليلًا، تعلمت العام الماضي.",
-  "type": "dialogue",
-  "source": "addition"
+  "pinyin": "huì yìdiǎnr, wǒ qù nián xué de.",
+  "arabic": "أجيد قليلًا، تعلمته في العام الماضي.",
+  "type": "dialogue"
  },
  {
   "id": 287,
@@ -3193,9 +2907,8 @@
   "speaker": "A",
   "hanzi": "这个比那个便宜吗？",
   "pinyin": "zhè ge bǐ nà ge pián yi ma?",
-  "arabic": "هل هذا أرخص من ذاك؟",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "هل هذا أرخص من ذلك؟",
+  "type": "dialogue"
  },
  {
   "id": 288,
@@ -3206,8 +2919,7 @@
   "hanzi": "是的，这个更便宜。",
   "pinyin": "shì de, zhè ge gèng pián yi.",
   "arabic": "نعم، هذا أرخص.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 289,
@@ -3218,8 +2930,7 @@
   "hanzi": "今天几度？",
   "pinyin": "jīn tiān jǐ dù?",
   "arabic": "كم درجة الحرارة اليوم؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 290,
@@ -3229,9 +2940,8 @@
   "speaker": "B",
   "hanzi": "零下五度，还下雪。",
   "pinyin": "líng xià wǔ dù, hái xià xuě.",
-  "arabic": "خمس درجات تحت الصفر، ويتساقط الثلج.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "خمس درجات تحت الصفر، وينزل الثلج أيضًا.",
+  "type": "dialogue"
  },
  {
   "id": 291,
@@ -3240,10 +2950,9 @@
   "line_index": 3,
   "speaker": "A",
   "hanzi": "你要穿多一点儿。",
-  "pinyin": "nǐ yào chuān duō yī diǎnr.",
-  "arabic": "عليك ارتداء ملابس أكثر.",
-  "type": "dialogue",
-  "source": "addition"
+  "pinyin": "nǐ yào chuān duō yìdiǎnr.",
+  "arabic": "عليك أن ترتدي ملابس أكثر قليلًا.",
+  "type": "dialogue"
  },
  {
   "id": 292,
@@ -3254,8 +2963,7 @@
   "hanzi": "好，我马上进去。",
   "pinyin": "hǎo, wǒ mǎ shàng jìn qù.",
   "arabic": "حسنًا، سأدخل فورًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 293,
@@ -3265,9 +2973,8 @@
   "speaker": "A",
   "hanzi": "请问，宾馆怎么走？",
   "pinyin": "qǐng wèn, bīn guǎn zěn me zǒu?",
-  "arabic": "من فضلك، كيف أصل إلى الفندق؟",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "عذرًا، كيف أصل إلى الفندق؟",
+  "type": "dialogue"
  },
  {
   "id": 294,
@@ -3276,10 +2983,9 @@
   "line_index": 2,
   "speaker": "B",
   "hanzi": "一直往前走，到路口左转。",
-  "pinyin": "yī zhí wǎng qián zǒu, dào lù kǒu zuǒ zhuǎn.",
-  "arabic": "امشِ مستقيمًا، وعند التقاطع انعطف يسارًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "pinyin": "yìzhí wǎng qián zǒu, dào lù kǒu zuǒ zhuǎn.",
+  "arabic": "سر إلى الأمام مباشرة، وعند التقاطع انعطف يسارًا.",
+  "type": "dialogue"
  },
  {
   "id": 295,
@@ -3290,8 +2996,7 @@
   "hanzi": "你手里拿着什么？",
   "pinyin": "nǐ shǒu lǐ ná zhe shén me?",
   "arabic": "ماذا تمسك في يدك؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 296,
@@ -3302,8 +3007,7 @@
   "hanzi": "我拿着一支铅笔。",
   "pinyin": "wǒ ná zhe yī zhī qiān bǐ.",
   "arabic": "أمسك قلم رصاص.",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 297,
@@ -3313,9 +3017,8 @@
   "speaker": "A",
   "hanzi": "虽然今天是晴天，但是有点儿冷。",
   "pinyin": "suī rán jīn tiān shì qíng tiān, dàn shì yǒu diǎnr lěng.",
-  "arabic": "رغم أن اليوم مشمس، فإنه بارد قليلًا.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "رغم أن اليوم مشمس، فالجو بارد قليلًا.",
+  "type": "dialogue"
  },
  {
   "id": 298,
@@ -3325,9 +3028,8 @@
   "speaker": "B",
   "hanzi": "我们还去玩儿吗？",
   "pinyin": "wǒ men hái qù wánr ma?",
-  "arabic": "هل ما زلنا سنخرج للعب؟",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "هل ما زلنا سنذهب للعب؟",
+  "type": "dialogue"
  },
  {
   "id": 299,
@@ -3337,9 +3039,8 @@
   "speaker": "A",
   "hanzi": "去，这个地方很有意思。",
   "pinyin": "qù, zhè ge dì fang hěn yǒu yì si.",
-  "arabic": "نعم، هذا المكان ممتع.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "سأذهب؛ هذا المكان ممتع جدًا.",
+  "type": "dialogue"
  },
  {
   "id": 300,
@@ -3350,8 +3051,7 @@
   "hanzi": "太好了！",
   "pinyin": "tài hǎo le!",
   "arabic": "رائع!",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 301,
@@ -3362,8 +3062,7 @@
   "hanzi": "新年你回家吗？",
   "pinyin": "xīn nián nǐ huí jiā ma?",
   "arabic": "هل ستعود إلى البيت في رأس السنة؟",
-  "type": "dialogue",
-  "source": "addition"
+  "type": "dialogue"
  },
  {
   "id": 302,
@@ -3373,9 +3072,8 @@
   "speaker": "B",
   "hanzi": "回，我已经买火车票了。",
   "pinyin": "huí, wǒ yǐ jīng mǎi huǒ chē piào le.",
-  "arabic": "نعم، اشتريت تذكرة القطار بالفعل.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "سأعود، لقد اشتريت تذكرة القطار بالفعل.",
+  "type": "dialogue"
  },
  {
   "id": 303,
@@ -3385,9 +3083,8 @@
   "speaker": "A",
   "hanzi": "火车站人多吗？",
   "pinyin": "huǒ chē zhàn rén duō ma?",
-  "arabic": "هل محطة القطار مزدحمة؟",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "هل يوجد كثير من الناس في محطة القطار؟",
+  "type": "dialogue"
  },
  {
   "id": 304,
@@ -3397,8 +3094,7 @@
   "speaker": "B",
   "hanzi": "大家都回家，人很多。",
   "pinyin": "dà jiā dōu huí jiā, rén hěn duō.",
-  "arabic": "الجميع يعودون إلى بيوتهم، فالناس كثيرون.",
-  "type": "dialogue",
-  "source": "addition"
+  "arabic": "الجميع يعودون إلى بيوتهم، والناس كثيرون.",
+  "type": "dialogue"
  }
 ]

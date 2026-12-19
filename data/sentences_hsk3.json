@@ -5,9 +5,8 @@
   "keyword_id": 1,
   "hanzi": "周末你有什么打算？",
   "pinyin": "zhōumò nǐ yǒu shénme dǎsuàn?",
-  "arabic": "ما خطتك لعطلة نهاية الأسبوع؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما خططك لعطلة نهاية الأسبوع؟",
+  "type": "sentence"
  },
  {
   "id": 2,
@@ -15,29 +14,26 @@
   "keyword_id": 2,
   "hanzi": "周末你有什么打算？",
   "pinyin": "zhōumò nǐ yǒu shénme dǎsuàn?",
-  "arabic": "ما خطتك لعطلة نهاية الأسبوع؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما خططك لعطلة نهاية الأسبوع؟",
+  "type": "sentence"
  },
  {
   "id": 3,
   "lesson": 1,
   "keyword_id": 3,
   "hanzi": "那也不能一直玩儿啊。",
-  "pinyin": "nà yě bù néng yī zhí wánr a。",
-  "arabic": "أ ها، حتى في هذه الحالة ل يكمنك مواصلة اللعب هكذا",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "nà yě bù néng yìzhí wánr a。",
+  "arabic": "لكن لا يمكنك اللعب طوال الوقت.",
+  "type": "sentence"
  },
  {
   "id": 4,
   "lesson": 1,
   "keyword_id": 4,
   "hanzi": "我还没想好要不要跟你去呢。",
-  "pinyin": "wǒ huán méi xiǎng hǎo yào bù yào gēn nǐ qù ne。",
-  "arabic": "ولكني لم أقرر بعد إن كنت سأذهب معك أم لا",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "wǒ hái méi xiǎng hǎo yào bù yào gēn nǐ qù ne。",
+  "arabic": "لم أقرر بعد ما إذا كنت سأذهب معك أم لا.",
+  "type": "sentence"
  },
  {
   "id": 5,
@@ -45,9 +41,8 @@
   "keyword_id": 5,
   "hanzi": "小刚，我们坐哪儿？",
   "pinyin": "xiǎo gāng， wǒ men zuò nǎr？",
-  "arabic": "س أجلس أيامن جتلسني.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شياو غانغ، أين نجلس؟",
+  "type": "sentence"
  },
  {
   "id": 6,
@@ -55,49 +50,44 @@
   "keyword_id": 6,
   "hanzi": "那是小丽。",
   "pinyin": "nà shì xiǎo lì。",
-  "arabic": "ا هنا شياو يل .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذه شياو لي.",
+  "type": "sentence"
  },
  {
   "id": 7,
   "lesson": 1,
   "keyword_id": 7,
   "hanzi": "那也不能一直玩儿啊。",
-  "pinyin": "nà yě bù néng yī zhí wánr a。",
-  "arabic": "أ ها، حتى في هذه الحالة ل يكمنك مواصلة اللعب هكذا",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "nà yě bù néng yìzhí wánr a。",
+  "arabic": "لكن لا يمكنك اللعب طوال الوقت.",
+  "type": "sentence"
  },
  {
   "id": 8,
   "lesson": 1,
   "keyword_id": 8,
   "hanzi": "你一直玩儿电脑游戏，作业写完了吗？",
-  "pinyin": "nǐ yī zhí wánr diàn nǎo yóu xì， zuò yè xiě wán le ma？",
-  "arabic": "تلعب دائمًا على الحاسوب، هل انتهيت من واجباتك؟",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "nǐ yìzhí wánr diàn nǎo yóu xì， zuò yè xiě wán le ma？",
+  "arabic": "أنت تلعب ألعاب الكمبيوتر طوال الوقت، هل أنهيت واجبك؟",
+  "type": "sentence"
  },
  {
   "id": 9,
   "lesson": 1,
   "keyword_id": 9,
   "hanzi": "你一直玩儿电脑游戏，作业写完了吗？",
-  "pinyin": "nǐ yī zhí wánr diàn nǎo yóu xì， zuò yè xiě wán le ma？",
-  "arabic": "تلعب دائمًا على الحاسوب، هل انتهيت من واجباتك؟",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "nǐ yìzhí wánr diàn nǎo yóu xì， zuò yè xiě wán le ma？",
+  "arabic": "أنت تلعب ألعاب الكمبيوتر طوال الوقت، هل أنهيت واجبك؟",
+  "type": "sentence"
  },
  {
   "id": 10,
   "lesson": 1,
   "keyword_id": 10,
   "hanzi": "明天不是有考试吗？你怎么一点儿也不着急？",
-  "pinyin": "míng tiān bù shì yǒu kǎo shì ma？ nǐ zěn me (num-m) yī diǎnr yě bù zháo jí？",
-  "arabic": "أليس عندك امتحان غداً؟ لماذا أنت غير قلق هكذا؟",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "míng tiān bù shì yǒu kǎo shì ma？ nǐ zěn me yìdiǎnr yě bù zháo jí？",
+  "arabic": "أليس هناك امتحان غدًا؟ لماذا لست قلقًا أبدًا؟",
+  "type": "sentence"
  },
  {
   "id": 11,
@@ -105,9 +95,8 @@
   "keyword_id": 11,
   "hanzi": "我早就复习好了。",
   "pinyin": "wǒ zǎo jiù fù xí hǎo le。",
-  "arabic": "انتهيت من المراجعة مبكرًا.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لقد راجعت منذ وقت طويل وانتهيت.",
+  "type": "sentence"
  },
  {
   "id": 12,
@@ -115,9 +104,8 @@
   "keyword_id": 12,
   "hanzi": "南方啊，我们去年就是这个时候去的。",
   "pinyin": "nán fāng a， wǒ men qù nián jiù shì zhè gè shí hou qù de。",
-  "arabic": "اجلنوب طبعًا، ذهبنا ا ليه العام المايض في هذا الوقت.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الجنوب؟ ذهبنا في هذا الوقت نفسه من العام الماضي.",
+  "type": "sentence"
  },
  {
   "id": 13,
@@ -125,9 +113,8 @@
   "keyword_id": 13,
   "hanzi": "南方啊，我们去年就是这个时候去的。",
   "pinyin": "nán fāng a， wǒ men qù nián jiù shì zhè gè shí hou qù de。",
-  "arabic": "اجلنوب طبعًا، ذهبنا ا ليه العام المايض في هذا الوقت.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الجنوب؟ ذهبنا في هذا الوقت نفسه من العام الماضي.",
+  "type": "sentence"
  },
  {
   "id": 14,
@@ -135,9 +122,8 @@
   "keyword_id": 14,
   "hanzi": "南方太热了，北方好一些，不冷也不热。",
   "pinyin": "nán fāng tài rè le， běi fāng hǎo yī xiē， bù lěng yě bù rè。",
-  "arabic": "اجلنوب حار جدًا، الشالم أفضل قليالً، طقسه معتدل ل ابالار ول ابلبارد",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الجنوب حار جدًا، الشمال أفضل قليلًا، ليس باردًا ولا حارًا.",
+  "type": "sentence"
  },
  {
   "id": 15,
@@ -145,9 +131,8 @@
   "keyword_id": 15,
   "hanzi": "水果、面包、茶都准备好了，我们还带什么？",
   "pinyin": "shuǐ guǒ、 miàn bāo、 chá dōu zhǔn bèi hǎo le， wǒ men huán dài shén me？",
-  "arabic": "الموابيل والحاسوب واخلريطة، ل تنس أايً منها .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الفاكهة والخبز والشاي كلها جاهزة، ماذا نأخذ أيضًا؟",
+  "type": "sentence"
  },
  {
   "id": 16,
@@ -155,9 +140,8 @@
   "keyword_id": 16,
   "hanzi": "再多带几件衣服吧。",
   "pinyin": "zài duō dài jǐ jiàn yī fu ba。",
-  "arabic": "أَحْضِّْ بضع قطع مالبس أخرى.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "خذ معك بضع قطع ملابس إضافية.",
+  "type": "sentence"
  },
  {
   "id": 17,
@@ -165,9 +149,8 @@
   "keyword_id": 17,
   "hanzi": "手机、电脑、地图，一个也不能少。",
   "pinyin": "shǒu jī、 diàn nǎo、 dì tú， yī gè yě bù néng shǎo。",
-  "arabic": "،شياو قانغ",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الهاتف والحاسوب والخريطة، لا يمكن الاستغناء عن أي منها.",
+  "type": "sentence"
  },
  {
   "id": 18,
@@ -175,9 +158,8 @@
   "keyword_id": 18,
   "hanzi": "我们是去旅游，不是搬家，还是少带一些吧。",
   "pinyin": "wǒ men shì qù lǚ yóu， bù shì bān jiā， hái shì shǎo dài yī xiē ba。",
-  "arabic": "حنن ذاهبون للس ياحة ولن ننقل للعيش هناك، من الأفضل أن نخقَلِّلَ من الأش ياء .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نحن ذاهبون للسياحة، لا للانتقال من المنزل، فالأفضل أن نأخذ أشياء أقل.",
+  "type": "sentence"
  },
  {
   "id": 19,
@@ -185,9 +167,8 @@
   "keyword_id": 19,
   "hanzi": "我现在腿也疼，脚也疼。",
   "pinyin": "wǒ xiàn zài tuǐ yě téng， jiǎo yě téng。",
-  "arabic": "سايق تؤملني، وقديم أيضا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ساقي تؤلمني الآن وقدمي تؤلمني أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 20,
@@ -195,9 +176,8 @@
   "keyword_id": 20,
   "hanzi": "我现在腿也疼，脚也疼。",
   "pinyin": "wǒ xiàn zài tuǐ yě téng， jiǎo yě téng。",
-  "arabic": "سايق تؤملني، وقديم أيضا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ساقي تؤلمني الآن وقدمي تؤلمني أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 21,
@@ -205,19 +185,17 @@
   "keyword_id": 21,
   "hanzi": "我现在腿也疼，脚也疼。",
   "pinyin": "wǒ xiàn zài tuǐ yě téng， jiǎo yě téng。",
-  "arabic": "سايق تؤملني، وقديم أيضا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ساقي تؤلمني الآن وقدمي تؤلمني أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 22,
   "lesson": 2,
   "keyword_id": 22,
   "hanzi": "好，那边树多，我们过去坐一下吧。",
-  "pinyin": "hǎo， nà biān shù duō， wǒ men guò qù zuò yī xià ba。",
-  "arabic": "حس ناً، الأجشار هناك كثرية، لنذهب وجنلس قليال .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "hǎo， nà biān shù duō， wǒ men guò qù zuò yíxià ba。",
+  "arabic": "حسنًا، هناك أشجار كثيرة، لنذهب ونجلس قليلًا.",
+  "type": "sentence"
  },
  {
   "id": 23,
@@ -225,9 +203,8 @@
   "keyword_id": 23,
   "hanzi": "上山容易，下山难，你不知道？",
   "pinyin": "shàng shān róng yì， xià shān nán， nǐ bù zhī dào？",
-  "arabic": "تَسَلقخ اجلبال سهل، لَكِّنْ هبوطها صعب، أل تعرفني ذكل؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "صعود الجبل سهل ونزوله صعب، ألا تعرف ذلك؟",
+  "type": "sentence"
  },
  {
   "id": 24,
@@ -235,9 +212,8 @@
   "keyword_id": 24,
   "hanzi": "上山容易，下山难，你不知道？",
   "pinyin": "shàng shān róng yì， xià shān nán， nǐ bù zhī dào？",
-  "arabic": "تَسَلقخ اجلبال سهل، لَكِّنْ هبوطها صعب، أل تعرفني ذكل؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "صعود الجبل سهل ونزوله صعب، ألا تعرف ذلك؟",
+  "type": "sentence"
  },
  {
   "id": 25,
@@ -245,9 +221,8 @@
   "keyword_id": 27,
   "hanzi": "周经理出去了，不在办公室。",
   "pinyin": "zhōu jīng lǐ chū qù le， bù zài bàn gōng shì。",
-  "arabic": "السكرترية، المدير تشو خرج، ليس في الكمتب.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "خرج المدير تشو، وليس في المكتب.",
+  "type": "sentence"
  },
  {
   "id": 26,
@@ -255,9 +230,8 @@
   "keyword_id": 28,
   "hanzi": "周经理出去了，不在办公室。",
   "pinyin": "zhōu jīng lǐ chū qù le， bù zài bàn gōng shì。",
-  "arabic": "السكرترية، المدير تشو خرج، ليس في الكمتب.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "خرج المدير تشو، وليس في المكتب.",
+  "type": "sentence"
  },
  {
   "id": 27,
@@ -265,9 +239,8 @@
   "keyword_id": 29,
   "hanzi": "喂，你好，请问周明在吗？",
   "pinyin": "wèi， nǐ hǎo， qǐng wèn zhōu míng zài ma？",
-  "arabic": "مينغ موجود؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "مرحبًا، أهلًا، من فضلك هل تشو مينغ موجود؟",
+  "type": "sentence"
  },
  {
   "id": 28,
@@ -275,9 +248,8 @@
   "keyword_id": 30,
   "hanzi": "喂，你好，请问周明在吗？",
   "pinyin": "wèi， nǐ hǎo， qǐng wèn zhōu míng zài ma？",
-  "arabic": "مينغ موجود؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "مرحبًا، أهلًا، من فضلك هل تشو مينغ موجود؟",
+  "type": "sentence"
  },
  {
   "id": 29,
@@ -285,9 +257,8 @@
   "keyword_id": 31,
   "hanzi": "没事，我出去叫辆出租车就行了。",
   "pinyin": "méi shì， wǒ chū qù jiào liàng chū zū chē jiù xíng le。",
-  "arabic": "انتظري، س أصعد وأُحض كلِّ مشس ي ة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا بأس، سأخرج وأطلب سيارة أجرة ويكفي ذلك.",
+  "type": "sentence"
  },
  {
   "id": 30,
@@ -295,9 +266,8 @@
   "keyword_id": 32,
   "hanzi": "那你等等，我上楼去给你拿把伞。",
   "pinyin": "nà nǐ děng děng， wǒ shàng lóu qù gěi nǐ ná bǎ sǎn。",
-  "arabic": "مطر .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "انتظر إذن، سأصعد إلى الطابق العلوي لأحضر لك مظلة.",
+  "type": "sentence"
  },
  {
   "id": 31,
@@ -305,9 +275,8 @@
   "keyword_id": 33,
   "hanzi": "那你等等，我上楼去给你拿把伞。",
   "pinyin": "nà nǐ děng děng， wǒ shàng lóu qù gěi nǐ ná bǎ sǎn。",
-  "arabic": "مطر .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "انتظر إذن، سأصعد إلى الطابق العلوي لأحضر لك مظلة.",
+  "type": "sentence"
  },
  {
   "id": 32,
@@ -315,9 +284,8 @@
   "keyword_id": 34,
   "hanzi": "那你等等，我上楼去给你拿把伞。",
   "pinyin": "nà nǐ děng děng， wǒ shàng lóu qù gěi nǐ ná bǎ sǎn。",
-  "arabic": "مطر .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "انتظر إذن، سأصعد إلى الطابق العلوي لأحضر لك مظلة.",
+  "type": "sentence"
  },
  {
   "id": 33,
@@ -325,9 +293,8 @@
   "keyword_id": 35,
   "hanzi": "那你等等，我上楼去给你拿把伞。",
   "pinyin": "nà nǐ děng děng， wǒ shàng lóu qù gěi nǐ ná bǎ sǎn。",
-  "arabic": "مطر .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "انتظر إذن، سأصعد إلى الطابق العلوي لأحضر لك مظلة.",
+  "type": "sentence"
  },
  {
   "id": 34,
@@ -335,9 +302,8 @@
   "keyword_id": 36,
   "hanzi": "你看，我这么胖，怎么办呢？",
   "pinyin": "nǐ kàn， wǒ zhè me pàng， zěn me bàn ne？",
-  "arabic": "ماذا أفعل؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "انظر، أنا سمين هكذا، فماذا أفعل؟",
+  "type": "sentence"
  },
  {
   "id": 35,
@@ -345,19 +311,17 @@
   "keyword_id": 37,
   "hanzi": "其实我每天都运动。",
   "pinyin": "qí shí wǒ měi tiān dōu yùn dòng。",
-  "arabic": "ًزوجة تشو، في الواقع، أنا أمارس الرياضة يوميا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "في الحقيقة أمارس الرياضة كل يوم.",
+  "type": "sentence"
  },
  {
   "id": 36,
   "lesson": 2,
   "keyword_id": 38,
   "hanzi": "但是你一点儿也没瘦！你做什么运动了？",
-  "pinyin": "dàn shì nǐ (num-m) yī diǎnr yě méi shòu！ nǐ zuò shén me yùn dòng le？",
-  "arabic": "تشو مينغ، وكلن وزنك لم يقل، أي رياضة متارسني؟",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "dàn shì nǐ yìdiǎnr yě méi shòu！ nǐ zuò shén me yùn dòng le？",
+  "arabic": "لكنك لم تفقد أي وزن! ما الرياضة التي مارستها؟",
+  "type": "sentence"
  },
  {
   "id": 37,
@@ -365,9 +329,8 @@
   "keyword_id": 39,
   "hanzi": "明天是晴天还是阴天？",
   "pinyin": "míng tiān shì qíng tiān hái shì yīn tiān？",
-  "arabic": "الطقس غدًا مخشْمِّس أم غَاِئِّ ؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل سيكون طقس الغد مشمسًا أم غائمًا؟",
+  "type": "sentence"
  },
  {
   "id": 38,
@@ -375,9 +338,8 @@
   "keyword_id": 40,
   "hanzi": "爬山的时候要小心点儿。",
   "pinyin": "pá shān de shí hou yào xiǎo xīn diǎn r。",
-  "arabic": "انتهبوا أثناء التَسَلق .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كن حذرًا قليلًا عند تسلّق الجبل.",
+  "type": "sentence"
  },
  {
   "id": 39,
@@ -385,9 +347,8 @@
   "keyword_id": 41,
   "hanzi": "爬山的时候要小心点儿。",
   "pinyin": "pá shān de shí hou yào xiǎo xīn diǎn r。",
-  "arabic": "انتهبوا أثناء التَسَلق .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كن حذرًا قليلًا عند تسلّق الجبل.",
+  "type": "sentence"
  },
  {
   "id": 40,
@@ -395,9 +356,8 @@
   "keyword_id": 42,
   "hanzi": "你觉得这条裤子怎么样？",
   "pinyin": "nǐ jué de zhè tiáo kù zi zěn me yàng？",
-  "arabic": "زوجة تشو، ما رأيكَ في هذا البنطلون؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما رأيك في هذا البنطلون؟",
+  "type": "sentence"
  },
  {
   "id": 41,
@@ -405,9 +365,8 @@
   "keyword_id": 43,
   "hanzi": "你觉得这条裤子怎么样？",
   "pinyin": "nǐ jué de zhè tiáo kù zi zěn me yàng？",
-  "arabic": "زوجة تشو، ما رأيكَ في هذا البنطلون؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما رأيك في هذا البنطلون؟",
+  "type": "sentence"
  },
  {
   "id": 42,
@@ -415,9 +374,8 @@
   "keyword_id": 44,
   "hanzi": "我记得你已经有两条这样的裤子了？",
   "pinyin": "wǒ jì de nǐ yǐ jīng yǒu liǎng tiáo zhè yàng de kù zi le？",
-  "arabic": "تشو مينغ، أتذكر أن دليكِّ اثنان من هذا النوع .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أتذكر أن لديك بالفعل بنطالين مثل هذا؟",
+  "type": "sentence"
  },
  {
   "id": 43,
@@ -425,9 +383,8 @@
   "keyword_id": 45,
   "hanzi": "这件衬衫怎么样？",
   "pinyin": "zhè jiàn chèn shān zěn me yàng？",
-  "arabic": "تشو مينغ، ما رأيكِّ في هذا القميص؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما رأيك في هذا القميص؟",
+  "type": "sentence"
  },
  {
   "id": 44,
@@ -435,9 +392,8 @@
   "keyword_id": 46,
   "hanzi": "这上面写着320 元。",
   "pinyin": "zhè shàng miàn xiě zhe 3 2 0 yuán。",
-  "arabic": "ًتشو مينغ، كمتوب أعاله ثالمثائة وعرشون يواان.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "مكتوب هنا 320 يوانًا.",
+  "type": "sentence"
  },
  {
   "id": 45,
@@ -445,9 +401,8 @@
   "keyword_id": 47,
   "hanzi": "这些水果真新鲜，我们买西瓜还是苹果？",
   "pinyin": "zhè xiē shuǐ guǒ zhēn xīn xiān， wǒ men mǎi xī guā hái shì píng guǒ？",
-  "arabic": "زوجة تشو، هذه الفواكه حقًا طازَجة، نشرتي بطيخ أم تفاح؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذه الفاكهة طازجة حقًا، هل نشتري بطيخًا أم تفاحًا؟",
+  "type": "sentence"
  },
  {
   "id": 46,
@@ -455,9 +410,8 @@
   "keyword_id": 48,
   "hanzi": "西瓜吧。你看，这上面写着“西瓜不甜不要钱”。",
   "pinyin": "xī guā ba。 nǐ kàn， zhè shàng miàn xiě zhe “ xī guā bù tián bù yào qián ”。",
-  "arabic": "تشو مينغ، بطيخ، اخنْظخ رِّي، كمتوب هنا \" ا ذا لم تكن البطيخة الوة فال تدفع مثهنا\".",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "البطيخ إذن. انظر، مكتوب هنا: «إذا لم يكن البطيخ حلوًا، فلا تدفع».",
+  "type": "sentence"
  },
  {
   "id": 47,
@@ -465,9 +419,8 @@
   "keyword_id": 49,
   "hanzi": "好啊，今天晚上只吃水果不吃饭！",
   "pinyin": "hǎo a， jīn tiān wǎn shang zhī chī shuǐ guǒ bù chī fàn！",
-  "arabic": ".زوجة تشو، حس نًا، س نأأكل فاكهة فقط هذا المساء",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حسنًا، الليلة سآكل الفاكهة فقط ولن آكل طعامًا!",
+  "type": "sentence"
  },
  {
   "id": 48,
@@ -475,9 +428,8 @@
   "keyword_id": 50,
   "hanzi": "桌子上放着很多饮料，你喝什么？",
   "pinyin": "zhuō zi shàng fàng zhe hěn duō yǐn liào， nǐ hē shén me？",
-  "arabic": "،شياو قانغ شاي أو قهوة، اكلهام مكمن. وأنتِّ؟ ماذا ترشبني؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "على الطاولة مشروبات كثيرة، ماذا تشرب؟",
+  "type": "sentence"
  },
  {
   "id": 49,
@@ -485,9 +437,8 @@
   "keyword_id": 51,
   "hanzi": "桌子上放着很多饮料，你喝什么？",
   "pinyin": "zhuō zi shàng fàng zhe hěn duō yǐn liào， nǐ hē shén me？",
-  "arabic": "،شياو قانغ شاي أو قهوة، اكلهام مكمن. وأنتِّ؟ ماذا ترشبني؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "على الطاولة مشروبات كثيرة، ماذا تشرب؟",
+  "type": "sentence"
  },
  {
   "id": 50,
@@ -495,9 +446,8 @@
   "keyword_id": 52,
   "hanzi": "茶或者咖啡都可以。你呢？你喝什么？",
   "pinyin": "chá huò zhě kā fēi dōu kě yǐ。 nǐ ne？ nǐ hē shén me？",
-  "arabic": "شاي، إنه أكثر المرشوابت اليت أُحِّهب ا، في اجلو البارد أو عندما أرجع متعبة من العمل، كوب من الشاي الساخن يرُيني كثري",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الشاي أو القهوة، كلاهما مناسب. وأنت؟ ماذا تشرب؟",
+  "type": "sentence"
  },
  {
   "id": 51,
@@ -505,9 +455,8 @@
   "keyword_id": 53,
   "hanzi": "我喝茶，茶是我的最爱。天冷了或者工作累了的时候，喝杯热茶会很舒服。",
   "pinyin": "wǒ hē chá， chá shì wǒ de zuì ài。 tiān lěng le huò zhě gōng zuò lèi le de shí hou， hē bēi rè chá huì hěn shū fu。",
-  "arabic": "ا.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أشرب الشاي، الشاي هو المفضل لدي. عندما يكون الجو باردًا أو أتعب من العمل، يكون شرب كوب من الشاي الساخن مريحًا جدًا.",
+  "type": "sentence"
  },
  {
   "id": 52,
@@ -515,9 +464,8 @@
   "keyword_id": 54,
   "hanzi": "花茶、绿茶、红茶，我都喜欢。",
   "pinyin": "huā chá、 lǜ sè chá、 hóng chá， wǒ dōu xǐ huan。",
-  "arabic": "شاي الورد، الشاي الأخض، الش .اي الأُحر، أُحِّب هذه الأنواع كلها",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شاي الزهور والشاي الأخضر والشاي الأحمر، أحبها كلها.",
+  "type": "sentence"
  },
  {
   "id": 53,
@@ -525,9 +473,8 @@
   "keyword_id": 55,
   "hanzi": "花茶、绿茶、红茶，我都喜欢。",
   "pinyin": "huā chá、 lǜ sè chá、 hóng chá， wǒ dōu xǐ huan。",
-  "arabic": "شاي الورد، الشاي الأخض، الش .اي الأُحر، أُحِّب هذه الأنواع كلها",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شاي الزهور والشاي الأخضر والشاي الأحمر، أحبها كلها.",
+  "type": "sentence"
  },
  {
   "id": 54,
@@ -535,9 +482,8 @@
   "keyword_id": 56,
   "hanzi": "这是你们比赛的照片吗？",
   "pinyin": "zhè shì nǐ men bǐ sài de zhào piàn ma？",
-  "arabic": "مارك، نعم، التقطناها بعد المباراة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل هذه صورة مباراتكم؟",
+  "type": "sentence"
  },
  {
   "id": 55,
@@ -545,9 +491,8 @@
   "keyword_id": 57,
   "hanzi": "这是你们比赛的照片吗？",
   "pinyin": "zhè shì nǐ men bǐ sài de zhào piàn ma？",
-  "arabic": "مارك، نعم، التقطناها بعد المباراة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل هذه صورة مباراتكم؟",
+  "type": "sentence"
  },
  {
   "id": 56,
@@ -555,9 +500,8 @@
   "keyword_id": 58,
   "hanzi": "照得不错，你们都是一个年级的吗？",
   "pinyin": "zhào de bù cuò， nǐ men dōu shì yī gè nián jí de ma？",
-  "arabic": "مارك، ل، تل الفتاة الطويةل امجليةل في الس نة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الصورة جيدة، هل أنتم جميعًا في الصف الدراسي نفسه؟",
+  "type": "sentence"
  },
  {
   "id": 57,
@@ -565,9 +509,8 @@
   "keyword_id": 59,
   "hanzi": "她工作又认真又热情。",
   "pinyin": "tā gōng zuò yòu rèn zhēn yòu rè qíng。",
-  "arabic": "زبون، ا هنا جَادَّة ومختحم ِّسة في العمل .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هي جادة ومتحمسة في عملها.",
+  "type": "sentence"
  },
  {
   "id": 58,
@@ -575,9 +518,8 @@
   "keyword_id": 60,
   "hanzi": "小明，你的眼睛怎么跟大熊猫一样了？",
   "pinyin": "xiǎo míng， nǐ de yǎn jing zěn me gēn dà xióng māo yī yàng le？",
-  "arabic": "شياو مينغ، دليك هاةل سوداء ُتت العينني مثل الباندا، لماذا؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شياو مينغ، لماذا أصبحت عيناك مثل عيني الباندا العملاقة؟",
+  "type": "sentence"
  },
  {
   "id": 59,
@@ -585,9 +527,8 @@
   "keyword_id": 61,
   "hanzi": "我比马可大两岁。",
   "pinyin": "wǒ bǐ mǎ kě dà liǎng suì。",
-  "arabic": "دا شان، أنا أأكرب منه بس نتني .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أنا أكبر من ما كه بعامين.",
+  "type": "sentence"
  },
  {
   "id": 60,
@@ -595,9 +536,8 @@
   "keyword_id": 62,
   "hanzi": "她又聪明又热情，也很努力。",
   "pinyin": "tā yòu cōng ming yòu rè qíng， yě hěn nǔ lì。",
-  "arabic": "ًزميل، ا هنا ذكية ومختَحَم ِّسة وجمهتدة أيضا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هي ذكية وودودة، ومجتهدة أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 61,
@@ -605,9 +545,8 @@
   "keyword_id": 63,
   "hanzi": "她工作又认真又热情。",
   "pinyin": "tā gōng zuò yòu rèn zhēn yòu rè qíng。",
-  "arabic": "زبون، ا هنا جَادَّة ومختحم ِّسة في العمل .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هي جادة ومتحمسة في عملها.",
+  "type": "sentence"
  },
  {
   "id": 62,
@@ -615,9 +554,8 @@
   "keyword_id": 64,
   "hanzi": "她又聪明又热情，也很努力。",
   "pinyin": "tā yòu cōng ming yòu rè qíng， yě hěn nǔ lì。",
-  "arabic": "ًزميل، ا هنا ذكية ومختَحَم ِّسة وجمهتدة أيضا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هي ذكية وودودة، ومجتهدة أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 63,
@@ -625,9 +563,8 @@
   "keyword_id": 65,
   "hanzi": "她总是笑着跟客人说话。",
   "pinyin": "tā zǒng shì xiào zhe gēn kè rén shuō huà。",
-  "arabic": "زبون، دائمًا تتكلم مع الزابئن ويه مبتسمة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "تتحدث دائمًا مع الضيوف وهي تبتسم.",
+  "type": "sentence"
  },
  {
   "id": 64,
@@ -635,9 +572,8 @@
   "keyword_id": 66,
   "hanzi": "我看她总是笑着回答老师的问题。",
   "pinyin": "wǒ kàn tā zǒng shì xiào zhe huí dá lǎo shī de wèn tí。",
-  "arabic": "أراها تبتسم دائمًاً ويه جتيب على أس ئةل الأساتذة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أراها دائمًا تجيب عن أسئلة المعلم وهي مبتسمة.",
+  "type": "sentence"
  },
  {
   "id": 65,
@@ -645,9 +581,8 @@
   "keyword_id": 67,
   "hanzi": "喜欢她的人太多了，你看那些拿着鲜花站在门口的，都是等她的。",
   "pinyin": "xǐ huan tā de rén tài duō le， nǐ kàn nà xiē ná zhe xiān huā zhàn zài mén kǒu de， dōu shì děng tā de。",
-  "arabic": "زميل، معجبوها كثريون، اخنْظخ رِّي إلى هؤلء الواقفني أمام الم.دخل وفي أيدهيم ورد، مجيعهم في انتظارها",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "من يحبونها كثيرون جدًا، انظر إلى أولئك الواقفين عند الباب يحملون الزهور، كلهم ينتظرونها.",
+  "type": "sentence"
  },
  {
   "id": 66,
@@ -655,9 +590,8 @@
   "keyword_id": 68,
   "hanzi": "我有点儿饿了，我们进超市买点儿东西吧。",
   "pinyin": "wǒ yǒu diǎn r è le， wǒ men jìn chāo shì mǎi diǎn r dōng xi ba。",
-  "arabic": "حس ناً، اكلعك هنا رخيص وذليذ، القطعة ب2.99",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أشعر بجوع قليل، لندخل المتجر الكبير ونشتري بعض الأشياء.",
+  "type": "sentence"
  },
  {
   "id": 67,
@@ -665,9 +599,8 @@
   "keyword_id": 69,
   "hanzi": "我有点儿饿了，我们进超市买点儿东西吧。",
   "pinyin": "wǒ yǒu diǎn r è le， wǒ men jìn chāo shì mǎi diǎn r dōng xi ba。",
-  "arabic": "حس ناً، اكلعك هنا رخيص وذليذ، القطعة ب2.99",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أشعر بجوع قليل، لندخل المتجر الكبير ونشتري بعض الأشياء.",
+  "type": "sentence"
  },
  {
   "id": 68,
@@ -675,9 +608,8 @@
   "keyword_id": 70,
   "hanzi": "喝着咖啡吃蛋糕，太好了！",
   "pinyin": "hē zhe kā fēi chī dàn gāo， tài hǎo le！",
-  "arabic": "نرشب القهوة مع اكلعك، اي هل من شعور مجيل",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شرب القهوة وأكل الكعك، رائع جدًا!",
+  "type": "sentence"
  },
  {
   "id": 69,
@@ -685,9 +617,8 @@
   "keyword_id": 71,
   "hanzi": "我们这儿年轻、漂亮的服务员有很多。",
   "pinyin": "wǒ men zhèr nián qīng、 piào liang de fú wù yuán yǒu hěn duō。",
-  "arabic": "المدير، النادلت الشااب ًت امجليالت هنا كثريات جدا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لدينا هنا كثير من الموظفين الشباب الوسيمين.",
+  "type": "sentence"
  },
  {
   "id": 70,
@@ -695,9 +626,8 @@
   "keyword_id": 72,
   "hanzi": "她工作又认真又热情。",
   "pinyin": "tā gōng zuò yòu rèn zhēn yòu rè qíng。",
-  "arabic": "زبون، ا هنا جَادَّة ومختحم ِّسة في العمل .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هي جادة ومتحمسة في عملها.",
+  "type": "sentence"
  },
  {
   "id": 71,
@@ -705,9 +635,8 @@
   "keyword_id": 73,
   "hanzi": "她总是笑着跟客人说话。",
   "pinyin": "tā zǒng shì xiào zhe gēn kè rén shuō huà。",
-  "arabic": "زبون، دائمًا تتكلم مع الزابئن ويه مبتسمة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "تتحدث دائمًا مع الضيوف وهي تبتسم.",
+  "type": "sentence"
  },
  {
   "id": 72,
@@ -715,9 +644,8 @@
   "keyword_id": 74,
   "hanzi": "啊，我知道了，你说的是李小美吧？",
   "pinyin": "a， wǒ zhī dào le， nǐ shuō de shì lǐ xiǎo měi ba？",
-  "arabic": ".المدير، أ ه، عرفهتا، تقصد يل شياو يم",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "آه، عرفت، تقصد لي شياومي، أليس كذلك؟",
+  "type": "sentence"
  },
  {
   "id": 73,
@@ -725,9 +653,8 @@
   "keyword_id": 75,
   "hanzi": "前几天有点儿发烧，现在好多了。",
   "pinyin": "qián jǐ tiān yǒu diǎn r fā shāo， xiàn zài hǎo duō le。",
-  "arabic": "ًصديق، اِّرشَْيبِّ كوابً من الشاي، هذا شاي أخض اشرتيته كلِّ، جيد جدا.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "قبل بضعة أيام كانت لديّ حمى خفيفة، والآن تحسنت كثيرًا.",
+  "type": "sentence"
  },
  {
   "id": 74,
@@ -735,9 +662,8 @@
   "keyword_id": 76,
   "hanzi": "为什么？怎么了？",
   "pinyin": "wèi shén me？ zěn me le？",
-  "arabic": "زوجة تشانغ، لماذا؟ ماذا حدث؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لماذا؟ ما الأمر؟",
+  "type": "sentence"
  },
  {
   "id": 75,
@@ -745,9 +671,8 @@
   "keyword_id": 77,
   "hanzi": "我儿子生病了，我要在家照顾他。",
   "pinyin": "wǒ ér zi shēng bìng le， wǒ yào zài jiā zhào gù tā。",
-  "arabic": "زوجة تشو، مَرِّضَ ابين، س أبقى في البيت لأعتين به .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ابني مريض، ويجب أن أعتني به في المنزل.",
+  "type": "sentence"
  },
  {
   "id": 76,
@@ -755,9 +680,8 @@
   "keyword_id": 78,
   "hanzi": "不用去医院，昨天吃了感冒药，现在好一些了。",
   "pinyin": "bù yòng qù yī yuàn， zuó tiān chī le gǎn mào yào， xiàn zài hǎo yī xiē le。",
-  "arabic": "ًزوجة تشو، ل داعي، تناول دواء الربد أمس، والن أفضل قليال .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا حاجة للذهاب إلى المستشفى، تناولت دواء البرد أمس، والآن تحسّنت قليلًا.",
+  "type": "sentence"
  },
  {
   "id": 77,
@@ -765,9 +689,8 @@
   "keyword_id": 79,
   "hanzi": "不用去医院，昨天吃了感冒药，现在好一些了。",
   "pinyin": "bù yòng qù yī yuàn， zuó tiān chī le gǎn mào yào， xiàn zài hǎo yī xiē le。",
-  "arabic": "ًزوجة تشو، ل داعي، تناول دواء الربد أمس، والن أفضل قليال .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا حاجة للذهاب إلى المستشفى، تناولت دواء البرد أمس، والآن تحسّنت قليلًا.",
+  "type": "sentence"
  },
  {
   "id": 78,
@@ -775,9 +698,8 @@
   "keyword_id": 80,
   "hanzi": "上次我们参加骑马比赛的照片，我选了几张洗出来了。",
   "pinyin": "shàng cì wǒ men cān jiā qí mǎ bǐ sài de zhào piàn， wǒ xuǎn le jǐ zhāng xǐ chū lái le。",
-  "arabic": "زميل معل، أعطهيا يل برسعة لأرها، من ذكل الس يد الذي يس بق في المقدمة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اخترت بضع صور من صور مشاركتنا الأخيرة في مسابقة ركوب الخيل وطبعتها.",
+  "type": "sentence"
  },
  {
   "id": 79,
@@ -785,9 +707,8 @@
   "keyword_id": 81,
   "hanzi": "你最喜欢哪个季节？",
   "pinyin": "nǐ zuì xǐ huan nǎ gè jì jié？",
-  "arabic": "الربيع طبعاً، اجلو ليس باردًا كام هو",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما فصلك المفضل؟",
+  "type": "sentence"
  },
  {
   "id": 80,
@@ -795,9 +716,8 @@
   "keyword_id": 82,
   "hanzi": "当然是春天，天气不那么冷了，草和树都绿了，花也开了。",
   "pinyin": "dāng rán shì chūn tiān， tiān qì bù nà me lěng le， cǎo hé shù dōu lǜ sè le， huā yě kāi le。",
-  "arabic": "الن، ُيَْضَ العشب وختَْضَ الأجشار، كام تَتَفَتَّحخ الزهور .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بالطبع الربيع، فالطقس لم يعد باردًا إلى هذا الحد، والعشب والأشجار اخضرّت، والزهور تفتحت أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 81,
@@ -805,9 +725,8 @@
   "keyword_id": 83,
   "hanzi": "当然是春天，天气不那么冷了，草和树都绿了，花也开了。",
   "pinyin": "dāng rán shì chūn tiān， tiān qì bù nà me lěng le， cǎo hé shù dōu lǜ sè le， huā yě kāi le。",
-  "arabic": "الن، ُيَْضَ العشب وختَْضَ الأجشار، كام تَتَفَتَّحخ الزهور .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بالطبع الربيع، فالطقس لم يعد باردًا إلى هذا الحد، والعشب والأشجار اخضرّت، والزهور تفتحت أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 82,
@@ -815,9 +734,8 @@
   "keyword_id": 84,
   "hanzi": "当然是春天，天气不那么冷了，草和树都绿了，花也开了。",
   "pinyin": "dāng rán shì chūn tiān， tiān qì bù nà me lěng le， cǎo hé shù dōu lǜ sè le， huā yě kāi le。",
-  "arabic": "الن، ُيَْضَ العشب وختَْضَ الأجشار، كام تَتَفَتَّحخ الزهور .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بالطبع الربيع، فالطقس لم يعد باردًا إلى هذا الحد، والعشب والأشجار اخضرّت، والزهور تفتحت أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 83,
@@ -825,9 +743,8 @@
   "keyword_id": 85,
   "hanzi": "当然是春天，天气不那么冷了，草和树都绿了，花也开了。",
   "pinyin": "dāng rán shì chūn tiān， tiān qì bù nà me lěng le， cǎo hé shù dōu lǜ sè le， huā yě kāi le。",
-  "arabic": "الن، ُيَْضَ العشب وختَْضَ الأجشار، كام تَتَفَتَّحخ الزهور .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بالطبع الربيع، فالطقس لم يعد باردًا إلى هذا الحد، والعشب والأشجار اخضرّت، والزهور تفتحت أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 84,
@@ -835,9 +752,8 @@
   "keyword_id": 86,
   "hanzi": "那我也喜欢夏天了。",
   "pinyin": "nà wǒ yě xǐ huan xià tiān le。",
-  "arabic": "وأنا أيضاً أصبحتخ أُحِّب الصيف.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إذن أنا أيضًا أحب الصيف الآن.",
+  "type": "sentence"
  },
  {
   "id": 85,
@@ -845,9 +761,8 @@
   "keyword_id": 87,
   "hanzi": "那我也喜欢夏天了。",
   "pinyin": "nà wǒ yě xǐ huan xià tiān le。",
-  "arabic": "وأنا أيضاً أصبحتخ أُحِّب الصيف.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إذن أنا أيضًا أحب الصيف الآن.",
+  "type": "sentence"
  },
  {
   "id": 86,
@@ -855,9 +770,8 @@
   "keyword_id": 88,
   "hanzi": "怎么？你也有漂亮的裙子？",
   "pinyin": "zěn me？ nǐ yě yǒu piào liang de qún zi？",
-  "arabic": "ماذا؟ أدليك تنانري مجيةل أيضاً؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ماذا؟ هل لديك أيضًا تنورة جميلة؟",
+  "type": "sentence"
  },
  {
   "id": 87,
@@ -865,9 +779,8 @@
   "keyword_id": 89,
   "hanzi": "我最近越来越胖了。",
   "pinyin": "wǒ zuì jìn yuè lái yuè pàng le。",
-  "arabic": "ازداد وزين مؤخرا.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ازداد وزني أكثر فأكثر مؤخرًا.",
+  "type": "sentence"
  },
  {
   "id": 88,
@@ -875,9 +788,8 @@
   "keyword_id": 90,
   "hanzi": "我最近越来越胖了。",
   "pinyin": "wǒ zuì jìn yuè lái yuè pàng le。",
-  "arabic": "ازداد وزين مؤخرا.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ازداد وزني أكثر فأكثر مؤخرًا.",
+  "type": "sentence"
  },
  {
   "id": 89,
@@ -885,9 +797,8 @@
   "keyword_id": 91,
   "hanzi": "我的眼镜呢？怎么突然找不到了？你看见了吗？",
   "pinyin": "wǒ de yǎn jìng ne？ zěn me tū rán zhǎo bù dào le？ nǐ kàn jiàn le ma？",
-  "arabic": "زوجة تشو، لم أرَها.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أين نظارتي؟ لماذا لا أجدها فجأة؟ هل رأيتها؟",
+  "type": "sentence"
  },
  {
   "id": 90,
@@ -895,9 +806,8 @@
   "keyword_id": 92,
   "hanzi": "我的眼镜呢？怎么突然找不到了？你看见了吗？",
   "pinyin": "wǒ de yǎn jìng ne？ zěn me tū rán zhǎo bù dào le？ nǐ kàn jiàn le ma？",
-  "arabic": "زوجة تشو، لم أرَها.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أين نظارتي؟ لماذا لا أجدها فجأة؟ هل رأيتها؟",
+  "type": "sentence"
  },
  {
   "id": 91,
@@ -905,9 +815,8 @@
   "keyword_id": 93,
   "hanzi": "是啊，真不想离开北京。",
   "pinyin": "shì a， zhēn bù xiǎng lí kāi běi jīng。",
-  "arabic": "شياو",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نعم، لا أريد مغادرة بكين حقًا.",
+  "type": "sentence"
  },
  {
   "id": 92,
@@ -915,9 +824,8 @@
   "keyword_id": 94,
   "hanzi": "我离不开眼镜，没有眼镜，我一个字也看不清楚。",
   "pinyin": "wǒ lí bù kāi yǎn jìng， méi yǒu yǎn jìng， wǒ yī gè zì yě kàn bù qīng chǔ。",
-  "arabic": "زوجة تشو، اِّْبَْثْ عهنا في الغرفة، أ لم تضعها على الطاوةل منذ قليل؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا أستطيع الاستغناء عن النظارة، فبدونها لا أرى أي حرف بوضوح.",
+  "type": "sentence"
  },
  {
   "id": 93,
@@ -925,9 +833,8 @@
   "keyword_id": 95,
   "hanzi": "你去房间找找，是不是刚才放在桌子上了？",
   "pinyin": "nǐ qù fáng jiān zhǎo zhǎo， shì bù shì gāng cái fàng zài zhuō zi shàng le？",
-  "arabic": "تشو مينغ، كفي يل",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اذهب وابحث في الغرفة، ألم تضعه قبل قليل على الطاولة؟",
+  "type": "sentence"
  },
  {
   "id": 94,
@@ -935,9 +842,8 @@
   "keyword_id": 96,
   "hanzi": "我怎么看得到啊？你快过来帮忙啊。",
   "pinyin": "wǒ zěn me kàn de dào a？ nǐ kuài guò lái bāng máng a。",
-  "arabic": "أن أجدها؟ تعايل ساعديين .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كيف يمكنني أن أرى؟ تعال بسرعة وساعدني.",
+  "type": "sentence"
  },
  {
   "id": 95,
@@ -945,9 +851,8 @@
   "keyword_id": 97,
   "hanzi": "今天这些题特别难，我看不懂，不会做，你能帮我吗？",
   "pinyin": "jīn tiān zhè xiē tí tè bié nán， wǒ kàn bù dǒng， bù huì zuò， nǐ néng bāng wǒ ma？",
-  "arabic": "زميل ابين، الأس ئةل اليوم صعبة للغاية، ل أفهمها ول أس تطيع الها، هل ميكن أن تساعدين؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أسئلة اليوم صعبة بشكل خاص، لا أفهمها ولا أعرف حلها، هل يمكنك مساعدتي؟",
+  "type": "sentence"
  },
  {
   "id": 96,
@@ -955,9 +860,8 @@
   "keyword_id": 98,
   "hanzi": "电话里讲不明白，你来我家吧，我给你讲讲。",
   "pinyin": "diàn huà li jiǎng bù míng bai， nǐ lái wǒ jiā ba， wǒ gěi nǐ jiǎng jiǎng。",
-  "arabic": "ِّابين، لن تفهم عرب الهاتف، تعايل إلى المزنل، س أرشح كل .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا أستطيع الشرح بوضوح عبر الهاتف، تعال إلى منزلي وسأشرح لك.",
+  "type": "sentence"
  },
  {
   "id": 97,
@@ -965,9 +869,8 @@
   "keyword_id": 99,
   "hanzi": "电话里讲不明白，你来我家吧，我给你讲讲。",
   "pinyin": "diàn huà li jiǎng bù míng bai， nǐ lái wǒ jiā ba， wǒ gěi nǐ jiǎng jiǎng。",
-  "arabic": "ِّابين، لن تفهم عرب الهاتف، تعايل إلى المزنل، س أرشح كل .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا أستطيع الشرح بوضوح عبر الهاتف، تعال إلى منزلي وسأشرح لك.",
+  "type": "sentence"
  },
  {
   "id": 98,
@@ -975,9 +878,8 @@
   "keyword_id": 100,
   "hanzi": "好啊，我锻炼完了就过去。",
   "pinyin": "hǎo a， wǒ duàn liàn wán le jiù guò qù。",
-  "arabic": ".زميل ابين، حس نًا، سأ يت فَوْرَ انهتايئ من ممارسة الرياضة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حسنًا، سأذهب إليك بعد أن أنتهي من التمرين.",
+  "type": "sentence"
  },
  {
   "id": 99,
@@ -985,9 +887,8 @@
   "keyword_id": 101,
   "hanzi": "音乐会人太多，买不到票。",
   "pinyin": "yīn yuè huì rén tài duō， mǎi bù dào piào。",
-  "arabic": "كثريون جداً يريدون حضور االفل، التذاكر كلها بِّيعَت .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الناس كثيرون جدًا في الحفل الموسيقي، ولا يمكن شراء تذكرة.",
+  "type": "sentence"
  },
  {
   "id": 100,
@@ -995,9 +896,8 @@
   "keyword_id": 102,
   "hanzi": "公园太大，多累啊！",
   "pinyin": "gōng yuán tài dà， duō lèi a！",
-  "arabic": "االديقة كبرية جداً، الميش فهيا مرهق جدا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الحديقة كبيرة جدًا، كم هذا متعب!",
+  "type": "sentence"
  },
  {
   "id": 101,
@@ -1005,9 +905,8 @@
   "keyword_id": 103,
   "hanzi": "那去公园走走，聊聊天儿吧。",
   "pinyin": "nà qù gōng yuán zǒu zǒu， liáo liáo tiānr ba。",
-  "arabic": "زميل معل، اذن تَمَش َّيَا في االديقة ودَرْدِّشَا.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إذًا لنذهب إلى الحديقة للتنزه والدردشة.",
+  "type": "sentence"
  },
  {
   "id": 102,
@@ -1015,9 +914,8 @@
   "keyword_id": 104,
   "hanzi": "那去公园走走，聊聊天儿吧。",
   "pinyin": "nà qù gōng yuán zǒu zǒu， liáo liáo tiānr ba。",
-  "arabic": "زميل معل، اذن تَمَش َّيَا في االديقة ودَرْدِّشَا.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إذًا لنذهب إلى الحديقة للتنزه والدردشة.",
+  "type": "sentence"
  },
  {
   "id": 103,
@@ -1025,9 +923,8 @@
   "keyword_id": 105,
   "hanzi": "像她爸爸，刚出生时她爸爸高兴得一个晚上都没睡着。",
   "pinyin": "xiàng tā bà ba， gāng chū shēng shí tā bà ba gāo xìng de yī gè wǎn shang dōu méi shuì zháo。",
-  "arabic": "زميةل معل، تش ب.ه وادلها، عندما وخدلَِّتْ لم يمن طوال الليل من شِّدَّةِّ سعادته",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "تشبه والدها، عندما وُلدت كان والدها سعيدًا لدرجة أنه لم ينم طوال الليل.",
+  "type": "sentence"
  },
  {
   "id": 104,
@@ -1035,9 +932,8 @@
   "keyword_id": 106,
   "hanzi": "你还是喝杯牛奶吧，可以睡得更好些。",
   "pinyin": "nǐ hái shì hē bēi niú nǎi ba， kě yǐ shuì de gèng hǎo xiē。",
-  "arabic": "االليب، س يجعل تنام بشكل أفضل .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "من الأفضل أن تشرب كوبًا من الحليب، فقد تنام بشكل أفضل.",
+  "type": "sentence"
  },
  {
   "id": 105,
@@ -1045,9 +941,8 @@
   "keyword_id": 107,
   "hanzi": "那个漂亮的新同事是谁？",
   "pinyin": "nà gè piào liang de xīn tóng shì shì shéi？",
-  "arabic": "زميل معل، من تل الزميةل اجلديدة امجليةل تل؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "من تلك الزميلة الجديدة الجميلة؟",
+  "type": "sentence"
  },
  {
   "id": 106,
@@ -1055,9 +950,8 @@
   "keyword_id": 108,
   "hanzi": "以前她在哪儿工作？",
   "pinyin": "yǐ qián tā zài nǎr gōng zuò？",
-  "arabic": "زميل معل، أين اكنت تعمل في السابق؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أين كانت تعمل من قبل؟",
+  "type": "sentence"
  },
  {
   "id": 107,
@@ -1065,9 +959,8 @@
   "keyword_id": 109,
   "hanzi": "她在银行工作了两年以后来的我们公司。",
   "pinyin": "tā zài yín háng gōng zuò le liǎng nián yǐ hòu lái de wǒ men gōng sī。",
-  "arabic": "بعدما معلت في بنك لس نتني جاءت رشكتنا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "جاءت إلى شركتنا بعد أن عملت في البنك لمدة عامين.",
+  "type": "sentence"
  },
  {
   "id": 108,
@@ -1075,9 +968,8 @@
   "keyword_id": 110,
   "hanzi": "你们唱了多久？",
   "pinyin": "nǐ men chàng le duō jiǔ？",
-  "arabic": "زميل معل، لكم من الوقت غَنَّيْمتخ ؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كم من الوقت غنيتم؟",
+  "type": "sentence"
  },
  {
   "id": 109,
@@ -1085,9 +977,8 @@
   "keyword_id": 111,
   "hanzi": "你们都对音乐感兴趣吗？",
   "pinyin": "nǐ men dōu duì yīn yuè gǎn xìng qù ma？",
-  "arabic": "زميل معل، هل أنامت مخهْتَم ان ابملوس يقى؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل أنتم جميعًا مهتمون بالموسيقى؟",
+  "type": "sentence"
  },
  {
   "id": 110,
@@ -1095,9 +986,8 @@
   "keyword_id": 112,
   "hanzi": "什么？结婚？",
   "pinyin": "shén me？ jié hūn？",
-  "arabic": "شياو",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ماذا؟ الزواج؟",
+  "type": "sentence"
  },
  {
   "id": 111,
@@ -1105,9 +995,8 @@
   "keyword_id": 113,
   "hanzi": "我跟小丽下个月结婚，到时候欢迎你来。",
   "pinyin": "wǒ gēn xiǎo lì xià gè yuè jié hūn， dào shí hou huān yíng nǐ lái。",
-  "arabic": "زميل معل، ماذا؟ تَزتََوَّجَا؟ !!",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "سأتزوج شياو لي الشهر المقبل، ويسعدنا أن تأتي حينها.",
+  "type": "sentence"
  },
  {
   "id": 112,
@@ -1115,9 +1004,8 @@
   "keyword_id": 114,
   "hanzi": "没迟到啊。",
   "pinyin": "méi chí dào a。",
-  "arabic": "أ لم تقل ب أنك س تقابلين هنا الساعة السابعة ونصف؟ تَأَخَّرْتَ ربع ساعة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لم أتأخر.",
+  "type": "sentence"
  },
  {
   "id": 113,
@@ -1125,9 +1013,8 @@
   "keyword_id": 115,
   "hanzi": "现在不是七点半吗？",
   "pinyin": "xiàn zài bù shì qī diǎn bàn ma？",
-  "arabic": "الثامنة ا ل",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أليست الساعة الآن السابعة والنصف؟",
+  "type": "sentence"
  },
  {
   "id": 114,
@@ -1135,9 +1022,8 @@
   "keyword_id": 116,
   "hanzi": "你不是说七点半来接我吗？你迟到了一刻钟。",
   "pinyin": "nǐ bù shì shuō qī diǎn bàn lái jiē wǒ ma？ nǐ chí dào le yī kè zhōng。",
-  "arabic": "أ ليست السابعة ونصف ال ن؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ألم تقل إنك ستأتي لاصطحابي في السابعة والنصف؟ لقد تأخرت ربع ساعة.",
+  "type": "sentence"
  },
  {
   "id": 115,
@@ -1145,9 +1031,8 @@
   "keyword_id": 117,
   "hanzi": "不是我迟到了，是你的表快了一刻钟。",
   "pinyin": "bù shì wǒ chí dào le， shì nǐ de biǎo kuài le yī kè zhōng。",
-  "arabic": "لم أَتَأَخَّرْ، ساعتك متقدمة ربع ساعة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لست متأخرًا، ساعتك متقدمة ربع ساعة.",
+  "type": "sentence"
  },
  {
   "id": 116,
@@ -1155,9 +1040,8 @@
   "keyword_id": 118,
   "hanzi": "已经差一刻八点了！我都在这儿坐了半个小时了。",
   "pinyin": "yǐ jīng chà yī kè bā diǎn le！ wǒ dōu zài zhèr zuò le bàn gè xiǎo shí le。",
-  "arabic": "ربع الن!! أنتظرك هنا منذ نصف ساعة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أصبحت الساعة الثامنة إلا ربعًا! وأنا جالس هنا منذ نصف ساعة.",
+  "type": "sentence"
  },
  {
   "id": 117,
@@ -1165,9 +1049,8 @@
   "keyword_id": 119,
   "hanzi": "是，昨天去看了看，今天又去看了看，明天还要再去看看。",
   "pinyin": "shì， zuó tiān qù kàn le kàn， jīn tiān yòu qù kàn le kàn， míng tiān huán yào zài qù kàn kàn。",
-  "arabic": "سأذهب مرة أخرى .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نعم، ذهبت لرؤيته أمس، وذهبت لرؤيته اليوم مرة أخرى، وسأذهب لرؤيته غدًا أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 118,
@@ -1175,9 +1058,8 @@
   "keyword_id": 120,
   "hanzi": "都不满意吗？",
   "pinyin": "dōu bù mǎn yì ma？",
-  "arabic": "زميل معل، لم تعجبك أي شَق ة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ألست راضيًا عن أي منها؟",
+  "type": "sentence"
  },
  {
   "id": 119,
@@ -1185,9 +1067,8 @@
   "keyword_id": 121,
   "hanzi": "一个没有电梯，不方便。一个有电梯，但是在二十层。",
   "pinyin": "yī gè méi yǒu diàn tī， bù fāng biàn。 yī gè yǒu diàn tī， dàn shì zài èr shí céng。",
-  "arabic": "واحدة ل يوجد هبا مصعد، والأخرى هبا مصعد كلهنا في الطابق العرشين .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أحدهما ليس فيه مصعد، فهو غير مريح. والآخر فيه مصعد، لكنه في الطابق العشرين.",
+  "type": "sentence"
  },
  {
   "id": 120,
@@ -1195,9 +1076,8 @@
   "keyword_id": 122,
   "hanzi": "二十层怎么了？",
   "pinyin": "èr shí céng zěn me le？",
-  "arabic": "زميل معل، في الطابق العرشين؟ وماذا في ذكل؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما مشكلة الطابق العشرين؟",
+  "type": "sentence"
  },
  {
   "id": 121,
@@ -1205,9 +1085,8 @@
   "keyword_id": 123,
   "hanzi": "太高了，往下看多害怕啊！",
   "pinyin": "tài gāo le， wǎng xià kàn duō hài pà a！",
-  "arabic": "عالية جدًا، ختََيَّلْ أنك تقف في الطابق العرشين وتنظر لأسفل، أمر خمفي للغاية",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إنه مرتفع جدًا، كم هو مخيف أن تنظر إلى الأسفل!",
+  "type": "sentence"
  },
  {
   "id": 122,
@@ -1215,9 +1094,8 @@
   "keyword_id": 124,
   "hanzi": "这个小熊猫送给你，欢迎你以后再到中国来。",
   "pinyin": "zhè gè xiǎo xióng māo sòng gěi nǐ， huān yíng nǐ yǐ hòu zài dào zhōng guó lái。",
-  "arabic": "هذه الباندا هدية كل، مرحباً بزايرتك للصني في المس تقبل .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذا الباندا الصغير هدية لك، وأرحب بقدومك إلى الصين مرة أخرى في المستقبل.",
+  "type": "sentence"
  },
  {
   "id": 123,
@@ -1225,9 +1103,8 @@
   "keyword_id": 125,
   "hanzi": "谢谢。希望以后能再见面。",
   "pinyin": "xiè xie。 xī wàng yǐ hòu néng zài jiàn miàn。",
-  "arabic": ".ًمارك، شكرا! أتمىن أن نتقابل لحقا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شكرًا. آمل أن نلتقي مرة أخرى في المستقبل.",
+  "type": "sentence"
  },
  {
   "id": 124,
@@ -1235,9 +1112,8 @@
   "keyword_id": 126,
   "hanzi": "坐这儿吧，这儿安静。你想喝什么饮料？",
   "pinyin": "zuò zhèr ba， zhèr ān jìng。 nǐ xiǎng hē shén me yǐn liào？",
-  "arabic": "س أرشب ما",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اجلس هنا، فالمكان هادئ. ما المشروب الذي تريده؟",
+  "type": "sentence"
  },
  {
   "id": 125,
@@ -1245,9 +1121,8 @@
   "keyword_id": 127,
   "hanzi": "喝可乐吧。你等我一会儿，我马上回来。",
   "pinyin": "hē kě lè ba。 nǐ děng wǒ yī huìr， wǒ mǎ shàng huí lái。",
-  "arabic": "لنرشب كواك كول. انتظرين قليالً، س أرجع حال .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اشرب الكولا. انتظرني قليلًا، سأعود فورًا.",
+  "type": "sentence"
  },
  {
   "id": 126,
@@ -1255,9 +1130,8 @@
   "keyword_id": 128,
   "hanzi": "喝可乐吧。你等我一会儿，我马上回来。",
   "pinyin": "hē kě lè ba。 nǐ děng wǒ yī huìr， wǒ mǎ shàng huí lái。",
-  "arabic": "لنرشب كواك كول. انتظرين قليالً، س أرجع حال .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اشرب الكولا. انتظرني قليلًا، سأعود فورًا.",
+  "type": "sentence"
  },
  {
   "id": 127,
@@ -1265,9 +1139,8 @@
   "keyword_id": 129,
   "hanzi": "喝可乐吧。你等我一会儿，我马上回来。",
   "pinyin": "hē kě lè ba。 nǐ děng wǒ yī huìr， wǒ mǎ shàng huí lái。",
-  "arabic": "لنرشب كواك كول. انتظرين قليالً، س أرجع حال .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اشرب الكولا. انتظرني قليلًا، سأعود فورًا.",
+  "type": "sentence"
  },
  {
   "id": 128,
@@ -1275,9 +1148,8 @@
   "keyword_id": 130,
   "hanzi": "我去洗手间。",
   "pinyin": "wǒ qù xǐ shǒu jiān。",
-  "arabic": "سأذهب إلى االَم ام",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "سأذهب إلى الحمّام.",
+  "type": "sentence"
  },
  {
   "id": 129,
@@ -1285,9 +1157,8 @@
   "keyword_id": 131,
   "hanzi": "谢谢老师！",
   "pinyin": "xiè xie lǎo shī！",
-  "arabic": "دا شان، شكراً اي أس تاذيت .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شكرًا يا معلم!",
+  "type": "sentence"
  },
  {
   "id": 130,
@@ -1295,9 +1166,8 @@
   "keyword_id": 132,
   "hanzi": "快五年了，你几乎没变化。",
   "pinyin": "kuài wǔ nián le， nǐ jī hū méi biàn huà。",
-  "arabic": "زوجة تشو، من قال ذكل؟ أصبحت مسينة، المالبس القدمية لم أعد أس تطيع أن أرتدهيا الن .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "مرت خمس سنوات تقريبًا، ولم تتغير تقريبًا.",
+  "type": "sentence"
  },
  {
   "id": 131,
@@ -1305,9 +1175,8 @@
   "keyword_id": 133,
   "hanzi": "快五年了，你几乎没变化。",
   "pinyin": "kuài wǔ nián le， nǐ jī hū méi biàn huà。",
-  "arabic": "زوجة تشو، من قال ذكل؟ أصبحت مسينة، المالبس القدمية لم أعد أس تطيع أن أرتدهيا الن .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "مرت خمس سنوات تقريبًا، ولم تتغير تقريبًا.",
+  "type": "sentence"
  },
  {
   "id": 132,
@@ -1315,9 +1184,8 @@
   "keyword_id": 134,
   "hanzi": "健康最重要，胖瘦没关系。",
   "pinyin": "jiàn kāng zuì zhòng yào， pàng shòu méi guān xi。",
-  "arabic": "هيم .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الصحة هي الأهم، ولا يهم إن كنت سمينًا أو نحيفًا.",
+  "type": "sentence"
  },
  {
   "id": 133,
@@ -1325,9 +1193,8 @@
   "keyword_id": 135,
   "hanzi": "健康最重要，胖瘦没关系。",
   "pinyin": "jiàn kāng zuì zhòng yào， pàng shòu méi guān xi。",
-  "arabic": "هيم .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الصحة هي الأهم، ولا يهم إن كنت سمينًا أو نحيفًا.",
+  "type": "sentence"
  },
  {
   "id": 134,
@@ -1335,9 +1202,8 @@
   "keyword_id": 136,
   "hanzi": "马可，你的中文越说越好了！",
   "pinyin": "mǎ kě， nǐ de zhōng wén yuè shuō yuè hǎo le！",
-  "arabic": "مارك، ل أعتقد ذكل، يل",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما كه، صينيتك تتحسن أكثر فأكثر!",
+  "type": "sentence"
  },
  {
   "id": 135,
@@ -1345,9 +1211,8 @@
   "keyword_id": 137,
   "hanzi": "哪里哪里，我们班李静说得更好。",
   "pinyin": "nǎ li nǎ li， wǒ men bān Lǐ jìng shuō de gèng hǎo。",
-  "arabic": "جينغ تتكلمها أفضل مين .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا، لا، لي جينغ في صفنا تتحدث بشكل أفضل.",
+  "type": "sentence"
  },
  {
   "id": 136,
@@ -1355,9 +1220,8 @@
   "keyword_id": 138,
   "hanzi": "她的汉语说得跟中国人一样好。",
   "pinyin": "tā de hàn yǔ shuō de gēn zhōng guó rén yī yàng hǎo。",
-  "arabic": "ًمارك، ا هنا تتكلم الصينية مثل الصينيني متاما.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "تتحدث الصينية جيدًا مثل الصينيين.",
+  "type": "sentence"
  },
  {
   "id": 137,
@@ -1365,9 +1229,8 @@
   "keyword_id": 139,
   "hanzi": "这是最后一块。",
   "pinyin": "zhè shì zuì hòu yī kuài。",
-  "arabic": "هذه أخر قطعة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذه آخر قطعة.",
+  "type": "sentence"
  },
  {
   "id": 138,
@@ -1375,9 +1238,8 @@
   "keyword_id": 140,
   "hanzi": "你放心，我一定不会变胖。",
   "pinyin": "nǐ fàng xīn， wǒ yī dìng bù huì biàn pàng。",
-  "arabic": "اطمئين، ابلتأأكيد لن يزيد وزين .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اطمئن، لن أصبح سمينًا بالتأكيد.",
+  "type": "sentence"
  },
  {
   "id": 139,
@@ -1385,9 +1247,8 @@
   "keyword_id": 141,
   "hanzi": "你放心，我一定不会变胖。",
   "pinyin": "nǐ fàng xīn， wǒ yī dìng bù huì biàn pàng。",
-  "arabic": "اطمئين، ابلتأأكيد لن يزيد وزين .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اطمئن، لن أصبح سمينًا بالتأكيد.",
+  "type": "sentence"
  },
  {
   "id": 140,
@@ -1395,9 +1256,8 @@
   "keyword_id": 142,
   "hanzi": "不用担心，有我呢，我对这儿比较了解。",
   "pinyin": "bù yòng dān xīn， yǒu wǒ ne， wǒ duì zhèr bǐ jiào liǎo jiě。",
-  "arabic": "ل تقلقي، أنا موجود. أعرف الطريق هنا جيدا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا تقلق، أنا هنا، وأعرف هذا المكان جيدًا إلى حد ما.",
+  "type": "sentence"
  },
  {
   "id": 141,
@@ -1405,9 +1265,8 @@
   "keyword_id": 143,
   "hanzi": "不用担心，有我呢，我对这儿比较了解。",
   "pinyin": "bù yòng dān xīn， yǒu wǒ ne， wǒ duì zhèr bǐ jiào liǎo jiě。",
-  "arabic": "ل تقلقي، أنا موجود. أعرف الطريق هنا جيدا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا تقلق، أنا هنا، وأعرف هذا المكان جيدًا إلى حد ما.",
+  "type": "sentence"
  },
  {
   "id": 142,
@@ -1415,19 +1274,17 @@
   "keyword_id": 144,
   "hanzi": "不用担心，有我呢，我对这儿比较了解。",
   "pinyin": "bù yòng dān xīn， yǒu wǒ ne， wǒ duì zhèr bǐ jiào liǎo jiě。",
-  "arabic": "ل تقلقي، أنا موجود. أعرف الطريق هنا جيدا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا تقلق، أنا هنا، وأعرف هذا المكان جيدًا إلى حد ما.",
+  "type": "sentence"
  },
  {
   "id": 143,
   "lesson": 9,
   "keyword_id": 145,
   "hanzi": "那我们先休息一下，一会儿再爬。",
-  "pinyin": "nà wǒ men xiān xiū xi yī xià， yī huìr zài pá。",
-  "arabic": "لنسرتحي قليالً ونواصل التَسَلق بعد قليل .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "nà wǒ men xiān xiū xi yíxià， yī huìr zài pá。",
+  "arabic": "إذن لنسترح قليلًا أولًا، ثم نتسلق بعد قليل.",
+  "type": "sentence"
  },
  {
   "id": 144,
@@ -1435,9 +1292,8 @@
   "keyword_id": 146,
   "hanzi": "好，一会儿我们可以从中间这条路上去。",
   "pinyin": "hǎo， yī huìr wǒ men kě yǐ cóng zhōng jiān zhè tiáo lù shàng qù。",
-  "arabic": "حس ناً، بعد قليل ميكن أن نواصل تَسَلقنا من ذكل الطريق الم .وجود في الوسط",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حسنًا، بعد قليل يمكننا الصعود من هذا الطريق الأوسط.",
+  "type": "sentence"
  },
  {
   "id": 145,
@@ -1445,19 +1301,17 @@
   "keyword_id": 147,
   "hanzi": "下个月的篮球比赛，你能参加吗？",
   "pinyin": "xià gè yuè de lán qiú bǐ sài， nǐ néng cān jiā ma？",
-  "arabic": "زميةل، هل يكمنك المشاركة في مباراة كرة السةل الشهر القادم؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل تستطيع المشاركة في مباراة كرة السلة في الشهر المقبل؟",
+  "type": "sentence"
  },
  {
   "id": 146,
   "lesson": 9,
   "keyword_id": 148,
   "hanzi": "一定能参加，一点儿影响也没有。",
-  "pinyin": "yī dìng néng cān jiā， (num-m) yī diǎnr yǐng xiǎng yě méi yǒu。",
-  "arabic": "ابلتأأكيد ميكنين المشاركة، ل.ًن يؤثر ذكل على مشاركيت اطالقا",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "yī dìng néng cān jiā， yìdiǎnr yǐng xiǎng yě méi yǒu。",
+  "arabic": "سأشارك بالتأكيد، ولن يكون هناك أي تأثير.",
+  "type": "sentence"
  },
  {
   "id": 147,
@@ -1465,19 +1319,17 @@
   "keyword_id": 149,
   "hanzi": "大山，你和马可谁个子高？",
   "pinyin": "dà shān， nǐ hé mǎ kě shéi gè zi gāo？",
-  "arabic": "صديقة، دا شان، من الأطول؟ أنت أم مارك؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "دا شان، من الأطول، أنت أم ما كه؟",
+  "type": "sentence"
  },
  {
   "id": 148,
   "lesson": 10,
   "keyword_id": 150,
   "hanzi": "马可比我高，我比马可矮一点儿。",
-  "pinyin": "mǎ kě bǐ wǒ gāo， wǒ bǐ mǎ kě ǎi (num-m) yī diǎnr。",
-  "arabic": "ًدا شان، مارك أطول مين، أنا أقرص منه قليال .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "mǎ kě bǐ wǒ gāo， wǒ bǐ mǎ kě ǎi yìdiǎnr。",
+  "arabic": "ماركو أطول مني، وأنا أقصر من ماركو قليلًا.",
+  "type": "sentence"
  },
  {
   "id": 149,
@@ -1485,9 +1337,8 @@
   "keyword_id": 151,
   "hanzi": "我觉得数学比历史难多了，我听不懂。",
   "pinyin": "wǒ jué de shù xué bǐ lì shǐ nán duō le， wǒ tīng bù dǒng。",
-  "arabic": "أعتقد أن الرايضيات أصعب من التارخي بكثري، ل أفهم منها شيئا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أرى أن الرياضيات أصعب بكثير من التاريخ، لا أفهمها عند الاستماع.",
+  "type": "sentence"
  },
  {
   "id": 150,
@@ -1495,9 +1346,8 @@
   "keyword_id": 152,
   "hanzi": "我喜欢历史课、体育课，不喜欢数学课。",
   "pinyin": "wǒ xǐ huan lì shǐ kè、 tǐ yù kè， bù xǐ huan shù xué kè。",
-  "arabic": "البدنية، ول أُحِّب حصة الرايضيات .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أحب دروس التاريخ والتربية البدنية، ولا أحب دروس الرياضيات.",
+  "type": "sentence"
  },
  {
   "id": 151,
@@ -1505,9 +1355,8 @@
   "keyword_id": 153,
   "hanzi": "为什么？数学也很有意思啊。",
   "pinyin": "wèi shén me？ shù xué yě hěn Yǒu yì si a。",
-  "arabic": "ًزميةل، لماذا؟ إن حصة الرايضيات ش َي ِّقة أيضا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لماذا؟ الرياضيات ممتعة جدًا أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 152,
@@ -1515,9 +1364,8 @@
   "keyword_id": 154,
   "hanzi": "那很方便啊。",
   "pinyin": "nà hěn fāng biàn a。",
-  "arabic": "زميل معل، أ لم يكن دليك واحدة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذا مريح جدًا إذن.",
+  "type": "sentence"
  },
  {
   "id": 153,
@@ -1525,9 +1373,8 @@
   "keyword_id": 155,
   "hanzi": "我还打算买辆自行车，骑车七八分钟就能到。",
   "pinyin": "wǒ huán dǎ suàn mǎi liàng zì xíng chē， qí chē qī bā fēn zhōng jiù néng dào。",
-  "arabic": "تل ادلراجة قدمية جدًا، س أشرتي أخرى ج ديدة، س تكون رخيصة جداً في حدود200",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أخطط أيضًا لشراء دراجة، فبالدراجة يمكن الوصول في سبع أو ثماني دقائق.",
+  "type": "sentence"
  },
  {
   "id": 154,
@@ -1535,9 +1382,8 @@
   "keyword_id": 156,
   "hanzi": "我还打算买辆自行车，骑车七八分钟就能到。",
   "pinyin": "wǒ huán dǎ suàn mǎi liàng zì xíng chē， qí chē qī bā fēn zhōng jiù néng dào。",
-  "arabic": "تل ادلراجة قدمية جدًا، س أشرتي أخرى ج ديدة، س تكون رخيصة جداً في حدود200",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أخطط أيضًا لشراء دراجة، فبالدراجة يمكن الوصول في سبع أو ثماني دقائق.",
+  "type": "sentence"
  },
  {
   "id": 155,
@@ -1545,9 +1391,8 @@
   "keyword_id": 157,
   "hanzi": "那辆太旧了，要换一辆，很便宜，两三百块钱。",
   "pinyin": "nà liàng tài jiù le， yào huàn yī liàng， hěn pián yi， liǎng sān bǎi kuài qián。",
-  "arabic": ".يوان",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "تلك قديمة جدًا، ويجب استبدالها بأخرى؛ إنها رخيصة جدًا، بمئتين أو ثلاثمائة يوان.",
+  "type": "sentence"
  },
  {
   "id": 156,
@@ -1555,9 +1400,8 @@
   "keyword_id": 158,
   "hanzi": "那辆太旧了，要换一辆，很便宜，两三百块钱。",
   "pinyin": "nà liàng tài jiù le， yào huàn yī liàng， hěn pián yi， liǎng sān bǎi kuài qián。",
-  "arabic": ".يوان",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "تلك قديمة جدًا، ويجب استبدالها بأخرى؛ إنها رخيصة جدًا، بمئتين أو ثلاثمائة يوان.",
+  "type": "sentence"
  },
  {
   "id": 157,
@@ -1565,9 +1409,8 @@
   "keyword_id": 159,
   "hanzi": "这两个地方的房子一样吗？",
   "pinyin": "zhè liǎng gè dì fang de fáng zi yī yàng ma？",
-  "arabic": "دا شان، كبرية صغيرة ل هيم، المهم أهيام أهدأ؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل المنازل في هذين المكانين متشابهة؟",
+  "type": "sentence"
  },
  {
   "id": 158,
@@ -1575,9 +1418,8 @@
   "keyword_id": 161,
   "hanzi": "大小没关系，主要是环境，哪个更安静？",
   "pinyin": "dà xiǎo méi guān xi， zhǔ yào shì huán jìng， nǎ gè gèng ān jìng？",
-  "arabic": "دا شان، أهيام أقرب من وسائل المواصالت؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الحجم لا يهم، المهم هو البيئة، أيهما أكثر هدوءًا؟",
+  "type": "sentence"
  },
  {
   "id": 159,
@@ -1585,9 +1427,8 @@
   "keyword_id": 162,
   "hanzi": "大小没关系，主要是环境，哪个更安静？",
   "pinyin": "dà xiǎo méi guān xi， zhǔ yào shì huán jìng， nǎ gè gèng ān jìng？",
-  "arabic": "دا شان، أهيام أقرب من وسائل المواصالت؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الحجم لا يهم، المهم هو البيئة، أيهما أكثر هدوءًا؟",
+  "type": "sentence"
  },
  {
   "id": 160,
@@ -1595,9 +1436,8 @@
   "keyword_id": 163,
   "hanzi": "学校里边比学校外边方便，附近有三四个车站。",
   "pinyin": "xué xiào li biān bǐ xué xiào wài biān fāng biàn， fù jìn yǒu sān sì gè chē zhàn。",
-  "arabic": ".مطات للأتوبيس",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "داخل المدرسة أكثر ملاءمة من خارجها، وبالقرب منها ثلاث أو أربع محطات.",
+  "type": "sentence"
  },
  {
   "id": 161,
@@ -1605,9 +1445,8 @@
   "keyword_id": 164,
   "hanzi": "我去图书馆借本书。",
   "pinyin": "wǒ qù tú shū guǎn jiè běn shū。",
-  "arabic": "سأذهب إلى الكمتبة لس تعارة كتاب .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "سأذهب إلى المكتبة لاستعارة كتاب.",
+  "type": "sentence"
  },
  {
   "id": 162,
@@ -1615,9 +1454,8 @@
   "keyword_id": 165,
   "hanzi": "我去图书馆借本书。",
   "pinyin": "wǒ qù tú shū guǎn jiè běn shū。",
-  "arabic": "سأذهب إلى الكمتبة لس تعارة كتاب .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "سأذهب إلى المكتبة لاستعارة كتاب.",
+  "type": "sentence"
  },
  {
   "id": 163,
@@ -1625,9 +1463,8 @@
   "keyword_id": 166,
   "hanzi": "帮我把这本词典还了吧。",
   "pinyin": "bāng wǒ bǎ zhè běn cí diǎn huán le ba。",
-  "arabic": "زميةل، ساعدين في ارجاع هذا القاموس.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ساعدني في إعادة هذا القاموس.",
+  "type": "sentence"
  },
  {
   "id": 164,
@@ -1635,9 +1472,8 @@
   "keyword_id": 167,
   "hanzi": "帮我把这本词典还了吧。",
   "pinyin": "bāng wǒ bǎ zhè běn cí diǎn huán le ba。",
-  "arabic": "زميةل، ساعدين في ارجاع هذا القاموس.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ساعدني في إعادة هذا القاموس.",
+  "type": "sentence"
  },
  {
   "id": 165,
@@ -1645,9 +1481,8 @@
   "keyword_id": 168,
   "hanzi": "好，等一会儿你离开教室的时候，记得把灯关了。",
   "pinyin": "hǎo， děng yī huìr nǐ lí kāi jiào shì de shí hou， jì de bǎ dēng guān le。",
-  "arabic": "حس ناً. عندما تغادرين الفصل بعد قليل ل.تنسِّ ا طفاء النور",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حسنًا، عندما تغادر الفصل بعد قليل، تذكّر أن تطفئ النور.",
+  "type": "sentence"
  },
  {
   "id": 166,
@@ -1655,9 +1490,8 @@
   "keyword_id": 169,
   "hanzi": "会议结束后，别忘记把空调关了。",
   "pinyin": "huì yì jié shù hòu， bié wàng jì bǎ kōng tiáo guān le。",
-  "arabic": "حس ناً. اِّتَّصَل المدير وانغ الساعة2",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بعد انتهاء الاجتماع، لا تنسَ إطفاء المكيف.",
+  "type": "sentence"
  },
  {
   "id": 167,
@@ -1665,9 +1499,8 @@
   "keyword_id": 170,
   "hanzi": "会议结束后，别忘记把空调关了。",
   "pinyin": "huì yì jié shù hòu， bié wàng jì bǎ kōng tiáo guān le。",
-  "arabic": "حس ناً. اِّتَّصَل المدير وانغ الساعة2",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بعد انتهاء الاجتماع، لا تنسَ إطفاء المكيف.",
+  "type": "sentence"
  },
  {
   "id": 168,
@@ -1675,9 +1508,8 @@
   "keyword_id": 171,
   "hanzi": "会议结束后，别忘记把空调关了。",
   "pinyin": "huì yì jié shù hòu， bié wàng jì bǎ kōng tiáo guān le。",
-  "arabic": "حس ناً. اِّتَّصَل المدير وانغ الساعة2",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بعد انتهاء الاجتماع، لا تنسَ إطفاء المكيف.",
+  "type": "sentence"
  },
  {
   "id": 169,
@@ -1685,9 +1517,8 @@
   "keyword_id": 172,
   "hanzi": "会议结束后，别忘记把空调关了。",
   "pinyin": "huì yì jié shù hòu， bié wàng jì bǎ kōng tiáo guān le。",
-  "arabic": "حس ناً. اِّتَّصَل المدير وانغ الساعة2",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بعد انتهاء الاجتماع، لا تنسَ إطفاء المكيف.",
+  "type": "sentence"
  },
  {
   "id": 170,
@@ -1695,9 +1526,8 @@
   "keyword_id": 173,
   "hanzi": "会议结束后，别忘记把空调关了。",
   "pinyin": "huì yì jié shù hòu， bié wàng jì bǎ kōng tiáo guān le。",
-  "arabic": "حس ناً. اِّتَّصَل المدير وانغ الساعة2",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بعد انتهاء الاجتماع، لا تنسَ إطفاء المكيف.",
+  "type": "sentence"
  },
  {
   "id": 171,
@@ -1705,29 +1535,26 @@
   "keyword_id": 174,
   "hanzi": "是的，他正坐地铁来我们公司呢。",
   "pinyin": "shì de， tā zhèng zuò dì tiě lái wǒ men gōng sī ne。",
-  "arabic": "نعم، إنه في مرتو الأنفاق ال ن في طريقه إلى رشكتنا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نعم، إنه في طريقه إلى شركتنا بالمترو الآن.",
+  "type": "sentence"
  },
  {
   "id": 172,
   "lesson": 11,
   "keyword_id": 175,
   "hanzi": "还差一双筷子，你去拿一下。",
-  "pinyin": "huán chà yī shuāng kuài zi， nǐ qù ná yī xià。",
-  "arabic": "لماذا أعددتِّ كل هذا الطعام اليوم؟",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "huán chà yī shuāng kuài zi， nǐ qù ná yíxià。",
+  "arabic": "ينقصنا زوج من عيدان الطعام، اذهب وأحضره.",
+  "type": "sentence"
  },
  {
   "id": 173,
   "lesson": 11,
   "keyword_id": 176,
   "hanzi": "还差一双筷子，你去拿一下。",
-  "pinyin": "huán chà yī shuāng kuài zi， nǐ qù ná yī xià。",
-  "arabic": "لماذا أعددتِّ كل هذا الطعام اليوم؟",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "huán chà yī shuāng kuài zi， nǐ qù ná yíxià。",
+  "arabic": "ينقصنا زوج من عيدان الطعام، اذهب وأحضره.",
+  "type": "sentence"
  },
  {
   "id": 174,
@@ -1735,9 +1562,8 @@
   "keyword_id": 177,
   "hanzi": "真的啊？我把爸爸的生日忘了。那我们今天喝点儿啤酒吧。",
   "pinyin": "zhēn de a？ wǒ bǎ bà ba de shēng rì wàng le。 nà wǒ men jīn tiān hē diǎn r pí jiǔ ba。",
-  "arabic": "منع الطبيب وادكل من رشب امخلر حتى",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حقًا؟ لقد نسيت عيد ميلاد والدي. لنشرب قليلًا من البيرة اليوم إذن.",
+  "type": "sentence"
  },
  {
   "id": 175,
@@ -1745,9 +1571,8 @@
   "keyword_id": 178,
   "hanzi": "医生说你爸爸一口酒都不能喝，别让他看见酒瓶子。",
   "pinyin": "yī shēng shuō nǐ bà ba yī kǒu jiǔ dōu bù néng hē， bié ràng tā kàn jiàn jiǔ píng zi。",
-  "arabic": ".ولو رشفة واحدة، ل جتعهل يرى الزجاجة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "قال الطبيب إن والدك لا يستطيع شرب أي جرعة من الخمر، فلا تدعه يرى زجاجة الخمر.",
+  "type": "sentence"
  },
  {
   "id": 176,
@@ -1755,9 +1580,8 @@
   "keyword_id": 179,
   "hanzi": "医生说你爸爸一口酒都不能喝，别让他看见酒瓶子。",
   "pinyin": "yī shēng shuō nǐ bà ba yī kǒu jiǔ dōu bù néng hē， bié ràng tā kàn jiàn jiǔ píng zi。",
-  "arabic": ".ولو رشفة واحدة، ل جتعهل يرى الزجاجة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "قال الطبيب إن والدك لا يستطيع شرب أي جرعة من الخمر، فلا تدعه يرى زجاجة الخمر.",
+  "type": "sentence"
  },
  {
   "id": 177,
@@ -1765,9 +1589,8 @@
   "keyword_id": 180,
   "hanzi": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。我想把这个电脑卖了，再买一个更好的。现在我每天起床后的第一件事就是打开电脑，看电子邮件。我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。哪一天突然没有了电脑，我们怎么办呢？",
   "pinyin": "zhè gè bǐ jì běn diàn nǎo wǒ qù nián mǎi de shí hou yào wǔ qiān kuài zuǒ yòu， xiàn zài pián yi duō le。 wǒ xiǎng bǎ zhè gè diàn nǎo mài le， zài mǎi yī gè gèng hǎo de。 xiàn zài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diàn nǎo， kàn diàn zǐ yóu jiàn。 wǒ yǐ jīng hěn shǎo xiě xìn， yě hěn shǎo yòng bǐ xiě zì， yǐ jīng xí guàn yòng diàn nǎo lái xué xí hé gōng zuò le。 nǎ yī tiān tū rán méi yǒu le diàn nǎo， wǒ men zěn me bàn ne？",
-  "arabic": "والعمل. مفاذا س نفعل لو اختفى الحاسوب جف أة في يوم ما؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذا الكمبيوتر المحمول كان ثمنه نحو خمسة آلاف يوان عندما اشتريته في العام الماضي، والآن أصبح أرخص بكثير. أريد بيع هذا الكمبيوتر وشراء واحد أفضل. الآن أول ما أفعله كل يوم بعد الاستيقاظ هو فتح الكمبيوتر وقراءة البريد الإلكتروني. أصبحت نادرًا ما أكتب الرسائل، ونادرًا ما أكتب بالقلم، وقد اعتدت استخدام الكمبيوتر في الدراسة والعمل. فإذا اختفى الكمبيوتر فجأة ذات يوم، ماذا سنفعل؟",
+  "type": "sentence"
  },
  {
   "id": 178,
@@ -1775,9 +1598,8 @@
   "keyword_id": 181,
   "hanzi": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。我想把这个电脑卖了，再买一个更好的。现在我每天起床后的第一件事就是打开电脑，看电子邮件。我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。哪一天突然没有了电脑，我们怎么办呢？",
   "pinyin": "zhè gè bǐ jì běn diàn nǎo wǒ qù nián mǎi de shí hou yào wǔ qiān kuài zuǒ yòu， xiàn zài pián yi duō le。 wǒ xiǎng bǎ zhè gè diàn nǎo mài le， zài mǎi yī gè gèng hǎo de。 xiàn zài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diàn nǎo， kàn diàn zǐ yóu jiàn。 wǒ yǐ jīng hěn shǎo xiě xìn， yě hěn shǎo yòng bǐ xiě zì， yǐ jīng xí guàn yòng diàn nǎo lái xué xí hé gōng zuò le。 nǎ yī tiān tū rán méi yǒu le diàn nǎo， wǒ men zěn me bàn ne？",
-  "arabic": "والعمل. مفاذا س نفعل لو اختفى الحاسوب جف أة في يوم ما؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذا الكمبيوتر المحمول كان ثمنه نحو خمسة آلاف يوان عندما اشتريته في العام الماضي، والآن أصبح أرخص بكثير. أريد بيع هذا الكمبيوتر وشراء واحد أفضل. الآن أول ما أفعله كل يوم بعد الاستيقاظ هو فتح الكمبيوتر وقراءة البريد الإلكتروني. أصبحت نادرًا ما أكتب الرسائل، ونادرًا ما أكتب بالقلم، وقد اعتدت استخدام الكمبيوتر في الدراسة والعمل. فإذا اختفى الكمبيوتر فجأة ذات يوم، ماذا سنفعل؟",
+  "type": "sentence"
  },
  {
   "id": 179,
@@ -1785,9 +1607,8 @@
   "keyword_id": 182,
   "hanzi": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。我想把这个电脑卖了，再买一个更好的。现在我每天起床后的第一件事就是打开电脑，看电子邮件。我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。哪一天突然没有了电脑，我们怎么办呢？",
   "pinyin": "zhè gè bǐ jì běn diàn nǎo wǒ qù nián mǎi de shí hou yào wǔ qiān kuài zuǒ yòu， xiàn zài pián yi duō le。 wǒ xiǎng bǎ zhè gè diàn nǎo mài le， zài mǎi yī gè gèng hǎo de。 xiàn zài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diàn nǎo， kàn diàn zǐ yóu jiàn。 wǒ yǐ jīng hěn shǎo xiě xìn， yě hěn shǎo yòng bǐ xiě zì， yǐ jīng xí guàn yòng diàn nǎo lái xué xí hé gōng zuò le。 nǎ yī tiān tū rán méi yǒu le diàn nǎo， wǒ men zěn me bàn ne？",
-  "arabic": "والعمل. مفاذا س نفعل لو اختفى الحاسوب جف أة في يوم ما؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذا الكمبيوتر المحمول كان ثمنه نحو خمسة آلاف يوان عندما اشتريته في العام الماضي، والآن أصبح أرخص بكثير. أريد بيع هذا الكمبيوتر وشراء واحد أفضل. الآن أول ما أفعله كل يوم بعد الاستيقاظ هو فتح الكمبيوتر وقراءة البريد الإلكتروني. أصبحت نادرًا ما أكتب الرسائل، ونادرًا ما أكتب بالقلم، وقد اعتدت استخدام الكمبيوتر في الدراسة والعمل. فإذا اختفى الكمبيوتر فجأة ذات يوم، ماذا سنفعل؟",
+  "type": "sentence"
  },
  {
   "id": 180,
@@ -1795,9 +1616,8 @@
   "keyword_id": 183,
   "hanzi": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。我想把这个电脑卖了，再买一个更好的。现在我每天起床后的第一件事就是打开电脑，看电子邮件。我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。哪一天突然没有了电脑，我们怎么办呢？",
   "pinyin": "zhè gè bǐ jì běn diàn nǎo wǒ qù nián mǎi de shí hou yào wǔ qiān kuài zuǒ yòu， xiàn zài pián yi duō le。 wǒ xiǎng bǎ zhè gè diàn nǎo mài le， zài mǎi yī gè gèng hǎo de。 xiàn zài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diàn nǎo， kàn diàn zǐ yóu jiàn。 wǒ yǐ jīng hěn shǎo xiě xìn， yě hěn shǎo yòng bǐ xiě zì， yǐ jīng xí guàn yòng diàn nǎo lái xué xí hé gōng zuò le。 nǎ yī tiān tū rán méi yǒu le diàn nǎo， wǒ men zěn me bàn ne？",
-  "arabic": "والعمل. مفاذا س نفعل لو اختفى الحاسوب جف أة في يوم ما؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذا الكمبيوتر المحمول كان ثمنه نحو خمسة آلاف يوان عندما اشتريته في العام الماضي، والآن أصبح أرخص بكثير. أريد بيع هذا الكمبيوتر وشراء واحد أفضل. الآن أول ما أفعله كل يوم بعد الاستيقاظ هو فتح الكمبيوتر وقراءة البريد الإلكتروني. أصبحت نادرًا ما أكتب الرسائل، ونادرًا ما أكتب بالقلم، وقد اعتدت استخدام الكمبيوتر في الدراسة والعمل. فإذا اختفى الكمبيوتر فجأة ذات يوم، ماذا سنفعل؟",
+  "type": "sentence"
  },
  {
   "id": 181,
@@ -1805,9 +1625,8 @@
   "keyword_id": 184,
   "hanzi": "今天太阳从西边出来了吗？",
   "pinyin": "jīn tiān tài yáng cóng xī biān chū lái le ma？",
-  "arabic": "ماذا حدث؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل أشرقت الشمس اليوم من الغرب؟",
+  "type": "sentence"
  },
  {
   "id": 182,
@@ -1815,9 +1634,8 @@
   "keyword_id": 185,
   "hanzi": "今天太阳从西边出来了吗？",
   "pinyin": "jīn tiān tài yáng cóng xī biān chū lái le ma？",
-  "arabic": "ماذا حدث؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل أشرقت الشمس اليوم من الغرب؟",
+  "type": "sentence"
  },
  {
   "id": 183,
@@ -1825,9 +1643,8 @@
   "keyword_id": 186,
   "hanzi": "经理生气了，他告诉我，明天8 点不到，以后就别来了。",
   "pinyin": "jīng lǐ shēng qì le， tā gào su wǒ， míng tiān 8 diǎn bù dào， yǐ hòu jiù bié lái le。",
-  "arabic": "غضب المدير مين وقال: ا ذا لم تكن هنا الساعة الثامنة غداً فال ت أتِّ للرشكة اثنية",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "غضب المدير، وقال لي: إن لم تأتِ غدًا في الساعة 8، فلا تأتِ بعد ذلك.",
+  "type": "sentence"
  },
  {
   "id": 184,
@@ -1835,9 +1652,8 @@
   "keyword_id": 187,
   "hanzi": "那我帮你把衣服放到行李箱里吧。什么时候回来？",
   "pinyin": "nà wǒ bāng nǐ bǎ yī fu fàng dào xíng lǐ xiāng li ba。 shén me shí hou huí lái？",
-  "arabic": "س أضع كل المالبس في حقيبة السفر. مىت سرتجع؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إذًا سأساعدك في وضع الملابس في حقيبة السفر. متى ستعود؟",
+  "type": "sentence"
  },
  {
   "id": 185,
@@ -1845,9 +1661,8 @@
   "keyword_id": 188,
   "hanzi": "你要自己照顾好自己，我已经给你准备好吃的和好喝的了。",
   "pinyin": "nǐ yào zì jǐ zhào gù hǎo zì jǐ， wǒ yǐ jīng gěi nǐ zhǔn bèi hǎo chī de hé hǎo hē de le。",
-  "arabic": "اعنتِّ بنفسك، هجََّزْتخ كلِّ ما ذل وطاب من الطعام والرشاب .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اعتنِ بنفسك جيدًا، لقد جهزت لك طعامًا وشرابًا لذيذين.",
+  "type": "sentence"
  },
  {
   "id": 186,
@@ -1855,9 +1670,8 @@
   "keyword_id": 189,
   "hanzi": "好吧。我已经把我的照片放在你的包里了。",
   "pinyin": "hǎo ba。 wǒ yǐ jīng bǎ wǒ de zhào piàn fàng zài nǐ de bāo li le。",
-  "arabic": "حس ناً. وضعت صوريت في حقيبتك",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حسنًا. لقد وضعت صورتي في حقيبتك.",
+  "type": "sentence"
  },
  {
   "id": 187,
@@ -1865,9 +1679,8 @@
   "keyword_id": 190,
   "hanzi": "对不起，周经理，来机场的路上我才发现忘带护照了。",
   "pinyin": "duì bu qǐ， zhōu jīng lǐ， lái jī chǎng de lù shàng wǒ cái fā xiàn wàng dài hù zhào le。",
-  "arabic": "أنا أ سف اي مدير تشو، لم أأكتشف أين نسيت جواز السفر ا ل وأنا في الطريق .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "عذرًا، أيها المدير تشو، لم أكتشف إلا في الطريق إلى المطار أنني نسيت إحضار جواز السفر.",
+  "type": "sentence"
  },
  {
   "id": 188,
@@ -1875,9 +1688,8 @@
   "keyword_id": 191,
   "hanzi": "对不起，周经理，来机场的路上我才发现忘带护照了。",
   "pinyin": "duì bu qǐ， zhōu jīng lǐ， lái jī chǎng de lù shàng wǒ cái fā xiàn wàng dài hù zhào le。",
-  "arabic": "أنا أ سف اي مدير تشو، لم أأكتشف أين نسيت جواز السفر ا ل وأنا في الطريق .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "عذرًا، أيها المدير تشو، لم أكتشف إلا في الطريق إلى المطار أنني نسيت إحضار جواز السفر.",
+  "type": "sentence"
  },
  {
   "id": 189,
@@ -1885,9 +1697,8 @@
   "keyword_id": 192,
   "hanzi": "快点吧，飞机就要起飞了。",
   "pinyin": "kuài diǎn ba， fēi jī jiù yào qǐ fēi le。",
-  "arabic": "،تشو مينغ أَرسِّْعْ قليالً، الطائرة على وشك أن تقلع .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أسرع، الطائرة على وشك الإقلاع.",
+  "type": "sentence"
  },
  {
   "id": 190,
@@ -1895,9 +1706,8 @@
   "keyword_id": 193,
   "hanzi": "您有钱吗？司机把我送到机场的时候，我才发现忘记带钱包了。",
   "pinyin": "nín yǒu qián ma？ sī jī bǎ wǒ sòng dào jī chǎng de shí hou， wǒ cái fā xiàn wàng jì dài qián bāo le。",
-  "arabic": "هل معكم نقود؟ عندما أوصلين سائق التاكيس إلى المطار اكتشفت أين نسيت احملفظة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل معك مال؟ عندما أوصلني السائق إلى المطار، اكتشفت أنني نسيت إحضار محفظتي.",
+  "type": "sentence"
  },
  {
   "id": 191,
@@ -1905,9 +1715,8 @@
   "keyword_id": 194,
   "hanzi": "我是一个中学老师，教学生画画儿。每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
   "pinyin": "wǒ shì yī gè zhōng xué lǎo shī， jiāo xué sheng huà huà r。 měi cì xià kè qián， wǒ dōu huì bǎ xià cì xué sheng xū yào dài de dōng xi xiě zài hēi bǎn shàng， dàn shì měi cì shàng kè shí， zǒng huì yǒu xué sheng wàng le ná qiān bǐ， suǒ yǐ wǒ yǒu diǎn r shēng qì， bù shì yīn wèi tā men méi dài qiān bǐ， shì yīn wèi tā men méi yǒu hǎo de xué xí xí guàn。",
-  "arabic": "ومع ذكل يوجد في كل حصة طالب ينسون القمل الرصاص، ذكلل أغضب قليالً، ليس لأهنم نسوا القمل الرصاص، وكلن لأهن.م ليس دلهيم عادات دراس ية جيدة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أنا معلّم في مدرسة متوسطة، أعلّم الطلاب الرسم. قبل انتهاء كل درس، أكتب على السبورة الأشياء التي يحتاج الطلاب إلى إحضارها في المرة القادمة، لكن في كل درس يوجد دائمًا طلاب نسوا إحضار قلم رصاص، لذلك أشعر بغضب قليل، ليس لأنهم لم يحضروا قلم الرصاص، بل لأنهم ليست لديهم عادات دراسية جيدة.",
+  "type": "sentence"
  },
  {
   "id": 192,
@@ -1915,9 +1724,8 @@
   "keyword_id": 195,
   "hanzi": "我是一个中学老师，教学生画画儿。每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
   "pinyin": "wǒ shì yī gè zhōng xué lǎo shī， jiāo xué sheng huà huà r。 měi cì xià kè qián， wǒ dōu huì bǎ xià cì xué sheng xū yào dài de dōng xi xiě zài hēi bǎn shàng， dàn shì měi cì shàng kè shí， zǒng huì yǒu xué sheng wàng le ná qiān bǐ， suǒ yǐ wǒ yǒu diǎn r shēng qì， bù shì yīn wèi tā men méi dài qiān bǐ， shì yīn wèi tā men méi yǒu hǎo de xué xí xí guàn。",
-  "arabic": "ومع ذكل يوجد في كل حصة طالب ينسون القمل الرصاص، ذكلل أغضب قليالً، ليس لأهنم نسوا القمل الرصاص، وكلن لأهن.م ليس دلهيم عادات دراس ية جيدة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أنا معلّم في مدرسة متوسطة، أعلّم الطلاب الرسم. قبل انتهاء كل درس، أكتب على السبورة الأشياء التي يحتاج الطلاب إلى إحضارها في المرة القادمة، لكن في كل درس يوجد دائمًا طلاب نسوا إحضار قلم رصاص، لذلك أشعر بغضب قليل، ليس لأنهم لم يحضروا قلم الرصاص، بل لأنهم ليست لديهم عادات دراسية جيدة.",
+  "type": "sentence"
  },
  {
   "id": 193,
@@ -1925,9 +1733,8 @@
   "keyword_id": 196,
   "hanzi": "我是一个中学老师，教学生画画儿。每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
   "pinyin": "wǒ shì yī gè zhōng xué lǎo shī， jiāo xué sheng huà huà r。 měi cì xià kè qián， wǒ dōu huì bǎ xià cì xué sheng xū yào dài de dōng xi xiě zài hēi bǎn shàng， dàn shì měi cì shàng kè shí， zǒng huì yǒu xué sheng wàng le ná qiān bǐ， suǒ yǐ wǒ yǒu diǎn r shēng qì， bù shì yīn wèi tā men méi dài qiān bǐ， shì yīn wèi tā men méi yǒu hǎo de xué xí xí guàn。",
-  "arabic": "ومع ذكل يوجد في كل حصة طالب ينسون القمل الرصاص، ذكلل أغضب قليالً، ليس لأهنم نسوا القمل الرصاص، وكلن لأهن.م ليس دلهيم عادات دراس ية جيدة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أنا معلّم في مدرسة متوسطة، أعلّم الطلاب الرسم. قبل انتهاء كل درس، أكتب على السبورة الأشياء التي يحتاج الطلاب إلى إحضارها في المرة القادمة، لكن في كل درس يوجد دائمًا طلاب نسوا إحضار قلم رصاص، لذلك أشعر بغضب قليل، ليس لأنهم لم يحضروا قلم الرصاص، بل لأنهم ليست لديهم عادات دراسية جيدة.",
+  "type": "sentence"
  },
  {
   "id": 194,
@@ -1935,9 +1742,8 @@
   "keyword_id": 197,
   "hanzi": "我是一个中学老师，教学生画画儿。每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
   "pinyin": "wǒ shì yī gè zhōng xué lǎo shī， jiāo xué sheng huà huà r。 měi cì xià kè qián， wǒ dōu huì bǎ xià cì xué sheng xū yào dài de dōng xi xiě zài hēi bǎn shàng， dàn shì měi cì shàng kè shí， zǒng huì yǒu xué sheng wàng le ná qiān bǐ， suǒ yǐ wǒ yǒu diǎn r shēng qì， bù shì yīn wèi tā men méi dài qiān bǐ， shì yīn wèi tā men méi yǒu hǎo de xué xí xí guàn。",
-  "arabic": "ومع ذكل يوجد في كل حصة طالب ينسون القمل الرصاص، ذكلل أغضب قليالً، ليس لأهنم نسوا القمل الرصاص، وكلن لأهن.م ليس دلهيم عادات دراس ية جيدة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أنا معلّم في مدرسة متوسطة، أعلّم الطلاب الرسم. قبل انتهاء كل درس، أكتب على السبورة الأشياء التي يحتاج الطلاب إلى إحضارها في المرة القادمة، لكن في كل درس يوجد دائمًا طلاب نسوا إحضار قلم رصاص، لذلك أشعر بغضب قليل، ليس لأنهم لم يحضروا قلم الرصاص، بل لأنهم ليست لديهم عادات دراسية جيدة.",
+  "type": "sentence"
  },
  {
   "id": 195,
@@ -1945,9 +1751,8 @@
   "keyword_id": 198,
   "hanzi": "你终于回来了！从哪儿买回来这么多东西啊？",
   "pinyin": "nǐ zhōng yú huí lái le！ cóng nǎr mǎi huí lái zhè me duō dōng xi a？",
-  "arabic": "اشرتيهتا كلها من ذكل احملل.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أخيرًا عدت! من أين اشتريت كل هذه الأشياء وأحضرتها؟",
+  "type": "sentence"
  },
  {
   "id": 196,
@@ -1955,9 +1760,8 @@
   "keyword_id": 199,
   "hanzi": "这是给爷爷的礼物，明天我们一起送过去，看看爷爷奶奶。",
   "pinyin": "zhè shì gěi yé ye de lǐ wù， míng tiān wǒ men yī qǐ sòng guò qù， kàn kàn yé ye nǎi nai。",
-  "arabic": "جلَد ي، سزنور جَد ي وجَد يت غداً وهندهيا هل.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذه هدية للجد، غدًا سنوصلها معًا ونزور الجد والجدة.",
+  "type": "sentence"
  },
  {
   "id": 197,
@@ -1965,9 +1769,8 @@
   "keyword_id": 200,
   "hanzi": "那我的礼物呢？快拿出来让我看看。",
   "pinyin": "nà wǒ de lǐ wù ne？ kuài ná chū lái ràng wǒ kàn kàn。",
-  "arabic": "أين هدييت ا ذن؟ أَخْرِّهجْا برسعة لأراها.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "وأين هديتي؟ أخرجها بسرعة لأراها.",
+  "type": "sentence"
  },
  {
   "id": 198,
@@ -1975,9 +1778,8 @@
   "keyword_id": 201,
   "hanzi": "这是给爷爷的礼物，明天我们一起送过去，看看爷爷奶奶。",
   "pinyin": "zhè shì gěi yé ye de lǐ wù， míng tiān wǒ men yī qǐ sòng guò qù， kàn kàn yé ye nǎi nai。",
-  "arabic": "جلَد ي، سزنور جَد ي وجَد يت غداً وهندهيا هل.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذه هدية للجد، غدًا سنوصلها معًا ونزور الجد والجدة.",
+  "type": "sentence"
  },
  {
   "id": 199,
@@ -1985,9 +1787,8 @@
   "keyword_id": 202,
   "hanzi": "她是我今天在路上遇到的一个老同学。",
   "pinyin": "tā shì wǒ jīn tiān zài lù shàng yù dào de yī gè lǎo tóng xué。",
-  "arabic": "ذهبامت معاً لرشب القهوة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هي زميلة دراسة قديمة قابلتها اليوم في الطريق.",
+  "type": "sentence"
  },
  {
   "id": 200,
@@ -1995,9 +1796,8 @@
   "keyword_id": 203,
   "hanzi": "是啊，一边喝咖啡一边说了些过去的事。",
   "pinyin": "shì a， yī biān hē kā fēi yī biān shuō le xiē guò qù de shì。",
-  "arabic": "القهوة.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نعم، تحدثنا عن بعض أمور الماضي أثناء شرب القهوة.",
+  "type": "sentence"
  },
  {
   "id": 201,
@@ -2005,9 +1805,8 @@
   "keyword_id": 204,
   "hanzi": "是啊，一边喝咖啡一边说了些过去的事。",
   "pinyin": "shì a， yī biān hē kā fēi yī biān shuō le xiē guò qù de shì。",
-  "arabic": "القهوة.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نعم، تحدثنا عن بعض أمور الماضي أثناء شرب القهوة.",
+  "type": "sentence"
  },
  {
   "id": 202,
@@ -2015,9 +1814,8 @@
   "keyword_id": 205,
   "hanzi": "小丽，周末你一般跟小刚出去看电影吗？",
   "pinyin": "xiǎo lì， zhōu mò nǐ yī bān gēn xiǎo gāng chū qù kàn diàn yǐng ma？",
-  "arabic": "زميل معل، شياو يل، هل عادةً ما تذهبني أنتِّ و شياو قانغ إلى السينما؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شياو لي، هل تخرجين عادة مع شياو قانغ لمشاهدة فيلم في عطلة نهاية الأسبوع؟",
+  "type": "sentence"
  },
  {
   "id": 203,
@@ -2025,9 +1823,8 @@
   "keyword_id": 206,
   "hanzi": "我很少去电影院看电影，我更愿意在家看电视。",
   "pinyin": "wǒ hěn shǎo qù diàn yǐng yuàn kàn diàn yǐng， wǒ gèng yuàn yì zài jiā kàn diàn shì。",
-  "arabic": "اندراً ما أذهب إلى السينما، أُحِّب مشاهدة التلفاز في البيت أكثر .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نادرًا ما أذهب إلى السينما لمشاهدة الأفلام، وأفضّل مشاهدة التلفاز في المنزل.",
+  "type": "sentence"
  },
  {
   "id": 204,
@@ -2035,9 +1832,8 @@
   "keyword_id": 207,
   "hanzi": "可以一边吃一边看，坐久了还可以站起来休息一会儿。",
   "pinyin": "kě yǐ yī biān chī yī biān kàn， zuò jiǔ le huán kě yǐ zhàn qǐ lái xiū xi yī huìr。",
-  "arabic": "ميكن أن نأأكل وحنن نشاهد التلفاز، ولو جلس نا لفرتة طويةل ميكن أن نقف ونسرتحي قليال .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يمكنك الأكل والمشاهدة في الوقت نفسه، وإذا جلست طويلًا يمكنك الوقوف والاستراحة قليلًا.",
+  "type": "sentence"
  },
  {
   "id": 205,
@@ -2045,9 +1841,8 @@
   "keyword_id": 208,
   "hanzi": "你应该多出去走走，这样你们的生活会更有意思。",
   "pinyin": "nǐ yīng gāi duō chū qù zǒu zǒu， zhè yàng nǐ men de shēng huó huì gèng Yǒu yì si。",
-  "arabic": "زميل معل، جيب أن خترجا وتمتش يا، هكذا س تصبح حياتكام ش َي ِّقة أكثر .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يجب أن تخرج للمشي أكثر، هكذا ستكون حياتكما أكثر متعة.",
+  "type": "sentence"
  },
  {
   "id": 206,
@@ -2055,39 +1850,35 @@
   "keyword_id": 209,
   "hanzi": "有他在，我的生活已经很有意思了。",
   "pinyin": "yǒu tā zài， wǒ de shēng huó yǐ jīng hěn Yǒu yì si le。",
-  "arabic": "بوجوده حيايت ش َي ِّقة جداً ابلفعل",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بوجوده، أصبحت حياتي ممتعة جدًا بالفعل.",
+  "type": "sentence"
  },
  {
   "id": 207,
   "lesson": 13,
   "keyword_id": 210,
   "hanzi": "刚结婚的时候，我丈夫是中学老师，他喜欢每天早上起床后，一边吃早饭一边看报纸。十年过去了，现在他已经是校长了，因为太忙，每天早上我起床后都看不到他，晚上很晚他才回到家。我真怕他累坏了。希望能少一些会议，多一些休息，可以经常和我还有孩子在一起。",
-  "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ chuáng hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。 shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ chuáng hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。 wǒ zhēn pà tā lèi huài le。 xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ huán yǒu hái zi zài yī qǐ。",
-  "arabic": "أخاف أن تهنار حصته من شدة ال رهاق والتعب. أمتىن أن يخقَلَّلَ قليالً من الاجامتعات، ويخكْرثَِّ من الراحة قليالً، وأن يقيض في ال .بيت معي والطفل أوقاات أكثر",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ cháig hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。 shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ cháig hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。 wǒ zhēn pà tā lèi huài le。 xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ hái yǒu hái zi zài yī qǐ。",
+  "arabic": "عندما تزوجنا حديثًا، كان زوجي معلمًا في مدرسة متوسطة، وكان يحب كل صباح بعد الاستيقاظ أن يتناول الفطور ويقرأ الصحيفة في الوقت نفسه. مرت عشر سنوات، والآن أصبح مدير المدرسة، ولأنه مشغول جدًا، لا أراه كل صباح بعد أن أستيقظ، ولا يعود إلى البيت إلا متأخرًا في المساء. أخشى حقًا أن ينهكه التعب. آمل أن تقل الاجتماعات ويزيد وقت الراحة، وأن يستطيع البقاء معي ومع الطفل كثيرًا.",
+  "type": "sentence"
  },
  {
   "id": 208,
   "lesson": 13,
   "keyword_id": 211,
   "hanzi": "刚结婚的时候，我丈夫是中学老师，他喜欢每天早上起床后，一边吃早饭一边看报纸。十年过去了，现在他已经是校长了，因为太忙，每天早上我起床后都看不到他，晚上很晚他才回到家。我真怕他累坏了。希望能少一些会议，多一些休息，可以经常和我还有孩子在一起。",
-  "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ chuáng hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。 shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ chuáng hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。 wǒ zhēn pà tā lèi huài le。 xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ huán yǒu hái zi zài yī qǐ。",
-  "arabic": "أخاف أن تهنار حصته من شدة ال رهاق والتعب. أمتىن أن يخقَلَّلَ قليالً من الاجامتعات، ويخكْرثَِّ من الراحة قليالً، وأن يقيض في ال .بيت معي والطفل أوقاات أكثر",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ cháig hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。 shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ cháig hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。 wǒ zhēn pà tā lèi huài le。 xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ hái yǒu hái zi zài yī qǐ。",
+  "arabic": "عندما تزوجنا حديثًا، كان زوجي معلمًا في مدرسة متوسطة، وكان يحب كل صباح بعد الاستيقاظ أن يتناول الفطور ويقرأ الصحيفة في الوقت نفسه. مرت عشر سنوات، والآن أصبح مدير المدرسة، ولأنه مشغول جدًا، لا أراه كل صباح بعد أن أستيقظ، ولا يعود إلى البيت إلا متأخرًا في المساء. أخشى حقًا أن ينهكه التعب. آمل أن تقل الاجتماعات ويزيد وقت الراحة، وأن يستطيع البقاء معي ومع الطفل كثيرًا.",
+  "type": "sentence"
  },
  {
   "id": 209,
   "lesson": 13,
   "keyword_id": 212,
   "hanzi": "刚结婚的时候，我丈夫是中学老师，他喜欢每天早上起床后，一边吃早饭一边看报纸。十年过去了，现在他已经是校长了，因为太忙，每天早上我起床后都看不到他，晚上很晚他才回到家。我真怕他累坏了。希望能少一些会议，多一些休息，可以经常和我还有孩子在一起。",
-  "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ chuáng hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。 shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ chuáng hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。 wǒ zhēn pà tā lèi huài le。 xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ huán yǒu hái zi zài yī qǐ。",
-  "arabic": "أخاف أن تهنار حصته من شدة ال رهاق والتعب. أمتىن أن يخقَلَّلَ قليالً من الاجامتعات، ويخكْرثَِّ من الراحة قليالً، وأن يقيض في ال .بيت معي والطفل أوقاات أكثر",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ cháig hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。 shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ cháig hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。 wǒ zhēn pà tā lèi huài le。 xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ hái yǒu hái zi zài yī qǐ。",
+  "arabic": "عندما تزوجنا حديثًا، كان زوجي معلمًا في مدرسة متوسطة، وكان يحب كل صباح بعد الاستيقاظ أن يتناول الفطور ويقرأ الصحيفة في الوقت نفسه. مرت عشر سنوات، والآن أصبح مدير المدرسة، ولأنه مشغول جدًا، لا أراه كل صباح بعد أن أستيقظ، ولا يعود إلى البيت إلا متأخرًا في المساء. أخشى حقًا أن ينهكه التعب. آمل أن تقل الاجتماعات ويزيد وقت الراحة، وأن يستطيع البقاء معي ومع الطفل كثيرًا.",
+  "type": "sentence"
  },
  {
   "id": 210,
@@ -2095,9 +1886,8 @@
   "keyword_id": 213,
   "hanzi": "客人就要来了，你怎么还不打扫房间啊？",
   "pinyin": "kè rén jiù yào lái le， nǐ zěn me huán bù dǎ sǎo fáng jiān a？",
-  "arabic": "تشو مينغ، ل تقلقي، طلبت من الأولد تنظيفها، س ينهتون من تنظيفها مع وصول الضفي .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الضيوف على وشك الوصول، لماذا لم تنظف الغرفة بعد؟",
+  "type": "sentence"
  },
  {
   "id": 211,
@@ -2105,9 +1895,8 @@
   "keyword_id": 214,
   "hanzi": "别着急，我让孩子们打扫呢，客人来的时候，他们会把房间打扫干净。",
   "pinyin": "bié zháo jí， wǒ ràng hái zi men dǎ sǎo ne， kè rén lái de shí hou， tā men huì bǎ fáng jiān dǎ sǎo gān jìng。",
-  "arabic": "زوجة تشو، حتى لو اكن الأمر هكذا، ل جيب أن تشاهد التلفاز .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا تقلق، جعلت الأطفال ينظفون، وعندما يأتي الضيوف سيكونون قد نظفوا الغرفة جيدًا.",
+  "type": "sentence"
  },
  {
   "id": 212,
@@ -2115,9 +1904,8 @@
   "keyword_id": 215,
   "hanzi": "先把茶和杯子放好，然后把冰箱里的西瓜拿出来。",
   "pinyin": "xiān bǎ chá hé bēi zi fàng hǎo， rán hòu bǎ bīng xiāng li de xī guā ná chū lái。",
-  "arabic": "أولً، مث أَحْضِّْ البطيخة من الثالجة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ضع الشاي والأكواب في مكانها أولًا، ثم أخرج البطيخ من الثلاجة.",
+  "type": "sentence"
  },
  {
   "id": 213,
@@ -2125,9 +1913,8 @@
   "keyword_id": 216,
   "hanzi": "先把茶和杯子放好，然后把冰箱里的西瓜拿出来。",
   "pinyin": "xiān bǎ chá hé bēi zi fàng hǎo， rán hòu bǎ bīng xiāng li de xī guā ná chū lái。",
-  "arabic": "أولً، مث أَحْضِّْ البطيخة من الثالجة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ضع الشاي والأكواب في مكانها أولًا، ثم أخرج البطيخ من الثلاجة.",
+  "type": "sentence"
  },
  {
   "id": 214,
@@ -2135,9 +1922,8 @@
   "keyword_id": 218,
   "hanzi": "没关系，你先把电视节目看完吧，然后再给我回电话。",
   "pinyin": "méi guān xi， nǐ xiān bǎ diàn shì jié mù kàn wán ba， rán hòu zài gěi wǒ huí diàn huà。",
-  "arabic": "زميةل معل، ل عليكَ، اِّنْتَهِّ من مشاهدة الربانمج التلفزيو .ين مث اِّتَّصِّلْ يب",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا بأس، شاهد البرنامج التلفزيوني حتى نهايته أولًا، ثم اتصل بي مرة أخرى.",
+  "type": "sentence"
  },
  {
   "id": 215,
@@ -2145,9 +1931,8 @@
   "keyword_id": 219,
   "hanzi": "今晚的月亮真漂亮，像白色的盘子一样。",
   "pinyin": "jīn wǎn de yuè liang zhēn piào liang， xiàng bái sè de pán zi yī yàng。",
-  "arabic": "طبق أبيض .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "قمر الليلة جميل حقًا، يشبه طبقًا أبيض.",
+  "type": "sentence"
  },
  {
   "id": 216,
@@ -2155,9 +1940,8 @@
   "keyword_id": 220,
   "hanzi": "今晚的月亮真漂亮，像白色的盘子一样。",
   "pinyin": "jīn wǎn de yuè liang zhēn piào liang， xiàng bái sè de pán zi yī yàng。",
-  "arabic": "طبق أبيض .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "قمر الليلة جميل حقًا، يشبه طبقًا أبيض.",
+  "type": "sentence"
  },
  {
   "id": 217,
@@ -2165,9 +1949,8 @@
   "keyword_id": 221,
   "hanzi": "今晚的月亮真漂亮，像白色的盘子一样。",
   "pinyin": "jīn wǎn de yuè liang zhēn piào liang， xiàng bái sè de pán zi yī yàng。",
-  "arabic": "طبق أبيض .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "قمر الليلة جميل حقًا، يشبه طبقًا أبيض.",
+  "type": "sentence"
  },
  {
   "id": 218,
@@ -2175,9 +1958,8 @@
   "keyword_id": 222,
   "hanzi": "是啊，外边也不刮风，我们坐在外边一边看月亮一边吃东西，怎么样？",
   "pinyin": "shì a， wài biān yě bù guā fēng， wǒ men zuò zài wài biān yī biān kàn yuè liang yī biān chī dōng xi， zěn me yàng？",
-  "arabic": "نعم، والرايح ل هتب في اخلارج، ما رأيك لو جلس نا ابخلارج وأأكلنا وحنن نس متتع برؤية القمر .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نعم، ولا توجد رياح في الخارج أيضًا؛ ما رأيك أن نجلس في الخارج نشاهد القمر ونأكل في الوقت نفسه؟",
+  "type": "sentence"
  },
  {
   "id": 219,
@@ -2185,9 +1967,8 @@
   "keyword_id": 223,
   "hanzi": "好啊，我先把桌椅搬出去，然后你把水果拿过来，我们听叔叔阿姨讲讲他们年轻时候的故事。",
   "pinyin": "hǎo a， wǒ xiān bǎ zhuō yǐ bān chū qù， rán hòu nǐ bǎ shuǐ guǒ ná guò lái， wǒ men tīng shū shu ā yí jiǎng jiǎng tā men nián qīng shí hou de gù shi。",
-  "arabic": "زميةل، حس ناً، س أنقل كريس المنضدة، أما أنت فأَحْضِّْ الفاكهة، مث نسمع العم والعمة وهام ُيكيان لنا حاكايت ش باهبام .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حسنًا، سأنقل الطاولات والكراسي إلى الخارج أولًا، ثم أحضر أنت الفاكهة، وسنستمع إلى العم والعمة يرويان قصص شبابهما.",
+  "type": "sentence"
  },
  {
   "id": 220,
@@ -2195,9 +1976,8 @@
   "keyword_id": 224,
   "hanzi": "好啊，我先把桌椅搬出去，然后你把水果拿过来，我们听叔叔阿姨讲讲他们年轻时候的故事。",
   "pinyin": "hǎo a， wǒ xiān bǎ zhuō yǐ bān chū qù， rán hòu nǐ bǎ shuǐ guǒ ná guò lái， wǒ men tīng shū shu ā yí jiǎng jiǎng tā men nián qīng shí hou de gù shi。",
-  "arabic": "زميةل، حس ناً، س أنقل كريس المنضدة، أما أنت فأَحْضِّْ الفاكهة، مث نسمع العم والعمة وهام ُيكيان لنا حاكايت ش باهبام .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حسنًا، سأنقل الطاولات والكراسي إلى الخارج أولًا، ثم أحضر أنت الفاكهة، وسنستمع إلى العم والعمة يرويان قصص شبابهما.",
+  "type": "sentence"
  },
  {
   "id": 221,
@@ -2205,9 +1985,8 @@
   "keyword_id": 225,
   "hanzi": "好啊，我先把桌椅搬出去，然后你把水果拿过来，我们听叔叔阿姨讲讲他们年轻时候的故事。",
   "pinyin": "hǎo a， wǒ xiān bǎ zhuō yǐ bān chū qù， rán hòu nǐ bǎ shuǐ guǒ ná guò lái， wǒ men tīng shū shu ā yí jiǎng jiǎng tā men nián qīng shí hou de gù shi。",
-  "arabic": "زميةل، حس ناً، س أنقل كريس المنضدة، أما أنت فأَحْضِّْ الفاكهة، مث نسمع العم والعمة وهام ُيكيان لنا حاكايت ش باهبام .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "حسنًا، سأنقل الطاولات والكراسي إلى الخارج أولًا، ثم أحضر أنت الفاكهة، وسنستمع إلى العم والعمة يرويان قصص شبابهما.",
+  "type": "sentence"
  },
  {
   "id": 222,
@@ -2215,9 +1994,8 @@
   "keyword_id": 226,
   "hanzi": "不用打了，你听外边的声音，一定是大山。",
   "pinyin": "bù yòng dǎ le， nǐ tīng wài biān de shēng yīn， yī dìng shì dà shān。",
-  "arabic": ".زميةل، ل داعي لالت ِّصال به، اِّمسَْعْ ذكل الصوت في اخلارج، ابلتأأكيد هو",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا حاجة للاتصال، استمع إلى الصوت في الخارج، لا بد أنه داشان.",
+  "type": "sentence"
  },
  {
   "id": 223,
@@ -2225,9 +2003,8 @@
   "keyword_id": 227,
   "hanzi": "你吃过水果饭吗？你在饭馆儿的菜单上见过水果饭吗？你想学着做水果饭吗？其实做水果饭很简单，先把米饭做好，然后再把一块块新鲜的水果放进去，水果饭就做好了。你可以做苹果饭、香蕉饭，要是你愿意，还可以做西瓜饭。多吃新鲜水果对身体好。",
   "pinyin": "nǐ chī guò shuǐ guǒ fàn ma？ nǐ zài fàn guǎn r de cài dān shàng jiàn guò shuǐ guǒ fàn ma？ nǐ xiǎng xué zhe zuò shuǐ guǒ fàn ma？ qí shí zuò shuǐ guǒ fàn hěn jiǎn dān， xiān bǎ mǐ fàn zuò hǎo， rán hòu zài bǎ yī kuài kuài xīn xiān de shuǐ guǒ fàng jìn qù， shuǐ guǒ fàn jiù zuò hǎo le。 nǐ kě yǐ zuò píng guǒ fàn、 xiāng jiāo fàn， yào shì nǐ yuàn yì， huán kě yǐ zuò xī guā fàn。 duō chī xīn xiān shuǐ guǒ duì shēn tǐ hǎo。",
-  "arabic": ".أن تطبخ الرز ابلبطيخ. أَكْرثِّْ من تناول الفواكه الطازجة فا هنا مفيدة للصحة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل أكلت أرز الفاكهة من قبل؟ هل رأيت أرز الفاكهة في قائمة طعام مطعم؟ هل تريد أن تتعلم صنع أرز الفاكهة؟ في الحقيقة صنع أرز الفاكهة سهل جدًا: حضّر الأرز أولًا، ثم ضع فيه قطعًا من الفاكهة الطازجة، فيصبح أرز الفاكهة جاهزًا. يمكنك صنع أرز التفاح وأرز الموز، وإذا أردت يمكنك أيضًا صنع أرز البطيخ. تناول كثير من الفاكهة الطازجة مفيد للجسم.",
+  "type": "sentence"
  },
  {
   "id": 224,
@@ -2235,9 +2012,8 @@
   "keyword_id": 228,
   "hanzi": "你吃过水果饭吗？你在饭馆儿的菜单上见过水果饭吗？你想学着做水果饭吗？其实做水果饭很简单，先把米饭做好，然后再把一块块新鲜的水果放进去，水果饭就做好了。你可以做苹果饭、香蕉饭，要是你愿意，还可以做西瓜饭。多吃新鲜水果对身体好。",
   "pinyin": "nǐ chī guò shuǐ guǒ fàn ma？ nǐ zài fàn guǎn r de cài dān shàng jiàn guò shuǐ guǒ fàn ma？ nǐ xiǎng xué zhe zuò shuǐ guǒ fàn ma？ qí shí zuò shuǐ guǒ fàn hěn jiǎn dān， xiān bǎ mǐ fàn zuò hǎo， rán hòu zài bǎ yī kuài kuài xīn xiān de shuǐ guǒ fàng jìn qù， shuǐ guǒ fàn jiù zuò hǎo le。 nǐ kě yǐ zuò píng guǒ fàn、 xiāng jiāo fàn， yào shì nǐ yuàn yì， huán kě yǐ zuò xī guā fàn。 duō chī xīn xiān shuǐ guǒ duì shēn tǐ hǎo。",
-  "arabic": ".أن تطبخ الرز ابلبطيخ. أَكْرثِّْ من تناول الفواكه الطازجة فا هنا مفيدة للصحة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل أكلت أرز الفاكهة من قبل؟ هل رأيت أرز الفاكهة في قائمة طعام مطعم؟ هل تريد أن تتعلم صنع أرز الفاكهة؟ في الحقيقة صنع أرز الفاكهة سهل جدًا: حضّر الأرز أولًا، ثم ضع فيه قطعًا من الفاكهة الطازجة، فيصبح أرز الفاكهة جاهزًا. يمكنك صنع أرز التفاح وأرز الموز، وإذا أردت يمكنك أيضًا صنع أرز البطيخ. تناول كثير من الفاكهة الطازجة مفيد للجسم.",
+  "type": "sentence"
  },
  {
   "id": 225,
@@ -2245,59 +2021,53 @@
   "keyword_id": 229,
   "hanzi": "你吃过水果饭吗？你在饭馆儿的菜单上见过水果饭吗？你想学着做水果饭吗？其实做水果饭很简单，先把米饭做好，然后再把一块块新鲜的水果放进去，水果饭就做好了。你可以做苹果饭、香蕉饭，要是你愿意，还可以做西瓜饭。多吃新鲜水果对身体好。",
   "pinyin": "nǐ chī guò shuǐ guǒ fàn ma？ nǐ zài fàn guǎn r de cài dān shàng jiàn guò shuǐ guǒ fàn ma？ nǐ xiǎng xué zhe zuò shuǐ guǒ fàn ma？ qí shí zuò shuǐ guǒ fàn hěn jiǎn dān， xiān bǎ mǐ fàn zuò hǎo， rán hòu zài bǎ yī kuài kuài xīn xiān de shuǐ guǒ fàng jìn qù， shuǐ guǒ fàn jiù zuò hǎo le。 nǐ kě yǐ zuò píng guǒ fàn、 xiāng jiāo fàn， yào shì nǐ yuàn yì， huán kě yǐ zuò xī guā fàn。 duō chī xīn xiān shuǐ guǒ duì shēn tǐ hǎo。",
-  "arabic": ".أن تطبخ الرز ابلبطيخ. أَكْرثِّْ من تناول الفواكه الطازجة فا هنا مفيدة للصحة",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل أكلت أرز الفاكهة من قبل؟ هل رأيت أرز الفاكهة في قائمة طعام مطعم؟ هل تريد أن تتعلم صنع أرز الفاكهة؟ في الحقيقة صنع أرز الفاكهة سهل جدًا: حضّر الأرز أولًا، ثم ضع فيه قطعًا من الفاكهة الطازجة، فيصبح أرز الفاكهة جاهزًا. يمكنك صنع أرز التفاح وأرز الموز، وإذا أردت يمكنك أيضًا صنع أرز البطيخ. تناول كثير من الفاكهة الطازجة مفيد للجسم.",
+  "type": "sentence"
  },
  {
   "id": 226,
   "lesson": 15,
   "keyword_id": 230,
   "hanzi": "老师，我来中国留学两年了，但是我的汉语水平提高得一点儿也不快啊。",
-  "pinyin": "lǎo shī， wǒ lái zhōng guó liú xué liǎng nián le， dàn shì wǒ de hàn yǔ shuǐ píng tí gāo de (num-m) yī diǎnr yě bù kuài a。",
-  "arabic": "منذ عامني، كلن لغيت الصينية تتحسن ببطء شديد .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "lǎo shī， wǒ lái zhōng guó liú xué liǎng nián le， dàn shì wǒ de hàn yǔ shuǐ píng tí gāo de yìdiǎnr yě bù kuài a。",
+  "arabic": "يا أستاذ، جئت للدراسة في الصين منذ سنتين، لكن مستوى لغتي الصينية لا يتحسن بسرعة أبدًا.",
+  "type": "sentence"
  },
  {
   "id": 227,
   "lesson": 15,
   "keyword_id": 231,
   "hanzi": "老师，我来中国留学两年了，但是我的汉语水平提高得一点儿也不快啊。",
-  "pinyin": "lǎo shī， wǒ lái zhōng guó liú xué liǎng nián le， dàn shì wǒ de hàn yǔ shuǐ píng tí gāo de (num-m) yī diǎnr yě bù kuài a。",
-  "arabic": "منذ عامني، كلن لغيت الصينية تتحسن ببطء شديد .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "lǎo shī， wǒ lái zhōng guó liú xué liǎng nián le， dàn shì wǒ de hàn yǔ shuǐ píng tí gāo de yìdiǎnr yě bù kuài a。",
+  "arabic": "يا أستاذ، جئت للدراسة في الصين منذ سنتين، لكن مستوى لغتي الصينية لا يتحسن بسرعة أبدًا.",
+  "type": "sentence"
  },
  {
   "id": 228,
   "lesson": 15,
   "keyword_id": 232,
   "hanzi": "老师，我来中国留学两年了，但是我的汉语水平提高得一点儿也不快啊。",
-  "pinyin": "lǎo shī， wǒ lái zhōng guó liú xué liǎng nián le， dàn shì wǒ de hàn yǔ shuǐ píng tí gāo de (num-m) yī diǎnr yě bù kuài a。",
-  "arabic": "منذ عامني، كلن لغيت الصينية تتحسن ببطء شديد .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "lǎo shī， wǒ lái zhōng guó liú xué liǎng nián le， dàn shì wǒ de hàn yǔ shuǐ píng tí gāo de yìdiǎnr yě bù kuài a。",
+  "arabic": "يا أستاذ، جئت للدراسة في الصين منذ سنتين، لكن مستوى لغتي الصينية لا يتحسن بسرعة أبدًا.",
+  "type": "sentence"
  },
  {
   "id": 229,
   "lesson": 15,
   "keyword_id": 233,
   "hanzi": "你每天认真学习，做练习、完成作业，一直不错啊。",
-  "pinyin": "nǐ měi tiān rèn zhēn xué xí， zuò liàn xí、 wán chéng zuò yè， yī zhí bù cuò a。",
-  "arabic": "ًالأس تاذة، أنت تذاكر جبد كل يوم وُتل التدريبات والواجبات جيدا .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "nǐ měi tiān rèn zhēn xué xí， zuò liàn xí、 wán chéng zuò yè， yìzhí bù cuò a。",
+  "arabic": "أنت تدرس بجد كل يوم، وتحل التمارين وتنجز الواجبات، وأداؤك جيد دائمًا.",
+  "type": "sentence"
  },
  {
   "id": 230,
   "lesson": 15,
   "keyword_id": 234,
   "hanzi": "你每天认真学习，做练习、完成作业，一直不错啊。",
-  "pinyin": "nǐ měi tiān rèn zhēn xué xí， zuò liàn xí、 wán chéng zuò yè， yī zhí bù cuò a。",
-  "arabic": "ًالأس تاذة، أنت تذاكر جبد كل يوم وُتل التدريبات والواجبات جيدا .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "nǐ měi tiān rèn zhēn xué xí， zuò liàn xí、 wán chéng zuò yè， yìzhí bù cuò a。",
+  "arabic": "أنت تدرس بجد كل يوم، وتحل التمارين وتنجز الواجبات، وأداؤك جيد دائمًا.",
+  "type": "sentence"
  },
  {
   "id": 231,
@@ -2305,9 +2075,8 @@
   "keyword_id": 235,
   "hanzi": "写得不错，除了这个句子意思有些不清楚外，其他都没什么问题。",
   "pinyin": "xiě de bù cuò， chú le zhè gè jù zi yì si yǒu xiē bù qīng chǔ wài， qí tā dōu méi shén me wèn tí。",
-  "arabic": "الأس تاذة، ل ب أس، فقط هذه امجلةل معناها غير واحض قليالً، بقية امجلل كلها حصيحة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الكتابة جيدة؛ باستثناء أن معنى هذه الجملة غير واضح قليلًا، لا توجد مشكلات أخرى.",
+  "type": "sentence"
  },
  {
   "id": 232,
@@ -2315,9 +2084,8 @@
   "keyword_id": 236,
   "hanzi": "老师，除了小云，其他人都来了。",
   "pinyin": "lǎo shī， chú le xiǎo yún， qí tā rén dōu lái le。",
-  "arabic": "طالبة، أس تاذي، مجيعهم جاءوا ا ل شياو يون .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يا أستاذ، جاء الجميع ما عدا شياو يون.",
+  "type": "sentence"
  },
  {
   "id": 233,
@@ -2325,9 +2093,8 @@
   "keyword_id": 237,
   "hanzi": "以后有什么不明白的地方，可以给我打电话或者发电子邮件。",
   "pinyin": "yǐ hòu yǒu shén me bù míng bai de dì fang， kě yǐ gěi wǒ dǎ diàn huà huò zhě fā diàn zǐ yóu jiàn。",
-  "arabic": ".الأس تاذة، بعد ذكل، لو واهجتك صعوابت أو أش ياء ل تفهمها اِّتَّصِّلْ يب أو أَرْسِّلْ يل رساةل اكلرتونية",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إذا كان هناك شيء لا تفهمه لاحقًا، يمكنك الاتصال بي أو إرسال بريد إلكتروني إليّ.",
+  "type": "sentence"
  },
  {
   "id": 234,
@@ -2335,9 +2102,8 @@
   "keyword_id": 238,
   "hanzi": "不等她了，我先给大家讲讲这次比赛的要求和一些需要注意的地方。",
   "pinyin": "bù děng tā le， wǒ xiān gěi dà jiā jiǎng jiǎng zhè cì bǐ sài de yāo qiú hé yī xiē xū yào zhù yì de dì fang。",
-  "arabic": "الأس تاذ، لن ننتظرها، س أرشح لكم متطلَّبات هذه المسابقة وبعض الأمور اليت جيب الانتباه ا لهيا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لن ننتظرها؛ سأشرح للجميع أولًا متطلبات هذه المسابقة وبعض الأمور التي يجب الانتباه إليها.",
+  "type": "sentence"
  },
  {
   "id": 235,
@@ -2345,9 +2111,8 @@
   "keyword_id": 239,
   "hanzi": "不等她了，我先给大家讲讲这次比赛的要求和一些需要注意的地方。",
   "pinyin": "bù děng tā le， wǒ xiān gěi dà jiā jiǎng jiǎng zhè cì bǐ sài de yāo qiú hé yī xiē xū yào zhù yì de dì fang。",
-  "arabic": "الأس تاذ، لن ننتظرها، س أرشح لكم متطلَّبات هذه المسابقة وبعض الأمور اليت جيب الانتباه ا لهيا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لن ننتظرها؛ سأشرح للجميع أولًا متطلبات هذه المسابقة وبعض الأمور التي يجب الانتباه إليها.",
+  "type": "sentence"
  },
  {
   "id": 236,
@@ -2355,9 +2120,8 @@
   "keyword_id": 240,
   "hanzi": "老师，除了小云，其他人都来了。",
   "pinyin": "lǎo shī， chú le xiǎo yún， qí tā rén dōu lái le。",
-  "arabic": "طالبة، أس تاذي، مجيعهم جاءوا ا ل شياو يون .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يا أستاذ، جاء الجميع ما عدا شياو يون.",
+  "type": "sentence"
  },
  {
   "id": 237,
@@ -2365,9 +2129,8 @@
   "keyword_id": 241,
   "hanzi": "现在用电脑上网真方便啊！",
   "pinyin": "xiàn zài yòng diàn nǎo shàng wǎng zhēn fāng biàn a！",
-  "arabic": "نعم، ابل ضافة لتَصَف ح الأخبار، أصبح اب ماكن الناس كذكل الاس امتع للأغاين ومشاهدة الأفالم والتَسَو ق .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "استخدام الحاسوب للاتصال بالإنترنت الآن مريح حقًا!",
+  "type": "sentence"
  },
  {
   "id": 238,
@@ -2375,9 +2138,8 @@
   "keyword_id": 242,
   "hanzi": "老师，除了小云，其他人都来了。",
   "pinyin": "lǎo shī， chú le xiǎo yún， qí tā rén dōu lái le。",
-  "arabic": "طالبة، أس تاذي، مجيعهم جاءوا ا ل شياو يون .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يا أستاذ، جاء الجميع ما عدا شياو يون.",
+  "type": "sentence"
  },
  {
   "id": 239,
@@ -2385,39 +2147,35 @@
   "keyword_id": 243,
   "hanzi": "是啊，除了看新闻，人们还可以在网上听歌、看电影、买东西。",
   "pinyin": "shì a， chú le kàn xīn wén， rén men huán kě yǐ zài wǎng shàng tīng gē、 kàn diàn yǐng、 mǎi dōng xi。",
-  "arabic": "زميةل معل، حصيح، أي",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "نعم، إلى جانب قراءة الأخبار، يمكن للناس أيضًا الاستماع إلى الأغاني ومشاهدة الأفلام وشراء الأشياء عبر الإنترنت.",
+  "type": "sentence"
  },
  {
   "id": 240,
   "lesson": 15,
   "keyword_id": 244,
   "hanzi": "不用花钱，还有新衣服穿，他满意极了。",
-  "pinyin": "bù yòng huā qián， huán yǒu xīn yī fu chuān， tā mǎn yì jí le。",
-  "arabic": "قطعة مالبس جديدة وجمانية، طبعا أجعبته جدا",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "bù yòng huā qián， hái yǒu xīn yī fu chuān， tā mǎn yì jí le。",
+  "arabic": "لا ينفق مالًا، ويرتدي ملابس جديدة أيضًا، إنه راضٍ للغاية.",
+  "type": "sentence"
  },
  {
   "id": 241,
   "lesson": 15,
   "keyword_id": 245,
   "hanzi": "不用花钱，还有新衣服穿，他满意极了。",
-  "pinyin": "bù yòng huā qián， huán yǒu xīn yī fu chuān， tā mǎn yì jí le。",
-  "arabic": "قطعة مالبس جديدة وجمانية، طبعا أجعبته جدا",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "bù yòng huā qián， hái yǒu xīn yī fu chuān， tā mǎn yì jí le。",
+  "arabic": "لا ينفق مالًا، ويرتدي ملابس جديدة أيضًا، إنه راضٍ للغاية.",
+  "type": "sentence"
  },
  {
   "id": 242,
   "lesson": 15,
   "keyword_id": 246,
   "hanzi": "不用花钱，还有新衣服穿，他满意极了。",
-  "pinyin": "bù yòng huā qián， huán yǒu xīn yī fu chuān， tā mǎn yì jí le。",
-  "arabic": "قطعة مالبس جديدة وجمانية، طبعا أجعبته جدا",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "bù yòng huā qián， hái yǒu xīn yī fu chuān， tā mǎn yì jí le。",
+  "arabic": "لا ينفق مالًا، ويرتدي ملابس جديدة أيضًا، إنه راضٍ للغاية.",
+  "type": "sentence"
  },
  {
   "id": 243,
@@ -2425,9 +2183,8 @@
   "keyword_id": 247,
   "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
   "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。 zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。 zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。 chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。 nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？ lái zhè li de pí jiǔ jié kàn kàn ba。",
-  "arabic": "هل تريد أن تعرف ثقافات البرية في خمتلف أحناء العالم؟ هيا تعال برسعة إلى همرجان ا.مخلور هنا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا. يُقام مهرجان البيرة في هذا المكان مرة كل صيف. في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم. وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع. هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟ تعال وشاهد مهرجان البيرة هنا.",
+  "type": "sentence"
  },
  {
   "id": 244,
@@ -2435,9 +2192,8 @@
   "keyword_id": 248,
   "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
   "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。 zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。 zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。 chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。 nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？ lái zhè li de pí jiǔ jié kàn kàn ba。",
-  "arabic": "هل تريد أن تعرف ثقافات البرية في خمتلف أحناء العالم؟ هيا تعال برسعة إلى همرجان ا.مخلور هنا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا. يُقام مهرجان البيرة في هذا المكان مرة كل صيف. في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم. وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع. هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟ تعال وشاهد مهرجان البيرة هنا.",
+  "type": "sentence"
  },
  {
   "id": 245,
@@ -2445,9 +2201,8 @@
   "keyword_id": 249,
   "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
   "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。 zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。 zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。 chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。 nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？ lái zhè li de pí jiǔ jié kàn kàn ba。",
-  "arabic": "هل تريد أن تعرف ثقافات البرية في خمتلف أحناء العالم؟ هيا تعال برسعة إلى همرجان ا.مخلور هنا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا. يُقام مهرجان البيرة في هذا المكان مرة كل صيف. في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم. وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع. هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟ تعال وشاهد مهرجان البيرة هنا.",
+  "type": "sentence"
  },
  {
   "id": 246,
@@ -2455,9 +2210,8 @@
   "keyword_id": 250,
   "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
   "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。 zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。 zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。 chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。 nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？ lái zhè li de pí jiǔ jié kàn kàn ba。",
-  "arabic": "هل تريد أن تعرف ثقافات البرية في خمتلف أحناء العالم؟ هيا تعال برسعة إلى همرجان ا.مخلور هنا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا. يُقام مهرجان البيرة في هذا المكان مرة كل صيف. في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم. وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع. هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟ تعال وشاهد مهرجان البيرة هنا.",
+  "type": "sentence"
  },
  {
   "id": 247,
@@ -2465,9 +2219,8 @@
   "keyword_id": 251,
   "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
   "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。 zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。 zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。 chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。 nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？ lái zhè li de pí jiǔ jié kàn kàn ba。",
-  "arabic": "هل تريد أن تعرف ثقافات البرية في خمتلف أحناء العالم؟ هيا تعال برسعة إلى همرجان ا.مخلور هنا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا. يُقام مهرجان البيرة في هذا المكان مرة كل صيف. في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم. وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع. هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟ تعال وشاهد مهرجان البيرة هنا.",
+  "type": "sentence"
  },
  {
   "id": 248,
@@ -2475,29 +2228,26 @@
   "keyword_id": 252,
   "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
   "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。 zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。 zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。 chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。 nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？ lái zhè li de pí jiǔ jié kàn kàn ba。",
-  "arabic": "هل تريد أن تعرف ثقافات البرية في خمتلف أحناء العالم؟ هيا تعال برسعة إلى همرجان ا.مخلور هنا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا. يُقام مهرجان البيرة في هذا المكان مرة كل صيف. في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم. وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع. هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟ تعال وشاهد مهرجان البيرة هنا.",
+  "type": "sentence"
  },
  {
   "id": 249,
   "lesson": 16,
   "keyword_id": 253,
   "hanzi": "我不喜欢一直住在同一个城市，想去其他城市看一看。",
-  "pinyin": "wǒ bù xǐ huan yī zhí zhù zài tóng yī gè chéng shì， xiǎng qù qí tā chéng shì kàn yī kàn。",
-  "arabic": "تشو مينغ، كنت مثل عندما كنت",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "wǒ bù xǐ huan yìzhí zhù zài tóng yī gè chéng shì， xiǎng qù qí tā chéng shì kàn yī kàn。",
+  "arabic": "لا أحب العيش دائمًا في المدينة نفسها، وأريد الذهاب لرؤية مدن أخرى.",
+  "type": "sentence"
  },
  {
   "id": 250,
   "lesson": 16,
   "keyword_id": 254,
   "hanzi": "如果不舒服，就去医院检查一下吧。",
-  "pinyin": "rú guǒ bù shū fu， jiù qù yī yuàn jiǎn chá yī xià ba。",
-  "arabic": "فاِّذْهَبْ للمستشفى واِّكْشِّفْ علهيا .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "rú guǒ bù shū fu， jiù qù yī yuàn jiǎn chá yíxià ba。",
+  "arabic": "إذا كنت تشعر بتوعك، اذهب إلى المستشفى لإجراء فحص.",
+  "type": "sentence"
  },
  {
   "id": 251,
@@ -2505,9 +2255,8 @@
   "keyword_id": 255,
   "hanzi": "我认为现在您有时间也不会出去玩儿。",
   "pinyin": "wǒ rèn wéi xiàn zài nín yǒu shí jiān yě bù huì chū qù wánr。",
-  "arabic": "أعتقد أن حضتك لن تذهب لِّلتَّزنَ هِّ حتى ولو صار دليك وقت .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أعتقد أنك حتى لو كان لديك وقت الآن فلن تخرج للعب.",
+  "type": "sentence"
  },
  {
   "id": 252,
@@ -2515,9 +2264,8 @@
   "keyword_id": 256,
   "hanzi": "谢谢你们来看我女儿。你送的小皮鞋和小帽子真漂亮！",
   "pinyin": "xiè xie nǐ men lái kàn wǒ nǚ ér。 nǐ sòng de xiǎo pí xié hé xiǎo mào zi zhēn piào liang！",
-  "arabic": "عفواً. بنتك بيضاء ومسينة، ا هنا مبوبة حقاً! كم طولها ال ن؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شكرًا لكم على المجيء لزيارة ابنتي. الحذاء الجلدي الصغير والقبعة الصغيرة اللذان أهديتماهما جميلان حقًا!",
+  "type": "sentence"
  },
  {
   "id": 253,
@@ -2525,9 +2273,8 @@
   "keyword_id": 257,
   "hanzi": "谢谢你们来看我女儿。你送的小皮鞋和小帽子真漂亮！",
   "pinyin": "xiè xie nǐ men lái kàn wǒ nǚ ér。 nǐ sòng de xiǎo pí xié hé xiǎo mào zi zhēn piào liang！",
-  "arabic": "عفواً. بنتك بيضاء ومسينة، ا هنا مبوبة حقاً! كم طولها ال ن؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شكرًا لكم على المجيء لزيارة ابنتي. الحذاء الجلدي الصغير والقبعة الصغيرة اللذان أهديتماهما جميلان حقًا!",
+  "type": "sentence"
  },
  {
   "id": 254,
@@ -2535,9 +2282,8 @@
   "keyword_id": 258,
   "hanzi": "你看她鼻子小小的，头发黑黑的；长得像谁？",
   "pinyin": "nǐ kàn tā bí zi xiǎo xiǎo de， tóu fa hēi hēi de； zhǎng de xiàng shéi？",
-  "arabic": "أنظري، أنفها صغير وشعرها أسود، من تش به؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "انظر، أنفها صغير وشعرها أسود جدًا؛ من تشبه؟",
+  "type": "sentence"
  },
  {
   "id": 255,
@@ -2545,9 +2291,8 @@
   "keyword_id": 259,
   "hanzi": "别客气，你女儿长得白白的、胖胖的，真可爱！现在多高了？",
   "pinyin": "bié kè qì， nǐ nǚ ér zhǎng de bái bái de、 pàng pàng de， zhēn kě ài！ xiàn zài duō gāo le？",
-  "arabic": "زميةل معل، مرت تقريباً. ويبلغ وزهنا25",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا داعي للشكر، ابنتك بشرتها بيضاء وهي ممتلئة، لطيفة حقًا! كم طولها الآن؟",
+  "type": "sentence"
  },
  {
   "id": 256,
@@ -2555,9 +2300,8 @@
   "keyword_id": 260,
   "hanzi": "快1 米了，25 公斤。",
   "pinyin": "kuài 1 mǐ le， 2 5 gōng jīn。",
-  "arabic": "كجم .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يقارب 1 متر، و25 كيلوغرامًا.",
+  "type": "sentence"
  },
  {
   "id": 257,
@@ -2565,9 +2309,8 @@
   "keyword_id": 261,
   "hanzi": "快1 米了，25 公斤。",
   "pinyin": "kuài 1 mǐ le， 2 5 gōng jīn。",
-  "arabic": "كجم .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يقارب 1 متر، و25 كيلوغرامًا.",
+  "type": "sentence"
  },
  {
   "id": 258,
@@ -2575,9 +2318,8 @@
   "keyword_id": 262,
   "hanzi": "你看她鼻子小小的，头发黑黑的；长得像谁？",
   "pinyin": "nǐ kàn tā bí zi xiǎo xiǎo de， tóu fa hēi hēi de； zhǎng de xiàng shéi？",
-  "arabic": "أنظري، أنفها صغير وشعرها أسود، من تش به؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "انظر، أنفها صغير وشعرها أسود جدًا؛ من تشبه؟",
+  "type": "sentence"
  },
  {
   "id": 259,
@@ -2585,9 +2327,8 @@
   "keyword_id": 263,
   "hanzi": "你看她鼻子小小的，头发黑黑的；长得像谁？",
   "pinyin": "nǐ kàn tā bí zi xiǎo xiǎo de， tóu fa hēi hēi de； zhǎng de xiàng shéi？",
-  "arabic": "أنظري، أنفها صغير وشعرها أسود، من تش به؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "انظر، أنفها صغير وشعرها أسود جدًا؛ من تشبه؟",
+  "type": "sentence"
  },
  {
   "id": 260,
@@ -2595,9 +2336,8 @@
   "keyword_id": 264,
   "hanzi": "检查好几次了，但是没什么用。",
   "pinyin": "jiǎn chá hǎo jǐ cì le， dàn shì méi shén me yòng。",
-  "arabic": "كشفت عدة مرات، وكلن بال فائدة .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "فحصت الأمر عدة مرات، لكن دون فائدة.",
+  "type": "sentence"
  },
  {
   "id": 261,
@@ -2605,9 +2345,8 @@
   "keyword_id": 265,
   "hanzi": "每次医生都告诉我，回家好好儿刷牙。",
   "pinyin": "měi cì yī shēng dōu gào su wǒ， huí jiā hǎo hǎo r shuā yá。",
-  "arabic": "كل مرة يقول يل: عندما ترجع للبيت اِّغْسِّلْ أس نانك جيدا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "في كل مرة يقول لي الطبيب أن أفرش أسناني جيدًا في البيت.",
+  "type": "sentence"
  },
  {
   "id": 262,
@@ -2615,9 +2354,8 @@
   "keyword_id": 266,
   "hanzi": "很多人都觉得现在人和人的关系冷冷的，这可能是因为工作太忙，忙得没时间跟别人见面，累得不愿意和别人多说话。其实，我们应该多对别人笑笑，说话时如果能多用一些“您好”“谢谢”这样的词语，和别人的关系就会变得更好。",
   "pinyin": "hěn duō rén dōu jué de xiàn zài rén hé rén de guān xì lěng lěng de， zhè kě néng shì yīn wèi gōng zuò tài máng， máng de méi shí jiān gēn bié rén jiàn miàn， lèi de bù yuàn yì hé bié rén duō shuō huà。 qí shí， wǒ men yīng gāi duō duì bié rén xiào xiào， shuō huà shí rú guǒ néng duō yòng yī xiē “ nín hǎo ” “ xiè xie ” zhè yàng de cí yǔ， hé bié rén de guān xì jiù huì biàn de gèng hǎo。",
-  "arabic": ".ْبضتك \"، \" شكرا \" ، وهكذا ستتحسن عالقتنا ابلخرين",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كثيرون يشعرون أن العلاقات بين الناس باردة الآن، وربما لأن العمل مشغول جدًا، مشغولون لدرجة لا وقت لديهم للقاء الآخرين، ومتعبون لدرجة لا يريدون التحدث كثيرًا مع الآخرين. في الحقيقة، يجب أن نبتسم للآخرين أكثر، وإذا استخدمنا عند التحدث كلمات مثل «مرحبًا» و«شكرًا» أكثر، ستصبح علاقتنا بالآخرين أفضل.",
+  "type": "sentence"
  },
  {
   "id": 263,
@@ -2625,9 +2363,8 @@
   "keyword_id": 267,
   "hanzi": "很多人都觉得现在人和人的关系冷冷的，这可能是因为工作太忙，忙得没时间跟别人见面，累得不愿意和别人多说话。其实，我们应该多对别人笑笑，说话时如果能多用一些“您好”“谢谢”这样的词语，和别人的关系就会变得更好。",
   "pinyin": "hěn duō rén dōu jué de xiàn zài rén hé rén de guān xì lěng lěng de， zhè kě néng shì yīn wèi gōng zuò tài máng， máng de méi shí jiān gēn bié rén jiàn miàn， lèi de bù yuàn yì hé bié rén duō shuō huà。 qí shí， wǒ men yīng gāi duō duì bié rén xiào xiào， shuō huà shí rú guǒ néng duō yòng yī xiē “ nín hǎo ” “ xiè xie ” zhè yàng de cí yǔ， hé bié rén de guān xì jiù huì biàn de gèng hǎo。",
-  "arabic": ".ْبضتك \"، \" شكرا \" ، وهكذا ستتحسن عالقتنا ابلخرين",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كثيرون يشعرون أن العلاقات بين الناس باردة الآن، وربما لأن العمل مشغول جدًا، مشغولون لدرجة لا وقت لديهم للقاء الآخرين، ومتعبون لدرجة لا يريدون التحدث كثيرًا مع الآخرين. في الحقيقة، يجب أن نبتسم للآخرين أكثر، وإذا استخدمنا عند التحدث كلمات مثل «مرحبًا» و«شكرًا» أكثر، ستصبح علاقتنا بالآخرين أفضل.",
+  "type": "sentence"
  },
  {
   "id": 264,
@@ -2635,9 +2372,8 @@
   "keyword_id": 268,
   "hanzi": "很多人都觉得现在人和人的关系冷冷的，这可能是因为工作太忙，忙得没时间跟别人见面，累得不愿意和别人多说话。其实，我们应该多对别人笑笑，说话时如果能多用一些“您好”“谢谢”这样的词语，和别人的关系就会变得更好。",
   "pinyin": "hěn duō rén dōu jué de xiàn zài rén hé rén de guān xì lěng lěng de， zhè kě néng shì yīn wèi gōng zuò tài máng， máng de méi shí jiān gēn bié rén jiàn miàn， lèi de bù yuàn yì hé bié rén duō shuō huà。 qí shí， wǒ men yīng gāi duō duì bié rén xiào xiào， shuō huà shí rú guǒ néng duō yòng yī xiē “ nín hǎo ” “ xiè xie ” zhè yàng de cí yǔ， hé bié rén de guān xì jiù huì biàn de gèng hǎo。",
-  "arabic": ".ْبضتك \"، \" شكرا \" ، وهكذا ستتحسن عالقتنا ابلخرين",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كثيرون يشعرون أن العلاقات بين الناس باردة الآن، وربما لأن العمل مشغول جدًا، مشغولون لدرجة لا وقت لديهم للقاء الآخرين، ومتعبون لدرجة لا يريدون التحدث كثيرًا مع الآخرين. في الحقيقة، يجب أن نبتسم للآخرين أكثر، وإذا استخدمنا عند التحدث كلمات مثل «مرحبًا» و«شكرًا» أكثر، ستصبح علاقتنا بالآخرين أفضل.",
+  "type": "sentence"
  },
  {
   "id": 265,
@@ -2645,29 +2381,26 @@
   "keyword_id": 270,
   "hanzi": "你一共想请几天假？",
   "pinyin": "nǐ yī gòng xiǎng qǐng jǐ tiān jià？",
-  "arabic": "،شياو يل3",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كم يوم إجازة تريد في المجموع؟",
+  "type": "sentence"
  },
  {
   "id": 266,
   "lesson": 17,
   "keyword_id": 271,
   "hanzi": "我们过去是邻居，后来是大学同学，关系一直很不错。",
-  "pinyin": "wǒ men guò qù shì lín jū， hòu lái shì dà xué tóng xué， guān xì yī zhí hěn bù cuò。",
-  "arabic": "كنا جريان، وبعد ذكل زمالء جامعة، لطالما اكنت عالقتنا جيدة .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "wǒ men guò qù shì lín jū， hòu lái shì dà xué tóng xué， guān xì yìzhí hěn bù cuò。",
+  "arabic": "كنا جيرانًا في الماضي، ثم أصبحنا زملاء في الجامعة، وعلاقتنا جيدة دائمًا.",
+  "type": "sentence"
  },
  {
   "id": 267,
   "lesson": 17,
   "keyword_id": 272,
   "hanzi": "我们过去是邻居，后来是大学同学，关系一直很不错。",
-  "pinyin": "wǒ men guò qù shì lín jū， hòu lái shì dà xué tóng xué， guān xì yī zhí hěn bù cuò。",
-  "arabic": "كنا جريان، وبعد ذكل زمالء جامعة، لطالما اكنت عالقتنا جيدة .",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "wǒ men guò qù shì lín jū， hòu lái shì dà xué tóng xué， guān xì yìzhí hěn bù cuò。",
+  "arabic": "كنا جيرانًا في الماضي، ثم أصبحنا زملاء في الجامعة، وعلاقتنا جيدة دائمًا.",
+  "type": "sentence"
  },
  {
   "id": 268,
@@ -2675,9 +2408,8 @@
   "keyword_id": 273,
   "hanzi": "他有很多爱好，唱歌、画画儿、踢足球，什么都会。",
   "pinyin": "tā yǒu hěn duō ài hào， chàng gē、 huà huà r、 tī zú qiú， shén me dōu huì。",
-  "arabic": "دليه هواايت كثرية، ُيخ ِّب الغناء والرمس ولعب كرة القدم، فيعل كل يشء .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لديه هوايات كثيرة: الغناء والرسم ولعب كرة القدم، يجيد كل شيء.",
+  "type": "sentence"
  },
  {
   "id": 269,
@@ -2685,9 +2417,8 @@
   "keyword_id": 274,
   "hanzi": "不用去医院，谁都有办法看好你的“病”。我问你，你多久没运动了？",
   "pinyin": "bù yòng qù yī yuàn， shéi dōu yǒu bàn fǎ kàn hǎo nǐ de “ bìng ”。 wǒ wèn nǐ， nǐ duō jiǔ méi yùn dòng le？",
-  "arabic": "الرياضة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا حاجة للذهاب إلى المستشفى، فكل شخص لديه طريقة لعلاج «مرضك». أسألك: منذ متى لم تمارس الرياضة؟",
+  "type": "sentence"
  },
  {
   "id": 270,
@@ -2695,9 +2426,8 @@
   "keyword_id": 275,
   "hanzi": "谁都知道运动对身体好。但是你吃饱了就睡。",
   "pinyin": "shéi dōu zhī dào yùn dòng duì shēn tǐ hǎo。 dàn shì nǐ chī bǎo le jiù shuì。",
-  "arabic": "تشو مينغ، مجيعنا يعرف أن الرياضة مفيدة للصحة. تأأكلني وتش بعني مث تنامني مبارشة.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الجميع يعلم أن الرياضة مفيدة للصحة. لكنك تنام فور أن تشبع.",
+  "type": "sentence"
  },
  {
   "id": 271,
@@ -2705,9 +2435,8 @@
   "keyword_id": 276,
   "hanzi": "为了健康，我真应该多锻炼锻炼了。从明天起，我决定每天去长跑。",
   "pinyin": "wèi le jiàn kāng， wǒ zhēn yīng gāi duō duàn liàn duàn liàn le。 cóng míng tiān qǐ， wǒ jué dìng měi tiān qù zhǎng pǎo。",
-  "arabic": ".زوجة تشو، حقا جيب أن أُكْرثَِّ من ممارسة الرياضة لأجل حصيت. ذكلل قَرَّرْتخ أن أجري ملسافات طويةل من الغد",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "من أجل الصحة، يجب حقًا أن أتمرن أكثر. من الغد، قررت أن أذهب للجري لمسافات طويلة كل يوم.",
+  "type": "sentence"
  },
  {
   "id": 272,
@@ -2715,9 +2444,8 @@
   "keyword_id": 277,
   "hanzi": "为了健康，我真应该多锻炼锻炼了。从明天起，我决定每天去长跑。",
   "pinyin": "wèi le jiàn kāng， wǒ zhēn yīng gāi duō duàn liàn duàn liàn le。 cóng míng tiān qǐ， wǒ jué dìng měi tiān qù zhǎng pǎo。",
-  "arabic": ".زوجة تشو، حقا جيب أن أُكْرثَِّ من ممارسة الرياضة لأجل حصيت. ذكلل قَرَّرْتخ أن أجري ملسافات طويةل من الغد",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "من أجل الصحة، يجب حقًا أن أتمرن أكثر. من الغد، قررت أن أذهب للجري لمسافات طويلة كل يوم.",
+  "type": "sentence"
  },
  {
   "id": 273,
@@ -2725,9 +2453,8 @@
   "keyword_id": 278,
   "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
   "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "قليةل من ممارس هتا. وتَذَكَّرْ أنه عندما تعطش بعد انهتاءك من ممارسة الرياضة ل.ً تترسع وترشب، تَمَهَّلْ قليال",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "sentence"
  },
  {
   "id": 274,
@@ -2735,9 +2462,8 @@
   "keyword_id": 279,
   "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
   "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "قليةل من ممارس هتا. وتَذَكَّرْ أنه عندما تعطش بعد انهتاءك من ممارسة الرياضة ل.ً تترسع وترشب، تَمَهَّلْ قليال",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "sentence"
  },
  {
   "id": 275,
@@ -2745,9 +2471,8 @@
   "keyword_id": 280,
   "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
   "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "قليةل من ممارس هتا. وتَذَكَّرْ أنه عندما تعطش بعد انهتاءك من ممارسة الرياضة ل.ً تترسع وترشب، تَمَهَّلْ قليال",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "sentence"
  },
  {
   "id": 276,
@@ -2755,9 +2480,8 @@
   "keyword_id": 281,
   "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
   "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "قليةل من ممارس هتا. وتَذَكَّرْ أنه عندما تعطش بعد انهتاءك من ممارسة الرياضة ل.ً تترسع وترشب، تَمَهَّلْ قليال",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "sentence"
  },
  {
   "id": 277,
@@ -2765,9 +2489,8 @@
   "keyword_id": 282,
   "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
   "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "قليةل من ممارس هتا. وتَذَكَّرْ أنه عندما تعطش بعد انهتاءك من ممارسة الرياضة ل.ً تترسع وترشب، تَمَهَّلْ قليال",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "sentence"
  },
  {
   "id": 278,
@@ -2775,9 +2498,8 @@
   "keyword_id": 283,
   "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
   "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "قليةل من ممارس هتا. وتَذَكَّرْ أنه عندما تعطش بعد انهتاءك من ممارسة الرياضة ل.ً تترسع وترشب، تَمَهَّلْ قليال",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "sentence"
  },
  {
   "id": 279,
@@ -2785,9 +2507,8 @@
   "keyword_id": 284,
   "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
   "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "قليةل من ممارس هتا. وتَذَكَّرْ أنه عندما تعطش بعد انهتاءك من ممارسة الرياضة ل.ً تترسع وترشب، تَمَهَّلْ قليال",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "sentence"
  },
  {
   "id": 280,
@@ -2795,9 +2516,8 @@
   "keyword_id": 285,
   "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
   "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "قليةل من ممارس هتا. وتَذَكَّرْ أنه عندما تعطش بعد انهتاءك من ممارسة الرياضة ل.ً تترسع وترشب، تَمَهَّلْ قليال",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "sentence"
  },
  {
   "id": 281,
@@ -2805,9 +2525,8 @@
   "keyword_id": 286,
   "hanzi": "老周，我打算买房子了，想向你借点儿钱。",
   "pinyin": "lǎo zhōu， wǒ dǎ suàn mǎi fáng zi le， xiǎng xiàng nǐ jiè diǎn r qián。",
-  "arabic": "صديقة، ينقصين50",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يا تشو، أخطط لشراء بيت وأريد اقتراض بعض المال منك.",
+  "type": "sentence"
  },
  {
   "id": 282,
@@ -2815,9 +2534,8 @@
   "keyword_id": 287,
   "hanzi": "还差5 万块钱。",
   "pinyin": "huán chà 5 wàn kuài qián。",
-  "arabic": "،ًتشو مينغ، حس نا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما زال ينقص 50000 يوان.",
+  "type": "sentence"
  },
  {
   "id": 283,
@@ -2825,9 +2543,8 @@
   "keyword_id": 288,
   "hanzi": "只要你给我买，我就能照顾好它。",
   "pinyin": "zhī yào nǐ gěi wǒ mǎi， wǒ jiù néng zhào gù hǎo tā。",
-  "arabic": "س أرعاه طالما اشرتيتهِّ يل",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما دمت تشتريه لي، أستطيع الاعتناء به جيدًا.",
+  "type": "sentence"
  },
  {
   "id": 284,
@@ -2835,9 +2552,8 @@
   "keyword_id": 289,
   "hanzi": "妈妈，你看那只狗多可爱，眼睛大大的，嘴小小的，我们买回去吧。",
   "pinyin": "mā ma， nǐ kàn nà zhī gǒu duō kě ài， yǎn jing dà dà de， zuǐ xiǎo xiǎo de， wǒ men mǎi huí qù ba。",
-  "arabic": "انظري إلى ذكل الكلب، كم هو مبوب! عيناه كبرياتن ومفه صغير، لنشرتيه ون أخذه معنا إلى البيت .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أمي، انظري كم هذا الكلب لطيف، عيناه كبيرتان وفمه صغير، لنشتره ونأخذه إلى البيت.",
+  "type": "sentence"
  },
  {
   "id": 285,
@@ -2845,9 +2561,8 @@
   "keyword_id": 290,
   "hanzi": "动物和小孩儿一样，都需要人照顾。买回家去，谁照顾它啊？",
   "pinyin": "dòng wù hé xiǎo hái r yī yàng， dōu xū yào rén zhào gù。 mǎi huí jiā qù， shéi zhào gù tā a？",
-  "arabic": "االيواانت مثل الأطفال ُتتاج إلى الرعاية. من يرعاه ا ذا اشرتيناه ورجعنا به إلى البيت؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "الحيوانات مثل الأطفال، كلها تحتاج إلى من يعتني بها. إذا اشتريناها وأحضرناها إلى البيت، فمن سيعتني بها؟",
+  "type": "sentence"
  },
  {
   "id": 286,
@@ -2855,9 +2570,8 @@
   "keyword_id": 291,
   "hanzi": "这段时间你自己的衣服都没洗，你能照顾好它吗？",
   "pinyin": "zhè duàn shí jiān nǐ zì jǐ de yī fu dōu méi xǐ， nǐ néng zhào gù hǎo tā ma？",
-  "arabic": "كفي ترعاه وأنت لم تغسل مالبسك خالل هذه الفرتة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "في هذه الفترة لم تغسل حتى ملابسك، فهل تستطيع الاعتناء به جيدًا؟",
+  "type": "sentence"
  },
  {
   "id": 287,
@@ -2865,9 +2579,8 @@
   "keyword_id": 293,
   "hanzi": "贵公司不但很有名，而且工作环境好。",
   "pinyin": "guì gōng sī bù dàn hěn yǒu míng， ér qiě gōng zuò huán jìng hǎo。",
-  "arabic": "المديرة، هذه الوظيفة متعبة وتتطلب الذهاب دائمًا ملقاطعات أخرى. هل توافق أرستك؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "شركتكم ليست مشهورة جدًا فحسب، بل بيئة العمل فيها جيدة أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 288,
@@ -2875,9 +2588,8 @@
   "keyword_id": 294,
   "hanzi": "只要我愿意，我相信他们就会同意的。",
   "pinyin": "zhī yào wǒ yuàn yì， wǒ xiāng xìn tā men jiù huì tóng yì de。",
-  "arabic": "هبذه الوظيفة أثق ب أهنم س يوافقون ويتفهمون .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما دمت راغبًا، أعتقد أنهم سيوافقون.",
+  "type": "sentence"
  },
  {
   "id": 289,
@@ -2885,19 +2597,17 @@
   "keyword_id": 295,
   "hanzi": "只要我愿意，我相信他们就会同意的。",
   "pinyin": "zhī yào wǒ yuàn yì， wǒ xiāng xìn tā men jiù huì tóng yì de。",
-  "arabic": "هبذه الوظيفة أثق ب أهنم س يوافقون ويتفهمون .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ما دمت راغبًا، أعتقد أنهم سيوافقون.",
+  "type": "sentence"
  },
  {
   "id": 290,
   "lesson": 18,
   "keyword_id": 296,
   "hanzi": "好，那你明天来上班吧。关于这个工作，还有什么问题吗？",
-  "pinyin": "hǎo， nà nǐ míng tiān lái shàng bān ba。 guān yú zhè gè gōng zuò， huán yǒu shén me wèn tí ma？",
-  "arabic": "المديرة، حس ناً، لت أتِّ للعمل من الغد. هل دليكَ أي تساؤلت بشأن هذه الوظيفة؟",
-  "type": "sentence",
-  "source": "core"
+  "pinyin": "hǎo， nà nǐ míng tiān lái shàng bān ba。 guān yú zhè gè gōng zuò， hái yǒu shén me wèn tí ma？",
+  "arabic": "حسنًا، تعال إلى العمل غدًا إذًا. هل لديك أي أسئلة أخرى عن هذا العمل؟",
+  "type": "sentence"
  },
  {
   "id": 291,
@@ -2905,9 +2615,8 @@
   "keyword_id": 297,
   "hanzi": "没有了，谢谢您给我这个机会，我会努力的。",
   "pinyin": "méi yǒu le， xiè xie nín gěi wǒ zhè gè jī huì， wǒ huì nǔ lì de。",
-  "arabic": ".طالب، ل، شكراً لكم على ا عطايئ هذه الفرصة، س أجهتد في العمل",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا شيء آخر، شكرًا لمنحي هذه الفرصة، سأبذل قصارى جهدي.",
+  "type": "sentence"
  },
  {
   "id": 292,
@@ -2915,9 +2624,8 @@
   "keyword_id": 298,
   "hanzi": "不同的国家有不同的文化，每种文化都有自己的特点。到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点儿奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
   "pinyin": "bù tóng de guó jiā yǒu bù tóng de wén huà， měi zhǒng wén huà dōu yǒu zì jǐ de tè diǎn。 dào le yī gè xīn huán jìng， nǐ huì jué de shén me dōu hěn xīn xiān， ér qiě huán huì jué de yǒu diǎn r qí guài： yǒu xiē guó jiā de rén míng xiě zài xìng qián miàn， yǒu xiē guó jiā de rén míng xiě zài xìng hòu miàn， dàn shì zhī yào jīng guò yī duàn shí jiān， jiù huì màn màn de xí guàn。",
-  "arabic": "في بعض ادلول، اسم الشخص يكتب قبل اسم العائةل، وفي بعض ادلول الأخرى يكتب اسم الشخص بعد اسم العائةل، كلن بعد فرت .ة ما ستتعود تدرجييا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لكل بلد ثقافة مختلفة، ولكل ثقافة خصائصها. عندما تصل إلى بيئة جديدة، ستشعر أن كل شيء جديد، بل قد تشعر أيضًا ببعض الغرابة: ففي بعض البلدان يُكتب اسم الشخص قبل اسم العائلة، وفي بلدان أخرى يُكتب بعد اسم العائلة، لكن ما إن يمر بعض الوقت حتى تعتاد تدريجيًا.",
+  "type": "sentence"
  },
  {
   "id": 293,
@@ -2925,9 +2633,8 @@
   "keyword_id": 299,
   "hanzi": "不同的国家有不同的文化，每种文化都有自己的特点。到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点儿奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
   "pinyin": "bù tóng de guó jiā yǒu bù tóng de wén huà， měi zhǒng wén huà dōu yǒu zì jǐ de tè diǎn。 dào le yī gè xīn huán jìng， nǐ huì jué de shén me dōu hěn xīn xiān， ér qiě huán huì jué de yǒu diǎn r qí guài： yǒu xiē guó jiā de rén míng xiě zài xìng qián miàn， yǒu xiē guó jiā de rén míng xiě zài xìng hòu miàn， dàn shì zhī yào jīng guò yī duàn shí jiān， jiù huì màn màn de xí guàn。",
-  "arabic": "في بعض ادلول، اسم الشخص يكتب قبل اسم العائةل، وفي بعض ادلول الأخرى يكتب اسم الشخص بعد اسم العائةل، كلن بعد فرت .ة ما ستتعود تدرجييا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لكل بلد ثقافة مختلفة، ولكل ثقافة خصائصها. عندما تصل إلى بيئة جديدة، ستشعر أن كل شيء جديد، بل قد تشعر أيضًا ببعض الغرابة: ففي بعض البلدان يُكتب اسم الشخص قبل اسم العائلة، وفي بلدان أخرى يُكتب بعد اسم العائلة، لكن ما إن يمر بعض الوقت حتى تعتاد تدريجيًا.",
+  "type": "sentence"
  },
  {
   "id": 294,
@@ -2935,9 +2642,8 @@
   "keyword_id": 300,
   "hanzi": "不同的国家有不同的文化，每种文化都有自己的特点。到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点儿奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
   "pinyin": "bù tóng de guó jiā yǒu bù tóng de wén huà， měi zhǒng wén huà dōu yǒu zì jǐ de tè diǎn。 dào le yī gè xīn huán jìng， nǐ huì jué de shén me dōu hěn xīn xiān， ér qiě huán huì jué de yǒu diǎn r qí guài： yǒu xiē guó jiā de rén míng xiě zài xìng qián miàn， yǒu xiē guó jiā de rén míng xiě zài xìng hòu miàn， dàn shì zhī yào jīng guò yī duàn shí jiān， jiù huì màn màn de xí guàn。",
-  "arabic": "في بعض ادلول، اسم الشخص يكتب قبل اسم العائةل، وفي بعض ادلول الأخرى يكتب اسم الشخص بعد اسم العائةل، كلن بعد فرت .ة ما ستتعود تدرجييا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لكل بلد ثقافة مختلفة، ولكل ثقافة خصائصها. عندما تصل إلى بيئة جديدة، ستشعر أن كل شيء جديد، بل قد تشعر أيضًا ببعض الغرابة: ففي بعض البلدان يُكتب اسم الشخص قبل اسم العائلة، وفي بلدان أخرى يُكتب بعد اسم العائلة، لكن ما إن يمر بعض الوقت حتى تعتاد تدريجيًا.",
+  "type": "sentence"
  },
  {
   "id": 295,
@@ -2945,9 +2651,8 @@
   "keyword_id": 301,
   "hanzi": "不同的国家有不同的文化，每种文化都有自己的特点。到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点儿奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
   "pinyin": "bù tóng de guó jiā yǒu bù tóng de wén huà， měi zhǒng wén huà dōu yǒu zì jǐ de tè diǎn。 dào le yī gè xīn huán jìng， nǐ huì jué de shén me dōu hěn xīn xiān， ér qiě huán huì jué de yǒu diǎn r qí guài： yǒu xiē guó jiā de rén míng xiě zài xìng qián miàn， yǒu xiē guó jiā de rén míng xiě zài xìng hòu miàn， dàn shì zhī yào jīng guò yī duàn shí jiān， jiù huì màn màn de xí guàn。",
-  "arabic": "في بعض ادلول، اسم الشخص يكتب قبل اسم العائةل، وفي بعض ادلول الأخرى يكتب اسم الشخص بعد اسم العائةل، كلن بعد فرت .ة ما ستتعود تدرجييا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لكل بلد ثقافة مختلفة، ولكل ثقافة خصائصها. عندما تصل إلى بيئة جديدة، ستشعر أن كل شيء جديد، بل قد تشعر أيضًا ببعض الغرابة: ففي بعض البلدان يُكتب اسم الشخص قبل اسم العائلة، وفي بلدان أخرى يُكتب بعد اسم العائلة، لكن ما إن يمر بعض الوقت حتى تعتاد تدريجيًا.",
+  "type": "sentence"
  },
  {
   "id": 296,
@@ -2955,9 +2660,8 @@
   "keyword_id": 302,
   "hanzi": "做这个工作有点儿累，需要经常去外地。你家人同意吗？",
   "pinyin": "zuò zhè gè gōng zuò yǒu diǎn r lèi， xū yào jīng cháng qù wài de。 nǐ jiā rén tóng yì ma？",
-  "arabic": "طالب، طالما قبلتخ",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هذا العمل متعب قليلًا ويتطلب السفر كثيرًا إلى أماكن أخرى. هل توافق عائلتك؟",
+  "type": "sentence"
  },
  {
   "id": 297,
@@ -2965,9 +2669,8 @@
   "keyword_id": 303,
   "hanzi": "女儿最近喜欢把头发放在耳朵后面，你知道为什么吗？",
   "pinyin": "nǚ ér zuì jìn xǐ huan bǎ tóu fa fàng zài ěr duo hòu miàn， nǐ zhī dào wèi shén me ma？",
-  "arabic": "هكذا يبدو وهجها أمجل قليال .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ابنتي تحب مؤخرًا وضع شعرها خلف أذنيها، هل تعرف لماذا؟",
+  "type": "sentence"
  },
  {
   "id": 298,
@@ -2975,9 +2678,8 @@
   "keyword_id": 304,
   "hanzi": "这样可以使她的脸看上去漂亮一些。",
   "pinyin": "zhè yàng kě yǐ shǐ tā de liǎn kàn shàng qù piào liang yī xiē。",
-  "arabic": "الأب، أشعر أهنا مخؤخَّرًا لم تعد كام اكنت في",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "بهذا يمكن أن يبدو وجهها أجمل قليلًا.",
+  "type": "sentence"
  },
  {
   "id": 299,
@@ -2985,9 +2687,8 @@
   "keyword_id": 305,
   "hanzi": "女儿变化不小，她小时候喜欢短头发，像男孩子一样。",
   "pinyin": "nǚ ér biàn huà bù xiǎo， tā xiǎo shí hou xǐ huan duǎn tóu fa， xiàng nán hái zi yī yàng。",
-  "arabic": "نعم، تَغَريََّتْ بنتنا كثرياً، عندما اكنت صغيرة اكنت ُتخ ِّب شعرها قصرياً مثل الأولد .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "تغيّرت ابنتي كثيرًا؛ عندما كانت صغيرة كانت تحب الشعر القصير، مثل الأولاد.",
+  "type": "sentence"
  },
  {
   "id": 300,
@@ -2995,9 +2696,8 @@
   "keyword_id": 306,
   "hanzi": "上次我们参加骑马比赛的照片，我选了几张洗出来了。",
   "pinyin": "shàng cì wǒ men cān jiā qí mǎ bǐ sài de zhào piàn， wǒ xuǎn le jǐ zhāng xǐ chū lái le。",
-  "arabic": "زميل معل، أعطهيا يل برسعة لأرها، من ذكل الس يد الذي يس بق في المقدمة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اخترت بضع صور من صور مشاركتنا الأخيرة في مسابقة ركوب الخيل وطبعتها.",
+  "type": "sentence"
  },
  {
   "id": 301,
@@ -3005,9 +2705,8 @@
   "keyword_id": 307,
   "hanzi": "上次我们参加骑马比赛的照片，我选了几张洗出来了。",
   "pinyin": "shàng cì wǒ men cān jiā qí mǎ bǐ sài de zhào piàn， wǒ xuǎn le jǐ zhāng xǐ chū lái le。",
-  "arabic": "زميل معل، أعطهيا يل برسعة لأرها، من ذكل الس يد الذي يس بق في المقدمة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "اخترت بضع صور من صور مشاركتنا الأخيرة في مسابقة ركوب الخيل وطبعتها.",
+  "type": "sentence"
  },
  {
   "id": 302,
@@ -3015,9 +2714,8 @@
   "keyword_id": 308,
   "hanzi": "快给我看看。骑得最快的这位是谁？",
   "pinyin": "kuài gěi wǒ kàn kàn。 qí de zuì kuài de zhè wèi shì shéi？",
-  "arabic": "أمل تتعرف عليه؟ إنه شياو قانغ .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أرني بسرعة. من هذا الذي يركب أسرع من الجميع؟",
+  "type": "sentence"
  },
  {
   "id": 303,
@@ -3025,9 +2723,8 @@
   "keyword_id": 309,
   "hanzi": "他今天穿蓝西服，看上去像40 多岁，还是穿运动服让他更年轻。",
   "pinyin": "tā jīn tiān chuān lán xī fu， kàn shàng qù xiàng 4 0 duō suì， hái shì chuān yùn dòng fu ràng tā gèng nián qīng。",
-  "arabic": ".ًجيعهل يبدو أكثر ش بااب",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "يرتدي اليوم بدلة زرقاء ويبدو في الأربعينيات من عمره، وارتداء الملابس الرياضية يجعله يبدو أصغر سنًا.",
+  "type": "sentence"
  },
  {
   "id": 304,
@@ -3035,9 +2732,8 @@
   "keyword_id": 310,
   "hanzi": "他去年秋天出生的，刚过完一岁生日。",
   "pinyin": "tā qù nián qiū tiān chū shēng de， gāng guò wán yī suì shēng rì。",
-  "arabic": "ًصديقة، وخدلَِّتْ في اخلرفي المايض، اكن عيد ميالد عاهما الأول قريبا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "وُلد في خريف العام الماضي، واحتفل للتو بعيد ميلاده الأول.",
+  "type": "sentence"
  },
  {
   "id": 305,
@@ -3045,9 +2741,8 @@
   "keyword_id": 311,
   "hanzi": "他去年秋天出生的，刚过完一岁生日。",
   "pinyin": "tā qù nián qiū tiān chū shēng de， gāng guò wán yī suì shēng rì。",
-  "arabic": "ًصديقة، وخدلَِّتْ في اخلرفي المايض، اكن عيد ميالد عاهما الأول قريبا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "وُلد في خريف العام الماضي، واحتفل للتو بعيد ميلاده الأول.",
+  "type": "sentence"
  },
  {
   "id": 306,
@@ -3055,9 +2750,8 @@
   "keyword_id": 312,
   "hanzi": "他去年秋天出生的，刚过完一岁生日。",
   "pinyin": "tā qù nián qiū tiān chū shēng de， gāng guò wán yī suì shēng rì。",
-  "arabic": "ًصديقة، وخدلَِّتْ في اخلرفي المايض، اكن عيد ميالد عاهما الأول قريبا .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "وُلد في خريف العام الماضي، واحتفل للتو بعيد ميلاده الأول.",
+  "type": "sentence"
  },
  {
   "id": 307,
@@ -3065,9 +2759,8 @@
   "keyword_id": 313,
   "hanzi": "她就喜欢听她爸爸学鸟叫。哭的时候，只要她爸爸学小鸟，她马上就安静下来了。",
   "pinyin": "tā jiù xǐ huan tīng tā bà ba xué niǎo jiào。 kū de shí hou， zhī yào tā bà ba xué xiǎo niǎo， tā mǎ shàng jiù ān jìng xià lái le。",
-  "arabic": "صديقة، ُتخ ِّب سامع وادلها وهو يخقَدلِّخ صوت الطيور. عندما تبيك هتدأ فوراً عندما تسمع صوته يخقَدلِّخ صوت الطيور .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هي تحب سماع والدها يقلد صوت الطيور. وعندما تبكي، ما إن يقلد والدها صوت طائر صغير حتى تهدأ فورًا.",
+  "type": "sentence"
  },
  {
   "id": 308,
@@ -3075,9 +2768,8 @@
   "keyword_id": 314,
   "hanzi": "她就喜欢听她爸爸学鸟叫。哭的时候，只要她爸爸学小鸟，她马上就安静下来了。",
   "pinyin": "tā jiù xǐ huan tīng tā bà ba xué niǎo jiào。 kū de shí hou， zhī yào tā bà ba xué xiǎo niǎo， tā mǎ shàng jiù ān jìng xià lái le。",
-  "arabic": "صديقة، ُتخ ِّب سامع وادلها وهو يخقَدلِّخ صوت الطيور. عندما تبيك هتدأ فوراً عندما تسمع صوته يخقَدلِّخ صوت الطيور .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هي تحب سماع والدها يقلد صوت الطيور. وعندما تبكي، ما إن يقلد والدها صوت طائر صغير حتى تهدأ فورًا.",
+  "type": "sentence"
  },
  {
   "id": 309,
@@ -3085,9 +2777,8 @@
   "keyword_id": 315,
   "hanzi": "这次旅游，我去了不少地方，每个地方都让我非常难忘。我先去了黄河，黄河是中国有名的大河。我坐在船上，一边看一边照相。一路上经过了很多地方，每个地方都不一样。我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
   "pinyin": "zhè cì lǚ yóu， wǒ qù le bù shǎo dì fang， měi gè dì fang dōu ràng wǒ fēi cháng nán wàng。 wǒ xiān qù le huáng hé， huáng hé shì zhōng guó yǒu míng de dà hé。 wǒ zuò zài chuán shàng， yī biān kàn yī biān zhào xiāng。 yī lù shàng jīng guò le hěn duō dì fang， měi gè dì fang dōu bù yī yàng。 wǒ xiǎng kuài diǎn r bǎ zhào piàn fā gěi dà jiā， jiào péng you men yě gāo xìng gāo xìng。",
-  "arabic": ".أصدقايئ",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "في هذه الرحلة ذهبت إلى أماكن كثيرة، وكل مكان ترك لديّ ذكرى لا تُنسى. ذهبت أولًا إلى النهر الأصفر، وهو نهر كبير مشهور في الصين. جلست في القارب، أشاهد المناظر وألتقط الصور في الوقت نفسه. مررت في الطريق بأماكن كثيرة، وكان كل مكان مختلفًا. أريد أن أرسل الصور إلى الجميع بسرعة، لأجعل الأصدقاء سعداء أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 310,
@@ -3095,9 +2786,8 @@
   "keyword_id": 316,
   "hanzi": "这次旅游，我去了不少地方，每个地方都让我非常难忘。我先去了黄河，黄河是中国有名的大河。我坐在船上，一边看一边照相。一路上经过了很多地方，每个地方都不一样。我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
   "pinyin": "zhè cì lǚ yóu， wǒ qù le bù shǎo dì fang， měi gè dì fang dōu ràng wǒ fēi cháng nán wàng。 wǒ xiān qù le huáng hé， huáng hé shì zhōng guó yǒu míng de dà hé。 wǒ zuò zài chuán shàng， yī biān kàn yī biān zhào xiāng。 yī lù shàng jīng guò le hěn duō dì fang， měi gè dì fang dōu bù yī yàng。 wǒ xiǎng kuài diǎn r bǎ zhào piàn fā gěi dà jiā， jiào péng you men yě gāo xìng gāo xìng。",
-  "arabic": ".أصدقايئ",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "في هذه الرحلة ذهبت إلى أماكن كثيرة، وكل مكان ترك لديّ ذكرى لا تُنسى. ذهبت أولًا إلى النهر الأصفر، وهو نهر كبير مشهور في الصين. جلست في القارب، أشاهد المناظر وألتقط الصور في الوقت نفسه. مررت في الطريق بأماكن كثيرة، وكان كل مكان مختلفًا. أريد أن أرسل الصور إلى الجميع بسرعة، لأجعل الأصدقاء سعداء أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 311,
@@ -3105,9 +2795,8 @@
   "keyword_id": 317,
   "hanzi": "这次旅游，我去了不少地方，每个地方都让我非常难忘。我先去了黄河，黄河是中国有名的大河。我坐在船上，一边看一边照相。一路上经过了很多地方，每个地方都不一样。我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
   "pinyin": "zhè cì lǚ yóu， wǒ qù le bù shǎo dì fang， měi gè dì fang dōu ràng wǒ fēi cháng nán wàng。 wǒ xiān qù le huáng hé， huáng hé shì zhōng guó yǒu míng de dà hé。 wǒ zuò zài chuán shàng， yī biān kàn yī biān zhào xiāng。 yī lù shàng jīng guò le hěn duō dì fang， měi gè dì fang dōu bù yī yàng。 wǒ xiǎng kuài diǎn r bǎ zhào piàn fā gěi dà jiā， jiào péng you men yě gāo xìng gāo xìng。",
-  "arabic": ".أصدقايئ",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "في هذه الرحلة ذهبت إلى أماكن كثيرة، وكل مكان ترك لديّ ذكرى لا تُنسى. ذهبت أولًا إلى النهر الأصفر، وهو نهر كبير مشهور في الصين. جلست في القارب، أشاهد المناظر وألتقط الصور في الوقت نفسه. مررت في الطريق بأماكن كثيرة، وكان كل مكان مختلفًا. أريد أن أرسل الصور إلى الجميع بسرعة، لأجعل الأصدقاء سعداء أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 312,
@@ -3115,9 +2804,8 @@
   "keyword_id": 318,
   "hanzi": "我的照相机被谁拿走了？怎么找不到了？",
   "pinyin": "wǒ de zhào xiàng jī bèi shéi ná zǒu le？ zěn me zhǎo bù dào le？",
-  "arabic": "زميل معل، اْبيث مرة أخرى. هل أحضهتِّا؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "من أخذ كاميرتي؟ لماذا لا أجدها؟",
+  "type": "sentence"
  },
  {
   "id": 313,
@@ -3125,9 +2813,8 @@
   "keyword_id": 319,
   "hanzi": "我们经常被别人认错。",
   "pinyin": "wǒ men jīng cháng bèi bié rén rèn cuò。",
-  "arabic": "ديفيد، دائمًا ما ُيط أ الناس في التَّعَر ف علينا.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "كثيرًا ما يخطئ الناس في التعرف علينا.",
+  "type": "sentence"
  },
  {
   "id": 314,
@@ -3135,9 +2822,8 @@
   "keyword_id": 320,
   "hanzi": "别难过，再买一个吧，公司东门外不就有一个大商场吗？",
   "pinyin": "bié nán guò， zài mǎi yī gè ba， gōng sī dōng mén wài bù jiù yǒu yī gè dà shāng chǎng ma？",
-  "arabic": "يوجد مول جتاري خارج ابب الرشكة الرشيق؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا تحزن، اشترِ واحدًا آخر؛ أليس هناك مركز تسوق كبير خارج البوابة الشرقية للشركة؟",
+  "type": "sentence"
  },
  {
   "id": 315,
@@ -3145,9 +2831,8 @@
   "keyword_id": 321,
   "hanzi": "别难过，再买一个吧，公司东门外不就有一个大商场吗？",
   "pinyin": "bié nán guò， zài mǎi yī gè ba， gōng sī dōng mén wài bù jiù yǒu yī gè dà shāng chǎng ma？",
-  "arabic": "يوجد مول جتاري خارج ابب الرشكة الرشيق؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لا تحزن، اشترِ واحدًا آخر؛ أليس هناك مركز تسوق كبير خارج البوابة الشرقية للشركة؟",
+  "type": "sentence"
  },
  {
   "id": 316,
@@ -3155,9 +2840,8 @@
   "keyword_id": 322,
   "hanzi": "但是我这个月信用卡里的钱已经花得差不多了。",
   "pinyin": "dàn shì wǒ zhè gè yuè xìn yòng kǎ li de qián yǐ jīng huā de chà bù duō le。",
-  "arabic": "نعم، كلين أنفقت النقود الموجودة في البطاقة البنكية لهذا الشهر",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لكنني أنفقت تقريبًا كل المال في بطاقتي الائتمانية هذا الشهر.",
+  "type": "sentence"
  },
  {
   "id": 317,
@@ -3165,9 +2849,8 @@
   "keyword_id": 323,
   "hanzi": "你怎么突然关心起体育来了？",
   "pinyin": "nǐ zěn me tū rán guān xīn qǐ tǐ yù lái le？",
-  "arabic": "لماذا رصتِّ هتمتني ابلرياضة جف أة؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "لماذا أصبحت فجأة مهتمًا بالرياضة؟",
+  "type": "sentence"
  },
  {
   "id": 318,
@@ -3175,9 +2858,8 @@
   "keyword_id": 325,
   "hanzi": "我最近天天上网玩儿游戏，我的成绩差极了。",
   "pinyin": "wǒ zuì jìn tiān tiān shàng wǎng wánr yóu xì， wǒ de chéng jì chà jí le。",
-  "arabic": ".ًصديقة، ألعب على الانرتنت كل يوم مؤخراً، ساءت نتاجئي ادلراس ية كثريا",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "ألعب الألعاب على الإنترنت كل يوم مؤخرًا، ودرجاتي سيئة للغاية.",
+  "type": "sentence"
  },
  {
   "id": 319,
@@ -3185,9 +2867,8 @@
   "keyword_id": 326,
   "hanzi": "那个拿着碗吃饭的人是你哥哥吗？他和你长得真像。",
   "pinyin": "nà gè ná zhe wǎn chī fàn de rén shì nǐ gē ge ma？ tā hé nǐ zhǎng de zhēn xiàng。",
-  "arabic": "صديقة، هل ذكل الذي ُيمل الطبق أخوك اكلبري؟ حقاً يش هبك .",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "هل ذلك الشخص الذي يمسك وعاءً ويأكل هو أخوك الأكبر؟ إنه يشبهك حقًا.",
+  "type": "sentence"
  },
  {
   "id": 320,
@@ -3195,9 +2876,8 @@
   "keyword_id": 327,
   "hanzi": "只有你们的爸爸妈妈才能分出来哪个是哥哥，哪个是弟弟吧。",
   "pinyin": "zhī yǒu nǐ men de bà ba mā ma cái néng fēn chū lái nǎ gè shì gē ge， nǎ gè shì dì di ba。",
-  "arabic": "صديقة، هل وادليكَ هام فقط من يخمَزي َِّانِّ بينكام؟",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "والداكما وحدهما يستطيعان التمييز بين الأخ الأكبر والأخ الأصغر، أليس كذلك؟",
+  "type": "sentence"
  },
  {
   "id": 321,
@@ -3205,9 +2885,8 @@
   "keyword_id": 328,
   "hanzi": "多么的难的问题，都会被解决的。",
   "pinyin": "duō me de nán de wèn tí， dōu huì bèi jiě jué de。",
-  "arabic": ": القواعد",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "مهما كانت المشكلة صعبة، ستُحل.",
+  "type": "sentence"
  },
  {
   "id": 322,
@@ -3215,9 +2894,8 @@
   "keyword_id": 329,
   "hanzi": "年轻人遇到难题，常常很着急，不知道怎么办。其实，不同的问题有不同的解决办法。有些问题看上去很难，但是做起来非常简单，所以得试着做做。有些问题看上去虽然简单，但是解决起来难极了。所以只有真正做事情的时候，才能了解有多难。不过，我们一",
   "pinyin": "nián qīng rén yù dào nán tí， cháng cháng hěn zháo jí， bù zhī dào zěn me bàn。 qí shí， bù tóng de wèn tí yǒu bù tóng de jiě jué bàn fǎ。 yǒu xiē wèn tí kàn shàng qù hěn nán， dàn shì zuò qǐ lái fēi cháng jiǎn dān， suǒ yǐ de shì zhe zuò zuò。 yǒu xiē wèn tí kàn shàng qù suī rán jiǎn dān， dàn shì jiě jué qǐ lái nán jí le。 suǒ yǐ zhī yǒu zhēn zhèng zuò shì qing de shí hou， cái néng liǎo jiě yǒu duō nán。 bù guò， wǒ men yī",
-  "arabic": "الث",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "عندما يواجه الشباب مشكلة صعبة، غالبًا ما يقلقون ولا يعرفون ماذا يفعلون. في الحقيقة، للمشكلات المختلفة حلول مختلفة. بعض المشكلات تبدو صعبة جدًا، لكن تنفيذها بسيط جدًا، لذا يجب تجربة حلّها. وبعض المشكلات تبدو بسيطة، لكن حلّها صعب للغاية. لذلك لا يمكن معرفة مدى صعوبتها إلا عند الشروع فعلًا في العمل. لكننا...",
+  "type": "sentence"
  },
  {
   "id": 323,
@@ -3225,9 +2903,8 @@
   "keyword_id": 330,
   "hanzi": "年轻人遇到难题，常常很着急，不知道怎么办。其实，不同的问题有不同的解决办法。有些问题看上去很难，但是做起来非常简单，所以得试着做做。有些问题看上去虽然简单，但是解决起来难极了。所以只有真正做事情的时候，才能了解有多难。不过，我们一",
   "pinyin": "nián qīng rén yù dào nán tí， cháng cháng hěn zháo jí， bù zhī dào zěn me bàn。 qí shí， bù tóng de wèn tí yǒu bù tóng de jiě jué bàn fǎ。 yǒu xiē wèn tí kàn shàng qù hěn nán， dàn shì zuò qǐ lái fēi cháng jiǎn dān， suǒ yǐ de shì zhe zuò zuò。 yǒu xiē wèn tí kàn shàng qù suī rán jiǎn dān， dàn shì jiě jué qǐ lái nán jí le。 suǒ yǐ zhī yǒu zhēn zhèng zuò shì qing de shí hou， cái néng liǎo jiě yǒu duō nán。 bù guò， wǒ men yī",
-  "arabic": "الث",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "عندما يواجه الشباب مشكلة صعبة، غالبًا ما يقلقون ولا يعرفون ماذا يفعلون. في الحقيقة، للمشكلات المختلفة حلول مختلفة. بعض المشكلات تبدو صعبة جدًا، لكن تنفيذها بسيط جدًا، لذا يجب تجربة حلّها. وبعض المشكلات تبدو بسيطة، لكن حلّها صعب للغاية. لذلك لا يمكن معرفة مدى صعوبتها إلا عند الشروع فعلًا في العمل. لكننا...",
+  "type": "sentence"
  },
  {
   "id": 324,
@@ -3235,9 +2912,8 @@
   "keyword_id": 331,
   "hanzi": "多么的难的问题，都会被解决的。",
   "pinyin": "duō me de nán de wèn tí， dōu huì bèi jiě jué de。",
-  "arabic": ": القواعد",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "مهما كانت المشكلة صعبة، ستُحل.",
+  "type": "sentence"
  },
  {
   "id": 325,
@@ -3246,8 +2922,7 @@
   "hanzi": "洗完澡。",
   "pinyin": "xǐ wán zǎo.",
   "arabic": "انتهيت من الاستحمام.",
-  "type": "sentence",
-  "source": "core"
+  "type": "sentence"
  },
  {
   "id": 326,
@@ -3255,9 +2930,8 @@
   "keyword_id": 269,
   "hanzi": "请病假。",
   "pinyin": "qǐng bìng jià.",
-  "arabic": "يطلب إجازة مرضية.",
-  "type": "sentence",
-  "source": "core"
+  "arabic": "أطلب إجازة مرضية.",
+  "type": "sentence"
  },
  {
   "id": 327,
@@ -3265,9 +2939,8 @@
   "keyword_id": 25,
   "hanzi": "我们学习“太太”这个词。",
   "pinyin": "wǒ men xué xí “ tài tai ” zhè gè cí。",
-  "arabic": "نتعلم كلمة «زوجة؛ سيدة».",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "نتعلم كلمة «زوجة / سيدة».",
+  "type": "sentence"
  },
  {
   "id": 328,
@@ -3275,9 +2948,8 @@
   "keyword_id": 26,
   "hanzi": "我们学习“秘书”这个词。",
   "pinyin": "wǒ men xué xí “ mì shū ” zhè gè cí。",
-  "arabic": "نتعلم كلمة «سكرتير؛ سكرتيرة».",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "نتعلم كلمة «سكرتير».",
+  "type": "sentence"
  },
  {
   "id": 329,
@@ -3285,9 +2957,8 @@
   "keyword_id": 160,
   "hanzi": "我们学习“中介”这个词。",
   "pinyin": "wǒ men xué xí “ zhōng jiè ” zhè gè cí。",
-  "arabic": "نتعلم كلمة «وسيط؛ سمسار».",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "نتعلم كلمة «وسيط».",
+  "type": "sentence"
  },
  {
   "id": 330,
@@ -3295,9 +2966,8 @@
   "keyword_id": 292,
   "hanzi": "我们学习“不但……而且……”这个词。",
   "pinyin": "wǒ men xué xí “ bù dàn … … ér qiě … … ” zhè gè cí。",
-  "arabic": "نتعلم كلمة «ليس فقط… بل أيضًا».",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "نتعلم تركيب «ليس فقط... بل أيضًا...».",
+  "type": "sentence"
  },
  {
   "id": 331,
@@ -3305,45 +2975,40 @@
   "keyword_id": 324,
   "hanzi": "我们学习“只有……才……”这个词。",
   "pinyin": "wǒ men xué xí “ zhī yǒu … … cái … … ” zhè gè cí。",
-  "arabic": "نتعلم كلمة «فقط إذا… عندئذ…».",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "ندرس تركيب «لا... إلا...».",
+  "type": "sentence"
  },
  {
   "id": 332,
   "lesson": 1,
   "hanzi": "阿姨住在北方，家里很安静。",
   "pinyin": "āyí zhù zài běifāng, jiā lǐ hěn ānjìng.",
-  "arabic": "تسكن الخالة في الشمال، وبيتها هادئ جدًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "تسكن العمة في الشمال، وبيتها هادئ جدًا.",
+  "type": "sentence"
  },
  {
   "id": 333,
   "lesson": 1,
   "hanzi": "我的爱好是参加比赛。",
   "pinyin": "wǒ de àihào shì cānjiā bǐsài.",
-  "arabic": "هوايتي المشاركة في المسابقات.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هوايتي هي المشاركة في المسابقات.",
+  "type": "sentence"
  },
  {
   "id": 334,
   "lesson": 1,
   "hanzi": "请把笔记本放在办公室。",
   "pinyin": "qǐng bǎ bǐjìběn fàng zài bàngōngshì.",
-  "arabic": "من فضلك ضع الدفتر في المكتب.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "ضع الحاسوب المحمول في المكتب من فضلك.",
+  "type": "sentence"
  },
  {
   "id": 335,
   "lesson": 1,
   "hanzi": "我吃饱了，不想再吃了。",
   "pinyin": "wǒ chī bǎo le, bù xiǎng zài chī le.",
-  "arabic": "شبعْتُ، لا أريد أن آكل أكثر.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "شبعت، ولا أريد أن آكل أكثر.",
+  "type": "sentence"
  },
  {
   "id": 336,
@@ -3351,8 +3016,7 @@
   "hanzi": "他必须参加明天的会议。",
   "pinyin": "tā bìxū cānjiā míngtiān de huìyì.",
   "arabic": "يجب أن يحضر اجتماع الغد.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 337,
@@ -3360,17 +3024,15 @@
   "hanzi": "这个城市变化很大。",
   "pinyin": "zhège chéngshì biànhuà hěn dà.",
   "arabic": "تغيّرت هذه المدينة كثيرًا.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 338,
   "lesson": 2,
   "hanzi": "除了衬衫，我还买了裤子。",
   "pinyin": "chúle chènshān, wǒ hái mǎi le kùzi.",
-  "arabic": "إضافة إلى القميص اشتريت بنطالًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "بالإضافة إلى القميص، اشتريت بنطالًا أيضًا.",
+  "type": "sentence"
  },
  {
   "id": 339,
@@ -3378,89 +3040,79 @@
   "hanzi": "他的成绩比我好。",
   "pinyin": "tā de chéngjì bǐ wǒ hǎo.",
   "arabic": "درجاته أفضل من درجاتي.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 340,
   "lesson": 3,
   "hanzi": "我们打算坐地铁去动物园。",
   "pinyin": "wǒmen dǎsuàn zuò dìtiě qù dòngwùyuán.",
-  "arabic": "نخطط للذهاب بالمترو إلى حديقة الحيوان.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "نخطط للذهاب إلى حديقة الحيوان بالمترو.",
+  "type": "sentence"
  },
  {
   "id": 341,
   "lesson": 3,
   "hanzi": "当然，我可以帮你打扫房间。",
   "pinyin": "dāngrán, wǒ kěyǐ bāng nǐ dǎsǎo fángjiān.",
-  "arabic": "بالطبع، أستطيع مساعدتك في تنظيف الغرفة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "بالطبع، يمكنني مساعدتك في تنظيف الغرفة.",
+  "type": "sentence"
  },
  {
   "id": 342,
   "lesson": 3,
   "hanzi": "请给我一张地图。",
   "pinyin": "qǐng gěi wǒ yì zhāng dìtú.",
-  "arabic": "من فضلك أعطني خريطة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "من فضلك أعطني خريطة واحدة.",
+  "type": "sentence"
  },
  {
   "id": 343,
   "lesson": 3,
   "hanzi": "他带了词典来学校。",
   "pinyin": "tā dài le cídiǎn lái xuéxiào.",
-  "arabic": "أحضر قاموسًا إلى المدرسة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "أحضر القاموس إلى المدرسة.",
+  "type": "sentence"
  },
  {
   "id": 344,
   "lesson": 4,
   "hanzi": "这条路很短，很方便。",
   "pinyin": "zhè tiáo lù hěn duǎn, hěn fāngbiàn.",
-  "arabic": "هذا الطريق قصير ومريح.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هذا الطريق قصير جدًا ومريح جدًا.",
+  "type": "sentence"
  },
  {
   "id": 345,
   "lesson": 4,
   "hanzi": "我感冒了，有点儿发烧。",
   "pinyin": "wǒ gǎnmào le, yǒudiǎnr fāshāo.",
-  "arabic": "أصبت بالبرد وعندي حمى خفيفة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "أصبت بنزلة برد، ولديّ حمى خفيفة.",
+  "type": "sentence"
  },
  {
   "id": 346,
   "lesson": 4,
   "hanzi": "他对音乐很感兴趣。",
   "pinyin": "tā duì yīnyuè hěn gǎn xìngqù.",
-  "arabic": "هو مهتم بالموسيقى جدًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هو مهتم جدًا بالموسيقى.",
+  "type": "sentence"
  },
  {
   "id": 347,
   "lesson": 4,
   "hanzi": "刚才我发现了一个新地方。",
   "pinyin": "gāngcái wǒ fāxiàn le yí gè xīn dìfang.",
-  "arabic": "اكتشفت قبل قليل مكانًا جديدًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "اكتشفت مكانًا جديدًا قبل قليل.",
+  "type": "sentence"
  },
  {
   "id": 348,
   "lesson": 5,
   "hanzi": "根据天气预报，明天会刮风。",
   "pinyin": "gēnjù tiānqì yùbào, míngtiān huì guā fēng.",
-  "arabic": "حسب نشرة الطقس ستهب الريح غدًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "وفقًا لنشرة الطقس، ستهب الرياح غدًا.",
+  "type": "sentence"
  },
  {
   "id": 349,
@@ -3468,8 +3120,7 @@
   "hanzi": "我关心朋友的健康。",
   "pinyin": "wǒ guānxīn péngyou de jiànkāng.",
   "arabic": "أهتم بصحة صديقي.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 350,
@@ -3477,35 +3128,31 @@
   "hanzi": "他的护照在包里。",
   "pinyin": "tā de hùzhào zài bāo lǐ.",
   "arabic": "جواز سفره في الحقيبة.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 351,
   "lesson": 5,
   "hanzi": "后来他去了别的国家。",
   "pinyin": "hòulái tā qù le biéde guójiā.",
-  "arabic": "ذهب بعد ذلك إلى بلد آخر.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "ذهب لاحقًا إلى دولة أخرى.",
+  "type": "sentence"
  },
  {
   "id": 352,
   "lesson": 6,
   "hanzi": "公园的环境很好，花很多。",
   "pinyin": "gōngyuán de huánjìng hěn hǎo, huā hěn duō.",
-  "arabic": "بيئة الحديقة جيدة والزهور كثيرة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "بيئة الحديقة جيدة جدًا، وفيها أزهار كثيرة.",
+  "type": "sentence"
  },
  {
   "id": 353,
   "lesson": 6,
   "hanzi": "我几乎每天都检查邮件。",
   "pinyin": "wǒ jīhū měitiān dōu jiǎnchá yóujiàn.",
-  "arabic": "أفحص بريدي كل يوم تقريبًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "أفحص بريدي الإلكتروني كل يوم تقريبًا.",
+  "type": "sentence"
  },
  {
   "id": 354,
@@ -3513,8 +3160,7 @@
   "hanzi": "这是一个好机会。",
   "pinyin": "zhè shì yí gè hǎo jīhuì.",
   "arabic": "هذه فرصة جيدة.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 355,
@@ -3522,62 +3168,55 @@
   "hanzi": "我记得他的生日。",
   "pinyin": "wǒ jìde tā de shēngrì.",
   "arabic": "أتذكر عيد ميلاده.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 356,
   "lesson": 7,
   "hanzi": "飞机马上就要降落了。",
   "pinyin": "fēijī mǎshàng jiù yào jiàngluò le.",
-  "arabic": "ستهبط الطائرة بعد قليل.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "الطائرة على وشك الهبوط.",
+  "type": "sentence"
  },
  {
   "id": 357,
   "lesson": 7,
   "hanzi": "我们决定周末去爬山。",
   "pinyin": "wǒmen juédìng zhōumò qù páshān.",
-  "arabic": "قررنا تسلق الجبل في عطلة نهاية الأسبوع.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "قررنا الذهاب لتسلق الجبل في عطلة نهاية الأسبوع.",
+  "type": "sentence"
  },
  {
   "id": 358,
   "lesson": 7,
   "hanzi": "这个句子很简单。",
   "pinyin": "zhège jùzi hěn jiǎndān.",
-  "arabic": "هذه الجملة بسيطة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هذه الجملة بسيطة جدًا.",
+  "type": "sentence"
  },
  {
   "id": 359,
   "lesson": 7,
   "hanzi": "她经常去图书馆借书。",
   "pinyin": "tā jīngcháng qù túshūguǎn jiè shū.",
-  "arabic": "تذهب كثيرًا إلى المكتبة لاستعارة الكتب.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هي تذهب كثيرًا إلى المكتبة لاستعارة الكتب.",
+  "type": "sentence"
  },
  {
   "id": 360,
   "lesson": 8,
   "hanzi": "我渴了，想喝水。",
   "pinyin": "wǒ kě le, xiǎng hē shuǐ.",
-  "arabic": "أنا عطشان وأريد شرب الماء.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "أنا عطشان، أريد شرب الماء.",
+  "type": "sentence"
  },
  {
   "id": 361,
   "lesson": 8,
   "hanzi": "客人来了，我们一起聊天。",
   "pinyin": "kèrén lái le, wǒmen yìqǐ liáotiān.",
-  "arabic": "جاء الضيوف ونتحدث معًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "جاء الضيوف، ونتحدث معًا.",
+  "type": "sentence"
  },
  {
   "id": 362,
@@ -3585,35 +3224,31 @@
   "hanzi": "我想了解中国历史。",
   "pinyin": "wǒ xiǎng liǎojiě Zhōngguó lìshǐ.",
   "arabic": "أريد أن أعرف تاريخ الصين.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 363,
   "lesson": 8,
   "hanzi": "他离开家去留学了。",
   "pinyin": "tā líkāi jiā qù liúxué le.",
-  "arabic": "غادر البيت للدراسة في الخارج.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "غادر المنزل للدراسة في الخارج.",
+  "type": "sentence"
  },
  {
   "id": 364,
   "lesson": 9,
   "hanzi": "奶奶住在南边，身体很好。",
   "pinyin": "nǎinai zhù zài nánbian, shēntǐ hěn hǎo.",
-  "arabic": "تسكن الجدة في الجنوب وصحتها جيدة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "تعيش جدتي في الجنوب، وصحتها جيدة جدًا.",
+  "type": "sentence"
  },
  {
   "id": 365,
   "lesson": 9,
   "hanzi": "这道题很难，但是我很努力。",
   "pinyin": "zhè dào tí hěn nán, dànshì wǒ hěn nǔlì.",
-  "arabic": "هذا السؤال صعب لكني أجتهد.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هذه المسألة صعبة جدًا، لكنني مجتهد جدًا.",
+  "type": "sentence"
  },
  {
   "id": 366,
@@ -3621,44 +3256,39 @@
   "hanzi": "我马上就到，请等我。",
   "pinyin": "wǒ mǎshàng jiù dào, qǐng děng wǒ.",
   "arabic": "سأصل فورًا، انتظرني من فضلك.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 367,
   "lesson": 9,
   "hanzi": "他对结果很满意。",
   "pinyin": "tā duì jiéguǒ hěn mǎnyì.",
-  "arabic": "هو راضٍ عن النتيجة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هو راضٍ جدًا عن النتيجة.",
+  "type": "sentence"
  },
  {
   "id": 368,
   "lesson": 10,
   "hanzi": "其实这件事很容易。",
   "pinyin": "qíshí zhè jiàn shì hěn róngyì.",
-  "arabic": "في الحقيقة هذا الأمر سهل.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "في الحقيقة، هذا الأمر سهل جدًا.",
+  "type": "sentence"
  },
  {
   "id": 369,
   "lesson": 10,
   "hanzi": "如果下雨，我就带伞。",
   "pinyin": "rúguǒ xià yǔ, wǒ jiù dài sǎn.",
-  "arabic": "إذا أمطرت سآخذ مظلة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "إذا أمطرت، سأحمل مظلة.",
+  "type": "sentence"
  },
  {
   "id": 370,
   "lesson": 10,
   "hanzi": "秋天来了，天气很舒服。",
   "pinyin": "qiūtiān lái le, tiānqì hěn shūfu.",
-  "arabic": "جاء الخريف والطقس مريح.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "جاء الخريف، والطقس مريح جدًا.",
+  "type": "sentence"
  },
  {
   "id": 371,
@@ -3666,44 +3296,39 @@
   "hanzi": "她穿了一条蓝裙子。",
   "pinyin": "tā chuān le yì tiáo lán qúnzi.",
   "arabic": "ارتدت تنورة زرقاء.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 372,
   "lesson": 11,
   "hanzi": "我每天上网学习中文。",
   "pinyin": "wǒ měitiān shàngwǎng xuéxí Zhōngwén.",
-  "arabic": "أتعلم الصينية على الإنترنت كل يوم.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "أتصل بالإنترنت كل يوم لتعلم الصينية.",
+  "type": "sentence"
  },
  {
   "id": 373,
   "lesson": 11,
   "hanzi": "他的声音很好听。",
   "pinyin": "tā de shēngyīn hěn hǎotīng.",
-  "arabic": "صوته جميل.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "صوته جميل جدًا.",
+  "type": "sentence"
  },
  {
   "id": 374,
   "lesson": 11,
   "hanzi": "我想提高我的中文水平。",
   "pinyin": "wǒ xiǎng tígāo wǒ de Zhōngwén shuǐpíng.",
-  "arabic": "أريد تحسين مستواي في الصينية.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "أريد تحسين مستواي في اللغة الصينية.",
+  "type": "sentence"
  },
  {
   "id": 375,
   "lesson": 11,
   "hanzi": "太阳出来了，很暖和。",
   "pinyin": "tàiyáng chūlái le, hěn nuǎnhuo.",
-  "arabic": "ظهرت الشمس والجو دافئ.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "ظهرت الشمس، والجو دافئ جدًا.",
+  "type": "sentence"
  },
  {
   "id": 376,
@@ -3711,8 +3336,7 @@
   "hanzi": "同事同意了我的办法。",
   "pinyin": "tóngshì tóngyì le wǒ de bànfǎ.",
   "arabic": "وافق زميلي على طريقتي.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 377,
@@ -3720,62 +3344,55 @@
   "hanzi": "我突然想起了一件事。",
   "pinyin": "wǒ tūrán xiǎngqǐ le yí jiàn shì.",
   "arabic": "تذكرت فجأة أمرًا ما.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 378,
   "lesson": 12,
   "hanzi": "他完成了今天的作业。",
   "pinyin": "tā wánchéng le jīntiān de zuòyè.",
-  "arabic": "أنهى واجب اليوم.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "أنجز واجب اليوم.",
+  "type": "sentence"
  },
  {
   "id": 379,
   "lesson": 12,
   "hanzi": "我习惯早睡早起。",
   "pinyin": "wǒ xíguàn zǎo shuì zǎo qǐ.",
-  "arabic": "اعتددت النوم والاستيقاظ مبكرًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "اعتدت النوم مبكرًا والاستيقاظ مبكرًا.",
+  "type": "sentence"
  },
  {
   "id": 380,
   "lesson": 13,
   "hanzi": "请先洗手再吃饭。",
   "pinyin": "qǐng xiān xǐ shǒu zài chīfàn.",
-  "arabic": "اغسل يديك أولًا ثم كل.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "اغسل يديك أولًا ثم تناول الطعام من فضلك.",
+  "type": "sentence"
  },
  {
   "id": 381,
   "lesson": 13,
   "hanzi": "我相信你一定能做好。",
   "pinyin": "wǒ xiāngxìn nǐ yídìng néng zuò hǎo.",
-  "arabic": "أثق أنك ستتقنه حتمًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "أؤمن أنك تستطيع بالتأكيد القيام بذلك جيدًا.",
+  "type": "sentence"
  },
  {
   "id": 382,
   "lesson": 13,
   "hanzi": "熊猫很可爱，大家都喜欢。",
   "pinyin": "xióngmāo hěn kě'ài, dàjiā dōu xǐhuan.",
-  "arabic": "الباندا لطيفة والجميع يحبها.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "الباندا لطيفة جدًا، والجميع يحبها.",
+  "type": "sentence"
  },
  {
   "id": 383,
   "lesson": 13,
   "hanzi": "新闻说水果很新鲜。",
   "pinyin": "xīnwén shuō shuǐguǒ hěn xīnxiān.",
-  "arabic": "تقول الأخبار إن الفاكهة طازجة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "تقول الأخبار إن الفاكهة طازجة جدًا.",
+  "type": "sentence"
  },
  {
   "id": 384,
@@ -3783,17 +3400,15 @@
   "hanzi": "他一边走路一边听音乐。",
   "pinyin": "tā yìbiān zǒulù yìbiān tīng yīnyuè.",
   "arabic": "يمشي ويستمع إلى الموسيقى في الوقت نفسه.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 385,
   "lesson": 14,
   "hanzi": "月亮出来了，晚上很安静。",
   "pinyin": "yuèliang chūlái le, wǎnshang hěn ānjìng.",
-  "arabic": "ظهر القمر والليل هادئ.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "ظهر القمر، والليل هادئ جدًا.",
+  "type": "sentence"
  },
  {
   "id": 386,
@@ -3801,52 +3416,136 @@
   "hanzi": "我愿意帮助别人。",
   "pinyin": "wǒ yuànyì bāngzhù biérén.",
   "arabic": "أنا مستعد لمساعدة الآخرين.",
-  "type": "sentence",
-  "source": "addition"
+  "type": "sentence"
  },
  {
   "id": 387,
   "lesson": 14,
   "hanzi": "他越学越喜欢中文。",
   "pinyin": "tā yuè xué yuè xǐhuan Zhōngwén.",
-  "arabic": "كلما تعلم أحب الصينية أكثر.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "كلما درس أكثر، أحب الصينية أكثر.",
+  "type": "sentence"
  },
  {
   "id": 388,
   "lesson": 15,
   "hanzi": "请注意，车来了。",
   "pinyin": "qǐng zhùyì, chē lái le.",
-  "arabic": "انتبه، جاءت السيارة.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "انتبه من فضلك، جاءت السيارة.",
+  "type": "sentence"
  },
  {
   "id": 389,
   "lesson": 15,
   "hanzi": "周末我们去看照片。",
   "pinyin": "zhōumò wǒmen qù kàn zhàopiàn.",
-  "arabic": "في عطلة نهاية الأسبوع نشاهد الصور.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "في عطلة نهاية الأسبوع سنذهب لمشاهدة الصور.",
+  "type": "sentence"
  },
  {
   "id": 390,
   "lesson": 15,
   "hanzi": "他总是很着急。",
   "pinyin": "tā zǒngshì hěn zháojí.",
-  "arabic": "هو قلق دائمًا.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هو دائمًا قلق ومتعجل.",
+  "type": "sentence"
  },
  {
   "id": 391,
   "lesson": 15,
   "hanzi": "这件事很重要，请认真做。",
   "pinyin": "zhè jiàn shì hěn zhòngyào, qǐng rènzhēn zuò.",
-  "arabic": "هذا الأمر مهم، اعمله بجدية.",
-  "type": "sentence",
-  "source": "addition"
+  "arabic": "هذا الأمر مهم جدًا، من فضلك قم به بجدية.",
+  "type": "sentence"
+ },
+ {
+  "id": 392,
+  "lesson": 2,
+  "keyword_id": 332,
+  "hanzi": "我们住在学校附近的宾馆。",
+  "pinyin": "wǒmen zhù zài xuéxiào fùjìn de bīnguǎn.",
+  "arabic": "نسكن في فندق قريب من المدرسة.",
+  "type": "sentence"
+ },
+ {
+  "id": 393,
+  "lesson": 2,
+  "keyword_id": 333,
+  "hanzi": "他八点才到学校。",
+  "pinyin": "tā bā diǎn cái dào xuéxiào.",
+  "arabic": "لم يصل إلى المدرسة إلا في الساعة الثامنة.",
+  "type": "sentence"
+ },
+ {
+  "id": 394,
+  "lesson": 2,
+  "keyword_id": 334,
+  "hanzi": "太阳出来了，问题也出现了。",
+  "pinyin": "tàiyáng chūlái le, wèntí yě chūxiàn le.",
+  "arabic": "ظهرت الشمس، وظهرت المشكلة أيضًا.",
+  "type": "sentence"
+ },
+ {
+  "id": 395,
+  "lesson": 3,
+  "keyword_id": 335,
+  "hanzi": "孩子们喜欢去动物园看熊猫。",
+  "pinyin": "háizimen xǐhuan qù dòngwùyuán kàn xióngmāo.",
+  "arabic": "الأطفال يحبون الذهاب إلى حديقة الحيوان لمشاهدة الباندا.",
+  "type": "sentence"
+ },
+ {
+  "id": 396,
+  "lesson": 5,
+  "keyword_id": 336,
+  "hanzi": "去北京的航班下午三点起飞。",
+  "pinyin": "qù Běijīng de hángbān xiàwǔ sān diǎn qǐfēi.",
+  "arabic": "رحلة الطيران إلى بكين تقلع في الثالثة بعد الظهر.",
+  "type": "sentence"
+ },
+ {
+  "id": 397,
+  "lesson": 7,
+  "keyword_id": 337,
+  "hanzi": "飞机马上就要降落了。",
+  "pinyin": "fēijī mǎshàng jiù yào jiàngluò le.",
+  "arabic": "الطائرة على وشك الهبوط.",
+  "type": "sentence"
+ },
+ {
+  "id": 398,
+  "lesson": 7,
+  "keyword_id": 338,
+  "hanzi": "这支笔五角钱。",
+  "pinyin": "zhè zhī bǐ wǔ jiǎo qián.",
+  "arabic": "ثمن هذا القلم خمسة جياو.",
+  "type": "sentence"
+ },
+ {
+  "id": 399,
+  "lesson": 9,
+  "keyword_id": 339,
+  "hanzi": "我晚饭想吃面条。",
+  "pinyin": "wǒ wǎnfàn xiǎng chī miàntiáo.",
+  "arabic": "أريد أكل النودلز في العشاء.",
+  "type": "sentence"
+ },
+ {
+  "id": 400,
+  "lesson": 10,
+  "keyword_id": 340,
+  "hanzi": "老师用普通话上课。",
+  "pinyin": "lǎoshī yòng pǔtōnghuà shàngkè.",
+  "arabic": "المعلم يدرّس بالصينية الفصحى.",
+  "type": "sentence"
+ },
+ {
+  "id": 401,
+  "lesson": 15,
+  "keyword_id": 341,
+  "hanzi": "运动对身体有很好的作用。",
+  "pinyin": "yùndòng duì shēntǐ yǒu hěn hǎo de zuòyòng.",
+  "arabic": "للرياضة أثر جيد جدًا على الجسم.",
+  "type": "sentence"
  }
 ]

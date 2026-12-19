@@ -5,8 +5,7 @@
   "hanzi": "你",
   "pinyin": "nǐ",
   "arabic": "أنت",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 2,
@@ -14,8 +13,7 @@
   "hanzi": "好",
   "pinyin": "hǎo",
   "arabic": "جيد؛ حسنًا",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 3,
@@ -23,8 +21,7 @@
   "hanzi": "您",
   "pinyin": "nín",
   "arabic": "حضرتك",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 4,
@@ -32,8 +29,7 @@
   "hanzi": "你们",
   "pinyin": "nǐ men",
   "arabic": "أنتم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 5,
@@ -41,8 +37,7 @@
   "hanzi": "对不起",
   "pinyin": "duì bu qǐ",
   "arabic": "آسف",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 6,
@@ -50,8 +45,7 @@
   "hanzi": "没关系",
   "pinyin": "méi guān xi",
   "arabic": "لا بأس",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 7,
@@ -59,8 +53,7 @@
   "hanzi": "谢谢",
   "pinyin": "xiè xie",
   "arabic": "شكراً",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 8,
@@ -68,8 +61,7 @@
   "hanzi": "不",
   "pinyin": "bù",
   "arabic": "لا؛ ليس",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 9,
@@ -77,8 +69,7 @@
   "hanzi": "不客气",
   "pinyin": "bú kè qì",
   "arabic": "على الرحب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 10,
@@ -86,8 +77,7 @@
   "hanzi": "再见",
   "pinyin": "zài jiàn",
   "arabic": "إلى اللقاء",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 11,
@@ -95,8 +85,7 @@
   "hanzi": "叫",
   "pinyin": "jiào",
   "arabic": "يُدعى؛ ينادي",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 12,
@@ -104,8 +93,7 @@
   "hanzi": "什么",
   "pinyin": "shén me",
   "arabic": "ماذا",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 13,
@@ -113,8 +101,7 @@
   "hanzi": "名字",
   "pinyin": "míng zi",
   "arabic": "اسم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 14,
@@ -122,8 +109,7 @@
   "hanzi": "我",
   "pinyin": "wǒ",
   "arabic": "أنا",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 15,
@@ -131,8 +117,7 @@
   "hanzi": "李月",
   "pinyin": "lǐ yuè",
   "arabic": "لي يوي",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 16,
@@ -140,8 +125,7 @@
   "hanzi": "是",
   "pinyin": "shì",
   "arabic": "يكون",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 17,
@@ -149,8 +133,7 @@
   "hanzi": "老师",
   "pinyin": "lǎo shī",
   "arabic": "معلم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 18,
@@ -158,8 +141,7 @@
   "hanzi": "吗",
   "pinyin": "ma",
   "arabic": "أداة استفهام",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 19,
@@ -167,8 +149,7 @@
   "hanzi": "学生",
   "pinyin": "xué sheng",
   "arabic": "طالب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 20,
@@ -176,8 +157,7 @@
   "hanzi": "人",
   "pinyin": "rén",
   "arabic": "شخص",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 21,
@@ -185,8 +165,7 @@
   "hanzi": "中国",
   "pinyin": "zhōng guó",
   "arabic": "الصين",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 22,
@@ -194,8 +173,7 @@
   "hanzi": "美国",
   "pinyin": "měi guó",
   "arabic": "الولايات المتحدة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 23,
@@ -203,8 +181,7 @@
   "hanzi": "埃及",
   "pinyin": "āi jí",
   "arabic": "مصر",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 24,
@@ -212,8 +189,7 @@
   "hanzi": "希腊",
   "pinyin": "xī là",
   "arabic": "اليونان",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 25,
@@ -221,8 +197,7 @@
   "hanzi": "叙利亚",
   "pinyin": "xù lì yà",
   "arabic": "سوريا",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 26,
@@ -230,8 +205,7 @@
   "hanzi": "她",
   "pinyin": "tā",
   "arabic": "هي",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 27,
@@ -239,8 +213,7 @@
   "hanzi": "谁",
   "pinyin": "shéi",
   "arabic": "من",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 28,
@@ -248,8 +221,7 @@
   "hanzi": "的",
   "pinyin": "de",
   "arabic": "حرف تخصيص",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 29,
@@ -257,8 +229,7 @@
   "hanzi": "汉语",
   "pinyin": "hàn yǔ",
   "arabic": "اللغة الصينية",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 30,
@@ -266,8 +237,7 @@
   "hanzi": "哪",
   "pinyin": "nǎ",
   "arabic": "أي",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 31,
@@ -275,8 +245,7 @@
   "hanzi": "国",
   "pinyin": "guó",
   "arabic": "دولة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 32,
@@ -284,8 +253,7 @@
   "hanzi": "呢",
   "pinyin": "ne",
   "arabic": "أداة سؤال",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 33,
@@ -293,8 +261,7 @@
   "hanzi": "他",
   "pinyin": "tā",
   "arabic": "هو",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 34,
@@ -302,8 +269,7 @@
   "hanzi": "同学",
   "pinyin": "tóng xué",
   "arabic": "زميل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 35,
@@ -311,8 +277,7 @@
   "hanzi": "朋友",
   "pinyin": "péng you",
   "arabic": "صديق",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 36,
@@ -320,8 +285,7 @@
   "hanzi": "家",
   "pinyin": "jiā",
   "arabic": "أسرة، بيت",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 37,
@@ -329,8 +293,7 @@
   "hanzi": "有",
   "pinyin": "yǒu",
   "arabic": "يوجد؛ عنده",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 38,
@@ -338,8 +301,7 @@
   "hanzi": "口",
   "pinyin": "kǒu",
   "arabic": "كلمة لأفراد الأسرة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 39,
@@ -347,8 +309,7 @@
   "hanzi": "女儿",
   "pinyin": "nǚ ér",
   "arabic": "ابنة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 40,
@@ -356,8 +317,7 @@
   "hanzi": "几",
   "pinyin": "jǐ",
   "arabic": "كم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 41,
@@ -365,8 +325,7 @@
   "hanzi": "岁",
   "pinyin": "suì",
   "arabic": "سنة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 42,
@@ -374,8 +333,7 @@
   "hanzi": "了",
   "pinyin": "le",
   "arabic": " (تغير أو إتمام)",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 43,
@@ -383,8 +341,7 @@
   "hanzi": "今年",
   "pinyin": "jīn nián",
   "arabic": "هذا العام",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 44,
@@ -392,8 +349,7 @@
   "hanzi": "多",
   "pinyin": "duō",
   "arabic": "كم، كثير",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 45,
@@ -401,8 +357,7 @@
   "hanzi": "大",
   "pinyin": "dà",
   "arabic": "كبير",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 46,
@@ -410,8 +365,7 @@
   "hanzi": "会",
   "pinyin": "huì",
   "arabic": "يستطيع (مهارة متعلمة)؛ سوف",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 47,
@@ -419,8 +373,7 @@
   "hanzi": "说",
   "pinyin": "shuō",
   "arabic": "يقول، يتكلم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 48,
@@ -428,8 +381,7 @@
   "hanzi": "妈妈",
   "pinyin": "mā ma",
   "arabic": "أم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 49,
@@ -437,8 +389,7 @@
   "hanzi": "菜",
   "pinyin": "cài",
   "arabic": "طعام، طبق",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 50,
@@ -446,8 +397,7 @@
   "hanzi": "很",
   "pinyin": "hěn",
   "arabic": "جدًا (قبل الصفة غالبًا)",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 51,
@@ -455,8 +405,7 @@
   "hanzi": "好吃",
   "pinyin": "hǎo chī",
   "arabic": "لذيذ",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 52,
@@ -464,8 +413,7 @@
   "hanzi": "做",
   "pinyin": "zuò",
   "arabic": "يفعل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 53,
@@ -473,8 +421,7 @@
   "hanzi": "写",
   "pinyin": "xiě",
   "arabic": "يكتب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 54,
@@ -482,8 +429,7 @@
   "hanzi": "汉字",
   "pinyin": "hàn zì",
   "arabic": "رمز صيني",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 55,
@@ -491,8 +437,7 @@
   "hanzi": "字",
   "pinyin": "zì",
   "arabic": "رمز، مقطع",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 56,
@@ -500,8 +445,7 @@
   "hanzi": "怎么",
   "pinyin": "zěn me",
   "arabic": "كيف",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 57,
@@ -509,8 +453,7 @@
   "hanzi": "读",
   "pinyin": "dú",
   "arabic": "يقرأ",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 58,
@@ -518,8 +461,7 @@
   "hanzi": "请",
   "pinyin": "qǐng",
   "arabic": "من فضلك",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 59,
@@ -527,8 +469,7 @@
   "hanzi": "问",
   "pinyin": "wèn",
   "arabic": "يسأل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 60,
@@ -536,8 +477,7 @@
   "hanzi": "今天",
   "pinyin": "jīn tiān",
   "arabic": "اليوم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 61,
@@ -545,8 +485,7 @@
   "hanzi": "号",
   "pinyin": "hào",
   "arabic": "تاريخ",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 62,
@@ -554,8 +493,7 @@
   "hanzi": "月",
   "pinyin": "yuè",
   "arabic": "شهر",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 63,
@@ -563,8 +501,7 @@
   "hanzi": "星期",
   "pinyin": "xīng qī",
   "arabic": "أسبوع",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 64,
@@ -572,8 +509,7 @@
   "hanzi": "昨天",
   "pinyin": "zuó tiān",
   "arabic": "أمس",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 65,
@@ -581,8 +517,7 @@
   "hanzi": "明天",
   "pinyin": "míng tiān",
   "arabic": "غداً",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 66,
@@ -590,8 +525,7 @@
   "hanzi": "去",
   "pinyin": "qù",
   "arabic": "يذهب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 67,
@@ -599,8 +533,7 @@
   "hanzi": "学校",
   "pinyin": "xué xiào",
   "arabic": "مدرسة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 68,
@@ -608,8 +541,7 @@
   "hanzi": "看",
   "pinyin": "kàn",
   "arabic": "يشاهد",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 69,
@@ -617,8 +549,7 @@
   "hanzi": "书",
   "pinyin": "shū",
   "arabic": "كتاب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 70,
@@ -626,8 +557,7 @@
   "hanzi": "想",
   "pinyin": "xiǎng",
   "arabic": "يريد؛ يفكر في؛ يشتاق إلى",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 71,
@@ -635,8 +565,7 @@
   "hanzi": "喝",
   "pinyin": "hē",
   "arabic": "يشرب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 72,
@@ -644,8 +573,7 @@
   "hanzi": "茶",
   "pinyin": "chá",
   "arabic": "شاي",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 73,
@@ -653,8 +581,7 @@
   "hanzi": "吃",
   "pinyin": "chī",
   "arabic": "يأكل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 74,
@@ -662,8 +589,7 @@
   "hanzi": "米饭",
   "pinyin": "mǐ fàn",
   "arabic": "أرز مطبوخ",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 75,
@@ -671,8 +597,7 @@
   "hanzi": "下午",
   "pinyin": "xià wǔ",
   "arabic": "بعد الظهر",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 76,
@@ -680,8 +605,7 @@
   "hanzi": "商店",
   "pinyin": "shāng diàn",
   "arabic": "متجر",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 77,
@@ -689,8 +613,7 @@
   "hanzi": "买",
   "pinyin": "mǎi",
   "arabic": "يشتري",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 78,
@@ -698,8 +621,7 @@
   "hanzi": "个",
   "pinyin": "gè",
   "arabic": "كلمة عامة للعدد",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 79,
@@ -707,8 +629,7 @@
   "hanzi": "杯子",
   "pinyin": "bēi zi",
   "arabic": "كوب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 80,
@@ -716,8 +637,7 @@
   "hanzi": "这",
   "pinyin": "zhè",
   "arabic": "هذا",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 81,
@@ -725,8 +645,7 @@
   "hanzi": "多少",
   "pinyin": "duō shao",
   "arabic": "كم (للكمية)",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 82,
@@ -734,8 +653,7 @@
   "hanzi": "钱",
   "pinyin": "qián",
   "arabic": "نقود",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 83,
@@ -743,8 +661,7 @@
   "hanzi": "块",
   "pinyin": "kuài",
   "arabic": "عملة (وحدة)؛ يوان",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 84,
@@ -752,8 +669,7 @@
   "hanzi": "那",
   "pinyin": "nà",
   "arabic": "ذلك",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 85,
@@ -761,8 +677,7 @@
   "hanzi": "小",
   "pinyin": "xiǎo",
   "arabic": "صغير",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 86,
@@ -770,8 +685,7 @@
   "hanzi": "猫",
   "pinyin": "māo",
   "arabic": "قطة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 87,
@@ -779,8 +693,7 @@
   "hanzi": "在",
   "pinyin": "zài",
   "arabic": "في؛ عند؛ يكون في مكان",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 88,
@@ -788,8 +701,7 @@
   "hanzi": "那儿",
   "pinyin": "nàr",
   "arabic": "هناك",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 89,
@@ -797,8 +709,7 @@
   "hanzi": "狗",
   "pinyin": "gǒu",
   "arabic": "كلب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 90,
@@ -806,8 +717,7 @@
   "hanzi": "椅子",
   "pinyin": "yǐ zi",
   "arabic": "كرسي",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 91,
@@ -815,8 +725,7 @@
   "hanzi": "下面",
   "pinyin": "xià miàn",
   "arabic": "تحت",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 92,
@@ -824,8 +733,7 @@
   "hanzi": "下",
   "pinyin": "xià",
   "arabic": "تحت",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 93,
@@ -833,8 +741,7 @@
   "hanzi": "在",
   "pinyin": "zài",
   "arabic": "في؛ عند؛ يكون في مكان",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 94,
@@ -842,8 +749,7 @@
   "hanzi": "哪儿",
   "pinyin": "nǎr",
   "arabic": "أين",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 95,
@@ -851,8 +757,7 @@
   "hanzi": "工作",
   "pinyin": "gōng zuò",
   "arabic": "عمل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 96,
@@ -860,8 +765,7 @@
   "hanzi": "儿子",
   "pinyin": "ér zi",
   "arabic": "ابن",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 97,
@@ -869,8 +773,7 @@
   "hanzi": "医院",
   "pinyin": "yī yuàn",
   "arabic": "مستشفى",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 98,
@@ -878,8 +781,7 @@
   "hanzi": "医生",
   "pinyin": "yī shēng",
   "arabic": "طبيب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 99,
@@ -887,8 +789,7 @@
   "hanzi": "爸爸",
   "pinyin": "bà ba",
   "arabic": "أب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 100,
@@ -896,8 +797,7 @@
   "hanzi": "桌子",
   "pinyin": "zhuō zi",
   "arabic": "طاولة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 101,
@@ -905,8 +805,7 @@
   "hanzi": "上",
   "pinyin": "shàng",
   "arabic": "فوق، على",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 102,
@@ -914,8 +813,7 @@
   "hanzi": "电脑",
   "pinyin": "diàn nǎo",
   "arabic": "كمبيوتر",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 103,
@@ -923,8 +821,7 @@
   "hanzi": "和",
   "pinyin": "hé",
   "arabic": "و",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 104,
@@ -932,8 +829,7 @@
   "hanzi": "本",
   "pinyin": "běn",
   "arabic": "كلمة للكتب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 105,
@@ -941,8 +837,7 @@
   "hanzi": "里",
   "pinyin": "lǐ",
   "arabic": "داخل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 106,
@@ -950,8 +845,7 @@
   "hanzi": "前面",
   "pinyin": "qián miàn",
   "arabic": "أمام",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 107,
@@ -959,8 +853,7 @@
   "hanzi": "后面",
   "pinyin": "hòu mian",
   "arabic": "خلف",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 108,
@@ -968,8 +861,7 @@
   "hanzi": "王芳",
   "pinyin": "wáng fāng",
   "arabic": "وانغ فانغ",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 109,
@@ -977,8 +869,7 @@
   "hanzi": "谢朋",
   "pinyin": "xiè péng",
   "arabic": "شيه بينغ",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 110,
@@ -986,8 +877,7 @@
   "hanzi": "这儿",
   "pinyin": "zhèr",
   "arabic": "هنا",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 111,
@@ -995,8 +885,7 @@
   "hanzi": "没有",
   "pinyin": "méi yǒu",
   "arabic": "لا يوجد",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 112,
@@ -1004,8 +893,7 @@
   "hanzi": "没",
   "pinyin": "méi",
   "arabic": "لا يوجد؛ لم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 113,
@@ -1013,8 +901,7 @@
   "hanzi": "能",
   "pinyin": "néng",
   "arabic": "يستطيع (قدرة أو إمكان)",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 114,
@@ -1022,8 +909,7 @@
   "hanzi": "坐",
   "pinyin": "zuò",
   "arabic": "يجلس",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 115,
@@ -1031,8 +917,7 @@
   "hanzi": "现在",
   "pinyin": "xiàn zài",
   "arabic": "الآن",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 116,
@@ -1040,8 +925,7 @@
   "hanzi": "点",
   "pinyin": "diǎn",
   "arabic": "ساعة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 117,
@@ -1049,8 +933,7 @@
   "hanzi": "分",
   "pinyin": "fēn",
   "arabic": "دقيقة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 118,
@@ -1058,8 +941,7 @@
   "hanzi": "中午",
   "pinyin": "zhōng wǔ",
   "arabic": "ظهراً",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 119,
@@ -1067,8 +949,7 @@
   "hanzi": "吃饭",
   "pinyin": "chī fàn",
   "arabic": "يأكل الطعام",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 120,
@@ -1076,8 +957,7 @@
   "hanzi": "时候",
   "pinyin": "shí hou",
   "arabic": "وقت",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 121,
@@ -1085,8 +965,7 @@
   "hanzi": "回",
   "pinyin": "huí",
   "arabic": "يعود",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 122,
@@ -1094,8 +973,7 @@
   "hanzi": "我们",
   "pinyin": "wǒ men",
   "arabic": "نحن",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 123,
@@ -1103,8 +981,7 @@
   "hanzi": "电影",
   "pinyin": "diàn yǐng",
   "arabic": "فيلم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 124,
@@ -1112,8 +989,7 @@
   "hanzi": "住",
   "pinyin": "zhù",
   "arabic": "يسكن",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 125,
@@ -1121,8 +997,7 @@
   "hanzi": "前",
   "pinyin": "qián",
   "arabic": "قبل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 126,
@@ -1130,8 +1005,7 @@
   "hanzi": "北京",
   "pinyin": "běi jīng",
   "arabic": "بكين",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 127,
@@ -1139,8 +1013,7 @@
   "hanzi": "天气",
   "pinyin": "tiān qì",
   "arabic": "طقس",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 128,
@@ -1148,8 +1021,7 @@
   "hanzi": "怎么样",
   "pinyin": "zěn me yàng",
   "arabic": "كيف",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 129,
@@ -1157,8 +1029,7 @@
   "hanzi": "太",
   "pinyin": "tài",
   "arabic": "جدًا؛ أكثر من اللازم (太…了)",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 130,
@@ -1166,8 +1037,7 @@
   "hanzi": "太……了",
   "pinyin": "tài …… le",
   "arabic": "تعبر عن المبالغة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 131,
@@ -1175,8 +1045,7 @@
   "hanzi": "热",
   "pinyin": "rè",
   "arabic": "حار",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 132,
@@ -1184,8 +1053,7 @@
   "hanzi": "冷",
   "pinyin": "lěng",
   "arabic": "بارد",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 133,
@@ -1193,8 +1061,7 @@
   "hanzi": "下雨",
   "pinyin": "xià yǔ",
   "arabic": "تمطر",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 134,
@@ -1202,8 +1069,7 @@
   "hanzi": "下",
   "pinyin": "xià",
   "arabic": "ينزل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 135,
@@ -1211,8 +1077,7 @@
   "hanzi": "雨",
   "pinyin": "yǔ",
   "arabic": "مطر",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 136,
@@ -1220,8 +1085,7 @@
   "hanzi": "小姐",
   "pinyin": "xiǎo jie",
   "arabic": "آنسة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 137,
@@ -1229,8 +1093,7 @@
   "hanzi": "来",
   "pinyin": "lái",
   "arabic": "يأتي",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 138,
@@ -1238,8 +1101,7 @@
   "hanzi": "身体",
   "pinyin": "shēn tǐ",
   "arabic": "الجسم؛ الصحة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 139,
@@ -1247,8 +1109,7 @@
   "hanzi": "爱",
   "pinyin": "ài",
   "arabic": "يحب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 140,
@@ -1256,8 +1117,7 @@
   "hanzi": "些",
   "pinyin": "xiē",
   "arabic": "بعض",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 141,
@@ -1265,8 +1125,7 @@
   "hanzi": "水果",
   "pinyin": "shuǐ guǒ",
   "arabic": "فاكهة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 142,
@@ -1274,8 +1133,7 @@
   "hanzi": "水",
   "pinyin": "shuǐ",
   "arabic": "ماء",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 143,
@@ -1283,8 +1141,7 @@
   "hanzi": "喂",
   "pinyin": "wèi",
   "arabic": "مرحباً (هاتف)",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 144,
@@ -1292,8 +1149,7 @@
   "hanzi": "也",
   "pinyin": "yě",
   "arabic": "أيضًا",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 145,
@@ -1301,8 +1157,7 @@
   "hanzi": "学习",
   "pinyin": "xué xí",
   "arabic": "يتعلم",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 146,
@@ -1310,8 +1165,7 @@
   "hanzi": "大卫",
   "pinyin": "dà wèi",
   "arabic": "ديفيد",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 147,
@@ -1319,8 +1173,7 @@
   "hanzi": "上午",
   "pinyin": "shàng wǔ",
   "arabic": "قبل الظهر",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 148,
@@ -1328,8 +1181,7 @@
   "hanzi": "睡觉",
   "pinyin": "shuì jiào",
   "arabic": "ينام",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 149,
@@ -1337,8 +1189,7 @@
   "hanzi": "电视",
   "pinyin": "diàn shì",
   "arabic": "تلفزيون",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 150,
@@ -1346,8 +1197,7 @@
   "hanzi": "喜欢",
   "pinyin": "xǐ huan",
   "arabic": "يحب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 151,
@@ -1355,8 +1205,7 @@
   "hanzi": "给",
   "pinyin": "gěi",
   "arabic": "يعطي؛ لـ",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 152,
@@ -1364,8 +1213,7 @@
   "hanzi": "打电话",
   "pinyin": "dǎ diàn huà",
   "arabic": "يتصل هاتفياً",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 153,
@@ -1373,8 +1221,7 @@
   "hanzi": "吧",
   "pinyin": "ba",
   "arabic": "حرف اقتراح",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 154,
@@ -1382,17 +1229,15 @@
   "hanzi": "东西",
   "pinyin": "dōng xī",
   "arabic": "شيء",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 155,
   "lesson": 14,
   "hanzi": "一点儿",
-  "pinyin": "yī diǎnr",
+  "pinyin": "yìdiǎnr",
   "arabic": "قليلاً",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 156,
@@ -1400,8 +1245,7 @@
   "hanzi": "苹果",
   "pinyin": "píng guǒ",
   "arabic": "تفاح",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 157,
@@ -1409,8 +1253,7 @@
   "hanzi": "看见",
   "pinyin": "kàn jiàn",
   "arabic": "يرى",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 158,
@@ -1418,8 +1261,7 @@
   "hanzi": "先生",
   "pinyin": "xiān sheng",
   "arabic": "سيد",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 159,
@@ -1427,8 +1269,7 @@
   "hanzi": "开",
   "pinyin": "kāi",
   "arabic": "يفتح، يقود",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 160,
@@ -1436,8 +1277,7 @@
   "hanzi": "车",
   "pinyin": "chē",
   "arabic": "سيارة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 161,
@@ -1445,8 +1285,7 @@
   "hanzi": "回来",
   "pinyin": "huí lai",
   "arabic": "يعود",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 162,
@@ -1454,8 +1293,7 @@
   "hanzi": "分钟",
   "pinyin": "fēn zhōng",
   "arabic": "دقيقة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 163,
@@ -1463,8 +1301,7 @@
   "hanzi": "后",
   "pinyin": "hòu",
   "arabic": "بعد",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 164,
@@ -1472,8 +1309,7 @@
   "hanzi": "张",
   "pinyin": "zhāng",
   "arabic": "كلمة للأوراق",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 165,
@@ -1481,8 +1317,7 @@
   "hanzi": "衣服",
   "pinyin": "yī fu",
   "arabic": "ملابس",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 166,
@@ -1490,8 +1325,7 @@
   "hanzi": "漂亮",
   "pinyin": "piào liang",
   "arabic": "جميلة؛ جميل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 167,
@@ -1499,8 +1333,7 @@
   "hanzi": "啊",
   "pinyin": "ā",
   "arabic": "حرف تعجب",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 168,
@@ -1508,8 +1341,7 @@
   "hanzi": "少",
   "pinyin": "shǎo",
   "arabic": "قليل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 169,
@@ -1517,8 +1349,7 @@
   "hanzi": "不少",
   "pinyin": "bù shǎo",
   "arabic": "ليس بقليل",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 170,
@@ -1526,8 +1357,7 @@
   "hanzi": "这些",
   "pinyin": "zhè xiē",
   "arabic": "هؤلاء",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 171,
@@ -1535,8 +1365,7 @@
   "hanzi": "都",
   "pinyin": "dōu",
   "arabic": "كل؛ جميعًا",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 172,
@@ -1544,8 +1373,7 @@
   "hanzi": "认识",
   "pinyin": "rèn shi",
   "arabic": "يعرف",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 173,
@@ -1553,8 +1381,7 @@
   "hanzi": "年",
   "pinyin": "nián",
   "arabic": "سنة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 174,
@@ -1562,8 +1389,7 @@
   "hanzi": "大学",
   "pinyin": "dà xué",
   "arabic": "جامعة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 175,
@@ -1571,8 +1397,7 @@
   "hanzi": "饭店",
   "pinyin": "fàn diàn",
   "arabic": "فندق",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 176,
@@ -1580,8 +1405,7 @@
   "hanzi": "出租车",
   "pinyin": "chū zū chē",
   "arabic": "سيارة أجرة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 177,
@@ -1589,8 +1413,7 @@
   "hanzi": "一起",
   "pinyin": "yī qǐ",
   "arabic": "معاً",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 178,
@@ -1598,8 +1421,7 @@
   "hanzi": "高兴",
   "pinyin": "gāo xìng",
   "arabic": "سعيد",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 179,
@@ -1607,8 +1429,7 @@
   "hanzi": "听",
   "pinyin": "tīng",
   "arabic": "يستمع",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  },
  {
   "id": 180,
@@ -1616,7 +1437,6 @@
   "hanzi": "飞机",
   "pinyin": "fēi jī",
   "arabic": "طائرة",
-  "type": "word",
-  "source": "core"
+  "type": "word"
  }
 ]

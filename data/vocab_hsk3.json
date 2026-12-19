@@ -6,7 +6,6 @@
   "pinyin": "zhōu mò",
   "arabic": "نهاية الأسبوع",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -16,7 +15,6 @@
   "pinyin": "dǎ suàn",
   "arabic": "يخطط؛ يفكر؛ خطة",
   "type": "word",
-  "source": "core",
   "pos": "n.v"
  },
  {
@@ -26,7 +24,6 @@
   "pinyin": "a",
   "arabic": "حرف تعجب",
   "type": "word",
-  "source": "core",
   "pos": "part"
  },
  {
@@ -36,7 +33,6 @@
   "pinyin": "gēn",
   "arabic": "مع؛ يتبع",
   "type": "word",
-  "source": "core",
   "pos": "prep"
  },
  {
@@ -46,7 +42,6 @@
   "pinyin": "xiǎo gāng",
   "arabic": "شياو قانغ (اسم شخص)",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -56,17 +51,15 @@
   "pinyin": "xiǎo lì",
   "arabic": "شياو لي (اسم شخص)",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
   "id": 7,
   "lesson": 1,
   "hanzi": "一直",
-  "pinyin": "yī zhí",
+  "pinyin": "yìzhí",
   "arabic": "دائما، باستمرار، لطالما، دغري، على طول",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -76,7 +69,6 @@
   "pinyin": "yóu xì",
   "arabic": "لعبة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -86,7 +78,6 @@
   "pinyin": "zuò yè",
   "arabic": "واجب منزلي",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -96,7 +87,6 @@
   "pinyin": "zháo jí",
   "arabic": "يقلق؛ يشعر بالقلق",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -106,7 +96,6 @@
   "pinyin": "fù xí",
   "arabic": "يراجع",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -116,7 +105,6 @@
   "pinyin": "nán",
   "arabic": "الجنوب",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -126,7 +114,6 @@
   "pinyin": "nán fāng",
   "arabic": "الجنوب",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -136,7 +123,6 @@
   "pinyin": "běi fāng",
   "arabic": "الشَمَال",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -146,7 +132,6 @@
   "pinyin": "miàn bāo",
   "arabic": "خبز",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -156,7 +141,6 @@
   "pinyin": "dài",
   "arabic": "يحمل؛ يأخذ؛ يحضر",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -166,7 +150,6 @@
   "pinyin": "dì tú",
   "arabic": "خريطة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -176,7 +159,6 @@
   "pinyin": "bān",
   "arabic": "يحرك؛ يحمل",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -186,7 +168,6 @@
   "pinyin": "tuǐ",
   "arabic": "الساق؛ الرجل",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -196,7 +177,6 @@
   "pinyin": "téng",
   "arabic": "يؤلم؛ ألم",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -206,7 +186,6 @@
   "pinyin": "jiǎo",
   "arabic": "القدم",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -216,7 +195,6 @@
   "pinyin": "shù",
   "arabic": "شجرة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -226,7 +204,6 @@
   "pinyin": "róng yì",
   "arabic": "سهل",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -236,7 +213,6 @@
   "pinyin": "nán",
   "arabic": "صعب",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -246,7 +222,6 @@
   "pinyin": "tài tai",
   "arabic": "زوجة؛ سيدة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -256,7 +231,6 @@
   "pinyin": "mì shū",
   "arabic": "سكرتير؛ سكرتيرة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -266,7 +240,6 @@
   "pinyin": "jīng lǐ",
   "arabic": "مدير",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -276,7 +249,6 @@
   "pinyin": "bàn gōng shì",
   "arabic": "مكتب؛ مقر؛ مركز",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -286,7 +258,6 @@
   "pinyin": "zhōu",
   "arabic": "تشو (اسم عائلة)",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -296,7 +267,6 @@
   "pinyin": "zhōu míng",
   "arabic": "تشو مينغ (اسم شخص)",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -306,7 +276,6 @@
   "pinyin": "liàng",
   "arabic": "كلمة قياس للسيارات والمركبات",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -316,7 +285,6 @@
   "pinyin": "lóu",
   "arabic": "مبنى",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -326,7 +294,6 @@
   "pinyin": "ná",
   "arabic": "يحمل، يمسك",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -336,7 +303,6 @@
   "pinyin": "bǎ",
   "arabic": "أداة تقديم المفعول لبيان ما يُفعل به",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -346,7 +312,6 @@
   "pinyin": "sǎn",
   "arabic": "مظلة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -356,7 +321,6 @@
   "pinyin": "pàng",
   "arabic": "سمين؛ بدين؛ يصبح سمينًا؛ يصبح بدينًا",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -366,7 +330,6 @@
   "pinyin": "qí shí",
   "arabic": "في الواقع؛ حقيقة الأمر",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -376,7 +339,6 @@
   "pinyin": "shòu",
   "arabic": "نحيف؛ رفيع؛ ينحف",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -386,7 +348,6 @@
   "pinyin": "hái shì",
   "arabic": "ما زال؛ من الأفضل؛ أو (لعرض خيارات)",
   "type": "word",
-  "source": "core",
   "pos": "conj"
  },
  {
@@ -396,7 +357,6 @@
   "pinyin": "pá shān",
   "arabic": "يتسلق الجبال",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -406,7 +366,6 @@
   "pinyin": "xiǎo xīn",
   "arabic": "ينتبه؛ يحذر؛ حَذِر",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -416,7 +375,6 @@
   "pinyin": "tiáo",
   "arabic": "كلمة قياس للأشياء الطويلة والنحيفة",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -426,7 +384,6 @@
   "pinyin": "kù zi",
   "arabic": "بنطلون؛ سروال",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -436,7 +393,6 @@
   "pinyin": "jì de",
   "arabic": "يتذكر",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -446,7 +402,6 @@
   "pinyin": "chèn shān",
   "arabic": "قميص",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -456,7 +411,6 @@
   "pinyin": "yuán",
   "arabic": "يوان (وحدة العملة الصينية)",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -466,7 +420,6 @@
   "pinyin": "xīn xiān",
   "arabic": "طازج",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -476,7 +429,6 @@
   "pinyin": "tián",
   "arabic": "حلو الطعم؛ لذيذ",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -486,7 +438,6 @@
   "pinyin": "zhǐ",
   "arabic": "فقط",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -496,7 +447,6 @@
   "pinyin": "fàng",
   "arabic": "يضع",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -506,7 +456,6 @@
   "pinyin": "yǐn liào",
   "arabic": "مشروبات",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -516,7 +465,6 @@
   "pinyin": "huò zhě",
   "arabic": "أو",
   "type": "word",
-  "source": "core",
   "pos": "conj"
  },
  {
@@ -526,7 +474,6 @@
   "pinyin": "shū fu",
   "arabic": "مريح؛ يشعر بالراحة",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -536,7 +483,6 @@
   "pinyin": "huā",
   "arabic": "ينفق (مالًا)؛ يقضي (وقتًا)",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -546,7 +492,6 @@
   "pinyin": "lǜ sè",
   "arabic": "أخضر",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -556,7 +501,6 @@
   "pinyin": "bǐ sài",
   "arabic": "مباراة؛ منافسة؛ ينافس؛ يباري",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -566,7 +510,6 @@
   "pinyin": "zhào piàn",
   "arabic": "صورة فوتوغرافية",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -576,7 +519,6 @@
   "pinyin": "nián jí",
   "arabic": "مرحلة دراسية، صفّ في المدرسة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -586,7 +528,6 @@
   "pinyin": "yòu",
   "arabic": "مرة أخرى (للماضي غالبًا)",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -596,7 +537,6 @@
   "pinyin": "xiǎo míng",
   "arabic": "شياو مينغ (اسم شخص)",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -606,7 +546,6 @@
   "pinyin": "mǎ kě",
   "arabic": "ماركو (اسم شخص)",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -616,7 +555,6 @@
   "pinyin": "cōng ming",
   "arabic": "ذكي",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -626,7 +564,6 @@
   "pinyin": "rè qíng",
   "arabic": "ودود وحماسي في الاستقبال",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -636,7 +573,6 @@
   "pinyin": "nǔ lì",
   "arabic": "يجتهد؛ مجتهد",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -646,7 +582,6 @@
   "pinyin": "zǒng shì",
   "arabic": "دائمًا",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -656,7 +591,6 @@
   "pinyin": "huí dá",
   "arabic": "يجيب؛ إجابة",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -666,7 +600,6 @@
   "pinyin": "zhàn",
   "arabic": "يقف؛ المسافة بين محطتين",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -676,7 +609,6 @@
   "pinyin": "è",
   "arabic": "جائع",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -686,7 +618,6 @@
   "pinyin": "chāo shì",
   "arabic": "سوبر ماركت",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -696,7 +627,6 @@
   "pinyin": "dàn gāo",
   "arabic": "كعكة؛ كيك",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -706,7 +636,6 @@
   "pinyin": "nián qīng",
   "arabic": "في ريعان الشباب",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -716,7 +645,6 @@
   "pinyin": "rèn zhēn",
   "arabic": "جاد؛ بعناية وجدية",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -726,7 +654,6 @@
   "pinyin": "kè rén",
   "arabic": "ضيف",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -736,7 +663,6 @@
   "pinyin": "lǐ xiǎo měi",
   "arabic": "لي شياو مي (اسم شخص)",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -746,7 +672,6 @@
   "pinyin": "fā shāo",
   "arabic": "يصاب بالحمى",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -756,7 +681,6 @@
   "pinyin": "wèi",
   "arabic": "لـ؛ من أجل",
   "type": "word",
-  "source": "core",
   "pos": "prep"
  },
  {
@@ -766,7 +690,6 @@
   "pinyin": "zhào gù",
   "arabic": "يهتم بـ؛ يرعى؛ يعتني بـ",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -776,7 +699,6 @@
   "pinyin": "yòng",
   "arabic": "يستخدم",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -786,7 +708,6 @@
   "pinyin": "gǎn mào",
   "arabic": "يصاب بالبرد؛ نزلة برد",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -796,7 +717,6 @@
   "pinyin": "zhāng",
   "arabic": "كلمة للأوراق",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -806,7 +726,6 @@
   "pinyin": "jì jié",
   "arabic": "فصل؛ موسم",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -816,7 +735,6 @@
   "pinyin": "dāng rán",
   "arabic": "طبعًا؛ بطبيعة الحال",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -826,7 +744,6 @@
   "pinyin": "chūn",
   "arabic": "الربيع",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -836,7 +753,6 @@
   "pinyin": "chūn tiān",
   "arabic": "الربيع",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -846,7 +762,6 @@
   "pinyin": "cǎo",
   "arabic": "عشب",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -856,7 +771,6 @@
   "pinyin": "xià",
   "arabic": "الصيف",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -866,7 +780,6 @@
   "pinyin": "xià tiān",
   "arabic": "الصيف",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -876,7 +789,6 @@
   "pinyin": "qún zi",
   "arabic": "تنورة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -886,7 +798,6 @@
   "pinyin": "zuì jìn",
   "arabic": "مؤخرًا؛ في الآونة الأخيرة",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -896,7 +807,6 @@
   "pinyin": "yuè",
   "arabic": "كلما... كلما... (للدلالة على زيادة الدرجة)",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -906,7 +816,6 @@
   "pinyin": "yǎn jìng",
   "arabic": "نظارة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -916,7 +825,6 @@
   "pinyin": "tū rán",
   "arabic": "مفاجئ؛ غير متوقع؛ فجأة؛ بشكل غير متوقع",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -926,7 +834,6 @@
   "pinyin": "lí kāi",
   "arabic": "يغادر؛ يترك المكان",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -936,7 +843,6 @@
   "pinyin": "qīng chǔ",
   "arabic": "واضح؛ يفهم؛ يعرف",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -946,7 +852,6 @@
   "pinyin": "gāng cái",
   "arabic": "منذ لحظات؛ قبل لحظات؛ الآن",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -956,7 +861,6 @@
   "pinyin": "bāng máng",
   "arabic": "يساعد؛ يقدم يد المساعدة",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -966,7 +870,6 @@
   "pinyin": "tè bié",
   "arabic": "خاصة؛ جدًا؛ مميز",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -976,7 +879,6 @@
   "pinyin": "jiǎng",
   "arabic": "يحكي",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -986,7 +888,6 @@
   "pinyin": "míng bai",
   "arabic": "يفهم؛ واضح؛ سهل الفهم",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -996,7 +897,6 @@
   "pinyin": "duàn liàn",
   "arabic": "يمارس التمارين الرياضية",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1006,7 +906,6 @@
   "pinyin": "yīn yuè",
   "arabic": "موسيقى",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1016,7 +915,6 @@
   "pinyin": "gōng yuán",
   "arabic": "حديقة؛ منتزه",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1026,7 +924,6 @@
   "pinyin": "liáo tiān",
   "arabic": "يدردش؛ يتحدث",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1036,7 +933,6 @@
   "pinyin": "liáo tiānr",
   "arabic": "يدردش",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1046,7 +942,6 @@
   "pinyin": "shuì zháo",
   "arabic": "يغفو؛ ينام",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1056,7 +951,6 @@
   "pinyin": "gèng",
   "arabic": "أكثر",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -1066,7 +960,6 @@
   "pinyin": "tóng shì",
   "arabic": "زميل؛ رفيق",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1076,7 +969,6 @@
   "pinyin": "yǐ qián",
   "arabic": "من قبل؛ قبل ذلك؛ في وقت سابق",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1086,7 +978,6 @@
   "pinyin": "yín háng",
   "arabic": "بنك",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1096,7 +987,6 @@
   "pinyin": "jiǔ",
   "arabic": "مدة طويلة",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1106,7 +996,6 @@
   "pinyin": "gǎn xìng qù",
   "arabic": "يهتم بـ؛ يشعر بالاهتمام تجاه",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -1116,7 +1005,6 @@
   "pinyin": "jié hūn",
   "arabic": "يتزوج",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1126,7 +1014,6 @@
   "pinyin": "huān yíng",
   "arabic": "يُرحِّب",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1136,7 +1023,6 @@
   "pinyin": "chí dào",
   "arabic": "يصل متأخرًا",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1146,7 +1032,6 @@
   "pinyin": "bàn",
   "arabic": "نصف",
   "type": "word",
-  "source": "core",
   "pos": "num"
  },
  {
@@ -1156,7 +1041,6 @@
   "pinyin": "jiē",
   "arabic": "يتلقَّى، يرد على الهاتف",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1166,7 +1050,6 @@
   "pinyin": "kè",
   "arabic": "ربع ساعة (15 دقيقة)",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -1176,7 +1059,6 @@
   "pinyin": "chà",
   "arabic": "سيء؛ رديء؛ ينقصه كذا؛ يعوزه كذا",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1186,7 +1068,6 @@
   "pinyin": "yòu",
   "arabic": "مرة أخرى (للماضي غالبًا)",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -1196,7 +1077,6 @@
   "pinyin": "mǎn yì",
   "arabic": "يرضى",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1206,7 +1086,6 @@
   "pinyin": "diàn tī",
   "arabic": "مصعد كهربائي",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1216,7 +1095,6 @@
   "pinyin": "céng",
   "arabic": "طابق؛ دور؛ طبقة (كلمة قياس للأدوار والطبقات)",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -1226,7 +1104,6 @@
   "pinyin": "hài pà",
   "arabic": "يخاف",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1236,7 +1113,6 @@
   "pinyin": "xióng māo",
   "arabic": "باندا؛ بندا",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1246,7 +1122,6 @@
   "pinyin": "jiàn miàn",
   "arabic": "يقابل",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1256,7 +1131,6 @@
   "pinyin": "ān jìng",
   "arabic": "هادئ",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1266,7 +1140,6 @@
   "pinyin": "kě lè",
   "arabic": "كوكاكولا؛ مشروب غازي",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1276,7 +1149,6 @@
   "pinyin": "yī huìr",
   "arabic": "لحظة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1286,7 +1158,6 @@
   "pinyin": "mǎ shàng",
   "arabic": "حالاً؛ فورًا؛ في الحال",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -1296,7 +1167,6 @@
   "pinyin": "xǐ shǒu jiān",
   "arabic": "دورة مياه؛ حمام",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1306,7 +1176,6 @@
   "pinyin": "lǎo",
   "arabic": "كبير في السن؛ مسن",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1316,7 +1185,6 @@
   "pinyin": "jī hū",
   "arabic": "تقريبًا؛ ما يقرب من",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -1326,7 +1194,6 @@
   "pinyin": "biàn huà",
   "arabic": "تغيُر؛ اختلاف؛ يتغير؛ يختلف",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1336,7 +1203,6 @@
   "pinyin": "jiàn kāng",
   "arabic": "صحي؛ بصحة جيدة",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1346,7 +1212,6 @@
   "pinyin": "zhòng yào",
   "arabic": "مهم",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1356,7 +1221,6 @@
   "pinyin": "zhōng wén",
   "arabic": "اللغة الصينية",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1366,7 +1230,6 @@
   "pinyin": "bān",
   "arabic": "فصل",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1376,7 +1239,6 @@
   "pinyin": "yī yàng",
   "arabic": "متماثل، نفسه",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1386,7 +1248,6 @@
   "pinyin": "zuì hòu",
   "arabic": "أخيرًا؛ الأخير",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1396,7 +1257,6 @@
   "pinyin": "fàng xīn",
   "arabic": "يطمئن؛ يرتاح باله",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1406,7 +1266,6 @@
   "pinyin": "yī dìng",
   "arabic": "بالتأكيد؛ حتمًا",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -1416,7 +1275,6 @@
   "pinyin": "dān xīn",
   "arabic": "يقلق؛ يشعر بالقلق",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1426,7 +1284,6 @@
   "pinyin": "bǐ jiào",
   "arabic": "نسبيًا؛ إلى حد ما؛ يقارن",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -1436,7 +1293,6 @@
   "pinyin": "liǎo jiě",
   "arabic": "يفهم؛ يدرك؛ يعرف",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1446,7 +1302,6 @@
   "pinyin": "xiān",
   "arabic": "أولًا",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -1456,7 +1311,6 @@
   "pinyin": "zhōng jiān",
   "arabic": "الوسط؛ المنتصف",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1466,7 +1320,6 @@
   "pinyin": "cān jiā",
   "arabic": "يشارك؛ يشترك في",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1476,7 +1329,6 @@
   "pinyin": "yǐng xiǎng",
   "arabic": "يؤثر في؛ أثر؛ تأثير",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1486,7 +1338,6 @@
   "pinyin": "gè zi",
   "arabic": "قامة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1496,7 +1347,6 @@
   "pinyin": "ǎi",
   "arabic": "قصير",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1506,7 +1356,6 @@
   "pinyin": "lì shǐ",
   "arabic": "التاريخ",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1516,7 +1365,6 @@
   "pinyin": "tǐ yù",
   "arabic": "رياضة؛ أنشطة رياضية",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1526,7 +1374,6 @@
   "pinyin": "shù xué",
   "arabic": "الرياضيات",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1536,7 +1383,6 @@
   "pinyin": "fāng biàn",
   "arabic": "مريح؛ مناسب؛ سهل الاستعمال",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1546,7 +1392,6 @@
   "pinyin": "zì xíng chē",
   "arabic": "دراجة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1556,7 +1401,6 @@
   "pinyin": "qí",
   "arabic": "يركب دراجة؛ يمتطي ظهر حيوان",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1566,7 +1410,6 @@
   "pinyin": "jiù",
   "arabic": "قديم",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1576,7 +1419,6 @@
   "pinyin": "huàn",
   "arabic": "يبدل؛ يصرف الأموال",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1586,7 +1428,6 @@
   "pinyin": "dì fang",
   "arabic": "مكان",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1596,7 +1437,6 @@
   "pinyin": "zhōng jiè",
   "arabic": "وسيط؛ سمسار",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1606,7 +1446,6 @@
   "pinyin": "zhǔ yào",
   "arabic": "أساسي؛ رئيسي",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -1616,7 +1455,6 @@
   "pinyin": "huán jìng",
   "arabic": "البيئة؛ الحالة؛ الظروف",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1626,7 +1464,6 @@
   "pinyin": "fù jìn",
   "arabic": "قريب؛ بالجوار؛ مجاور",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1636,7 +1473,6 @@
   "pinyin": "tú shū guǎn",
   "arabic": "مكتبة لمطالعة الكتب",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1646,7 +1482,6 @@
   "pinyin": "jiè",
   "arabic": "يقترض؛ يُقرض؛ يستعير",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1656,7 +1491,6 @@
   "pinyin": "cí diǎn",
   "arabic": "قاموس",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1666,7 +1500,6 @@
   "pinyin": "huán",
   "arabic": "ما زال؛ أيضًا",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1676,7 +1509,6 @@
   "pinyin": "dēng",
   "arabic": "مصباح؛ لمبة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1686,7 +1518,6 @@
   "pinyin": "huì yì",
   "arabic": "اجتماع",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1696,7 +1527,6 @@
   "pinyin": "jié shù",
   "arabic": "ينهي",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1706,7 +1536,6 @@
   "pinyin": "wàng jì",
   "arabic": "ينسى",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1716,7 +1545,6 @@
   "pinyin": "kōng tiáo",
   "arabic": "مكيف الهواء",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1726,7 +1554,6 @@
   "pinyin": "guān",
   "arabic": "يغلق،يطفئ (مصباحا)",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1736,7 +1563,6 @@
   "pinyin": "dì tiě",
   "arabic": "مترو الأنفاق",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1746,7 +1572,6 @@
   "pinyin": "shuāng",
   "arabic": "زوج من...؛ زوجان",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -1756,7 +1581,6 @@
   "pinyin": "kuài zi",
   "arabic": "عصا الطعام، العودان",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1766,7 +1590,6 @@
   "pinyin": "pí jiǔ",
   "arabic": "بيرة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1776,7 +1599,6 @@
   "pinyin": "kǒu",
   "arabic": "كلمة لأفراد الأسرة",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -1786,7 +1608,6 @@
   "pinyin": "píng zi",
   "arabic": "زجاجة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1796,7 +1617,6 @@
   "pinyin": "bǐ jì běn",
   "arabic": "مذكرة؛ مفكرة؛ لاب توب؛ كمبيوتر محمول",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -1806,7 +1626,6 @@
   "pinyin": "bǐ jì běn diàn nǎo",
   "arabic": "حاسوب محمول",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -1816,7 +1635,6 @@
   "pinyin": "diàn zǐ yóu jiàn",
   "arabic": "بريد إلكتروني",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -1826,7 +1644,6 @@
   "pinyin": "xí guàn",
   "arabic": "يعتاد على؛ يتكيف؛ عادات؛ تقاليد",
   "type": "word",
-  "source": "core",
   "pos": "v.n"
  },
  {
@@ -1836,7 +1653,6 @@
   "pinyin": "tài yáng",
   "arabic": "شمس",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1846,7 +1662,6 @@
   "pinyin": "xī",
   "arabic": "الغرب",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1856,7 +1671,6 @@
   "pinyin": "shēng qì",
   "arabic": "يغضب؛ يثور",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1866,7 +1680,6 @@
   "pinyin": "xíng lǐ xiāng",
   "arabic": "حقائب؛ أمتعة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1876,7 +1689,6 @@
   "pinyin": "zì jǐ",
   "arabic": "بنفسه",
   "type": "word",
-  "source": "core",
   "pos": "pron"
  },
  {
@@ -1886,7 +1698,6 @@
   "pinyin": "bāo",
   "arabic": "حقيبة شنطة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1896,7 +1707,6 @@
   "pinyin": "fā xiàn",
   "arabic": "يكتشف؛ يستكشف، يجد",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1906,7 +1716,6 @@
   "pinyin": "hù zhào",
   "arabic": "جواز السفر",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1916,7 +1725,6 @@
   "pinyin": "qǐ fēi",
   "arabic": "تحلق؛ تقلع (الطائرة)",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1926,7 +1734,6 @@
   "pinyin": "sī jī",
   "arabic": "سائق",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1936,7 +1743,6 @@
   "pinyin": "jiāo",
   "arabic": "يدرِس؛ يعلم",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1946,7 +1752,6 @@
   "pinyin": "huà",
   "arabic": "يرسم؛ لوحة؛ الرسم",
   "type": "word",
-  "source": "core",
   "pos": "v.n"
  },
  {
@@ -1956,7 +1761,6 @@
   "pinyin": "xū yào",
   "arabic": "يحتاج؛ يريد",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -1966,7 +1770,6 @@
   "pinyin": "hēi bǎn",
   "arabic": "سبورة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1976,7 +1779,6 @@
   "pinyin": "zhōng yú",
   "arabic": "أخيرًا؛ في النهاية",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -1986,7 +1788,6 @@
   "pinyin": "yé ye",
   "arabic": "الجد من جهة الأب (وتستخدم أيضًا لاحترام كبار السن)",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -1996,7 +1797,6 @@
   "pinyin": "lǐ wù",
   "arabic": "هدية",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2006,7 +1806,6 @@
   "pinyin": "nǎi nai",
   "arabic": "الجدة من جهة الأب",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2016,7 +1815,6 @@
   "pinyin": "yù dào",
   "arabic": "يقابل",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2026,7 +1824,6 @@
   "pinyin": "yī biān",
   "arabic": "في الوقت نفسه (للقيام بأكثر من فعل معًا)",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -2036,7 +1833,6 @@
   "pinyin": "guò qù",
   "arabic": "الماضي؛ يمرّ",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2046,7 +1842,6 @@
   "pinyin": "yī bān",
   "arabic": "عادي؛ طبيعي",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -2056,7 +1851,6 @@
   "pinyin": "yuàn yì",
   "arabic": "يريد؛ يأمل؛ يرجو",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2066,7 +1860,6 @@
   "pinyin": "qǐ lái",
   "arabic": "ينهض؛ يقوم",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2076,7 +1869,6 @@
   "pinyin": "yīng gāi",
   "arabic": "ينبغي؛ يجب",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2086,7 +1878,6 @@
   "pinyin": "shēng huó",
   "arabic": "الحياة؛ يعيش",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2096,7 +1887,6 @@
   "pinyin": "xiào zhǎng",
   "arabic": "مدير المدرسة أو رئيس الجامعة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2106,7 +1896,6 @@
   "pinyin": "huài",
   "arabic": "فاسد",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -2116,7 +1905,6 @@
   "pinyin": "jīng cháng",
   "arabic": "غالبًا؛ كثيرًا ما",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -2126,7 +1914,6 @@
   "pinyin": "dǎ sǎo",
   "arabic": "يرتب؛ ينظف",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2136,7 +1923,6 @@
   "pinyin": "gān jìng",
   "arabic": "نظيف",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -2146,7 +1932,6 @@
   "pinyin": "rán hòu",
   "arabic": "ثم؛ بعد ذلك",
   "type": "word",
-  "source": "core",
   "pos": "conj"
  },
  {
@@ -2156,7 +1941,6 @@
   "pinyin": "bīng xiāng",
   "arabic": "ثلاجة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2166,7 +1950,6 @@
   "pinyin": "xǐ zǎo",
   "arabic": "يستحم",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2176,7 +1959,6 @@
   "pinyin": "jié mù",
   "arabic": "برنامج؛ عرض؛ تمثيل",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2186,7 +1968,6 @@
   "pinyin": "yuè liang",
   "arabic": "قمر",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2196,7 +1977,6 @@
   "pinyin": "xiàng",
   "arabic": "يشبه؛ مثل",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2206,7 +1986,6 @@
   "pinyin": "pán zi",
   "arabic": "صحن؛ طبق؛ صينية",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2216,7 +1995,6 @@
   "pinyin": "guā fēng",
   "arabic": "هبوب الرياح",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2226,7 +2004,6 @@
   "pinyin": "shū shu",
   "arabic": "عم (أو لمناداة رجل أصغر من الأب)",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2236,7 +2013,6 @@
   "pinyin": "ā yí",
   "arabic": "خالة؛ امرأة في عمر الأم (لقب احترام)",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2246,7 +2022,6 @@
   "pinyin": "gù shi",
   "arabic": "قصة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2256,7 +2031,6 @@
   "pinyin": "shēng yīn",
   "arabic": "صوت",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2266,7 +2040,6 @@
   "pinyin": "cài dān",
   "arabic": "قائمة الطعام",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2276,7 +2049,6 @@
   "pinyin": "jiǎn dān",
   "arabic": "بسيط",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -2286,7 +2058,6 @@
   "pinyin": "xiāng jiāo",
   "arabic": "موز",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2296,7 +2067,6 @@
   "pinyin": "liú xué",
   "arabic": "يدرس بالخارج",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2306,7 +2076,6 @@
   "pinyin": "shuǐ píng",
   "arabic": "مستوى",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2316,7 +2085,6 @@
   "pinyin": "tí gāo",
   "arabic": "يرفع؛ يعزز؛ يحسن؛ التقدم؛ الزيادة؛ ارتفاع",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2326,7 +2094,6 @@
   "pinyin": "liàn xí",
   "arabic": "يتدرب؛ تمرينات؛ تدريبات (في الدراسة)",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2336,7 +2103,6 @@
   "pinyin": "wán chéng",
   "arabic": "ينهي؛ ينجز؛ يحقق",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2346,7 +2112,6 @@
   "pinyin": "jù zi",
   "arabic": "جملة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2356,7 +2121,6 @@
   "pinyin": "qí tā",
   "arabic": "الآخرون",
   "type": "word",
-  "source": "core",
   "pos": "pron"
  },
  {
@@ -2366,7 +2130,6 @@
   "pinyin": "fā",
   "arabic": "يرسل",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2376,7 +2139,6 @@
   "pinyin": "yāo qiú",
   "arabic": "يطلب؛ يسأل؛ يطالب؛ طلب؛ سؤال",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2386,7 +2148,6 @@
   "pinyin": "zhù yì",
   "arabic": "ينتبه لـ؛ يولي اهتمامًا لـ",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2396,7 +2157,6 @@
   "pinyin": "xiǎo yún",
   "arabic": "شياو يون (اسم شخص)",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -2406,7 +2166,6 @@
   "pinyin": "shàng wǎng",
   "arabic": "الدخول على شبكة الإنترنت",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2416,7 +2175,6 @@
   "pinyin": "chú le",
   "arabic": "باستثناء؛ إلى جانب؛ بالإضافة إلى",
   "type": "word",
-  "source": "core",
   "pos": "prep"
  },
  {
@@ -2426,7 +2184,6 @@
   "pinyin": "xīn wén",
   "arabic": "أخبار",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2436,7 +2193,6 @@
   "pinyin": "huā",
   "arabic": "ينفق (مالًا)؛ يقضي (وقتًا)",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2446,7 +2202,6 @@
   "pinyin": "jí",
   "arabic": "للغاية؛ إلى أقصى حد",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -2456,7 +2211,6 @@
   "pinyin": "jí le",
   "arabic": "جدًا للغاية (بعد الصفة)",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -2466,7 +2220,6 @@
   "pinyin": "jié rì",
   "arabic": "عيد",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2476,7 +2229,6 @@
   "pinyin": "jǔ xíng",
   "arabic": "يقيم؛ يُعقد",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2486,7 +2238,6 @@
   "pinyin": "shì jiè",
   "arabic": "العالم؛ الدنيا",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2496,7 +2247,6 @@
   "pinyin": "jiē dào",
   "arabic": "شارع",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2506,7 +2256,6 @@
   "pinyin": "gè",
   "arabic": "كل؛ مختلف",
   "type": "word",
-  "source": "core",
   "pos": "pron"
  },
  {
@@ -2516,7 +2265,6 @@
   "pinyin": "wén huà",
   "arabic": "ثقافة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2526,7 +2274,6 @@
   "pinyin": "chéng shì",
   "arabic": "مدينة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2536,7 +2283,6 @@
   "pinyin": "rú guǒ",
   "arabic": "إذا؛ لو",
   "type": "word",
-  "source": "core",
   "pos": "conj"
  },
  {
@@ -2546,7 +2292,6 @@
   "pinyin": "rèn wéi",
   "arabic": "يعتقد؛ يرى",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2556,7 +2301,6 @@
   "pinyin": "pí xié",
   "arabic": "حذاء جلدي",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2566,7 +2310,6 @@
   "pinyin": "mào zi",
   "arabic": "قبعة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2576,7 +2319,6 @@
   "pinyin": "zhǎng",
   "arabic": "طويل",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2586,7 +2328,6 @@
   "pinyin": "kě ài",
   "arabic": "محبوب؛ لطيف",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -2596,7 +2337,6 @@
   "pinyin": "mǐ",
   "arabic": "متر",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2606,7 +2346,6 @@
   "pinyin": "gōng jīn",
   "arabic": "كيلو جرام",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2616,7 +2355,6 @@
   "pinyin": "bí zi",
   "arabic": "الأنف",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2626,7 +2364,6 @@
   "pinyin": "tóu fa",
   "arabic": "شعر الرأس",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2636,7 +2373,6 @@
   "pinyin": "jiǎn chá",
   "arabic": "يفحص؛ يختبر؛ يتفقد",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2646,7 +2382,6 @@
   "pinyin": "shuā yá",
   "arabic": "يفرش أسنانه",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2656,7 +2391,6 @@
   "pinyin": "guān xì",
   "arabic": "علاقة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2666,7 +2400,6 @@
   "pinyin": "bié rén",
   "arabic": "الآخرون",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2676,7 +2409,6 @@
   "pinyin": "cí yǔ",
   "arabic": "كلمة؛ مفردة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2686,7 +2418,6 @@
   "pinyin": "qǐng jià",
   "arabic": "يطلب إجازة",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2696,7 +2427,6 @@
   "pinyin": "yī gòng",
   "arabic": "إجمالي",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -2706,7 +2436,6 @@
   "pinyin": "lín jū",
   "arabic": "جيران",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2716,7 +2445,6 @@
   "pinyin": "hòu lái",
   "arabic": "في وقت لاحق؛ بعد ذلك",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2726,7 +2454,6 @@
   "pinyin": "ài hào",
   "arabic": "هواية؛ اهتمام؛ يحب؛ يولع بـ",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2736,7 +2463,6 @@
   "pinyin": "bàn fǎ",
   "arabic": "طريقة؛ وسيلة؛ أسلوب",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2746,7 +2472,6 @@
   "pinyin": "bǎo",
   "arabic": "شبعان؛ ممتلئ البطن",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -2756,7 +2481,6 @@
   "pinyin": "wèi le",
   "arabic": "لكي؛ من أجل",
   "type": "word",
-  "source": "core",
   "pos": "prep"
  },
  {
@@ -2766,7 +2490,6 @@
   "pinyin": "jué dìng",
   "arabic": "يقرر؛ قرار",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2776,7 +2499,6 @@
   "pinyin": "xuǎn zé",
   "arabic": "يختار؛ ينتقي؛ اختيار؛ خيار",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2786,7 +2508,6 @@
   "pinyin": "dōng",
   "arabic": "الشتاء",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -2796,7 +2517,6 @@
   "pinyin": "dōng tiān",
   "arabic": "الشتاء",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2806,7 +2526,6 @@
   "pinyin": "bì xū",
   "arabic": "يجب؛ لا بد",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -2816,7 +2535,6 @@
   "pinyin": "gēn jù",
   "arabic": "طبقًا لـ؛ وفقًا لـ؛ أساس",
   "type": "word",
-  "source": "core",
   "pos": "prep"
  },
  {
@@ -2826,7 +2544,6 @@
   "pinyin": "qíng kuàng",
   "arabic": "حالة؛ وضع؛ موقف",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2836,7 +2553,6 @@
   "pinyin": "kǒu",
   "arabic": "كلمة لأفراد الأسرة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2846,7 +2562,6 @@
   "pinyin": "kě",
   "arabic": "عطشان",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -2856,7 +2571,6 @@
   "pinyin": "xiàng",
   "arabic": "نحو؛ تجاه",
   "type": "word",
-  "source": "core",
   "pos": "prep"
  },
  {
@@ -2866,7 +2580,6 @@
   "pinyin": "wàn",
   "arabic": "عشرة آلاف",
   "type": "word",
-  "source": "core",
   "pos": "num"
  },
  {
@@ -2876,7 +2589,6 @@
   "pinyin": "zhī",
   "arabic": "فقط",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -2886,7 +2598,6 @@
   "pinyin": "zuǐ",
   "arabic": "الفم",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2896,7 +2607,6 @@
   "pinyin": "dòng wù",
   "arabic": "حيوان",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2906,7 +2616,6 @@
   "pinyin": "duàn",
   "arabic": "فترة (من الزمان)؛ فقرة (من مقال)؛ مسافة",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -2916,7 +2625,6 @@
   "pinyin": "bù dàn……ér qiě……",
   "arabic": "ليس فقط… بل أيضًا",
   "type": "word",
-  "source": "core",
   "pos": "conj"
  },
  {
@@ -2926,7 +2634,6 @@
   "pinyin": "yǒu míng",
   "arabic": "مشهور",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -2936,7 +2643,6 @@
   "pinyin": "tóng yì",
   "arabic": "يوافق",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2946,7 +2652,6 @@
   "pinyin": "xiāng xìn",
   "arabic": "يثق في؛ يؤمن",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -2956,7 +2661,6 @@
   "pinyin": "guān yú",
   "arabic": "حول؛ يتعلق بـ؛ بخصوص",
   "type": "word",
-  "source": "core",
   "pos": "prep"
  },
  {
@@ -2966,7 +2670,6 @@
   "pinyin": "jī huì",
   "arabic": "فرصة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2976,7 +2679,6 @@
   "pinyin": "guó jiā",
   "arabic": "دولة",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -2986,7 +2688,6 @@
   "pinyin": "zhǒng",
   "arabic": "نوع؛ صنف؛ طراز",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -2996,7 +2697,6 @@
   "pinyin": "tè diǎn",
   "arabic": "سمة؛ خاصية",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3006,7 +2706,6 @@
   "pinyin": "qí guài",
   "arabic": "غريب؛ شاذ؛ غير معتاد",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -3016,7 +2715,6 @@
   "pinyin": "de",
   "arabic": " (بعد الحال قبل الفعل)",
   "type": "word",
-  "source": "core",
   "pos": "part"
  },
  {
@@ -3026,7 +2724,6 @@
   "pinyin": "ěr duo",
   "arabic": "الأذن",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3036,7 +2733,6 @@
   "pinyin": "liǎn",
   "arabic": "الوجه",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3046,7 +2742,6 @@
   "pinyin": "duǎn",
   "arabic": "قصير",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -3056,7 +2751,6 @@
   "pinyin": "mǎ",
   "arabic": "حصان",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3066,7 +2760,6 @@
   "pinyin": "zhāng",
   "arabic": "كلمة للأوراق",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -3076,7 +2769,6 @@
   "pinyin": "wèi",
   "arabic": "كلمة كمية لعدد الأشخاص",
   "type": "word",
-  "source": "core",
   "pos": "m"
  },
  {
@@ -3086,7 +2778,6 @@
   "pinyin": "lán",
   "arabic": "أزرق",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -3096,7 +2787,6 @@
   "pinyin": "qiū",
   "arabic": "الخريف",
   "type": "word",
-  "source": "core",
   "pos": ""
  },
  {
@@ -3106,7 +2796,6 @@
   "pinyin": "qiū tiān",
   "arabic": "الخريف",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3116,7 +2805,6 @@
   "pinyin": "guò",
   "arabic": "مرّ؛ قضى؛ (بعد الفعل) سبق أن",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -3126,7 +2814,6 @@
   "pinyin": "niǎo",
   "arabic": "طائر",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3136,7 +2823,6 @@
   "pinyin": "kū",
   "arabic": "يبكي",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -3146,7 +2832,6 @@
   "pinyin": "huáng hé",
   "arabic": "النهر الأصفر",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3156,7 +2841,6 @@
   "pinyin": "chuán",
   "arabic": "مركب؛ قارب",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3166,7 +2850,6 @@
   "pinyin": "jīng guò",
   "arabic": "يمرّ بـ؛ يعبر؛ من خلال",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -3176,7 +2859,6 @@
   "pinyin": "zhào xiàng jī",
   "arabic": "كاميرا",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3186,7 +2868,6 @@
   "pinyin": "bèi",
   "arabic": "أداة المبني للمجهول",
   "type": "word",
-  "source": "core",
   "pos": "prep"
  },
  {
@@ -3196,7 +2877,6 @@
   "pinyin": "nán guò",
   "arabic": "يتألم قلبه؛ يقضي أوقات عصيبة",
   "type": "word",
-  "source": "core",
   "pos": "adj"
  },
  {
@@ -3206,7 +2886,6 @@
   "pinyin": "dōng",
   "arabic": "الشرق",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3216,7 +2895,6 @@
   "pinyin": "xìn yòng kǎ",
   "arabic": "بطاقة ائتمان",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3226,7 +2904,6 @@
   "pinyin": "guān xīn",
   "arabic": "يهتم بـ؛ اهتمام؛ رعاية",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -3236,7 +2913,6 @@
   "pinyin": "zhǐ yǒu……cái……",
   "arabic": "فقط إذا… عندئذ…",
   "type": "word",
-  "source": "core",
   "pos": "conj"
  },
  {
@@ -3246,7 +2922,6 @@
   "pinyin": "chéng jì",
   "arabic": "نتيجة الامتحانات",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3256,7 +2931,6 @@
   "pinyin": "wǎn",
   "arabic": "سلطانية؛ زبدية؛ كلمة كمية لما يؤكل في السلطانيات",
   "type": "word",
-  "source": "core",
   "pos": "n"
  },
  {
@@ -3266,7 +2940,6 @@
   "pinyin": "fēn",
   "arabic": "دقيقة",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -3276,7 +2949,6 @@
   "pinyin": "jiě jué",
   "arabic": "يحل مشكلة؛ يعالج قضية",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -3286,7 +2958,6 @@
   "pinyin": "shì",
   "arabic": "يجرب",
   "type": "word",
-  "source": "core",
   "pos": "v"
  },
  {
@@ -3296,7 +2967,6 @@
   "pinyin": "zhēn zhèng",
   "arabic": "حقيقي؛ حقًا",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -3306,7 +2976,6 @@
   "pinyin": "duō me",
   "arabic": "كم (تستخدم قبل الصفة للدلالة على التعجب)",
   "type": "word",
-  "source": "core",
   "pos": "adv"
  },
  {
@@ -3315,8 +2984,7 @@
   "hanzi": "宾馆",
   "pinyin": "bīnguǎn",
   "arabic": "فندق",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 333,
@@ -3324,8 +2992,7 @@
   "hanzi": "才",
   "pinyin": "cái",
   "arabic": "فقط عندئذ؛ لم يحدث إلا متأخرًا",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 334,
@@ -3333,8 +3000,7 @@
   "hanzi": "出现",
   "pinyin": "chūxiàn",
   "arabic": "يظهر، يحدث",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 335,
@@ -3342,8 +3008,7 @@
   "hanzi": "动物园",
   "pinyin": "dòngwùyuán",
   "arabic": "حديقة الحيوانات",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 336,
@@ -3351,8 +3016,7 @@
   "hanzi": "航班",
   "pinyin": "hángbān",
   "arabic": "رحلة طيران مجدولة",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 337,
@@ -3360,8 +3024,7 @@
   "hanzi": "降落",
   "pinyin": "jiàngluò",
   "arabic": "يهبط؛ ينحدر",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 338,
@@ -3369,8 +3032,7 @@
   "hanzi": "角",
   "pinyin": "jiǎo",
   "arabic": "عُشر اليوان الصيني",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 339,
@@ -3378,8 +3040,7 @@
   "hanzi": "面条",
   "pinyin": "miàntiáo",
   "arabic": "مكرونة",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 340,
@@ -3387,8 +3048,7 @@
   "hanzi": "普通话",
   "pinyin": "pǔtōnghuà",
   "arabic": "اللغة الصينية الفصحى (بوتونغهوا)",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  },
  {
   "id": 341,
@@ -3396,7 +3056,6 @@
   "hanzi": "作用",
   "pinyin": "zuòyòng",
   "arabic": "دور؛ أثر",
-  "type": "word",
-  "source": "addition"
+  "type": "word"
  }
 ]
