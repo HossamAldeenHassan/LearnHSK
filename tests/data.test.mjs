@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-voice1/);
+  assert.match(sw, /learnhsk-v2026-12-20-mic1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -453,7 +453,7 @@ test('general writing board page: pick word or free write, recognise, steps, att
   for (const marker of ['boardView', 'السبورة العامة', 'showBoard', 'boardSetMode', 'boardSetLevel', 'boardSetLesson', 'boardSetWord', 'boardUseFree', 'boardRecognize', 'boardCheck', 'boardSteps', 'boardUndo', 'boardClear', 'boardToggleGhost', 'learnhsk_board_attempts', 'learnhsk_board_state', "v==='boardView'", 'bdNavBtn', 'تعرّف شكلي تقريبي']) {
     assert.ok(html.includes(marker), `board marker missing: ${marker}`);
   }
-  assert.ok(sw.includes('voice1'), 'service worker cache bumped');
+  assert.ok(sw.includes('mic1'), 'service worker cache bumped');
 });
 
 test('responsive three screens: mobile tablet PC breakpoints and layouts', () => {
@@ -469,5 +469,24 @@ test('zh voice help: detection, platform steps, licensed recording fallback', ()
   for (const marker of ['learnhsk-zh-voice-help','__showZhVoiceHelp','__zhVoiceSteps','لا يوجد صوت صيني ظاهر على هذا الجهاز','إخراج تحويل النص إلى كلام','الصينية المبسطة','Microsoft Edge','المحتوى المنطوق','__playWiktionaryRecording','Wikimedia Commons','upload.wikimedia.org','اختبر الصوت الآن']) {
     assert.ok(html.includes(marker), `voice marker missing: ${marker}`);
   }
-  assert.ok(sw.includes('voice1'), 'service worker cache bumped for voice help');
+  assert.ok(sw.includes('mic1'), 'service worker cache bumped for voice help');
+});
+
+
+test('mic recognition: shared starter, webview guidance, deduped chat choices', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  for (const marker of ['learnhsk-mic-recognition','__startRecognition','__recognitionUnavailable','المتصفح الداخلي داخل التطبيق (WebView)','Samsung Internet','getUserMedia','language-not-supported',"begin('zh')",'chat choices deduped by normalized hanzi','seenChoice[normZh(exp.hanzi)]=1']) {
+    assert.ok(html.includes(marker), `mic marker missing: ${marker}`);
+  }
+  // All four mic entry points go through the shared starter, zh-CN for Chinese.
+  assert.equal((html.match(/__startRecognition\('zh-CN'/g) || []).length, 3, 'chat/pron/hskk use zh-CN');
+  assert.equal((html.match(/__startRecognition\('ar-EG'/g) || []).length, 1, 'ask uses ar-EG');
+  assert.doesNotMatch(html, /التعرف الصوتي غير متاح في هذا المتصفح؛ اكتب ردّك/, 'old dead-end message gone');
+  // The reported duplicate is real in data: lesson 1 has 你好！ more than once,
+  // so dedupe by normalized hanzi is required, not cosmetic.
+  const d1 = readJson('dialogues.json').filter((x) => x.lesson === 1);
+  const norm = (x) => x.hanzi.replace(/[\s，。！？、,.!?]/g, '');
+  assert.ok(d1.filter((x) => norm(x) === '你好').length >= 2, 'duplicate 你好 lines exist in lesson 1 data');
+  assert.ok(sw.includes('mic1'), 'service worker cache bumped for mic fix');
 });

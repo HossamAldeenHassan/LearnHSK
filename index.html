@@ -1967,15 +1967,66 @@ window.__micError=function(e){
   if(code==='no-speech')return 'لم يصل كلام واضح. قرّب الهاتف وتكلم بعد ظهور «تكلم الآن»، أو اكتب إجابتك.';
   if(code==='audio-capture')return 'لا يصل صوت من الميكروفون. تحقق أنه غير مشغول بتطبيق آخر، أو اكتب إجابتك.';
   if(code==='network')return 'خدمة التعرف الصوتي تحتاج اتصالًا ولم ترد. جرّب الاتصال أو اكتب إجابتك.';
-  if(location.protocol!=='https:'&&location.hostname!=='localhost')return 'الميكروفون يحتاج رابط HTTPS آمنًا. افتح الموقع من رابطه الرسمي، أو اكتب إجابتك.';
+  if(!window.isSecureContext)return 'الميكروفون يحتاج رابط HTTPS آمنًا. افتح الموقع من رابطه الرسمي، أو اكتب إجابتك.';
   return 'تعذر التعرف الصوتي ('+(code||'خطأ غير معروف')+'). اكتب إجابتك أو استمع وكرر.';
+};
+
+window.__recognitionUnavailable=function(fallback){
+  const ua=navigator.userAgent||'';
+  const inApp=/;\s*wv\)/.test(ua)||/FBAN|FBAV|Instagram|Telegram|Line\//i.test(ua);
+  const samsung=/SamsungBrowser/i.test(ua), firefox=/Firefox|FxiOS/i.test(ua), ios=/iPhone|iPad|iPod/i.test(ua);
+  let where='هذا المتصفح لا يوفر التعرف الصوتي';
+  if(inApp)where='المتصفح الداخلي داخل التطبيق (WebView) لا يوفر التعرف الصوتي غالبًا';
+  else if(samsung)where='متصفح Samsung Internet لا يوفر التعرف الصوتي للموقع';
+  else if(firefox)where='Firefox لا يوفر التعرف الصوتي للموقع';
+  else if(ios)where='هذا المتصفح على iPhone/iPad لا يوفر التعرف الصوتي للموقع';
+  return where+'؛ افتح رابط الموقع نفسه في Chrome على أندرويد أو Microsoft Edge واسمح بالميكروفون، '+(fallback||'أو اكتب إجابتك');
+};
+// learnhsk-mic-recognition: one shared starter — support check, secure context,
+// explicit microphone permission, zh-CN with zh retry, interim feedback.
+window.__startRecognition=function(lang,onText,fallback){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){showToast(window.__recognitionUnavailable(fallback));return false;}
+  if(!window.isSecureContext){showToast('الميكروفون يحتاج رابط HTTPS آمنًا. افتح الموقع من رابطه الرسمي، '+(fallback||'أو اكتب إجابتك'));return false;}
+  let retried=false;
+  const begin=function(useLang){
+    let rec;
+    try{rec=new SR();}catch(e){showToast(window.__recognitionUnavailable(fallback));return;}
+    rec.lang=useLang;rec.interimResults=true;rec.maxAlternatives=3;rec.continuous=false;
+    let done=false;
+    showToast('تكلّم الآن'+(useLang.indexOf('zh')===0?' بالصينية':'')+'…');
+    rec.onresult=function(e){
+      let interim='',final='';
+      for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)final+=t;else interim+=t;}
+      if(final&&!done){done=true;onText(final.trim());}
+      else if(interim)showToast('سمعت: '+interim+' …');
+    };
+    rec.onnomatch=function(){if(!done)showToast('لم يتعرف الجهاز على الكلام. قرّب الهاتف وكرر ببطء، '+(fallback||'أو اكتب إجابتك'));};
+    rec.onerror=function(e){
+      if(done)return;
+      if(e&&e.error==='language-not-supported'&&useLang==='zh-CN'&&!retried){retried=true;begin('zh');return;}
+      if(e&&e.error==='aborted')return;
+      showToast(window.__micError(e));
+    };
+    try{rec.start();}catch(e){showToast('تعذر بدء الميكروفون؛ انتظر ثانية وجرّب مرة أخرى، '+(fallback||'أو اكتب إجابتك'));}
+  };
+  if(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia){
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      stream.getTracks().forEach(function(t){t.stop();});begin(lang);
+    }).catch(function(err){
+      if(err&&(err.name==='NotAllowedError'||err.name==='SecurityError'))
+        showToast('رُفض إذن الميكروفون. اضغط قفل الرابط أو إعدادات الموقع في المتصفح واسمح بالميكروفون لهذا الموقع، ثم جرّب مرة أخرى، '+(fallback||'أو اكتب إجابتك'));
+      else begin(lang); // let SpeechRecognition itself try/report
+    });
+  }else begin(lang);
+  return true;
 };
 window.__audioDiagnosis=function(){
   const hasTTS='speechSynthesis' in window;
   const voices=hasTTS?window.speechSynthesis.getVoices():[];
   const zh=voices.filter(v=>/^zh(-|_)/i.test(v.lang));
   const hasSR=!!(window.SpeechRecognition||window.webkitSpeechRecognition);
-  return {hasTTS,voiceCount:voices.length,zhVoices:zh.map(v=>v.name+' ('+v.lang+')'),hasSR,secure:location.protocol==='https:'||location.hostname==='localhost'};
+  return {hasTTS,voiceCount:voices.length,zhVoices:zh.map(v=>v.name+' ('+v.lang+')'),hasSR,secure:!!window.isSecureContext};
 };
 window.__zhVoicePlatform=function(){
   const ua=navigator.userAgent||'';
@@ -4149,13 +4200,7 @@ function judgeChat(text){
 window.chatPick=function(uid){var c=chat.choices.find(function(x){return x.uid===uid;});if(c)judgeChat(c.hanzi);};
 window.chatSend=function(){var el=document.getElementById('chatInput');if(el&&el.value.trim())judgeChat(el.value.trim());};
 window.chatMic=function(){
- var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!SR){showToast('التعرف الصوتي غير متاح في هذا المتصفح؛ اكتب ردّك أو استخدم الاختيارات');return;}
- var rec=new SR();rec.lang='zh-CN';rec.interimResults=false;
- showToast('تكلّم الآن بالصينية…');
- rec.onresult=function(e){var t=e.results[0][0].transcript;var el=document.getElementById('chatInput');if(el)el.value=t;judgeChat(t);};
- rec.onerror=function(e){showToast(window.__micError?window.__micError(e):'تعذر الميكروفون؛ اكتب إجابتك');};
- try{rec.start();}catch(e){showToast('تعذر بدء الميكروفون؛ جرّب الكتابة');}
+ window.__startRecognition('zh-CN',function(t){var el=document.getElementById('chatInput');if(el)el.value=t;judgeChat(t);},'أو اكتب ردّك أو استخدم الاختيارات');
 };
 window.chatToggleRole=function(){if(chat)chat.meFirst=!chat.meFirst;startChat(chat?chat.lesson:undefined);};
 window.chatTogglePy=function(){showPy=!showPy;renderChat();};
@@ -4171,6 +4216,13 @@ function renderChat(){
  if(exp){
   var pool=lvlData(curLevel).dialogues.filter(function(x){return x.uid!==exp.uid&&x.lesson===chat.lesson;});
   pool.sort(function(a,b){return ((b.speaker===exp.speaker)-(a.speaker===exp.speaker));});
+  /* chat choices deduped by normalized hanzi: same line (e.g. 你好！) in several
+     dialogues of the lesson must never appear twice among the choices. */
+  var seenChoice={};seenChoice[normZh(exp.hanzi)]=1;
+  pool=pool.filter(function(x){var k=normZh(x.hanzi);if(seenChoice[k])return false;seenChoice[k]=1;return true;});
+  if(pool.length<2){ /* widen to the level only to fill distinct choices */
+    lvlData(curLevel).dialogues.forEach(function(x){var k=normZh(x.hanzi);if(x.uid!==exp.uid&&!seenChoice[k]){seenChoice[k]=1;pool.push(x);}});
+  }
   chat.choices=shuffleArray([exp].concat(shuffleArray(pool).slice(0,2)));
  }
  var lessonOpts='';for(var ln=1;ln<=window.lessonCount(curLevel);ln++)lessonOpts+='<option value="'+ln+'"'+(ln===chat.lesson?' selected':'')+'>الدرس '+ln+'</option>';
@@ -4453,12 +4505,7 @@ window.pronJudge=function(text){
  renderPron();
 };
 window.pronMic=function(){
- var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!SR){showToast('التعرف الصوتي غير متاح هنا؛ اكتب ما نطقته أو استخدم اسمع وكرر');return;}
- var rec=new SR();rec.lang='zh-CN';showToast('انطق الآن…');
- rec.onresult=function(e){pronJudge(e.results[0][0].transcript);};
- rec.onerror=function(e){showToast(window.__micError?window.__micError(e):'تعذر الميكروفون؛ اكتب إجابتك');};
- try{rec.start();}catch(e){showToast('تعذر بدء الميكروفون');}
+ window.__startRecognition('zh-CN',function(t){pronJudge(t);},'أو اكتب ما نطقته أو استخدم اسمع وكرر');
 };
 /* Spaced due review from real progress timestamps */
 window.startDueReview=function(){
@@ -5634,12 +5681,7 @@ window.hskkJudge=function(text){
  state.modes.push(window.__hskkMode||'مكتوبة لا منطوقة');window.__hskkMode=null;state.i++;renderHSKK();
 };
 window.hskkMic=function(){
- var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!SR){showToast('التعرف الصوتي غير متاح هنا؛ اكتب ما نطقته، ولن نعطي درجة صوت وهمية');return;}
- var rec=new SR();rec.lang='zh-CN';showToast('تكلّم الآن…');
- rec.onresult=function(e){var el=document.getElementById('hskkInput');if(el)el.value=e.results[0][0].transcript;window.__hskkMode='منطوقة بتعرف صوتي';window.hskkJudge(e.results[0][0].transcript);};
- rec.onerror=function(e){showToast(window.__micError?window.__micError(e):'تعذر الميكروفون؛ اكتب إجابتك');};
- try{rec.start();}catch(e){showToast('تعذر بدء الميكروفون');}
+ window.__startRecognition('zh-CN',function(t){var el=document.getElementById('hskkInput');if(el)el.value=t;window.__hskkMode='منطوقة بتعرف صوتي';window.hskkJudge(t);},'أو اكتب ما نطقته، ولن نعطي درجة صوت وهمية');
 };
 /* Start-here colorful cards + greeting companion in overview */
 function enhanceOverview(){
@@ -5885,12 +5927,7 @@ function qHistoryHtml(){
   return '<div class="item-row"><div class="grow">'+esc(h.q)+'<div class="ar">'+new Date(h.ts).toLocaleString('ar-EG')+'</div></div></div>';}).join('');
 }
 window.askMic=function(){
- var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!SR){showToast('التعرف الصوتي غير متاح هنا؛ اكتب سؤالك');return;}
- var rec=new SR();rec.lang='ar-EG';showToast('اسأل بصوتك…');
- rec.onresult=function(e){var el=document.getElementById('faqInput');if(el)el.value=e.results[0][0].transcript;window.askLocalTeacher();};
- rec.onerror=function(e){showToast(window.__micError?window.__micError(e):'تعذر الميكروفون؛ اكتب إجابتك');};
- try{rec.start();}catch(e){showToast('تعذر بدء الميكروفون');}
+ window.__startRecognition('ar-EG',function(t){var el=document.getElementById('faqInput');if(el)el.value=t;window.askLocalTeacher();},'أو اكتب سؤالك');
 };
 /* Pronunciation modes + paste text */
 window.readPasted=function(){
