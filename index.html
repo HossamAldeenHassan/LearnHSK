@@ -1139,10 +1139,25 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  <div class="chinese-text" id="studyHanzi" style="font-family:'Noto Serif SC',serif; font-size:3.5rem; color:var(--red-light); line-height:1.2;"></div>
  <div class="pinyin-text" id="studyPinyin" style="font-size:1.35rem; color:var(--gold); margin-top:4px;"></div>
  <div class="arabic-text" id="studyArabic" style="font-size:1.3rem; font-weight:700; color:var(--text); margin-top:2px;"></div>
- <div style="display:flex; gap:8px; justify-content:center; margin-top:8px;">
- <button class="btn btn-secondary btn-sm" onclick="speakCurrentStudy(0.85)"> نطق عادي</button>
- <button class="btn btn-ghost btn-sm" onclick="speakCurrentStudy(0.55)"> نطق بطيء وواضح</button>
+ <div class="study-actions">
+ <button type="button" class="primary" onclick="openWritingScreen()">ارسمها</button>
+ <button type="button" onclick="speakCurrentStudy(0.85)">نطق</button>
+ <button type="button" onclick="speakCurrentStudy(0.55)">نطق بطيء</button>
+ <button type="button" onclick="studySpeakExample()">جملة مثال</button>
+ <button type="button" onclick="document.getElementById('studyUseCard').scrollIntoView({behavior:'smooth',block:'center'})">فين تسمعها؟</button>
+ <button type="button" onclick="studyStrokeSteps()">خطوات الكتابة</button>
+ <button type="button" onclick="markStudyDifficult()">علّمها صعبة</button>
  </div>
+ </div>
+
+ <div class="study-use-card" id="studyUseCard">
+ <h4>الموقف: فين تسمعها وتستعملها؟</h4>
+ <p id="studySituation"></p>
+ <h4>عبارة جاهزة من جمل الدرس</h4>
+ <div class="phrase-hz" id="studyPhraseHz"></div>
+ <div class="phrase-py" id="studyPhrasePy"></div>
+ <div class="phrase-ar" id="studyPhraseAr"></div>
+ <div style="margin-top:10px"><button type="button" class="btn btn-secondary btn-sm" onclick="studySpeakExample()">استمع للعبارة</button></div>
  </div>
 
  <!-- Interactive Hanzi Writing / Stroke Pad -->
@@ -1169,7 +1184,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
 
  <!-- Mnemonic / Memory Hook -->
  <div class="study-section">
- <div class="study-section-title"> حيلة الذاكرة وطريقة الحفظ السريع</div>
+ <div class="study-section-title"> وسيلة تذكّر صادقة</div>
  <div id="studyMnemonic" style="font-size:0.92rem; color:var(--text);"></div>
  </div>
 
@@ -2932,6 +2947,23 @@ function openStudyModal(item) {
  if (ex) exText = `${ex.hanzi} (${ex.pinyin}) — ${ex.arabic}`;
  }
  document.getElementById('studyExample').textContent = exText;
+ // Situation + ready phrase from this lesson's own dialogue/sentence
+ const dlgPool = dataByLevel[item.hsk]?.dialogues || [];
+ const dlgLine = dlgPool.find(d => d.lesson === item.lesson && d.hanzi.includes(item.hanzi.replace(/……/g, '')));
+ const sitEl = document.getElementById('studySituation');
+ if (sitEl) sitEl.textContent = dlgLine
+   ? `تسمع «${item.hanzi}» بمعنى «${item.arabic}» في حوارات الدرس ${item.lesson}، مثل: ${dlgLine.hanzi} — ${dlgLine.arabic} جرّب تقولها في نفس الموقف بصوتك.`
+   : `تستعمل «${item.hanzi}» بمعنى «${item.arabic}» في كلام الدرس ${item.lesson} اليومي. اربطها بموقف حقيقي من يومك وقول العبارة الجاهزة بصوتك.`;
+ let phrase = null;
+ if (item.type === 'word') {
+   const sents2 = dataByLevel[item.hsk]?.sentences || [];
+   phrase = sents2.find(s2 => s2.keyword_id === item.id) || sents2.find(s2 => s2.hanzi.includes(item.hanzi));
+ }
+ window.__studyExampleHanzi = phrase ? phrase.hanzi : item.hanzi;
+ const phHz = document.getElementById('studyPhraseHz'), phPy = document.getElementById('studyPhrasePy'), phAr = document.getElementById('studyPhraseAr');
+ if (phHz) phHz.textContent = phrase ? phrase.hanzi : item.hanzi;
+ if (phPy) phPy.textContent = phrase ? phrase.pinyin : (item.pinyin || '');
+ if (phAr) phAr.textContent = phrase ? phrase.arabic : (item.arabic || '');
 
  // Setup ghost guide on canvas
  const ghost = document.getElementById('canvasGhost');
@@ -2942,6 +2974,9 @@ function openStudyModal(item) {
  speakText(item.hanzi);
 }
 
+window.studySpeakExample=function(){if(window.__studyExampleHanzi)speakText(window.__studyExampleHanzi);};
+window.studyStrokeSteps=function(){var el=document.getElementById('strokeTrainer')||document.getElementById('strokeCanvas');if(el)el.scrollIntoView({behavior:'smooth',block:'center'});};
+window.markStudyDifficult=function(){if(currentStudyItem){recordItemProgress(currentStudyItem,false,'difficult');showToast('اتعلّمت صعبة ودخلت مراجعتك');}};
 function closeStudyModal() {
  document.getElementById('studyModal').classList.remove('active');
 }
@@ -3714,6 +3749,17 @@ body.hanzi-sans .hz{font-family:'Noto Sans SC',sans-serif}
 .item-row{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--border);border-radius:14px;margin:10px 0;background:var(--card,var(--bg2))}
 .item-row .grow{flex:1;min-width:0}.item-row .py{color:var(--gold,#b8860b)}.item-row .ar{color:var(--text2)}
 .chat-log{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+#studyModal .study-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 4px}
+#studyModal .study-actions button{min-height:48px;padding:10px 8px;border-radius:999px;border:1px solid var(--border);background:var(--card,var(--bg2));color:var(--text);font-weight:800;cursor:pointer}
+#studyModal .study-actions button.primary{background:var(--red);border-color:var(--red);color:#fff}
+#studyModal .study-actions button:active{transform:scale(.97)}
+#studyModal .study-use-card{border:1.5px dashed var(--border);border-radius:20px;padding:16px;margin:14px 0;background:var(--card,var(--bg2));line-height:1.9}
+#studyModal .study-use-card h4{margin:0 0 6px;color:var(--red);font-size:1rem}
+#studyModal .study-use-card p{margin:0 0 12px;color:var(--text)}
+#studyModal .study-use-card .phrase-hz{font-size:1.3rem;line-height:1.6}
+#studyModal .study-use-card .phrase-py{direction:ltr;text-align:left;color:var(--gold);line-height:1.6}
+#studyModal .study-use-card .phrase-ar{color:var(--text2)}
+@media(max-width:400px){#studyModal .study-actions{grid-template-columns:repeat(2,1fr)}}
 #chatView .chat-shell{max-width:720px;margin:0 auto}
 #chatView .chat-top{background:var(--card,var(--bg2));border:1px solid var(--border);border-radius:20px;padding:14px 16px;margin:0 0 14px}
 #chatView .chat-top p{margin:0 0 10px;color:var(--text2);line-height:1.7;font-size:.95rem}
@@ -10098,6 +10144,140 @@ var iv=setInterval(function(){
  if(st&&st.view&&st.view!=='portalView')restore(st);
  else{currentView='portalView';try{history.replaceState(snapshot('portalView'),'','#portalView');}catch(e){}}
 },250);
+})();
+</script>
+
+<style>
+#writingScreen{position:fixed;inset:0;z-index:1200;background:var(--bg);color:var(--text);overflow-y:auto;display:none}
+#writingScreen.open{display:block}
+#writingScreen .wr-shell{max-width:640px;margin:0 auto;padding:16px 16px 96px}
+#writingScreen .wr-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+#writingScreen .wr-top .grow{flex:1;text-align:center;font-weight:800}
+#writingScreen .wr-top button,#writingScreen .wr-fonts button,#writingScreen .wr-actions button{min-height:48px;padding:10px 16px;border-radius:999px;border:1px solid var(--border);background:var(--card,var(--bg2));color:var(--text);font-weight:800;cursor:pointer}
+#writingScreen .wr-progress{height:8px;border-radius:999px;background:var(--bg3,#eee);overflow:hidden;margin:8px 0 14px}
+#writingScreen .wr-progress i{display:block;height:100%;background:var(--red);border-radius:999px;transition:width .3s}
+#writingScreen .wr-fonts{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+#writingScreen .wr-fonts button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+#writingScreen .wr-fonts .f-hz{font-size:1.2rem;display:block;line-height:1.2}
+#writingScreen .wr-fonts .f-serif{font-family:'Noto Serif SC',serif}
+#writingScreen .wr-fonts .f-sans{font-family:'Noto Sans SC',sans-serif}
+#writingScreen .wr-meaning{text-align:center;margin:6px 0 4px}
+#writingScreen .wr-meaning .ar{font-size:1.5rem;font-weight:800}
+#writingScreen .wr-meaning .py{direction:ltr;color:var(--gold);font-size:1.05rem}
+#writingScreen .wr-instruction{text-align:center;color:var(--text2);line-height:1.8;margin:4px 0 12px}
+#writingScreen .wr-board{position:relative;width:min(92vw,440px);aspect-ratio:1;margin:0 auto;border:2px solid var(--red);border-radius:24px;background:var(--card,var(--bg2));overflow:hidden;touch-action:none}
+#writingScreen .wr-board::before,#writingScreen .wr-board::after{content:'';position:absolute;background:var(--border);opacity:.7;pointer-events:none}
+#writingScreen .wr-board::before{left:50%;top:0;bottom:0;width:1px}
+#writingScreen .wr-board::after{top:50%;left:0;right:0;height:1px}
+#writingScreen .wr-ghost{position:absolute;inset:0;display:grid;place-items:center;font-size:min(62vw,300px);line-height:1;color:var(--text);opacity:.14;pointer-events:none;font-family:'Noto Serif SC',serif}
+body.hanzi-sans #writingScreen .wr-ghost{font-family:'Noto Sans SC',sans-serif}
+#writingScreen .wr-ghost.hidden{display:none}
+#writingScreen canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#writingScreen .wr-result{max-width:440px;margin:14px auto 0;border:1px solid var(--border);border-radius:16px;padding:12px 16px;background:var(--card,var(--bg2));line-height:1.8;text-align:center;min-height:52px}
+#writingScreen .wr-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+#writingScreen .wr-check{display:block;width:min(92vw,440px);margin:14px auto 0;min-height:56px;border-radius:999px;border:0;background:var(--red);color:#fff;font-size:1.1rem;font-weight:900;cursor:pointer}
+#writingScreen .wr-actions button:disabled{opacity:.45}
+</style>
+<script>
+(function(){
+'use strict';
+var W={list:[],idx:0,charIdx:0,correct:0,checked:{},history:[],drawing:false,last:null,ghost:true};
+function el(id){return document.getElementById(id);}
+function ensure(){
+ if(el('writingScreen'))return;
+ var d=document.createElement('div');d.id='writingScreen';d.setAttribute('role','dialog');d.setAttribute('aria-label','شاشة كتابة الرمز');
+ d.innerHTML='<div class="wr-shell">'+
+ '<div class="wr-top"><button type="button" onclick="closeWritingScreen()">رجوع</button><div class="grow" id="wrProgressText"></div><button type="button" onclick="toggleTheme()">نهاري / ليلي</button></div>'+
+ '<div class="wr-progress"><i id="wrProgressBar"></i></div>'+
+ '<div style="text-align:center"><span class="level-mini-pill" id="wrLevel"></span></div>'+
+ '<div class="wr-fonts" role="group" aria-label="اختر خط الرمز">'+
+ '<button type="button" id="wrFontSerif" onclick="setWritingFont(\'serif\')"><span class="f-hz f-serif">汉字</span>مطبوع</button>'+
+ '<button type="button" id="wrFontSans" onclick="setWritingFont(\'sans\')"><span class="f-hz f-sans">汉字</span>واضح</button></div>'+
+ '<div class="wr-meaning"><div class="ar" id="wrArabic"></div><div class="py" id="wrPinyin"></div></div>'+
+ '<p class="wr-instruction">تذكّر الرمز وارسمه من رأسك داخل اللوحة، ثم اضغط «صحّح رسمي». اللوحة ثابتة ولا تتحرك أثناء الرسم.</p>'+
+ '<div class="wr-board" id="wrBoard"><div class="wr-ghost" id="wrGhost"></div><canvas id="wrCanvas" width="600" height="600"></canvas></div>'+
+ '<div class="wr-result" id="wrResult" role="status" aria-live="polite">ارسم الرمز ثم صحّح رسمك.</div>'+
+ '<div class="wr-actions"><button type="button" id="wrPrev" onclick="writingNav(-1)">السابقة</button>'+
+ '<button type="button" onclick="writingClear()">مسح</button>'+
+ '<button type="button" id="wrUndo" onclick="writingUndo()">تراجع</button>'+
+ '<button type="button" id="wrGhostBtn" aria-pressed="true" onclick="writingToggleGhost()">الرمز الصح</button>'+
+ '<button type="button" onclick="writingSteps()">الخطوات</button>'+
+ '<button type="button" id="wrNext" onclick="writingNav(1)">التالية</button></div>'+
+ '<button type="button" class="wr-check" onclick="writingCheck()">صحّح رسمي</button>'+
+ '</div>';
+ document.body.appendChild(d);
+ var c=el('wrCanvas'),ctx=c.getContext('2d');
+ function pos(e){var r=c.getBoundingClientRect();return{x:(e.clientX-r.left)*c.width/r.width,y:(e.clientY-r.top)*c.height/r.height};}
+ c.addEventListener('pointerdown',function(e){e.preventDefault();c.setPointerCapture(e.pointerId);W.history.push(ctx.getImageData(0,0,c.width,c.height));if(W.history.length>30)W.history.shift();W.drawing=true;W.last=pos(e);updateUndo();});
+ c.addEventListener('pointermove',function(e){if(!W.drawing)return;e.preventDefault();var p=pos(e);ctx.strokeStyle=document.body.classList.contains('dark-mode')?'#f7ead2':'#241d16';ctx.lineWidth=14;ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(W.last.x,W.last.y);ctx.lineTo(p.x,p.y);ctx.stroke();W.last=p;});
+ ['pointerup','pointercancel'].forEach(function(ev){c.addEventListener(ev,function(){W.drawing=false;});});
+}
+function item(){return W.list[W.idx];}
+function targetChar(){var it=item();if(!it)return '';var chars=it.hanzi.replace(/……/g,'');return chars[Math.min(W.charIdx,chars.length-1)]||'';}
+function updateUndo(){var b=el('wrUndo');if(b)b.disabled=!W.history.length;}
+function render(){
+ var it=item();if(!it)return;
+ el('wrProgressText').textContent='كلمة '+(W.idx+1)+' من '+W.list.length+' · صح '+W.correct;
+ el('wrProgressBar').style.width=Math.round(100*(W.idx+1)/W.list.length)+'%';
+ el('wrLevel').textContent='HSK '+it.hsk+' · الدرس '+it.lesson;
+ el('wrArabic').textContent=it.arabic;
+ el('wrPinyin').textContent=it.pinyin||'';
+ el('wrGhost').textContent=targetChar();
+ el('wrGhost').classList.toggle('hidden',!W.ghost);
+ el('wrGhostBtn').setAttribute('aria-pressed',String(W.ghost));
+ el('wrPrev').disabled=W.idx===0&&W.charIdx===0;
+ var chars=it.hanzi.replace(/……/g,'');
+ el('wrNext').disabled=W.idx>=W.list.length-1&&W.charIdx>=chars.length-1;
+ var sans=document.body.classList.contains('hanzi-sans');
+ el('wrFontSerif').setAttribute('aria-pressed',String(!sans));
+ el('wrFontSans').setAttribute('aria-pressed',String(sans));
+ writingClear(true);
+ el('wrResult').textContent='ارسم رمز «'+targetChar()+'» من رأسك، ثم اضغط «صحّح رسمي».';
+}
+window.openWritingScreen=function(it){
+ ensure();
+ it=it||(typeof currentStudyItem!=='undefined'?currentStudyItem:null);
+ if(!it||!it.hanzi){if(typeof showToast==='function')showToast('اختر كلمة أولًا من الدرس');return;}
+ var pool=(typeof dataByLevel!=='undefined'&&dataByLevel[it.hsk])?dataByLevel[it.hsk].vocab.filter(function(w){return w.lesson===it.lesson;}):[it];
+ W.list=pool.length?pool:[it];
+ W.idx=Math.max(0,W.list.findIndex(function(w){return w.uid===it.uid||w.hanzi===it.hanzi;}));
+ W.charIdx=0;W.correct=0;W.checked={};W.ghost=true;
+ el('writingScreen').classList.add('open');
+ document.body.style.overflow='hidden';
+ render();el('writingScreen').scrollTop=0;
+};
+window.closeWritingScreen=function(){var d=el('writingScreen');if(d)d.classList.remove('open');document.body.style.overflow='';};
+window.setWritingFont=function(s){document.body.classList.toggle('hanzi-sans',s==='sans');try{localStorage.setItem('learnhsk_hanzi_style',s);}catch(e){}render();};
+window.writingClear=function(silent){var c=el('wrCanvas');if(!c)return;c.getContext('2d').clearRect(0,0,c.width,c.height);W.history=[];updateUndo();if(!silent)el('wrResult').textContent='اتمسحت اللوحة. ارسم الرمز من جديد.';};
+window.writingUndo=function(){var c=el('wrCanvas');if(!c||!W.history.length)return;var prev=W.history.pop();var ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.putImageData(prev,0,0);updateUndo();};
+window.writingToggleGhost=function(){W.ghost=!W.ghost;render();};
+window.writingNav=function(dir){
+ var it=item();if(!it)return;var chars=it.hanzi.replace(/……/g,'');
+ if(dir>0){if(W.charIdx<chars.length-1)W.charIdx++;else if(W.idx<W.list.length-1){W.idx++;W.charIdx=0;}}
+ else{if(W.charIdx>0)W.charIdx--;else if(W.idx>0){W.idx--;W.charIdx=item().hanzi.replace(/……/g,'').length-1;}}
+ render();
+};
+window.writingSteps=function(){var it=item();closeWritingScreen();if(it&&typeof openStudyModal==='function'){openStudyModal(it);setTimeout(function(){var t=el('strokeTrainer')||el('strokeCanvas');if(t)t.scrollIntoView({behavior:'smooth',block:'center'});},500);}};
+window.writingCheck=function(){
+ var c=el('wrCanvas'),out=el('wrResult'),target=targetChar();if(!c||!out||!target)return;
+ var ink=c.getContext('2d').getImageData(0,0,c.width,c.height).data,inkCount=0;
+ for(var i=3;i<ink.length;i+=4)if(ink[i]>0)inkCount++;
+ if(!inkCount){out.textContent='اللوحة فاضية. ارسم الرمز أولًا.';return;}
+ var off=document.createElement('canvas');off.width=c.width;off.height=c.height;
+ var octx=off.getContext('2d');octx.font='440px "Noto Serif SC",serif';octx.textAlign='center';octx.textBaseline='middle';octx.fillText(target,c.width/2,c.height/2);
+ var tdata=octx.getImageData(0,0,c.width,c.height).data,cell=24,hit=0,tCells=0,iCells=0;
+ for(var y=0;y<c.height;y+=cell)for(var x=0;x<c.width;x+=cell){
+  var t=false,ik=false;
+  for(var dy=0;dy<cell;dy+=4)for(var dx=0;dx<cell;dx+=4){var p=((y+dy)*c.width+(x+dx))*4;if(tdata[p+3]>40)t=true;if(ink[p+3]>40)ik=true;}
+  if(t)tCells++;if(ik)iCells++;if(t&&ik)hit++;
+ }
+ var recall=tCells?hit/tCells:0,precision=iCells?hit/iCells:0,score=Math.round(100*(recall+precision)/2);
+ var key=W.idx+'|'+W.charIdx;
+ if(score>=65&&!W.checked[key]){W.checked[key]=1;W.correct++;}
+ var verdict=score>=65?'أحسنت، رسمك قريب جدًا من الرمز الصح':(score>=45?'قريب، اضبط أماكن الخطوط وحاول تاني':'بعيد عن شكل الرمز، شغّل «الرمز الصح» وارسم فوقه ثم حاول من رأسك');
+ out.innerHTML='<strong>'+score+'% — '+verdict+'.</strong><br>فحص شكلي تقريبي يقارن تغطية رسمك بشكل الرمز فقط، لا ترتيب الخطوات. للترتيب اضغط «الخطوات».';
+ el('wrProgressText').textContent='كلمة '+(W.idx+1)+' من '+W.list.length+' · صح '+W.correct;
+};
 })();
 </script>
 </body>

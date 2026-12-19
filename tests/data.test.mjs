@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-chat1/);
+  assert.match(sw, /learnhsk-v2026-12-19-writing1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -408,4 +408,21 @@ test('chat redesign: comfortable bubbles, word chips, compact choices, clear inp
     assert.ok(html.includes(marker), `chat marker missing: ${marker}`);
   }
   assert.doesNotMatch(html, /دورك الآن — اختر ردّك أو اكتبه/, 'giant oval choices removed');
+});
+
+
+test('word card: action grid, situation, ready phrase, honest mnemonic', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['study-actions', 'studyUseCard', 'studySituation', 'studyPhraseHz', 'markStudyDifficult', 'فين تسمعها؟', 'عبارة جاهزة من جمل الدرس', 'وسيلة تذكّر صادقة', 'علّمها صعبة', 'خطوات الكتابة']) {
+    assert.ok(html.includes(marker), `word card marker missing: ${marker}`);
+  }
+  assert.doesNotMatch(html, /بتسمعينها|ارسميها|علّميها/, 'no feminine address copied');
+});
+
+
+test('writing screen: independent, fixed board, real progress, fonts, check', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const marker of ['writingScreen', 'openWritingScreen', 'wrCanvas', 'touch-action:none', 'صحّح رسمي', 'الرمز الصح', 'setWritingFont', 'writingUndo', 'writingNav', 'كلمة ']) {
+    assert.ok(html.includes(marker), `writing marker missing: ${marker}`);
+  }
 });
