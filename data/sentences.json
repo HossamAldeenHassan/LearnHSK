@@ -6,10 +6,7 @@
   "hanzi": "你是学生。",
   "pinyin": "nǐ shì xué shēng。",
   "arabic": "أنت طالب.",
-  "type": "sentence",
-  "pauses": "你是学生。",
-  "pauses_pinyin": "nǐ shì xué shēng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 2,
@@ -18,10 +15,7 @@
   "hanzi": "我很好。",
   "pinyin": "wǒ hěn hǎo。",
   "arabic": "أنا بخير جدًا.",
-  "type": "sentence",
-  "pauses": "我很好。",
-  "pauses_pinyin": "wǒ hěn hǎo。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 3,
@@ -30,10 +24,7 @@
   "hanzi": "您好！",
   "pinyin": "nín hǎo！",
   "arabic": "مرحبًا بحضرتك!",
-  "type": "sentence",
-  "pauses": "您好！",
-  "pauses_pinyin": "nín hǎo！",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 4,
@@ -42,10 +33,7 @@
   "hanzi": "你们是朋友。",
   "pinyin": "nǐ men shì péng you。",
   "arabic": "أنتم أصدقاء.",
-  "type": "sentence",
-  "pauses": "你们是朋友。",
-  "pauses_pinyin": "nǐ men shì péng you。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 5,
@@ -54,10 +42,7 @@
   "hanzi": "对不起，我迟到了。",
   "pinyin": "duì bu qǐ，wǒ chí dào le。",
   "arabic": "آسف، لقد تأخرت.",
-  "type": "sentence",
-  "pauses": "对不起，我迟到了。",
-  "pauses_pinyin": "duì bu qǐ，wǒ chí dào le。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 6,
@@ -66,10 +51,7 @@
   "hanzi": "没关系，以后不要迟到。",
   "pinyin": "méi guān xi，yǐ hòu bú yào chídào。",
   "arabic": "لا بأس، لا تتأخر في المستقبل.",
-  "type": "sentence",
-  "pauses": "没关系，以后/不要迟到。",
-  "pauses_src": false,
-  "pauses_pinyin": "méi guān xi yǐ hòu/bú yào chí dào。"
+  "type": "sentence"
  },
  {
   "id": 7,
@@ -78,10 +60,7 @@
   "hanzi": "谢谢你！",
   "pinyin": "xiè xie nǐ！",
   "arabic": "شكرًا لك!",
-  "type": "sentence",
-  "pauses": "谢谢你！",
-  "pauses_pinyin": "xiè xie nǐ！",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 8,
@@ -90,10 +69,7 @@
   "hanzi": "我不是老师。",
   "pinyin": "wǒ bú shì lǎo shī。",
   "arabic": "أنا لست معلمًا.",
-  "type": "sentence",
-  "pauses": "我不是老师。",
-  "pauses_pinyin": "wǒ bú shì lǎo shī。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 9,
@@ -102,10 +78,7 @@
   "hanzi": "不客气！我们是朋友。",
   "pinyin": "bú kè qi！wǒ men shì péng you。",
   "arabic": "على الرحب والسعة! نحن صديقان.",
-  "type": "sentence",
-  "pauses": "不客气！我们是朋友。",
-  "pauses_pinyin": "bú kè qi！wǒ men shì péng you。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 10,
@@ -114,10 +87,7 @@
   "hanzi": "明天见，再见！",
   "pinyin": "míng tiān jiàn，zài jiàn！",
   "arabic": "أراك غدًا، إلى اللقاء!",
-  "type": "sentence",
-  "pauses": "明天见，再见！",
-  "pauses_pinyin": "míng tiān jiàn，zài jiàn！",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 11,
@@ -126,10 +96,7 @@
   "hanzi": "我叫李月。",
   "pinyin": "wǒ jiào lǐ yuè。",
   "arabic": "اسمي لي يويه.",
-  "type": "sentence",
-  "pauses": "我叫/李月。",
-  "pauses_src": true,
-  "pauses_pinyin": "wǒ jiào/lǐ yuè。"
+  "type": "sentence"
  },
  {
   "id": 12,
@@ -138,10 +105,7 @@
   "hanzi": "你叫什么名字？",
   "pinyin": "nǐjiào shén me míng zi？",
   "arabic": "ما اسمك؟",
-  "type": "sentence",
-  "pauses": "你叫/什么名字？",
-  "pauses_src": true,
-  "pauses_pinyin": "nǐ jiào/shén me míng zi？"
+  "type": "sentence"
  },
  {
   "id": 13,
@@ -150,10 +114,7 @@
   "hanzi": "我的名字是李月。",
   "pinyin": "wǒ de míng zi shì lǐ yuè。",
   "arabic": "اسمي لي يويه.",
-  "type": "sentence",
-  "pauses": "我的名字/是李月。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ de míng zi/shì lǐ yuè。"
+  "type": "sentence"
  },
  {
   "id": 14,
@@ -162,10 +123,7 @@
   "hanzi": "我是学生。",
   "pinyin": "wǒ shì xué shēng。",
   "arabic": "أنا طالب.",
-  "type": "sentence",
-  "pauses": "我是学生。",
-  "pauses_pinyin": "wǒ shì xué shēng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 15,
@@ -174,10 +132,7 @@
   "hanzi": "李月是我的朋友。",
   "pinyin": "lǐ yuè shì wǒ de péng you。",
   "arabic": "لي يويه صديقتي.",
-  "type": "sentence",
-  "pauses": "李月是/我的朋友。",
-  "pauses_src": false,
-  "pauses_pinyin": "lǐ yuè shì/wǒ de péng you。"
+  "type": "sentence"
  },
  {
   "id": 16,
@@ -186,10 +141,7 @@
   "hanzi": "他是老师。",
   "pinyin": "tā shì lǎo shī。",
   "arabic": "هو معلم.",
-  "type": "sentence",
-  "pauses": "他是老师。",
-  "pauses_pinyin": "tā shì lǎo shī。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 17,
@@ -198,10 +150,7 @@
   "hanzi": "她是我们的老师。",
   "pinyin": "tā shì wǒ men de lǎo shī。",
   "arabic": "هي معلمتنا.",
-  "type": "sentence",
-  "pauses": "她是我们的/老师。",
-  "pauses_src": false,
-  "pauses_pinyin": "tā shì wǒ men de/lǎo shī。"
+  "type": "sentence"
  },
  {
   "id": 18,
@@ -210,10 +159,7 @@
   "hanzi": "你是学生吗？",
   "pinyin": "nǐ shì xué shēng ma？",
   "arabic": "هل أنت طالب؟",
-  "type": "sentence",
-  "pauses": "你是学生吗？",
-  "pauses_pinyin": "nǐ shì xué shēng ma？",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 19,
@@ -222,10 +168,7 @@
   "hanzi": "我是学生。",
   "pinyin": "wǒ shì xué shēng。",
   "arabic": "أنا طالب.",
-  "type": "sentence",
-  "pauses": "我是学生。",
-  "pauses_pinyin": "wǒ shì xué shēng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 20,
@@ -234,10 +177,7 @@
   "hanzi": "他是一个好人。",
   "pinyin": "tā shì yī gè hǎo rén。",
   "arabic": "هو رجل طيب.",
-  "type": "sentence",
-  "pauses": "他是一个好人。",
-  "pauses_pinyin": "tā shì yī gè hǎo rén。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 21,
@@ -246,10 +186,7 @@
   "hanzi": "我来自中国。",
   "pinyin": "wǒ lái zì zhōng guó。",
   "arabic": "أنا من الصين.",
-  "type": "sentence",
-  "pauses": "我来自中国。",
-  "pauses_pinyin": "wǒ lái zì zhōng guó。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 22,
@@ -258,10 +195,7 @@
   "hanzi": "她是美国人。",
   "pinyin": "tā shì měi guó rén。",
   "arabic": "هي أمريكية.",
-  "type": "sentence",
-  "pauses": "她是美国人。",
-  "pauses_pinyin": "tā shì měi guó rén。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 23,
@@ -270,10 +204,7 @@
   "hanzi": "他来自埃及。",
   "pinyin": "tā lái zì āi jí。",
   "arabic": "هو من مصر.",
-  "type": "sentence",
-  "pauses": "他来自埃及。",
-  "pauses_pinyin": "tā lái zì āi jí。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 24,
@@ -282,10 +213,7 @@
   "hanzi": "我想去希腊旅游。",
   "pinyin": "wǒ xiǎng qù xī là lǚ yóu。",
   "arabic": "أريد السفر إلى اليونان للسياحة.",
-  "type": "sentence",
-  "pauses": "我想去/希腊旅游。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ xiǎng qù/xī là lǚ yóu。"
+  "type": "sentence"
  },
  {
   "id": 25,
@@ -294,10 +222,7 @@
   "hanzi": "叙利亚是一个美丽的国家。",
   "pinyin": "xù lì yà shì yī gè měi lì de guó jiā。",
   "arabic": "سوريا بلد جميل.",
-  "type": "sentence",
-  "pauses": "叙利亚/是一个/美丽的国家。",
-  "pauses_src": false,
-  "pauses_pinyin": "xù lì yà/shì yī gè/měi lì de guó jiā。"
+  "type": "sentence"
  },
  {
   "id": 26,
@@ -306,10 +231,7 @@
   "hanzi": "她是我的朋友。",
   "pinyin": "tā shì wǒ de péng you。",
   "arabic": "هي صديقتي.",
-  "type": "sentence",
-  "pauses": "她是我的朋友。",
-  "pauses_pinyin": "tā shì wǒ de péng you。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 27,
@@ -318,10 +240,7 @@
   "hanzi": "他是谁？",
   "pinyin": "tā shì shéi？",
   "arabic": "من هو؟",
-  "type": "sentence",
-  "pauses": "他是谁？",
-  "pauses_pinyin": "tā shì shéi？",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 28,
@@ -330,10 +249,7 @@
   "hanzi": "这是我的书。",
   "pinyin": "zhè shì wǒ de shū。",
   "arabic": "هذا كتابي.",
-  "type": "sentence",
-  "pauses": "这是我的书。",
-  "pauses_pinyin": "zhè shì wǒ de shū。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 29,
@@ -342,10 +258,7 @@
   "hanzi": "我正在学汉语。",
   "pinyin": "wǒ zhèng zài xué hàn yǔ。",
   "arabic": "أنا أتعلم الصينية الآن.",
-  "type": "sentence",
-  "pauses": "我正在/学汉语。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ zhèng zài/xué hàn yǔ。"
+  "type": "sentence"
  },
  {
   "id": 30,
@@ -354,10 +267,7 @@
   "hanzi": "你来自哪个国家？",
   "pinyin": "nǐ lái zì nǎ gè guó jiā？",
   "arabic": "من أي بلد أنت؟",
-  "type": "sentence",
-  "pauses": "你来自/哪个国家？",
-  "pauses_src": false,
-  "pauses_pinyin": "nǐ lái zì/nǎ gè guó jiā？"
+  "type": "sentence"
  },
  {
   "id": 31,
@@ -366,10 +276,7 @@
   "hanzi": "我是中国人。",
   "pinyin": "wǒ shì zhōng guó rén。",
   "arabic": "أنا صيني.",
-  "type": "sentence",
-  "pauses": "我是/中国人。",
-  "pauses_src": true,
-  "pauses_pinyin": "wǒ shì/zhōng guó rén。"
+  "type": "sentence"
  },
  {
   "id": 32,
@@ -378,10 +285,7 @@
   "hanzi": "我是埃及人。你呢？",
   "pinyin": "wǒ shì āi jí rén。nǐ ne？",
   "arabic": "أنا مصري. وأنت؟",
-  "type": "sentence",
-  "pauses": "我是埃及人。你呢？",
-  "pauses_pinyin": "wǒ shì āi jí rén。nǐ ne？",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 33,
@@ -390,10 +294,7 @@
   "hanzi": "他是我的同学。",
   "pinyin": "tā shì wǒ de tóng xué。",
   "arabic": "هو زميلي في الدراسة.",
-  "type": "sentence",
-  "pauses": "他是我的同学。",
-  "pauses_pinyin": "tā shì wǒ de tóng xué。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 34,
@@ -402,10 +303,7 @@
   "hanzi": "李月是我的同学。",
   "pinyin": "lǐ yuè shì wǒ de tóng xué。",
   "arabic": "لي يويه زميلتي في الدراسة.",
-  "type": "sentence",
-  "pauses": "李月是/我的同学。",
-  "pauses_src": false,
-  "pauses_pinyin": "lǐ yuè shì/wǒ de tóng xué。"
+  "type": "sentence"
  },
  {
   "id": 35,
@@ -414,10 +312,7 @@
   "hanzi": "我有很多朋友。",
   "pinyin": "wǒ yǒu hěn duō péng you。",
   "arabic": "لدي أصدقاء كثيرون.",
-  "type": "sentence",
-  "pauses": "我有很/多朋友。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ yǒu hěn/duō péng you。"
+  "type": "sentence"
  },
  {
   "id": 36,
@@ -426,10 +321,7 @@
   "hanzi": "我的家很大。",
   "pinyin": "wǒ de jiā hěn dà。",
   "arabic": "بيتي كبير جدًا.",
-  "type": "sentence",
-  "pauses": "我的家很大。",
-  "pauses_pinyin": "wǒ de jiā hěn dà。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 37,
@@ -438,10 +330,7 @@
   "hanzi": "我家有三口人。",
   "pinyin": "wǒ jiā yǒu sān kǒu rén。",
   "arabic": "أسرتي مكوّنة من ثلاثة أشخاص.",
-  "type": "sentence",
-  "pauses": "我家/有/三口人。",
-  "pauses_src": true,
-  "pauses_pinyin": "wǒ jiā/yǒu/sān kǒu rén。"
+  "type": "sentence"
  },
  {
   "id": 38,
@@ -450,10 +339,7 @@
   "hanzi": "我有一个女儿。",
   "pinyin": "wǒ yǒu yī gè nǚ ér。",
   "arabic": "لدي ابنة.",
-  "type": "sentence",
-  "pauses": "我有一个女儿。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ yǒu yī gè nǚ ér。"
+  "type": "sentence"
  },
  {
   "id": 39,
@@ -462,10 +348,7 @@
   "hanzi": "你家有几口人？",
   "pinyin": "nǐ jiā yǒu jǐ kǒu rén？",
   "arabic": "كم فردًا في أسرتك؟",
-  "type": "sentence",
-  "pauses": "你家/有/几口人？",
-  "pauses_src": true,
-  "pauses_pinyin": "nǐ jiā/yǒu/jǐ kǒu rén？"
+  "type": "sentence"
  },
  {
   "id": 40,
@@ -474,10 +357,7 @@
   "hanzi": "我的女儿五岁了。",
   "pinyin": "wǒ de nǚ ér wǔ suì le。",
   "arabic": "ابنتي عمرها خمس سنوات.",
-  "type": "sentence",
-  "pauses": "我的女儿/五岁了。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ de nǚ ér/wǔ suì le。"
+  "type": "sentence"
  },
  {
   "id": 41,
@@ -486,10 +366,7 @@
   "hanzi": "我吃饭了。",
   "pinyin": "wǒ chī fàn le。",
   "arabic": "لقد أكلت.",
-  "type": "sentence",
-  "pauses": "我吃饭了。",
-  "pauses_pinyin": "wǒ chī fàn le。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 42,
@@ -498,10 +375,7 @@
   "hanzi": "你今年多大？",
   "pinyin": "nǐ jīn nián duō dà？",
   "arabic": "كم عمرك هذا العام؟",
-  "type": "sentence",
-  "pauses": "你今年多大？",
-  "pauses_pinyin": "nǐ jīn nián duō dà？",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 43,
@@ -510,10 +384,7 @@
   "hanzi": "我有很多书。",
   "pinyin": "wǒ yǒu hěn duō shū。",
   "arabic": "لدي كتب كثيرة.",
-  "type": "sentence",
-  "pauses": "我有很多书。",
-  "pauses_pinyin": "wǒ yǒu hěn duō shū。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 44,
@@ -522,10 +393,7 @@
   "hanzi": "我会说汉语。",
   "pinyin": "wǒ huì shuō hàn yǔ。",
   "arabic": "أستطيع التحدث بالصينية.",
-  "type": "sentence",
-  "pauses": "我/会说/汉语。",
-  "pauses_src": true,
-  "pauses_pinyin": "wǒ/huì shuō/hàn yǔ。"
+  "type": "sentence"
  },
  {
   "id": 45,
@@ -534,10 +402,7 @@
   "hanzi": "他说中文。",
   "pinyin": "tā shuō zhōng wén。",
   "arabic": "هو يتحدث الصينية.",
-  "type": "sentence",
-  "pauses": "他说中文。",
-  "pauses_pinyin": "tā shuō zhōng wén。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 46,
@@ -546,10 +411,7 @@
   "hanzi": "妈妈在家。",
   "pinyin": "mā ma zài jiā。",
   "arabic": "أمي في البيت.",
-  "type": "sentence",
-  "pauses": "妈妈在家。",
-  "pauses_pinyin": "mā ma zài jiā。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 47,
@@ -558,10 +420,7 @@
   "hanzi": "我喜欢吃中国菜。",
   "pinyin": "wǒ xǐ huān chī zhōng guó cài。",
   "arabic": "أحب أكل الطعام الصيني.",
-  "type": "sentence",
-  "pauses": "我喜欢/吃中国菜。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ xǐ huān/chī zhōng guó cài。"
+  "type": "sentence"
  },
  {
   "id": 48,
@@ -570,10 +429,7 @@
   "hanzi": "今天很冷。",
   "pinyin": "jīn tiān hěn lěng。",
   "arabic": "الجو بارد جدًا اليوم.",
-  "type": "sentence",
-  "pauses": "今天很冷。",
-  "pauses_pinyin": "jīn tiān hěn lěng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 49,
@@ -582,10 +438,7 @@
   "hanzi": "中国菜很好吃。",
   "pinyin": "zhōng guó cài hěn hǎo chī。",
   "arabic": "الطعام الصيني لذيذ جدًا.",
-  "type": "sentence",
-  "pauses": "中国菜/很好吃。",
-  "pauses_src": true,
-  "pauses_pinyin": "zhōng guó cài/hěn hǎo chī。"
+  "type": "sentence"
  },
  {
   "id": 50,
@@ -594,10 +447,7 @@
   "hanzi": "妈妈会做饭。",
   "pinyin": "mā ma huì zuò fàn。",
   "arabic": "أمي تجيد الطبخ.",
-  "type": "sentence",
-  "pauses": "妈妈会做饭。",
-  "pauses_pinyin": "mā ma huì zuò fàn。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 51,
@@ -606,10 +456,7 @@
   "hanzi": "我会写汉字。",
   "pinyin": "wǒ huì xiě hàn zì。",
   "arabic": "أستطيع كتابة الحروف الصينية.",
-  "type": "sentence",
-  "pauses": "我会写汉字。",
-  "pauses_pinyin": "wǒ huì xiě hàn zì。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 52,
@@ -618,10 +465,7 @@
   "hanzi": "汉字很难。",
   "pinyin": "hàn zì hěn nán。",
   "arabic": "الحروف الصينية صعبة جدًا.",
-  "type": "sentence",
-  "pauses": "汉字很难。",
-  "pauses_pinyin": "hàn zì hěn nán。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 53,
@@ -630,10 +474,7 @@
   "hanzi": "这个字怎么读？",
   "pinyin": "zhè gè zì zěn me dú？",
   "arabic": "كيف يُنطق هذا الحرف؟",
-  "type": "sentence",
-  "pauses": "这个字/怎么读？",
-  "pauses_pinyin": "zhè gè zì/zěn me dú？",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 54,
@@ -642,10 +483,7 @@
   "hanzi": "这个字怎么写？",
   "pinyin": "zhè gè zì zěn me xiě？",
   "arabic": "كيف يُكتب هذا الحرف؟",
-  "type": "sentence",
-  "pauses": "这个字/怎么写？",
-  "pauses_src": true,
-  "pauses_pinyin": "zhè gè zì/zěn me xiě？"
+  "type": "sentence"
  },
  {
   "id": 55,
@@ -654,10 +492,7 @@
   "hanzi": "请读这个句子。",
   "pinyin": "qǐng dú zhè gè jù zi。",
   "arabic": "اقرأ هذه الجملة من فضلك.",
-  "type": "sentence",
-  "pauses": "请读这个句子。",
-  "pauses_pinyin": "qǐng dú zhè gè jù zi。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 56,
@@ -666,10 +501,7 @@
   "hanzi": "请你进来。",
   "pinyin": "qǐng nǐ jìn lái。",
   "arabic": "تفضل بالدخول.",
-  "type": "sentence",
-  "pauses": "请你进来。",
-  "pauses_pinyin": "qǐng nǐ jìn lái。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 57,
@@ -678,10 +510,7 @@
   "hanzi": "我要问老师一个问题。",
   "pinyin": "wǒ yào wèn lǎo shī yī gè wèn tí。",
   "arabic": "أريد أن أسأل المعلم سؤالًا.",
-  "type": "sentence",
-  "pauses": "我要问/老师一个问题。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ yào wèn/lǎo shī yī gè wèn tí。"
+  "type": "sentence"
  },
  {
   "id": 58,
@@ -690,10 +519,7 @@
   "hanzi": "今天我们有中文课。",
   "pinyin": "jīn tiān wǒ men yǒu zhōng wén kè。",
   "arabic": "لدينا درس صينية اليوم.",
-  "type": "sentence",
-  "pauses": "今天/我们有/中文课。",
-  "pauses_src": false,
-  "pauses_pinyin": "jīn tiān/wǒ men yǒu/zhōng wén kè。"
+  "type": "sentence"
  },
  {
   "id": 59,
@@ -702,10 +528,7 @@
   "hanzi": "今天是三号。",
   "pinyin": "jīn tiān shì sān hào。",
   "arabic": "اليوم هو الثالث من الشهر.",
-  "type": "sentence",
-  "pauses": "今天/是三号。",
-  "pauses_src": false,
-  "pauses_pinyin": "jīn tiān/shì sān hào。"
+  "type": "sentence"
  },
  {
   "id": 60,
@@ -714,10 +537,7 @@
   "hanzi": "星期五我们不上课。",
   "pinyin": "xīng qī wǔ wǒ men bú shàng kè。",
   "arabic": "يوم الجمعة لا نحضر دروسًا.",
-  "type": "sentence",
-  "pauses": "星期五/我们不上课。",
-  "pauses_pinyin": "xīng qī wǔ/wǒ men bú shàng kè。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 61,
@@ -726,10 +546,7 @@
   "hanzi": "现在是九月。",
   "pinyin": "xiàn zài shì jiǔ yuè。",
   "arabic": "الآن شهر سبتمبر.",
-  "type": "sentence",
-  "pauses": "现在/是九月。",
-  "pauses_src": false,
-  "pauses_pinyin": "xiàn zài/shì jiǔ yuè。"
+  "type": "sentence"
  },
  {
   "id": 62,
@@ -738,10 +555,7 @@
   "hanzi": "昨天我去学校了。",
   "pinyin": "zuó tiān wǒ qù xué xiào le。",
   "arabic": "ذهبت إلى المدرسة أمس.",
-  "type": "sentence",
-  "pauses": "昨天/我去学校了。",
-  "pauses_src": false,
-  "pauses_pinyin": "zuó tiān/wǒ qù xué xiào le。"
+  "type": "sentence"
  },
  {
   "id": 63,
@@ -750,10 +564,7 @@
   "hanzi": "明天我们去商店。",
   "pinyin": "míng tiān wǒ men qù shāng diàn。",
   "arabic": "غدًا سنذهب إلى المتجر.",
-  "type": "sentence",
-  "pauses": "明天/我们去商店。",
-  "pauses_src": false,
-  "pauses_pinyin": "míng tiān/wǒ men qù shāng diàn。"
+  "type": "sentence"
  },
  {
   "id": 64,
@@ -762,10 +573,7 @@
   "hanzi": "我去朋友家。",
   "pinyin": "wǒ qù péng you jiā。",
   "arabic": "سأذهب إلى بيت صديقي.",
-  "type": "sentence",
-  "pauses": "我去朋友家。",
-  "pauses_pinyin": "wǒ qù péng you jiā。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 65,
@@ -774,10 +582,7 @@
   "hanzi": "我的学校很大。",
   "pinyin": "wǒ de xué xiào hěn dà。",
   "arabic": "مدرستي كبيرة جدًا.",
-  "type": "sentence",
-  "pauses": "我的学校很大。",
-  "pauses_pinyin": "wǒ de xué xiào hěn dà。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 66,
@@ -786,10 +591,7 @@
   "hanzi": "我在家看电视。",
   "pinyin": "wǒ zài jiā kàn diàn shì。",
   "arabic": "أشاهد التلفاز في البيت.",
-  "type": "sentence",
-  "pauses": "我在家/看电视。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ zài jiā/kàn diàn shì。"
+  "type": "sentence"
  },
  {
   "id": 67,
@@ -798,10 +600,7 @@
   "hanzi": "我喜欢这本书。",
   "pinyin": "wǒ xǐ huān zhè běn shū。",
   "arabic": "أحب هذا الكتاب.",
-  "type": "sentence",
-  "pauses": "我喜欢/这本书。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ xǐ huān/zhè běn shū。"
+  "type": "sentence"
  },
  {
   "id": 68,
@@ -810,10 +609,7 @@
   "hanzi": "我想喝水。",
   "pinyin": "wǒ xiǎng hē shuǐ。",
   "arabic": "أريد شرب الماء.",
-  "type": "sentence",
-  "pauses": "我想喝水。",
-  "pauses_pinyin": "wǒ xiǎng hē shuǐ。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 69,
@@ -822,10 +618,7 @@
   "hanzi": "我不太喜欢喝茶。",
   "pinyin": "wǒ bú tài xǐ huān hē chá。",
   "arabic": "لا أحب شرب الشاي كثيرًا.",
-  "type": "sentence",
-  "pauses": "我不太/喜欢喝茶。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ bú tài/xǐ huān hē chá。"
+  "type": "sentence"
  },
  {
   "id": 70,
@@ -834,10 +627,7 @@
   "hanzi": "她喜欢喝茶。",
   "pinyin": "tā xǐ huān hē chá。",
   "arabic": "هي تحب شرب الشاي.",
-  "type": "sentence",
-  "pauses": "她喜欢喝茶。",
-  "pauses_pinyin": "tā xǐ huān hē chá。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 71,
@@ -846,10 +636,7 @@
   "hanzi": "我吃面条。",
   "pinyin": "wǒ chī miàn tiáo。",
   "arabic": "آكل النودلز.",
-  "type": "sentence",
-  "pauses": "我吃面条。",
-  "pauses_pinyin": "wǒ chī miàn tiáo。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 72,
@@ -858,10 +645,7 @@
   "hanzi": "晚饭我们吃米饭。",
   "pinyin": "wǎn fàn wǒ men chī mǐ fàn。",
   "arabic": "نأكل الأرز في العشاء.",
-  "type": "sentence",
-  "pauses": "晚饭我们/吃米饭。",
-  "pauses_pinyin": "wǎn fàn wǒ men/chī mǐ fàn。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 73,
@@ -870,10 +654,7 @@
   "hanzi": "下午我去学校。",
   "pinyin": "xià wǔ wǒ qù xué xiào。",
   "arabic": "بعد الظهر أذهب إلى المدرسة.",
-  "type": "sentence",
-  "pauses": "下午/我去学校。",
-  "pauses_src": false,
-  "pauses_pinyin": "xià wǔ/wǒ qù xué xiào。"
+  "type": "sentence"
  },
  {
   "id": 74,
@@ -882,10 +663,7 @@
   "hanzi": "我去商店买一些东西。",
   "pinyin": "wǒ qù shāng diàn mǎi yī xiē dōng xi。",
   "arabic": "أذهب إلى المتجر لشراء بعض الأشياء.",
-  "type": "sentence",
-  "pauses": "我去商店/买一些东西。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ qù shāng diàn/mǎi yī xiē dōng xi。"
+  "type": "sentence"
  },
  {
   "id": 75,
@@ -894,10 +672,7 @@
   "hanzi": "我要买一个苹果。",
   "pinyin": "wǒ yào mǎi yī gè píng guǒ。",
   "arabic": "أريد شراء تفاحة.",
-  "type": "sentence",
-  "pauses": "我要买/一个苹果。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ yào mǎi/yī gè píng guǒ。"
+  "type": "sentence"
  },
  {
   "id": 76,
@@ -906,10 +681,7 @@
   "hanzi": "教室里有一个学生。",
   "pinyin": "jiāo shì lǐ yǒu yī gè xué shēng。",
   "arabic": "يوجد طالب في الفصل.",
-  "type": "sentence",
-  "pauses": "教室里/有一个学生。",
-  "pauses_src": false,
-  "pauses_pinyin": "jiāo shì lǐ/yǒu yī gè xué shēng。"
+  "type": "sentence"
  },
  {
   "id": 77,
@@ -918,10 +690,7 @@
   "hanzi": "这是我的杯子。",
   "pinyin": "zhè shì wǒ de bēi zi。",
   "arabic": "هذا كوبي.",
-  "type": "sentence",
-  "pauses": "这是我的杯子。",
-  "pauses_pinyin": "zhè shì wǒ de bēi zi。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 78,
@@ -930,10 +699,7 @@
   "hanzi": "这本书很好。",
   "pinyin": "zhè běn shū hěn hǎo。",
   "arabic": "هذا الكتاب جيد جدًا.",
-  "type": "sentence",
-  "pauses": "这本书很好。",
-  "pauses_pinyin": "zhè běn shū hěn hǎo。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 79,
@@ -942,10 +708,7 @@
   "hanzi": "这个杯子多少钱？",
   "pinyin": "zhè gè bēi zi duō shǎo qián？",
   "arabic": "كم ثمن هذا الكوب؟",
-  "type": "sentence",
-  "pauses": "这个杯子/多少钱？",
-  "pauses_src": false,
-  "pauses_pinyin": "zhè gè bēi zi/duō shǎo qián？"
+  "type": "sentence"
  },
  {
   "id": 80,
@@ -954,10 +717,7 @@
   "hanzi": "我没有很多钱。",
   "pinyin": "wǒ méi yǒu hěn duō qián。",
   "arabic": "ليس لدي مال كثير.",
-  "type": "sentence",
-  "pauses": "我没有/很多钱。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ méi yǒu/hěn duō qián。"
+  "type": "sentence"
  },
  {
   "id": 81,
@@ -966,10 +726,7 @@
   "hanzi": "这十块钱不是我的。",
   "pinyin": "zhè shí kuài qián bú shì wǒ de。",
   "arabic": "هذه اليوانات العشرة ليست لي.",
-  "type": "sentence",
-  "pauses": "这十块/钱不是我的。",
-  "pauses_src": false,
-  "pauses_pinyin": "zhè shí kuài/qián bú shì wǒ de。"
+  "type": "sentence"
  },
  {
   "id": 82,
@@ -978,10 +735,7 @@
   "hanzi": "那是我的老师。",
   "pinyin": "nà shì wǒ de lǎo shī。",
   "arabic": "ذلك معلمي.",
-  "type": "sentence",
-  "pauses": "那是我的老师。",
-  "pauses_pinyin": "nà shì wǒ de lǎo shī。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 83,
@@ -990,10 +744,7 @@
   "hanzi": "这个苹果很小。",
   "pinyin": "zhè gè píng guǒ hěn xiǎo。",
   "arabic": "هذه التفاحة صغيرة جدًا.",
-  "type": "sentence",
-  "pauses": "这个苹果很小。",
-  "pauses_pinyin": "zhè gè píng guǒ hěn xiǎo。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 84,
@@ -1002,10 +753,7 @@
   "hanzi": "我有一只猫。",
   "pinyin": "wǒ yǒu yī zhī māo。",
   "arabic": "لديّ قطة واحدة.",
-  "type": "sentence",
-  "pauses": "我有一只猫。",
-  "pauses_pinyin": "wǒ yǒu yī zhī māo。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 85,
@@ -1014,10 +762,7 @@
   "hanzi": "我在学校。",
   "pinyin": "wǒ zài xué xiào。",
   "arabic": "أنا في المدرسة.",
-  "type": "sentence",
-  "pauses": "我在学校。",
-  "pauses_pinyin": "wǒ zài xué xiào。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 86,
@@ -1026,10 +771,7 @@
   "hanzi": "我的朋友在那儿。",
   "pinyin": "wǒ de péng you zài nàr 。",
   "arabic": "صديقي هناك.",
-  "type": "sentence",
-  "pauses": "我的朋友/在那儿。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ de péng you/zài nàr。"
+  "type": "sentence"
  },
  {
   "id": 87,
@@ -1038,10 +780,7 @@
   "hanzi": "那是我的狗。",
   "pinyin": "nà shì wǒ de gǒu。",
   "arabic": "ذلك كلبي.",
-  "type": "sentence",
-  "pauses": "那是我的狗。",
-  "pauses_pinyin": "nà shì wǒ de gǒu。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 88,
@@ -1050,10 +789,7 @@
   "hanzi": "房间里有一把椅子。",
   "pinyin": "fáng jiān lǐ yǒu yī bǎ yǐ zi。",
   "arabic": "يوجد كرسي في الغرفة.",
-  "type": "sentence",
-  "pauses": "房间里/有一把椅子。",
-  "pauses_src": false,
-  "pauses_pinyin": "fáng jiān lǐ/yǒu yī bǎ yǐ zi。"
+  "type": "sentence"
  },
  {
   "id": 89,
@@ -1062,10 +798,7 @@
   "hanzi": "桌子下面有一只猫。",
   "pinyin": "zhuō zi xià miàn yǒu yī zhī māo。",
   "arabic": "توجد قطة تحت الطاولة.",
-  "type": "sentence",
-  "pauses": "桌子下面/有一只猫。",
-  "pauses_src": false,
-  "pauses_pinyin": "zhuō zi xià miàn/yǒu yī zhī māo。"
+  "type": "sentence"
  },
  {
   "id": 90,
@@ -1074,10 +807,7 @@
   "hanzi": "他马上下楼。",
   "pinyin": "tā mǎ shàng xià lóu。",
   "arabic": "سينزل إلى الطابق السفلي فورًا.",
-  "type": "sentence",
-  "pauses": "他马上下楼。",
-  "pauses_pinyin": "tā mǎ shàng xià lóu。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 91,
@@ -1086,10 +816,7 @@
   "hanzi": "书在桌子上。",
   "pinyin": "shū zài zhuō zi shàng。",
   "arabic": "الكتاب على الطاولة.",
-  "type": "sentence",
-  "pauses": "书在桌子上。",
-  "pauses_pinyin": "shū zài zhuō zi shàng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 92,
@@ -1098,10 +825,7 @@
   "hanzi": "你在哪儿？",
   "pinyin": "nǐ zài nǎr？",
   "arabic": "أين أنت؟",
-  "type": "sentence",
-  "pauses": "你/在哪儿？",
-  "pauses_src": true,
-  "pauses_pinyin": "nǐ/zài nǎr？"
+  "type": "sentence"
  },
  {
   "id": 93,
@@ -1110,10 +834,7 @@
   "hanzi": "我爸爸在医院工作。",
   "pinyin": "wǒ bà ba zài yī yuàn gōng zuò。",
   "arabic": "والدي يعمل في المستشفى.",
-  "type": "sentence",
-  "pauses": "我爸爸/在医院工作。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ bà ba/zài yī yuàn gōng zuò。"
+  "type": "sentence"
  },
  {
   "id": 94,
@@ -1122,10 +843,7 @@
   "hanzi": "他有一个儿子。",
   "pinyin": "tā yǒu yī gè ér zi。",
   "arabic": "لديه ابن.",
-  "type": "sentence",
-  "pauses": "他有一个儿子。",
-  "pauses_pinyin": "tā yǒu yī gè ér zi。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 95,
@@ -1134,10 +852,7 @@
   "hanzi": "医院很大。",
   "pinyin": "yī yuàn hěn dà。",
   "arabic": "المستشفى كبير جدًا.",
-  "type": "sentence",
-  "pauses": "医院很大。",
-  "pauses_pinyin": "yī yuàn hěn dà。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 96,
@@ -1146,10 +861,7 @@
   "hanzi": "她是医生。",
   "pinyin": "tā shì yī shēng。",
   "arabic": "هي طبيبة.",
-  "type": "sentence",
-  "pauses": "她是医生。",
-  "pauses_pinyin": "tā shì yī shēng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 97,
@@ -1158,10 +870,7 @@
   "hanzi": "我爸爸很忙。",
   "pinyin": "wǒ bà ba hěn máng。",
   "arabic": "والدي مشغول جدًا.",
-  "type": "sentence",
-  "pauses": "我爸爸很忙。",
-  "pauses_pinyin": "wǒ bà ba hěn máng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 98,
@@ -1170,10 +879,7 @@
   "hanzi": "桌子上有一本书。",
   "pinyin": "zhuō zi shàng yǒu yī běn shū。",
   "arabic": "يوجد كتاب على الطاولة.",
-  "type": "sentence",
-  "pauses": "桌子上/有一本书。",
-  "pauses_src": false,
-  "pauses_pinyin": "zhuō zi shàng/yǒu yī běn shū。"
+  "type": "sentence"
  },
  {
   "id": 99,
@@ -1182,10 +888,7 @@
   "hanzi": "猫在椅子上。",
   "pinyin": "māo zài yǐ zi shàng。",
   "arabic": "القطة على الكرسي.",
-  "type": "sentence",
-  "pauses": "猫在椅子上。",
-  "pauses_pinyin": "māo zài yǐ zi shàng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 100,
@@ -1194,10 +897,7 @@
   "hanzi": "我有一台电脑。",
   "pinyin": "wǒ yǒu yī tái diàn nǎo。",
   "arabic": "لدي حاسوب.",
-  "type": "sentence",
-  "pauses": "我有一台电脑。",
-  "pauses_pinyin": "wǒ yǒu yī tái diàn nǎo。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 101,
@@ -1206,10 +906,7 @@
   "hanzi": "我和朋友去学校。",
   "pinyin": "wǒ hé péng you qù xué xiào。",
   "arabic": "أذهب إلى المدرسة مع صديقي.",
-  "type": "sentence",
-  "pauses": "我和朋友/去学校。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ hé péng you/qù xué xiào。"
+  "type": "sentence"
  },
  {
   "id": 102,
@@ -1218,10 +915,7 @@
   "hanzi": "书包里有三本书。",
   "pinyin": "shū bāo lǐ yǒu sān běn shū。",
   "arabic": "في الحقيبة المدرسية ثلاثة كتب.",
-  "type": "sentence",
-  "pauses": "书包里/有三本书。",
-  "pauses_src": false,
-  "pauses_pinyin": "shū bāo lǐ/yǒu sān běn shū。"
+  "type": "sentence"
  },
  {
   "id": 103,
@@ -1230,10 +924,7 @@
   "hanzi": "书在包里。",
   "pinyin": "shū zài bāo lǐ。",
   "arabic": "الكتاب في الحقيبة.",
-  "type": "sentence",
-  "pauses": "书在包里。",
-  "pauses_pinyin": "shū zài bāo lǐ。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 104,
@@ -1242,10 +933,7 @@
   "hanzi": "学校前面有一家商店。",
   "pinyin": "xué xiào qián miàn yǒu yī jiā shāng diàn。",
   "arabic": "يوجد متجر أمام المدرسة.",
-  "type": "sentence",
-  "pauses": "学校前面/有一家商店。",
-  "pauses_src": false,
-  "pauses_pinyin": "xué xiào qián miàn/yǒu yī jiā shāng diàn。"
+  "type": "sentence"
  },
  {
   "id": 105,
@@ -1254,10 +942,7 @@
   "hanzi": "房子后面有一个花园。",
   "pinyin": "fáng zi hòu miàn yǒu yī gè huā yuán。",
   "arabic": "خلف المنزل حديقة.",
-  "type": "sentence",
-  "pauses": "房子后面/有一个花园。",
-  "pauses_src": false,
-  "pauses_pinyin": "fáng zi hòu miàn/yǒu yī gè huā yuán。"
+  "type": "sentence"
  },
  {
   "id": 106,
@@ -1266,10 +951,7 @@
   "hanzi": "王芳是我的同学。",
   "pinyin": "wáng fāng shì wǒ de tóng xué。",
   "arabic": "وانغ فانغ زميلتي في الدراسة.",
-  "type": "sentence",
-  "pauses": "王芳是/我的同学。",
-  "pauses_src": false,
-  "pauses_pinyin": "wáng fāng shì/wǒ de tóng xué。"
+  "type": "sentence"
  },
  {
   "id": 107,
@@ -1278,10 +960,7 @@
   "hanzi": "谢朋在操场。",
   "pinyin": "xiè péng zài cāo chǎng。",
   "arabic": "شيه بنغ في الملعب.",
-  "type": "sentence",
-  "pauses": "谢朋在操场。",
-  "pauses_pinyin": "xiè péng zài cāo chǎng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 108,
@@ -1290,10 +969,7 @@
   "hanzi": "老师在这儿。",
   "pinyin": "lǎo shī zài zhèr 。",
   "arabic": "المعلم هنا.",
-  "type": "sentence",
-  "pauses": "老师在这儿。",
-  "pauses_pinyin": "lǎo shī zài zhèr 。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 109,
@@ -1302,10 +978,7 @@
   "hanzi": "我没有钱。",
   "pinyin": "wǒ méi yǒu qián。",
   "arabic": "ليس لدي مال.",
-  "type": "sentence",
-  "pauses": "我没有钱。",
-  "pauses_pinyin": "wǒ méi yǒu qián。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 110,
@@ -1314,10 +987,7 @@
   "hanzi": "我昨天没去学校。",
   "pinyin": "wǒ zuó tiān méi qù xué xiào。",
   "arabic": "لم أذهب إلى المدرسة أمس.",
-  "type": "sentence",
-  "pauses": "我昨天/没去学校。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ zuó tiān/méi qù xué xiào。"
+  "type": "sentence"
  },
  {
   "id": 111,
@@ -1326,10 +996,7 @@
   "hanzi": "我能说一点汉语。",
   "pinyin": "wǒ néng shuō yī diǎn hàn yǔ。",
   "arabic": "أستطيع التحدث بقليل من الصينية.",
-  "type": "sentence",
-  "pauses": "我能说/一点汉语。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ néng shuō/yī diǎn hàn yǔ。"
+  "type": "sentence"
  },
  {
   "id": 112,
@@ -1338,10 +1005,7 @@
   "hanzi": "请坐在椅子上。",
   "pinyin": "qǐng zuò zài yǐ zi shàng。",
   "arabic": "اجلس على الكرسي من فضلك.",
-  "type": "sentence",
-  "pauses": "请坐在/椅子上。",
-  "pauses_src": false,
-  "pauses_pinyin": "qǐng zuò zài/yǐ zi shàng。"
+  "type": "sentence"
  },
  {
   "id": 113,
@@ -1350,10 +1014,7 @@
   "hanzi": "现在是八点。",
   "pinyin": "xiàn zài shì bā diǎn。",
   "arabic": "الساعة الآن الثامنة.",
-  "type": "sentence",
-  "pauses": "现在/是八点。",
-  "pauses_src": false,
-  "pauses_pinyin": "xiàn zài/shì bā diǎn。"
+  "type": "sentence"
  },
  {
   "id": 114,
@@ -1362,10 +1023,7 @@
   "hanzi": "三点我回家。",
   "pinyin": "sān diǎn wǒ huí jiā。",
   "arabic": "أعود إلى البيت في الساعة الثالثة.",
-  "type": "sentence",
-  "pauses": "三点我回家。",
-  "pauses_pinyin": "sān diǎn wǒ huí jiā。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 115,
@@ -1374,10 +1032,7 @@
   "hanzi": "现在四点十分。",
   "pinyin": "xiàn zài sì diǎn shí fēn。",
   "arabic": "الآن الساعة الرابعة وعشر دقائق.",
-  "type": "sentence",
-  "pauses": "现在/四点十分。",
-  "pauses_src": false,
-  "pauses_pinyin": "xiàn zài/sì diǎn shí fēn。"
+  "type": "sentence"
  },
  {
   "id": 116,
@@ -1386,10 +1041,7 @@
   "hanzi": "中午我们吃饭。",
   "pinyin": "zhōng wǔ wǒ men chī fàn。",
   "arabic": "نتناول الطعام ظهرًا.",
-  "type": "sentence",
-  "pauses": "中午/我们吃饭。",
-  "pauses_pinyin": "zhōng wǔ/wǒ men chī fàn。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 117,
@@ -1398,10 +1050,7 @@
   "hanzi": "我们七点吃饭。",
   "pinyin": "wǒ men qī diǎn chī fàn。",
   "arabic": "نأكل في الساعة السابعة.",
-  "type": "sentence",
-  "pauses": "我们七点吃饭。",
-  "pauses_pinyin": "wǒ men qī diǎn chī fàn。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 118,
@@ -1410,10 +1059,7 @@
   "hanzi": "我有时间的时候看书。",
   "pinyin": "wǒ yǒu shí jiān de shí hou kàn shū。",
   "arabic": "أقرأ عندما يكون لدي وقت.",
-  "type": "sentence",
-  "pauses": "我有时间的/时候看书。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ yǒu shí jiān de/shí hou kàn shū。"
+  "type": "sentence"
  },
  {
   "id": 119,
@@ -1422,10 +1068,7 @@
   "hanzi": "下午我回家。",
   "pinyin": "xià wǔ wǒ huí jiā。",
   "arabic": "أعود إلى البيت بعد الظهر.",
-  "type": "sentence",
-  "pauses": "下午/我回家。",
-  "pauses_src": false,
-  "pauses_pinyin": "xià wǔ/wǒ huí jiā。"
+  "type": "sentence"
  },
  {
   "id": 120,
@@ -1434,10 +1077,7 @@
   "hanzi": "我们是学生。",
   "pinyin": "wǒ men shì xué shēng。",
   "arabic": "نحن طلاب.",
-  "type": "sentence",
-  "pauses": "我们是学生。",
-  "pauses_pinyin": "wǒ men shì xué shēng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 121,
@@ -1446,10 +1086,7 @@
   "hanzi": "我喜欢中国电影。",
   "pinyin": "wǒ xǐ huān zhōng guó diàn yǐng。",
   "arabic": "أحب الأفلام الصينية.",
-  "type": "sentence",
-  "pauses": "我喜欢/中国电影。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ xǐ huān/zhōng guó diàn yǐng。"
+  "type": "sentence"
  },
  {
   "id": 122,
@@ -1458,10 +1095,7 @@
   "hanzi": "我住在北京。",
   "pinyin": "wǒ zhù zài běi jīng。",
   "arabic": "أسكن في بكين.",
-  "type": "sentence",
-  "pauses": "我住在北京。",
-  "pauses_pinyin": "wǒ zhù zài běi jīng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 123,
@@ -1470,10 +1104,7 @@
   "hanzi": "我们家前有一个公园。",
   "pinyin": "wǒ men jiā qián yǒu yī gè gōng yuán。",
   "arabic": "أمام بيتنا حديقة.",
-  "type": "sentence",
-  "pauses": "我们家/前有一个公园。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men jiā/qián yǒu yī gè gōng yuán。"
+  "type": "sentence"
  },
  {
   "id": 124,
@@ -1482,10 +1113,7 @@
   "hanzi": "北京是中国的首都。",
   "pinyin": "běi jīng shì zhōng guó de shǒu dū。",
   "arabic": "بكين عاصمة الصين.",
-  "type": "sentence",
-  "pauses": "北京是/中国的首都。",
-  "pauses_src": false,
-  "pauses_pinyin": "běi jīng shì/zhōng guó de shǒu dū。"
+  "type": "sentence"
  },
  {
   "id": 125,
@@ -1494,10 +1122,7 @@
   "hanzi": "今天的天气很好。",
   "pinyin": "jīn tiān de tiān qì hěn hǎo。",
   "arabic": "طقس اليوم جيد جدًا.",
-  "type": "sentence",
-  "pauses": "今天的/天气很好。",
-  "pauses_src": false,
-  "pauses_pinyin": "jīn tiān de/tiān qì hěn hǎo。"
+  "type": "sentence"
  },
  {
   "id": 126,
@@ -1506,9 +1131,7 @@
   "hanzi": "你觉得这本书怎么",
   "pinyin": "nǐ jué de zhè běn shū zěn me yàng ？",
   "arabic": "ما رأيك في هذا الكتاب؟",
-  "type": "sentence",
-  "pauses": "你觉得/这本书怎么",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 127,
@@ -1517,10 +1140,7 @@
   "hanzi": "今天太热。",
   "pinyin": "jīn tiān tài rè。",
   "arabic": "اليوم حار جدًا.",
-  "type": "sentence",
-  "pauses": "今天太热。",
-  "pauses_pinyin": "jīn tiān tài rè。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 128,
@@ -1529,10 +1149,7 @@
   "hanzi": "这件衣服太贵了。",
   "pinyin": "zhè jiàn yī fu tài guì le。",
   "arabic": "هذه الملابس غالية جدًا.",
-  "type": "sentence",
-  "pauses": "这件衣服/太贵了。",
-  "pauses_src": false,
-  "pauses_pinyin": "zhè jiàn yī fu/tài guì le。"
+  "type": "sentence"
  },
  {
   "id": 129,
@@ -1541,10 +1158,7 @@
   "hanzi": "夏天很热。",
   "pinyin": "xià tiān hěn rè。",
   "arabic": "الصيف حار جدًا.",
-  "type": "sentence",
-  "pauses": "夏天很热。",
-  "pauses_pinyin": "xià tiān hěn rè。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 130,
@@ -1553,10 +1167,7 @@
   "hanzi": "冬天很冷。",
   "pinyin": "dōng tiān hěn lěng。",
   "arabic": "الشتاء بارد جدًا.",
-  "type": "sentence",
-  "pauses": "冬天很冷。",
-  "pauses_pinyin": "dōng tiān hěn lěng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 131,
@@ -1565,10 +1176,7 @@
   "hanzi": "今天下午要下雨。",
   "pinyin": "jīn tiān xià wǔ yào xià yǔ。",
   "arabic": "ستمطر بعد ظهر اليوم.",
-  "type": "sentence",
-  "pauses": "今天/下午/要下雨。",
-  "pauses_src": false,
-  "pauses_pinyin": "jīn tiān/xià wǔ/yào xià yǔ。"
+  "type": "sentence"
  },
  {
   "id": 132,
@@ -1577,10 +1185,7 @@
   "hanzi": "昨天下雪了。",
   "pinyin": "zuó tiān xià xuě le。",
   "arabic": "ثلجت أمس.",
-  "type": "sentence",
-  "pauses": "昨天/下雪了。",
-  "pauses_src": false,
-  "pauses_pinyin": "zuó tiān/xià xuě le。"
+  "type": "sentence"
  },
  {
   "id": 133,
@@ -1589,10 +1194,7 @@
   "hanzi": "外面雨很大。",
   "pinyin": "wài miàn yǔ hěn dà。",
   "arabic": "المطر غزير في الخارج.",
-  "type": "sentence",
-  "pauses": "外面雨很大。",
-  "pauses_pinyin": "wài miàn yǔ hěn dà。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 134,
@@ -1601,10 +1203,7 @@
   "hanzi": "小姐，你好！",
   "pinyin": "xiǎo jiě，nǐ hǎo！",
   "arabic": "مرحبًا أيتها الآنسة!",
-  "type": "sentence",
-  "pauses": "小姐，你好！",
-  "pauses_pinyin": "xiǎo jiě，nǐ hǎo！",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 135,
@@ -1613,10 +1212,7 @@
   "hanzi": "他明天来我家。",
   "pinyin": "tā míng tiān lái wǒ jiā。",
   "arabic": "سيأتي إلى بيتي غدًا.",
-  "type": "sentence",
-  "pauses": "他明天/来我家。",
-  "pauses_src": false,
-  "pauses_pinyin": "tā míng tiān/lái wǒ jiā。"
+  "type": "sentence"
  },
  {
   "id": 136,
@@ -1625,10 +1221,7 @@
   "hanzi": "你的身体好吗？",
   "pinyin": "nǐ de shēn tǐ hǎo ma？",
   "arabic": "هل صحتك جيدة؟",
-  "type": "sentence",
-  "pauses": "你的身体好吗？",
-  "pauses_pinyin": "nǐ de shēn tǐ hǎo ma？",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 137,
@@ -1637,10 +1230,7 @@
   "hanzi": "我爱我的妈妈。",
   "pinyin": "wǒ ài wǒ de mā ma。",
   "arabic": "أحب أمي.",
-  "type": "sentence",
-  "pauses": "我爱我的妈妈。",
-  "pauses_pinyin": "wǒ ài wǒ de mā ma。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 138,
@@ -1649,10 +1239,7 @@
   "hanzi": "我买了一些苹果。",
   "pinyin": "wǒ mǎi le yī xiē píng guǒ。",
   "arabic": "اشتريت بعض التفاح.",
-  "type": "sentence",
-  "pauses": "我买了/一些苹果。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ mǎi le/yī xiē píng guǒ。"
+  "type": "sentence"
  },
  {
   "id": 139,
@@ -1661,10 +1248,7 @@
   "hanzi": "我每天都吃水果。",
   "pinyin": "wǒ měi tiān dōu chī shuǐguǒ。",
   "arabic": "آكل الفاكهة كل يوم.",
-  "type": "sentence",
-  "pauses": "我每天/都吃水果。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ měi tiān/dōu chī shuǐ guǒ。"
+  "type": "sentence"
  },
  {
   "id": 140,
@@ -1673,10 +1257,7 @@
   "hanzi": "请给我一杯水。",
   "pinyin": "qǐng gěi wǒ yī bēi shuǐ。",
   "arabic": "من فضلك أعطني كوبًا من الماء.",
-  "type": "sentence",
-  "pauses": "请给我/一杯水。",
-  "pauses_src": false,
-  "pauses_pinyin": "qǐng gěi wǒ/yī bēi shuǐ。"
+  "type": "sentence"
  },
  {
   "id": 141,
@@ -1685,10 +1266,7 @@
   "hanzi": "喂，你好！",
   "pinyin": "wèi，nǐ hǎo！",
   "arabic": "ألو، مرحبًا!",
-  "type": "sentence",
-  "pauses": "喂，你好！",
-  "pauses_pinyin": "wèi，nǐ hǎo！",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 142,
@@ -1697,10 +1275,7 @@
   "hanzi": "我也是学生。",
   "pinyin": "wǒ yě shì xué shēng。",
   "arabic": "أنا طالب أيضًا.",
-  "type": "sentence",
-  "pauses": "我也是学生。",
-  "pauses_pinyin": "wǒ yě shì xué shēng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 143,
@@ -1709,10 +1284,7 @@
   "hanzi": "我学习汉语。",
   "pinyin": "wǒ xué xí hàn yǔ。",
   "arabic": "أدرس اللغة الصينية.",
-  "type": "sentence",
-  "pauses": "我学习汉语。",
-  "pauses_pinyin": "wǒ xué xí hàn yǔ。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 144,
@@ -1721,10 +1293,7 @@
   "hanzi": "大卫是我的朋友。",
   "pinyin": "dà wèi shì wǒ de péng you 。",
   "arabic": "دا وي صديقي.",
-  "type": "sentence",
-  "pauses": "大卫是/我的朋友。",
-  "pauses_src": false,
-  "pauses_pinyin": "dà wèi shì/wǒ de péng you。"
+  "type": "sentence"
  },
  {
   "id": 145,
@@ -1733,10 +1302,7 @@
   "hanzi": "我上午去学校。",
   "pinyin": "wǒ shàng wǔ qù xué xiào。",
   "arabic": "أذهب إلى المدرسة في الصباح.",
-  "type": "sentence",
-  "pauses": "我上午/去学校。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ shàng wǔ/qù xué xiào。"
+  "type": "sentence"
  },
  {
   "id": 146,
@@ -1745,10 +1311,7 @@
   "hanzi": "孩子在睡觉。",
   "pinyin": "háizi zài shuì jiào。",
   "arabic": "الطفل نائم.",
-  "type": "sentence",
-  "pauses": "孩子在睡觉。",
-  "pauses_pinyin": "háizi zài shuì jiào。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 147,
@@ -1757,10 +1320,7 @@
   "hanzi": "我在看电视。",
   "pinyin": "wǒ zài kàn diàn shì。",
   "arabic": "أنا أشاهد التلفاز.",
-  "type": "sentence",
-  "pauses": "我在看电视。",
-  "pauses_pinyin": "wǒ zài kàn diàn shì。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 148,
@@ -1769,10 +1329,7 @@
   "hanzi": "我喜欢喝茶。",
   "pinyin": "wǒ xǐ huān hē chá。",
   "arabic": "أحب شرب الشاي.",
-  "type": "sentence",
-  "pauses": "我喜欢喝茶。",
-  "pauses_pinyin": "wǒ xǐ huān hē chá。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 149,
@@ -1781,10 +1338,7 @@
   "hanzi": "我给你一本书。",
   "pinyin": "wǒ gěi nǐ yī běn shū。",
   "arabic": "أعطيك كتابًا.",
-  "type": "sentence",
-  "pauses": "我给你/一本书。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ gěi nǐ/yī běn shū。"
+  "type": "sentence"
  },
  {
   "id": 150,
@@ -1793,10 +1347,7 @@
   "hanzi": "我给妈妈打电话。",
   "pinyin": "wǒ gěi mā ma dǎ diàn huà。",
   "arabic": "أتصل بأمي هاتفيًا.",
-  "type": "sentence",
-  "pauses": "我给妈妈/打电话。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ gěi mā ma/dǎ diàn huà。"
+  "type": "sentence"
  },
  {
   "id": 151,
@@ -1805,10 +1356,7 @@
   "hanzi": "我们去吃饭吧。",
   "pinyin": "wǒ men qù chī fàn ba。",
   "arabic": "لنذهب لتناول الطعام.",
-  "type": "sentence",
-  "pauses": "我们去/吃饭吧。",
-  "pauses_pinyin": "wǒ men qù/chī fàn ba。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 152,
@@ -1817,10 +1365,7 @@
   "hanzi": "这是什么东西？",
   "pinyin": "zhè shì shén me dōng xi？",
   "arabic": "ما هذا الشيء؟",
-  "type": "sentence",
-  "pauses": "这是什么东西？",
-  "pauses_pinyin": "zhè shì shén me dōng xi？",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 153,
@@ -1829,10 +1374,7 @@
   "hanzi": "给我一点儿水。",
   "pinyin": "gěi wǒ yìdiǎnr shuǐ。",
   "arabic": "أعطني قليلًا من الماء.",
-  "type": "sentence",
-  "pauses": "给我一点儿水。",
-  "pauses_pinyin": "gěi wǒ yìdiǎnr shuǐ。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 154,
@@ -1841,10 +1383,7 @@
   "hanzi": "我喜欢吃苹果。",
   "pinyin": "wǒ xǐ huān chī píng guǒ。",
   "arabic": "أحب أكل التفاح.",
-  "type": "sentence",
-  "pauses": "我喜欢/吃苹果。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ xǐ huān/chī píng guǒ。"
+  "type": "sentence"
  },
  {
   "id": 155,
@@ -1853,10 +1392,7 @@
   "hanzi": "我看见老师。",
   "pinyin": "wǒ kàn jiàn lǎo shī。",
   "arabic": "رأيت المعلّم.",
-  "type": "sentence",
-  "pauses": "我看见老师。",
-  "pauses_pinyin": "wǒ kàn jiàn lǎo shī。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 156,
@@ -1865,10 +1401,7 @@
   "hanzi": "王先生，你好！",
   "pinyin": "wáng xiān shēng，nǐ hǎo！",
   "arabic": "مرحبًا، سيد وانغ!",
-  "type": "sentence",
-  "pauses": "王先生，你好！",
-  "pauses_pinyin": "wáng xiān shēng，nǐ hǎo！",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 157,
@@ -1877,10 +1410,7 @@
   "hanzi": "他会开车。",
   "pinyin": "tā huì kāi chē。",
   "arabic": "يستطيع قيادة السيارة.",
-  "type": "sentence",
-  "pauses": "他会开车。",
-  "pauses_pinyin": "tā huì kāi chē。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 158,
@@ -1889,10 +1419,7 @@
   "hanzi": "这是一辆车。",
   "pinyin": "zhè shì yī liàng chē。",
   "arabic": "هذه سيارة.",
-  "type": "sentence",
-  "pauses": "这是一辆车。",
-  "pauses_pinyin": "zhè shì yī liàng chē。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 159,
@@ -1901,10 +1428,7 @@
   "hanzi": "爸爸回来了。",
   "pinyin": "bà ba huí lái le。",
   "arabic": "عاد أبي.",
-  "type": "sentence",
-  "pauses": "爸爸回来了。",
-  "pauses_pinyin": "bà ba huí lái le。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 160,
@@ -1913,10 +1437,7 @@
   "hanzi": "请等我五分钟。",
   "pinyin": "qǐng děng wǒ wǔ fēn zhōng。",
   "arabic": "انتظرني خمس دقائق من فضلك.",
-  "type": "sentence",
-  "pauses": "请等我/五分钟。",
-  "pauses_pinyin": "qǐng děng wǒ/wǔ fēn zhōng。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 161,
@@ -1925,10 +1446,7 @@
   "hanzi": "我十分钟后去。",
   "pinyin": "wǒ shí fēn zhōng hòu qù。",
   "arabic": "سأذهب بعد عشر دقائق.",
-  "type": "sentence",
-  "pauses": "我十分钟后去。",
-  "pauses_pinyin": "wǒ shí fēn zhōng hòu qù。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 162,
@@ -1937,10 +1455,7 @@
   "hanzi": "我买了一张桌子。",
   "pinyin": "wǒ mǎi le yī zhāng zhuō zi。",
   "arabic": "اشتريت طاولة واحدة.",
-  "type": "sentence",
-  "pauses": "我买了/一张桌子。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ mǎi le/yī zhāng zhuō zi。"
+  "type": "sentence"
  },
  {
   "id": 163,
@@ -1949,10 +1464,7 @@
   "hanzi": "我买了一件新衣服。",
   "pinyin": "wǒ mǎi le yī jiàn xīn yī fu。",
   "arabic": "اشتريت قطعة ملابس جديدة.",
-  "type": "sentence",
-  "pauses": "我买了/一件新衣服。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ mǎi le/yī jiàn xīn yī fu。"
+  "type": "sentence"
  },
  {
   "id": 164,
@@ -1961,10 +1473,7 @@
   "hanzi": "她很漂亮。",
   "pinyin": "tā hěn piāo liang。",
   "arabic": "هي جميلة جدًا.",
-  "type": "sentence",
-  "pauses": "她很漂亮。",
-  "pauses_pinyin": "tā hěn piāo liang。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 165,
@@ -1973,10 +1482,7 @@
   "hanzi": "这个地方好漂亮啊！",
   "pinyin": "zhè gè dì fang hǎo piāo liang ā！",
   "arabic": "هذا المكان جميل جدًا!",
-  "type": "sentence",
-  "pauses": "这个地方/好漂亮啊！",
-  "pauses_src": false,
-  "pauses_pinyin": "zhè gè dì fang/hǎo piāo liang ā！"
+  "type": "sentence"
  },
  {
   "id": 166,
@@ -1985,10 +1491,7 @@
   "hanzi": "人太少。",
   "pinyin": "rén tài shǎo。",
   "arabic": "الناس قليلون جدًا.",
-  "type": "sentence",
-  "pauses": "人太少。",
-  "pauses_pinyin": "rén tài shǎo。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 167,
@@ -1997,10 +1500,7 @@
   "hanzi": "今天来了不少人。",
   "pinyin": "jīn tiān lái le bú shǎo rén。",
   "arabic": "جاء كثير من الناس اليوم.",
-  "type": "sentence",
-  "pauses": "今天/来了不少人。",
-  "pauses_src": false,
-  "pauses_pinyin": "jīn tiān/lái le bú shǎo rén。"
+  "type": "sentence"
  },
  {
   "id": 168,
@@ -2009,10 +1509,7 @@
   "hanzi": "这些苹果很大。",
   "pinyin": "zhè xiē píng guǒ hěn dà。",
   "arabic": "هذا التفاح كبير جدًا.",
-  "type": "sentence",
-  "pauses": "这些苹果很大。",
-  "pauses_pinyin": "zhè xiē píng guǒ hěn dà。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 169,
@@ -2021,10 +1518,7 @@
   "hanzi": "我们都是埃及人。",
   "pinyin": "wǒ men dōu shì āi jí rén。",
   "arabic": "نحن جميعًا مصريون.",
-  "type": "sentence",
-  "pauses": "我们都/是埃及人。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men dōu/shì āi jí rén。"
+  "type": "sentence"
  },
  {
   "id": 170,
@@ -2033,10 +1527,7 @@
   "hanzi": "我认识他。",
   "pinyin": "wǒ rèn shi tā。",
   "arabic": "أعرفه.",
-  "type": "sentence",
-  "pauses": "我认识他。",
-  "pauses_pinyin": "wǒ rèn shi tā。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 171,
@@ -2045,9 +1536,7 @@
   "hanzi": "今年是二〇二五年。",
   "pinyin": "jīn nián shì èr líng èr wǔ nián。",
   "arabic": "هذا العام هو 2025.",
-  "type": "sentence",
-  "pauses": "今年/是二〇二五年。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 172,
@@ -2056,9 +1545,7 @@
   "hanzi": "我在开罗大学学习汉",
   "pinyin": "wǒ zài kāi luó dà xué xué xí hàn yǔ。",
   "arabic": "أدرس الصينية في جامعة القاهرة.",
-  "type": "sentence",
-  "pauses": "我在开/罗大学/学习汉",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 173,
@@ -2067,10 +1554,7 @@
   "hanzi": "我们去饭店吃饭。",
   "pinyin": "wǒ men qù fàn diàn chī fàn。",
   "arabic": "نذهب إلى المطعم لتناول الطعام.",
-  "type": "sentence",
-  "pauses": "我们去/饭店吃饭。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men qù/fàn diàn chī fàn。"
+  "type": "sentence"
  },
  {
   "id": 174,
@@ -2079,10 +1563,7 @@
   "hanzi": "他坐出租车去学校。",
   "pinyin": "tā zuò chū zū chē qù xué xiào。",
   "arabic": "يذهب إلى المدرسة بسيارة أجرة.",
-  "type": "sentence",
-  "pauses": "他坐出租车/去学校。",
-  "pauses_src": false,
-  "pauses_pinyin": "tā zuò chū zū chē/qù xué xiào。"
+  "type": "sentence"
  },
  {
   "id": 175,
@@ -2091,10 +1572,7 @@
   "hanzi": "我们一起学习吧。",
   "pinyin": "wǒ men yī qǐ xué xí ba。",
   "arabic": "لندرس معًا.",
-  "type": "sentence",
-  "pauses": "我们一起/学习吧。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men yī qǐ/xué xí ba。"
+  "type": "sentence"
  },
  {
   "id": 176,
@@ -2103,10 +1581,7 @@
   "hanzi": "见到你很高兴。",
   "pinyin": "jiàn dào nǐ hěn gāo xìng。",
   "arabic": "سعيد بلقائك.",
-  "type": "sentence",
-  "pauses": "见到你/很高兴。",
-  "pauses_src": false,
-  "pauses_pinyin": "jiàn dào nǐ/hěn gāo xìng。"
+  "type": "sentence"
  },
  {
   "id": 177,
@@ -2115,10 +1590,7 @@
   "hanzi": "我喜欢听音乐。",
   "pinyin": "wǒ xǐ huān tīng yīn yuè。",
   "arabic": "أحب الاستماع إلى الموسيقى.",
-  "type": "sentence",
-  "pauses": "我喜欢/听音乐。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ xǐ huān/tīng yīn yuè。"
+  "type": "sentence"
  },
  {
   "id": 178,
@@ -2127,10 +1599,7 @@
   "hanzi": "飞机到了。",
   "pinyin": "fēi jī dào le。",
   "arabic": "وصلت الطائرة.",
-  "type": "sentence",
-  "pauses": "飞机到了。",
-  "pauses_pinyin": "fēi jī dào le。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 179,
@@ -2139,10 +1608,7 @@
   "hanzi": "我家有三口人。",
   "pinyin": "wǒ jiā yǒu sān kǒu rén.",
   "arabic": "أسرتي مكوّنة من ثلاثة أشخاص.",
-  "type": "sentence",
-  "pauses": "我家/有/三口人。",
-  "pauses_src": true,
-  "pauses_pinyin": "wǒ jiā/yǒu/sān kǒu rén."
+  "type": "sentence"
  },
  {
   "id": 180,
@@ -2151,10 +1617,7 @@
   "hanzi": "这个房间很大。",
   "pinyin": "zhè gè fángjiān hěn dà.",
   "arabic": "هذه الغرفة كبيرة جدًا.",
-  "type": "sentence",
-  "pauses": "这个房间很大。",
-  "pauses_pinyin": "zhè gè fángjiān hěn dà.",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 181,
@@ -2163,10 +1626,7 @@
   "hanzi": "我们学习“人”这个词。",
   "pinyin": "wǒmen xuéxí “rén” zhè gè cí.",
   "arabic": "نتعلم كلمة «شخص».",
-  "type": "sentence",
-  "pauses": "我们学习“/人”这个词。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men xué xí/rén zhè gè cí."
+  "type": "sentence"
  },
  {
   "id": 182,
@@ -2175,10 +1635,7 @@
   "hanzi": "我们学习“美国”这个词。",
   "pinyin": "wǒmen xuéxí “měi guó” zhè gè cí.",
   "arabic": "ندرس كلمة «أمريكا».",
-  "type": "sentence",
-  "pauses": "我们学习“/美国”这个词。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men xué xí/měi guó zhè gè cí."
+  "type": "sentence"
  },
  {
   "id": 183,
@@ -2187,10 +1644,7 @@
   "hanzi": "我们学习“埃及”这个词。",
   "pinyin": "wǒmen xuéxí “āi jí” zhè gè cí.",
   "arabic": "نتعلم كلمة «مصر».",
-  "type": "sentence",
-  "pauses": "我们学习“/埃及”这个词。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men xué xí/āi jí zhè gè cí."
+  "type": "sentence"
  },
  {
   "id": 184,
@@ -2199,10 +1653,7 @@
   "hanzi": "你来自哪个国家？",
   "pinyin": "nǐ lái zì nǎ gè guó jiā？",
   "arabic": "من أي بلد أنت؟",
-  "type": "sentence",
-  "pauses": "你来自/哪个国家？",
-  "pauses_src": false,
-  "pauses_pinyin": "nǐ lái zì/nǎ gè guó jiā？"
+  "type": "sentence"
  },
  {
   "id": 185,
@@ -2211,10 +1662,7 @@
   "hanzi": "我们学习“做”这个词。",
   "pinyin": "wǒmen xuéxí “zuò” zhè gè cí.",
   "arabic": "نتعلم كلمة «يفعل».",
-  "type": "sentence",
-  "pauses": "我们学习“/做”这个词。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men xué xí/zuò zhè gè cí."
+  "type": "sentence"
  },
  {
   "id": 186,
@@ -2223,10 +1671,7 @@
   "hanzi": "我们学习“星期”这个词。",
   "pinyin": "wǒmen xuéxí “xīng qī” zhè gè cí.",
   "arabic": "نتعلم كلمة «أسبوع».",
-  "type": "sentence",
-  "pauses": "我们学习“/星期”这个词。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men xué xí/xīng qī zhè gè cí."
+  "type": "sentence"
  },
  {
   "id": 187,
@@ -2235,10 +1680,7 @@
   "hanzi": "我们学习“多少”这个词。",
   "pinyin": "wǒmen xuéxí “duō shao” zhè gè cí.",
   "arabic": "نتعلم كلمة «كم».",
-  "type": "sentence",
-  "pauses": "我们学习“/多少”这个词。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men xué xí/duō shao zhè gè cí."
+  "type": "sentence"
  },
  {
   "id": 188,
@@ -2247,10 +1689,7 @@
   "hanzi": "桌子下面有一只猫。",
   "pinyin": "zhuō zi xià miàn yǒu yī zhī māo。",
   "arabic": "توجد قطة تحت الطاولة.",
-  "type": "sentence",
-  "pauses": "桌子下面/有一只猫。",
-  "pauses_src": false,
-  "pauses_pinyin": "zhuō zi xià miàn/yǒu yī zhī māo。"
+  "type": "sentence"
  },
  {
   "id": 189,
@@ -2259,10 +1698,7 @@
   "hanzi": "我在学校。",
   "pinyin": "wǒ zài xué xiào。",
   "arabic": "أنا في المدرسة.",
-  "type": "sentence",
-  "pauses": "我在学校。",
-  "pauses_pinyin": "wǒ zài xué xiào。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 190,
@@ -2271,10 +1707,7 @@
   "hanzi": "三点我回家。",
   "pinyin": "sān diǎn wǒ huí jiā。",
   "arabic": "أعود إلى البيت في الساعة الثالثة.",
-  "type": "sentence",
-  "pauses": "三点我回家。",
-  "pauses_pinyin": "sān diǎn wǒ huí jiā。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 191,
@@ -2283,9 +1716,7 @@
   "hanzi": "我们学习“太……了”这个词。",
   "pinyin": "wǒmen xuéxí “tài …… le” zhè gè cí.",
   "arabic": "نتعلم تركيب «... جدًا».",
-  "type": "sentence",
-  "pauses": "我们学习“/太……了”这个词。",
-  "pauses_src": false
+  "type": "sentence"
  },
  {
   "id": 192,
@@ -2294,10 +1725,7 @@
   "hanzi": "今天下午要下雨。",
   "pinyin": "jīn tiān xià wǔ yào xià yǔ。",
   "arabic": "ستمطر بعد ظهر اليوم.",
-  "type": "sentence",
-  "pauses": "今天/下午/要下雨。",
-  "pauses_src": false,
-  "pauses_pinyin": "jīn tiān/xià wǔ/yào xià yǔ。"
+  "type": "sentence"
  },
  {
   "id": 193,
@@ -2306,10 +1734,7 @@
   "hanzi": "我们学习“开”这个词。",
   "pinyin": "wǒmen xuéxí “kāi” zhè gè cí.",
   "arabic": "ندرس كلمة «يفتح».",
-  "type": "sentence",
-  "pauses": "我们学习“/开”这个词。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men xué xí/kāi zhè gè cí."
+  "type": "sentence"
  },
  {
   "id": 194,
@@ -2318,9 +1743,6 @@
   "hanzi": "我们学习“年”这个词。",
   "pinyin": "wǒmen xuéxí “nián” zhè gè cí.",
   "arabic": "نتعلم كلمة «سنة».",
-  "type": "sentence",
-  "pauses": "我们学习“/年”这个词。",
-  "pauses_src": false,
-  "pauses_pinyin": "wǒ men xué xí/nián zhè gè cí."
+  "type": "sentence"
  }
 ]

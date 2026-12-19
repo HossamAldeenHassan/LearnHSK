@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-pauses1/);
+  assert.match(sw, /learnhsk-v2026-12-19-domains1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -161,9 +161,9 @@ test('grammar v3: all 45 HSK1-3 lessons and 17 domains have visual formula, rule
   vm.default.runInNewContext(m[1], ctx);
   const gr = ctx.window.GRAMMAR_RICH;
   const df = ctx.window.DOMAIN_GRAMMAR_FORMULAS;
-  assert.equal(Object.keys(gr).length, 45, 'expected 45 grammar lessons');
+  assert.equal(Object.keys(gr).length, 50, 'expected 50 grammar lessons (HSK3 has 20)');
   for (let lv = 1; lv <= 3; lv++) {
-    for (let n = 1; n <= 15; n++) {
+    for (let n = 1; n <= (lv === 3 ? 20 : 15); n++) {
       const e = gr[`${lv}-${n}`];
       assert.ok(e && e.title, `missing title ${lv}-${n}`);
       assert.ok(Array.isArray(e.formula) && e.formula.length >= 2, `missing formula ${lv}-${n}`);
@@ -252,7 +252,7 @@ test('stories: 45 total, balanced difficulty, recombined lines, working filter s
     assert.equal(mine.length, 15, `HSK${lv} stories`);
     for (const d of ['easy', 'medium', 'hard']) assert.equal(mine.filter((x) => x.diff === d).length, 5, `HSK${lv} ${d}`);
     for (const st of mine) {
-      assert.ok(st.lines.length >= 4, st.title);
+      assert.ok(st.lines.length >= 8, st.title);
       assert.ok(st.opts.length >= 3 && st.a >= 0 && st.a < st.opts.length, st.title);
     }
   }
@@ -293,34 +293,67 @@ test('dialogues grouped collapsible with saved completion', () => {
   assert.match(html, /__routerPush/);
 });
 
-test('dialogue pauses toggle saved and rendered', () => {
+test('pauses cancelled: no toggle, no slash data, natural sentences', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-  assert.match(html, /learnhsk_pauses/);
-  assert.match(html, /togglePauses/);
-  assert.match(html, /إظهار الوقفات/);
+  assert.doesNotMatch(html, /learnhsk_pauses|togglePauses|إظهار الوقفات|إخفاء الوقفات/);
   assert.ok(!html.includes('⏸'), 'big pause icon must not return');
-  assert.ok(html.includes('昨天/北京的天气/怎么样？'));
+  for (const name of [...Object.keys(datasets), 'core.json']) {
+    const raw = fs.readFileSync(path.join(root, 'data', name), 'utf8');
+    assert.doesNotMatch(raw, /"pauses"|"pauses_pinyin"|"pauses_src"|"pause"\s*:/, `pause data in ${name}`);
+  }
+  const d1 = readJson('dialogues.json');
+  assert.equal(d1.find(x => x.lesson === 12 && x.hanzi.includes('北京的天气')).hanzi, '昨天北京的天气怎么样？');
 });
 
-test('pause slashes inside sentences from source or linguistic chunks', () => {
-  const files = ['dialogues.json','sentences.json','dialogues_hsk2.json','sentences_hsk2.json','dialogues_hsk3.json','sentences_hsk3.json'];
-  let src = 0, ling = 0;
-  for (const name of files) {
-    for (const it of readJson(name)) {
-      assert.ok(typeof it.pauses === 'string' && it.pauses.length, `${name}:${it.id} pauses`);
-      assert.equal(it.pauses.replaceAll('/', ''), it.hanzi, `${name}:${it.id} pauses reconstruct hanzi`);
-      assert.ok(!it.pauses.endsWith('/'), `${name}:${it.id} no trailing slash`);
-      if (it.pauses_src) src++; else ling++;
-    }
+test('direct domains: lesson words and keyword sentences only, no parts/grammar/dialogue', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const m = html.match(/<script id="learnhsk-direct-domains">([\s\S]*?)<\/script>/);
+  assert.ok(m, 'direct domain layer');
+  const layer = m[1];
+  for (const marker of ['درس مجال مباشر','موجودة في HSK','الدرس الكامل','keyword_id','setDirectDomainQuery','setDirectDomainLevel','trainTopic','startTopicRetention','شرح التركيب']) {
+    assert.ok(layer.includes(marker), marker);
   }
-  assert.ok(src >= 800, `source pauses ${src}`);
-  assert.ok(ling > 0, 'linguistic pauses counted');
-  const d1 = readJson('dialogues.json');
-  const ex = d1.find(x => x.hanzi === '昨天北京的天气怎么样？');
-  assert.equal(ex.lesson, 12);
-  assert.equal(ex.pauses, '昨天/北京的天气/怎么样？');
-  assert.equal(ex.pauses_src, true);
-  assert.ok(ex.pauses_pinyin.includes('/'), 'pinyin pauses');
+  assert.doesNotMatch(layer, /t\.phrases|t\.dialogue|t\.pattern|t\.story|<strong>أجزاء المجال مرتبة<\/strong>|>قواعد المجال<|>حوار المجال</);
+  assert.match(html, /window\.showTopicGrammar=function\(\)\{renderDirect\(false\);\}/);
+  // every domain word list entry exists in vocab (no ghost words)
+  const vocab = new Set();
+  for (const name of ['vocab.json','vocab_hsk2.json','vocab_hsk3.json'])
+    for (const w of readJson(name)) vocab.add(w.hanzi);
+  for (const ghost of ['出发','每天','赢','输','队','球','累','黄','上面','北','好看','麻烦','报告','家人'])
+    assert.ok(!vocab.has(ghost) && !html.includes(`'${ghost}',`), `ghost domain word ${ghost}`);
+});
+
+test('arabic translation everywhere: sentences, core, collocations, stories', () => {
+  const core = readJson('core.json');
+  for (const lv of Object.values(core.levels)) {
+    for (const item of [...lv.texts, ...lv.grammar])
+      for (const e of (item.lines || item.examples || []))
+        assert.ok(String(e.arabic || '').trim(), `core arabic missing: ${e.hanzi}`);
+    for (const p of (lv.proverbs || [])) assert.ok(String(p.arabic || '').trim(), 'proverb arabic');
+  }
+  const cols = core.levels['3'].collocations;
+  assert.equal(cols.length, 100);
+  let ex = 0;
+  for (const c of cols) for (const e of c.examples) { ex++; assert.ok(String(e.arabic || '').trim(), `collocation arabic: ${e.hanzi}`); }
+  assert.equal(ex, 400);
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /إظهار البينيين والمعنى|إخفاء البينيين والمعنى/);
+  const sm = html.match(/var STORIES=\[([\s\S]*?)\n\];/);
+  const stories = Function('return [' + sm[1] + ']')();
+  for (const st of stories) for (const l of st.lines)
+    assert.ok(String(l[2] || '').trim(), `story arabic: ${st.title} ${l[0]}`);
+  // truncated HSK3 text repaired by merging its split second line
+  const s3 = readJson('sentences_hsk3.json');
+  const repaired = s3.find(x => x.hanzi.includes('年轻人遇到难题'));
+  assert.ok(repaired.hanzi.endsWith('都会被解决的。'), 'truncated sentence repaired');
+  assert.ok(repaired.arabic.includes('ستُحل'));
+});
+
+test('no google fonts; search ranking and dictionary favourite present', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/);
+  assert.match(html, /const rank = x =>/);
+  assert.match(html, /toggleFavorite\('\$\{item\.uid\}'/);
 });
 
 test('drawing undo removes last stroke step by step', () => {
