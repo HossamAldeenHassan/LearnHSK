@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-offline1/);
+  assert.match(sw, /learnhsk-v2026-12-19-board1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -445,4 +445,13 @@ test('bundled offline data: native asset loader, chat waits and syncs lesson, st
   const strokes1 = readJson('strokes1.json');
   assert.ok(strokes1['你'] && strokes1['你'].s.length >= 1, 'stroke data for 你 bundled');
   assert.equal(strokes1['你'].s.length, strokes1['你'].m.length, '你 strokes/medians aligned');
+});
+
+test('general writing board page: pick word or free write, recognise, steps, attempts, route', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  for (const marker of ['boardView', 'السبورة العامة', 'showBoard', 'boardSetMode', 'boardSetLevel', 'boardSetLesson', 'boardSetWord', 'boardUseFree', 'boardRecognize', 'boardCheck', 'boardSteps', 'boardUndo', 'boardClear', 'boardToggleGhost', 'learnhsk_board_attempts', 'learnhsk_board_state', "v==='boardView'", 'bdNavBtn', 'تعرّف شكلي تقريبي']) {
+    assert.ok(html.includes(marker), `board marker missing: ${marker}`);
+  }
+  assert.ok(sw.includes('board1'), 'service worker cache bumped for board page');
 });
