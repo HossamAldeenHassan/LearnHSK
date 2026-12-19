@@ -9737,9 +9737,33 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。我想把这个电脑卖了，再买一个更好的。现在我每天起床后的第一件事就是打开电脑，看电子邮件。我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。哪一天突然没有了电脑，我们怎么办呢？",
-       "pinyin": "zhè gè bǐ jì běn diàn nǎo wǒ qù nián mǎi de shí hou yào wǔ qiān kuài zuǒ yòu， xiàn zài pián yi duō le。 wǒ xiǎng bǎ zhè gè diàn nǎo mài le， zài mǎi yī gè gèng hǎo de。 xiàn zài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diàn nǎo， kàn diàn zǐ yóu jiàn。 wǒ yǐ jīng hěn shǎo xiě xìn， yě hěn shǎo yòng bǐ xiě zì， yǐ jīng xí guàn yòng diàn nǎo lái xué xí hé gōng zuò le。 nǎ yī tiān tū rán méi yǒu le diàn nǎo， wǒ men zěn me bàn ne？",
-       "arabic": "هذا الكمبيوتر المحمول كان ثمنه نحو خمسة آلاف يوان عندما اشتريته في العام الماضي، والآن أصبح أرخص بكثير. أريد بيع هذا الكمبيوتر وشراء واحد أفضل. الآن أول ما أفعله كل يوم بعد الاستيقاظ هو فتح الكمبيوتر وقراءة البريد الإلكتروني. أصبحت نادرًا ما أكتب الرسائل، ونادرًا ما أكتب بالقلم، وقد اعتدت استخدام الكمبيوتر في الدراسة والعمل. فإذا اختفى الكمبيوتر فجأة ذات يوم، ماذا سنفعل؟"
+       "hanzi": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。",
+       "pinyin": "zhè gè bǐ jì běn diàn nǎo wǒ qù nián mǎi de shí hou yào wǔ qiān kuài zuǒ yòu， xiàn zài pián yi duō le。",
+       "arabic": "هذا الكمبيوتر المحمول كان ثمنه نحو خمسة آلاف يوان عندما اشتريته في العام الماضي، والآن أصبح أرخص بكثير."
+      },
+      {
+       "speaker": "",
+       "hanzi": "我想把这个电脑卖了，再买一个更好的。",
+       "pinyin": "wǒ xiǎng bǎ zhè gè diàn nǎo mài le， zài mǎi yī gè gèng hǎo de。",
+       "arabic": "أريد بيع هذا الكمبيوتر وشراء واحد أفضل."
+      },
+      {
+       "speaker": "",
+       "hanzi": "现在我每天起床后的第一件事就是打开电脑，看电子邮件。",
+       "pinyin": "xiàn zài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diàn nǎo， kàn diàn zǐ yóu jiàn。",
+       "arabic": "الآن أول ما أفعله كل يوم بعد الاستيقاظ هو فتح الكمبيوتر وقراءة البريد الإلكتروني."
+      },
+      {
+       "speaker": "",
+       "hanzi": "我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。",
+       "pinyin": "wǒ yǐ jīng hěn shǎo xiě xìn， yě hěn shǎo yòng bǐ xiě zì， yǐ jīng xí guàn yòng diàn nǎo lái xué xí hé gōng zuò le。",
+       "arabic": "أصبحت نادرًا ما أكتب الرسائل، ونادرًا ما أكتب بالقلم، وقد اعتدت استخدام الكمبيوتر في الدراسة والعمل."
+      },
+      {
+       "speaker": "",
+       "hanzi": "哪一天突然没有了电脑，我们怎么办呢？",
+       "pinyin": "nǎ yī tiān tū rán méi yǒu le diàn nǎo， wǒ men zěn me bàn ne？",
+       "arabic": "فإذا اختفى الكمبيوتر فجأة ذات يوم، ماذا سنفعل؟"
       }
      ]
     },
@@ -9873,9 +9897,15 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "我是一个中学老师，教学生画画儿。每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
-       "pinyin": "wǒ shì yī gè zhōng xué lǎo shī， jiāo xué sheng huà huà r。 měi cì xià kè qián， wǒ dōu huì bǎ xià cì xué sheng xū yào dài de dōng xi xiě zài hēi bǎn shàng， dàn shì měi cì shàng kè shí， zǒng huì yǒu xué sheng wàng le ná qiān bǐ， suǒ yǐ wǒ yǒu diǎn r shēng qì， bù shì yīn wèi tā men méi dài qiān bǐ， shì yīn wèi tā men méi yǒu hǎo de xué xí xí guàn。",
-       "arabic": "أنا معلّم في مدرسة متوسطة، أعلّم الطلاب الرسم. قبل انتهاء كل درس، أكتب على السبورة الأشياء التي يحتاج الطلاب إلى إحضارها في المرة القادمة، لكن في كل درس يوجد دائمًا طلاب نسوا إحضار قلم رصاص، لذلك أشعر بغضب قليل، ليس لأنهم لم يحضروا قلم الرصاص، بل لأنهم ليست لديهم عادات دراسية جيدة."
+       "hanzi": "我是一个中学老师，教学生画画儿。",
+       "pinyin": "wǒ shì yī gè zhōng xué lǎo shī， jiāo xué sheng huà huà r。",
+       "arabic": "أنا معلّم في مدرسة متوسطة، أعلّم الطلاب الرسم."
+      },
+      {
+       "speaker": "",
+       "hanzi": "每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
+       "pinyin": "měi cì xià kè qián， wǒ dōu huì bǎ xià cì xué sheng xū yào dài de dōng xi xiě zài hēi bǎn shàng， dàn shì měi cì shàng kè shí， zǒng huì yǒu xué sheng wàng le ná qiān bǐ， suǒ yǐ wǒ yǒu diǎn r shēng qì， bù shì yīn wèi tā men méi dài qiān bǐ， shì yīn wèi tā men méi yǒu hǎo de xué xí xí guàn。",
+       "arabic": "قبل انتهاء كل درس، أكتب على السبورة الأشياء التي يحتاج الطلاب إلى إحضارها في المرة القادمة، لكن في كل درس يوجد دائمًا طلاب نسوا إحضار قلم رصاص، لذلك أشعر بغضب قليل، ليس لأنهم لم يحضروا قلم الرصاص، بل لأنهم ليست لديهم عادات دراسية جيدة."
       }
      ]
     },
@@ -10015,9 +10045,27 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "刚结婚的时候，我丈夫是中学老师，他喜欢每天早上起床后，一边吃早饭一边看报纸。十年过去了，现在他已经是校长了，因为太忙，每天早上我起床后都看不到他，晚上很晚他才回到家。我真怕他累坏了。希望能少一些会议，多一些休息，可以经常和我还有孩子在一起。",
-       "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ cháig hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。 shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ cháig hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。 wǒ zhēn pà tā lèi huài le。 xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ hái yǒu hái zi zài yī qǐ。",
-       "arabic": "عندما تزوجنا حديثًا، كان زوجي معلمًا في مدرسة متوسطة، وكان يحب كل صباح بعد الاستيقاظ أن يتناول الفطور ويقرأ الصحيفة في الوقت نفسه. مرت عشر سنوات، والآن أصبح مدير المدرسة، ولأنه مشغول جدًا، لا أراه كل صباح بعد أن أستيقظ، ولا يعود إلى البيت إلا متأخرًا في المساء. أخشى حقًا أن ينهكه التعب. آمل أن تقل الاجتماعات ويزيد وقت الراحة، وأن يستطيع البقاء معي ومع الطفل كثيرًا."
+       "hanzi": "刚结婚的时候，我丈夫是中学老师，他喜欢每天早上起床后，一边吃早饭一边看报纸。",
+       "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ chuáng hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。",
+       "arabic": "عندما تزوجنا حديثًا، كان زوجي معلمًا في مدرسة متوسطة، وكان يحب كل صباح بعد الاستيقاظ أن يتناول الفطور ويقرأ الصحيفة في الوقت نفسه."
+      },
+      {
+       "speaker": "",
+       "hanzi": "十年过去了，现在他已经是校长了，因为太忙，每天早上我起床后都看不到他，晚上很晚他才回到家。",
+       "pinyin": "shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ chuáng hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。",
+       "arabic": "مرت عشر سنوات، والآن أصبح مدير المدرسة، ولأنه مشغول جدًا، لا أراه كل صباح بعد أن أستيقظ، ولا يعود إلى البيت إلا متأخرًا في المساء."
+      },
+      {
+       "speaker": "",
+       "hanzi": "我真怕他累坏了。",
+       "pinyin": "wǒ zhēn pà tā lèi huài le。",
+       "arabic": "أخشى حقًا أن ينهكه التعب."
+      },
+      {
+       "speaker": "",
+       "hanzi": "希望能少一些会议，多一些休息，可以经常和我还有孩子在一起。",
+       "pinyin": "xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ hái yǒu hái zi zài yī qǐ。",
+       "arabic": "آمل أن تقل الاجتماعات ويزيد وقت الراحة، وأن يستطيع البقاء معي ومع الطفل كثيرًا."
       }
      ]
     },
@@ -10145,9 +10193,39 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "你吃过水果饭吗？你在饭馆儿的菜单上见过水果饭吗？你想学着做水果饭吗？其实做水果饭很简单，先把米饭做好，然后再把一块块新鲜的水果放进去，水果饭就做好了。你可以做苹果饭、香蕉饭，要是你愿意，还可以做西瓜饭。多吃新鲜水果对身体好。",
-       "pinyin": "nǐ chī guò shuǐ guǒ fàn ma？ nǐ zài fàn guǎn r de cài dān shàng jiàn guò shuǐ guǒ fàn ma？ nǐ xiǎng xué zhe zuò shuǐ guǒ fàn ma？ qí shí zuò shuǐ guǒ fàn hěn jiǎn dān， xiān bǎ mǐ fàn zuò hǎo， rán hòu zài bǎ yī kuài kuài xīn xiān de shuǐ guǒ fàng jìn qù， shuǐ guǒ fàn jiù zuò hǎo le。 nǐ kě yǐ zuò píng guǒ fàn、 xiāng jiāo fàn， yào shì nǐ yuàn yì， huán kě yǐ zuò xī guā fàn。 duō chī xīn xiān shuǐ guǒ duì shēn tǐ hǎo。",
-       "arabic": "هل أكلت أرز الفاكهة من قبل؟ هل رأيت أرز الفاكهة في قائمة طعام مطعم؟ هل تريد أن تتعلم صنع أرز الفاكهة؟ في الحقيقة صنع أرز الفاكهة سهل جدًا: حضّر الأرز أولًا، ثم ضع فيه قطعًا من الفاكهة الطازجة، فيصبح أرز الفاكهة جاهزًا. يمكنك صنع أرز التفاح وأرز الموز، وإذا أردت يمكنك أيضًا صنع أرز البطيخ. تناول كثير من الفاكهة الطازجة مفيد للجسم."
+       "hanzi": "你吃过水果饭吗？",
+       "pinyin": "nǐ chī guò shuǐ guǒ fàn ma？",
+       "arabic": "هل أكلت أرز الفاكهة من قبل؟"
+      },
+      {
+       "speaker": "",
+       "hanzi": "你在饭馆儿的菜单上见过水果饭吗？",
+       "pinyin": "nǐ zài fàn guǎn r de cài dān shàng jiàn guò shuǐ guǒ fàn ma？",
+       "arabic": "هل رأيت أرز الفاكهة في قائمة طعام مطعم؟"
+      },
+      {
+       "speaker": "",
+       "hanzi": "你想学着做水果饭吗？",
+       "pinyin": "nǐ xiǎng xué zhe zuò shuǐ guǒ fàn ma？",
+       "arabic": "هل تريد أن تتعلم صنع أرز الفاكهة؟"
+      },
+      {
+       "speaker": "",
+       "hanzi": "其实做水果饭很简单，先把米饭做好，然后再把一块块新鲜的水果放进去，水果饭就做好了。",
+       "pinyin": "qí shí zuò shuǐ guǒ fàn hěn jiǎn dān， xiān bǎ mǐ fàn zuò hǎo， rán hòu zài bǎ yī kuài kuài xīn xiān de shuǐ guǒ fàng jìn qù， shuǐ guǒ fàn jiù zuò hǎo le。",
+       "arabic": "في الحقيقة صنع أرز الفاكهة سهل جدًا: حضّر الأرز أولًا، ثم ضع فيه قطعًا من الفاكهة الطازجة، فيصبح أرز الفاكهة جاهزًا."
+      },
+      {
+       "speaker": "",
+       "hanzi": "你可以做苹果饭、香蕉饭，要是你愿意，还可以做西瓜饭。",
+       "pinyin": "nǐ kě yǐ zuò píng guǒ fàn、 xiāng jiāo fàn， yào shì nǐ yuàn yì， huán kě yǐ zuò xī guā fàn。",
+       "arabic": "يمكنك صنع أرز التفاح وأرز الموز، وإذا أردت يمكنك أيضًا صنع أرز البطيخ."
+      },
+      {
+       "speaker": "",
+       "hanzi": "多吃新鲜水果对身体好。",
+       "pinyin": "duō chī xīn xiān shuǐ guǒ duì shēn tǐ hǎo。",
+       "arabic": "تناول كثير من الفاكهة الطازجة مفيد للجسم."
       }
      ]
     },
@@ -10281,9 +10359,39 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
-       "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。 zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。 zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。 chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。 nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？ lái zhè li de pí jiǔ jié kàn kàn ba。",
-       "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا. يُقام مهرجان البيرة في هذا المكان مرة كل صيف. في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم. وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع. هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟ تعال وشاهد مهرجان البيرة هنا."
+       "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。",
+       "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。",
+       "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا."
+      },
+      {
+       "speaker": "",
+       "hanzi": "这个地方每年夏天都要举行一次啤酒节。",
+       "pinyin": "zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。",
+       "arabic": "يُقام مهرجان البيرة في هذا المكان مرة كل صيف."
+      },
+      {
+       "speaker": "",
+       "hanzi": "在啤酒节上，你可以喝到世界上不同地方的啤酒。",
+       "pinyin": "zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。",
+       "arabic": "في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم."
+      },
+      {
+       "speaker": "",
+       "hanzi": "除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。",
+       "pinyin": "chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。",
+       "arabic": "وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع."
+      },
+      {
+       "speaker": "",
+       "hanzi": "你想不想了解世界各个地方的啤酒文化？",
+       "pinyin": "nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？",
+       "arabic": "هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟"
+      },
+      {
+       "speaker": "",
+       "hanzi": "来这里的啤酒节看看吧。",
+       "pinyin": "lái zhè li de pí jiǔ jié kàn kàn ba。",
+       "arabic": "تعال وشاهد مهرجان البيرة هنا."
       }
      ]
     },
@@ -10411,9 +10519,15 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "很多人都觉得现在人和人的关系冷冷的，这可能是因为工作太忙，忙得没时间跟别人见面，累得不愿意和别人多说话。其实，我们应该多对别人笑笑，说话时如果能多用一些“您好”“谢谢”这样的词语，和别人的关系就会变得更好。",
-       "pinyin": "hěn duō rén dōu jué de xiàn zài rén hé rén de guān xì lěng lěng de， zhè kě néng shì yīn wèi gōng zuò tài máng， máng de méi shí jiān gēn bié rén jiàn miàn， lèi de bù yuàn yì hé bié rén duō shuō huà。 qí shí， wǒ men yīng gāi duō duì bié rén xiào xiào， shuō huà shí rú guǒ néng duō yòng yī xiē “ nín hǎo ” “ xiè xie ” zhè yàng de cí yǔ， hé bié rén de guān xì jiù huì biàn de gèng hǎo。",
-       "arabic": "كثيرون يشعرون أن العلاقات بين الناس باردة الآن، وربما لأن العمل مشغول جدًا، مشغولون لدرجة لا وقت لديهم للقاء الآخرين، ومتعبون لدرجة لا يريدون التحدث كثيرًا مع الآخرين. في الحقيقة، يجب أن نبتسم للآخرين أكثر، وإذا استخدمنا عند التحدث كلمات مثل «مرحبًا» و«شكرًا» أكثر، ستصبح علاقتنا بالآخرين أفضل."
+       "hanzi": "很多人都觉得现在人和人的关系冷冷的，这可能是因为工作太忙，忙得没时间跟别人见面，累得不愿意和别人多说话。",
+       "pinyin": "hěn duō rén dōu jué de xiàn zài rén hé rén de guān xì lěng lěng de， zhè kě néng shì yīn wèi gōng zuò tài máng， máng de méi shí jiān gēn bié rén jiàn miàn， lèi de bù yuàn yì hé bié rén duō shuō huà。",
+       "arabic": "كثيرون يشعرون أن العلاقات بين الناس باردة الآن، وربما لأن العمل مشغول جدًا، مشغولون لدرجة لا وقت لديهم للقاء الآخرين، ومتعبون لدرجة لا يريدون التحدث كثيرًا مع الآخرين."
+      },
+      {
+       "speaker": "",
+       "hanzi": "其实，我们应该多对别人笑笑，说话时如果能多用一些“您好”“谢谢”这样的词语，和别人的关系就会变得更好。",
+       "pinyin": "qí shí， wǒ men yīng gāi duō duì bié rén xiào xiào， shuō huà shí rú guǒ néng duō yòng yī xiē “ nín hǎo ” “ xiè xie ” zhè yàng de cí yǔ， hé bié rén de guān xì jiù huì biàn de gèng hǎo。",
+       "arabic": "في الحقيقة، يجب أن نبتسم للآخرين أكثر، وإذا استخدمنا عند التحدث كلمات مثل «مرحبًا» و«شكرًا» أكثر، ستصبح علاقتنا بالآخرين أفضل."
       }
      ]
     },
@@ -10541,9 +10655,51 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
-       "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-       "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة."
+       "hanzi": "“运动很重要”这句话谁都懂。",
+       "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。",
+       "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع."
+      },
+      {
+       "speaker": "",
+       "hanzi": "但是你知道怎么运动吗？",
+       "pinyin": "dàn shì nǐ zhī dào zěn me yùn dòng ma？",
+       "arabic": "لكن هل تعرف كيف تمارس الرياضة؟"
+      },
+      {
+       "speaker": "",
+       "hanzi": "第一，要选择“对”的时间。",
+       "pinyin": "dì yī， yào xuǎn zé “ duì ” de shí jiān。",
+       "arabic": "أولًا، اختر الوقت «الصحيح»."
+      },
+      {
+       "speaker": "",
+       "hanzi": "一般来说，早上9 点是最好的时间，冬天要再晚一些。",
+       "pinyin": "yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。",
+       "arabic": "عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا."
+      },
+      {
+       "speaker": "",
+       "hanzi": "第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。",
+       "pinyin": "dì èr， yào xuǎn zé “ duì ” de dìdiǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。",
+       "arabic": "ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة."
+      },
+      {
+       "speaker": "",
+       "hanzi": "第三，必须要根据自己的健康情况运动。",
+       "pinyin": "dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。",
+       "arabic": "ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية."
+      },
+      {
+       "speaker": "",
+       "hanzi": "如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。",
+       "pinyin": "rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。",
+       "arabic": "إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة."
+      },
+      {
+       "speaker": "",
+       "hanzi": "还要记得刚运动完口渴的时候，不要马上喝水。",
+       "pinyin": "huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
+       "arabic": "وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة."
       }
      ]
     },
@@ -10677,9 +10833,15 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "不同的国家有不同的文化，每种文化都有自己的特点。到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点儿奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
-       "pinyin": "bù tóng de guó jiā yǒu bù tóng de wén huà， měi zhǒng wén huà dōu yǒu zì jǐ de tè diǎn。 dào le yī gè xīn huán jìng， nǐ huì jué de shén me dōu hěn xīn xiān， ér qiě huán huì jué de yǒu diǎn r qí guài： yǒu xiē guó jiā de rén míng xiě zài xìng qián miàn， yǒu xiē guó jiā de rén míng xiě zài xìng hòu miàn， dàn shì zhī yào jīng guò yī duàn shí jiān， jiù huì màn màn de xí guàn。",
-       "arabic": "لكل بلد ثقافة مختلفة، ولكل ثقافة خصائصها. عندما تصل إلى بيئة جديدة، ستشعر أن كل شيء جديد، بل قد تشعر أيضًا ببعض الغرابة: ففي بعض البلدان يُكتب اسم الشخص قبل اسم العائلة، وفي بلدان أخرى يُكتب بعد اسم العائلة، لكن ما إن يمر بعض الوقت حتى تعتاد تدريجيًا."
+       "hanzi": "不同的国家有不同的文化，每种文化都有自己的特点。",
+       "pinyin": "bù tóng de guó jiā yǒu bù tóng de wén huà， měi zhǒng wén huà dōu yǒu zì jǐ de tè diǎn。",
+       "arabic": "لكل بلد ثقافة مختلفة، ولكل ثقافة خصائصها."
+      },
+      {
+       "speaker": "",
+       "hanzi": "到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点儿奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
+       "pinyin": "dào le yī gè xīn huán jìng， nǐ huì jué de shén me dōu hěn xīn xiān， ér qiě huán huì jué de yǒu diǎn r qí guài： yǒu xiē guó jiā de rén míng xiě zài xìng qián miàn， yǒu xiē guó jiā de rén míng xiě zài xìng hòu miàn， dàn shì zhī yào jīng guò yī duàn shí jiān， jiù huì màn màn de xí guàn。",
+       "arabic": "عندما تصل إلى بيئة جديدة، ستشعر أن كل شيء جديد، بل قد تشعر أيضًا ببعض الغرابة: ففي بعض البلدان يُكتب اسم الشخص قبل اسم العائلة، وفي بلدان أخرى يُكتب بعد اسم العائلة، لكن ما إن يمر بعض الوقت حتى تعتاد تدريجيًا."
       }
      ]
     },
@@ -10813,9 +10975,33 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "这次旅游，我去了不少地方，每个地方都让我非常难忘。我先去了黄河，黄河是中国有名的大河。我坐在船上，一边看一边照相。一路上经过了很多地方，每个地方都不一样。我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
-       "pinyin": "zhè cì lǚ yóu， wǒ qù le bù shǎo dì fang， měi gè dì fang dōu ràng wǒ fēi cháng nán wàng。 wǒ xiān qù le huáng hé， huáng hé shì zhōng guó yǒu míng de dà hé。 wǒ zuò zài chuán shàng， yī biān kàn yī biān zhào xiāng。 yī lù shàng jīng guò le hěn duō dì fang， měi gè dì fang dōu bù yī yàng。 wǒ xiǎng kuài diǎn r bǎ zhào piàn fā gěi dà jiā， jiào péng you men yě gāo xìng gāo xìng。",
-       "arabic": "في هذه الرحلة ذهبت إلى أماكن كثيرة، وكل مكان ترك لديّ ذكرى لا تُنسى. ذهبت أولًا إلى النهر الأصفر، وهو نهر كبير مشهور في الصين. جلست في القارب، أشاهد المناظر وألتقط الصور في الوقت نفسه. مررت في الطريق بأماكن كثيرة، وكان كل مكان مختلفًا. أريد أن أرسل الصور إلى الجميع بسرعة، لأجعل الأصدقاء سعداء أيضًا."
+       "hanzi": "这次旅游，我去了不少地方，每个地方都让我非常难忘。",
+       "pinyin": "zhè cì lǚ yóu， wǒ qù le bù shǎo dì fang， měi gè dì fang dōu ràng wǒ fēi cháng nán wàng。",
+       "arabic": "في هذه الرحلة ذهبت إلى أماكن كثيرة، وكل مكان ترك لديّ ذكرى لا تُنسى."
+      },
+      {
+       "speaker": "",
+       "hanzi": "我先去了黄河，黄河是中国有名的大河。",
+       "pinyin": "wǒ xiān qù le huáng hé， huáng hé shì zhōng guó yǒu míng de dà hé。",
+       "arabic": "ذهبت أولًا إلى النهر الأصفر، وهو نهر كبير مشهور في الصين."
+      },
+      {
+       "speaker": "",
+       "hanzi": "我坐在船上，一边看一边照相。",
+       "pinyin": "wǒ zuò zài chuán shàng， yī biān kàn yī biān zhào xiāng。",
+       "arabic": "جلست في القارب، أشاهد المناظر وألتقط الصور في الوقت نفسه."
+      },
+      {
+       "speaker": "",
+       "hanzi": "一路上经过了很多地方，每个地方都不一样。",
+       "pinyin": "yī lù shàng jīng guò le hěn duō dì fang， měi gè dì fang dōu bù yī yàng。",
+       "arabic": "مررت في الطريق بأماكن كثيرة، وكان كل مكان مختلفًا."
+      },
+      {
+       "speaker": "",
+       "hanzi": "我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
+       "pinyin": "wǒ xiǎng kuài diǎn r bǎ zhào piàn fā gěi dà jiā， jiào péng you men yě gāo xìng gāo xìng。",
+       "arabic": "أريد أن أرسل الصور إلى الجميع بسرعة، لأجعل الأصدقاء سعداء أيضًا."
       }
      ]
     },
@@ -10949,9 +11135,39 @@
      "lines": [
       {
        "speaker": "",
-       "hanzi": "年轻人遇到难题，常常很着急，不知道怎么办。其实，不同的问题有不同的解决办法。有些问题看上去很难，但是做起来非常简单，所以得试着做做。有些问题看上去虽然简单，但是解决起来难极了。所以只有真正做事情的时候，才能了解有多难。不过，我们一定要相信，多么难的问题，都会被解决的。",
-       "pinyin": "nián qīng rén yù dào nán tí， cháng cháng hěn zháo jí， bù zhī dào zěn me bàn。 qí shí， bù tóng de wèn tí yǒu bù tóng de jiě jué bàn fǎ。 yǒu xiē wèn tí kàn shàng qù hěn nán， dàn shì zuò qǐ lái fēi cháng jiǎn dān， suǒ yǐ de shì zhe zuò zuò。 yǒu xiē wèn tí kàn shàng qù suī rán jiǎn dān， dàn shì jiě jué qǐ lái nán jí le。 suǒ yǐ zhī yǒu zhēn zhèng zuò shì qing de shí hou， cái néng liǎo jiě yǒu duō nán。 bù guò， wǒ men yí dìng yào xiāng xìn， duō me nán de wèn tí， dōu huì bèi jiě jué de。",
-       "arabic": "عندما يواجه الشباب مشكلة صعبة، غالبًا ما يقلقون ولا يعرفون ماذا يفعلون. في الحقيقة، للمشكلات المختلفة حلول مختلفة. بعض المشكلات تبدو صعبة جدًا، لكن تنفيذها بسيط جدًا، لذا يجب تجربة حلّها. وبعض المشكلات تبدو بسيطة، لكن حلّها صعب للغاية. لذلك لا يمكن معرفة مدى صعوبتها إلا عند الشروع فعلًا في العمل. لكن يجب أن نؤمن أن المشكلة، مهما كانت صعبة، ستُحل."
+       "hanzi": "年轻人遇到难题，常常很着急，不知道怎么办。",
+       "pinyin": "nián qīng rén yù dào nán tí， cháng cháng hěn zháo jí， bù zhī dào zěn me bàn。",
+       "arabic": "عندما يواجه الشباب مشكلة صعبة، غالبًا ما يقلقون ولا يعرفون ماذا يفعلون."
+      },
+      {
+       "speaker": "",
+       "hanzi": "其实，不同的问题有不同的解决办法。",
+       "pinyin": "qí shí， bù tóng de wèn tí yǒu bù tóng de jiě jué bàn fǎ。",
+       "arabic": "في الحقيقة، للمشكلات المختلفة حلول مختلفة."
+      },
+      {
+       "speaker": "",
+       "hanzi": "有些问题看上去很难，但是做起来非常简单，所以得试着做做。",
+       "pinyin": "yǒu xiē wèn tí kàn shàng qù hěn nán， dàn shì zuò qǐ lái fēi cháng jiǎn dān， suǒ yǐ de shì zhe zuò zuò。",
+       "arabic": "بعض المشكلات تبدو صعبة جدًا، لكن تنفيذها بسيط جدًا، لذا يجب تجربة حلّها."
+      },
+      {
+       "speaker": "",
+       "hanzi": "有些问题看上去虽然简单，但是解决起来难极了。",
+       "pinyin": "yǒu xiē wèn tí kàn shàng qù suī rán jiǎn dān， dàn shì jiě jué qǐ lái nán jí le。",
+       "arabic": "وبعض المشكلات تبدو بسيطة، لكن حلّها صعب للغاية."
+      },
+      {
+       "speaker": "",
+       "hanzi": "所以只有真正做事情的时候，才能了解有多难。",
+       "pinyin": "suǒ yǐ zhī yǒu zhēn zhèng zuò shì qing de shí hou， cái néng liǎo jiě yǒu duō nán。",
+       "arabic": "لذلك لا يمكن معرفة مدى صعوبتها إلا عند الشروع فعلًا في العمل."
+      },
+      {
+       "speaker": "",
+       "hanzi": "不过，我们一定要相信，多么难的问题，都会被解决的。",
+       "pinyin": "bù guò， wǒ men yí dìng yào xiāng xìn， duō me nán de wèn tí， dōu huì bèi jiě jué de。",
+       "arabic": "لكن يجب أن نؤمن أن المشكلة، مهما كانت صعبة، ستُحل."
       }
      ]
     }

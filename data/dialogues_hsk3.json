@@ -2484,13 +2484,53 @@
   "lesson": 11,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。我想把这个电脑卖了，再买一个更好的。现在我每天起床后的第一件事就是打开电脑，看电子邮件。我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。哪一天突然没有了电脑，我们怎么办呢？",
-  "pinyin": "zhè gè bǐ jì běn diàn nǎo wǒ qù nián mǎi de shí hou yào wǔ qiān kuài zuǒ yòu， xiàn zài pián yi duō le。 wǒ xiǎng bǎ zhè gè diàn nǎo mài le， zài mǎi yī gè gèng hǎo de。 xiàn zài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diàn nǎo， kàn diàn zǐ yóu jiàn。 wǒ yǐ jīng hěn shǎo xiě xìn， yě hěn shǎo yòng bǐ xiě zì， yǐ jīng xí guàn yòng diàn nǎo lái xué xí hé gōng zuò le。 nǎ yī tiān tū rán méi yǒu le diàn nǎo， wǒ men zěn me bàn ne？",
-  "arabic": "هذا الكمبيوتر المحمول كان ثمنه نحو خمسة آلاف يوان عندما اشتريته في العام الماضي، والآن أصبح أرخص بكثير. أريد بيع هذا الكمبيوتر وشراء واحد أفضل. الآن أول ما أفعله كل يوم بعد الاستيقاظ هو فتح الكمبيوتر وقراءة البريد الإلكتروني. أصبحت نادرًا ما أكتب الرسائل، ونادرًا ما أكتب بالقلم، وقد اعتدت استخدام الكمبيوتر في الدراسة والعمل. فإذا اختفى الكمبيوتر فجأة ذات يوم، ماذا سنفعل؟",
+  "hanzi": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。",
+  "pinyin": "zhè gè bǐ jì běn diàn nǎo wǒ qù nián mǎi de shí hou yào wǔ qiān kuài zuǒ yòu， xiàn zài pián yi duō le。",
+  "arabic": "هذا الكمبيوتر المحمول كان ثمنه نحو خمسة آلاف يوان عندما اشتريته في العام الماضي، والآن أصبح أرخص بكثير.",
   "type": "dialogue"
  },
  {
   "id": 250,
+  "lesson": 11,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "我想把这个电脑卖了，再买一个更好的。",
+  "pinyin": "wǒ xiǎng bǎ zhè gè diàn nǎo mài le， zài mǎi yī gè gèng hǎo de。",
+  "arabic": "أريد بيع هذا الكمبيوتر وشراء واحد أفضل.",
+  "type": "dialogue"
+ },
+ {
+  "id": 251,
+  "lesson": 11,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "现在我每天起床后的第一件事就是打开电脑，看电子邮件。",
+  "pinyin": "xiàn zài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diàn nǎo， kàn diàn zǐ yóu jiàn。",
+  "arabic": "الآن أول ما أفعله كل يوم بعد الاستيقاظ هو فتح الكمبيوتر وقراءة البريد الإلكتروني.",
+  "type": "dialogue"
+ },
+ {
+  "id": 252,
+  "lesson": 11,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。",
+  "pinyin": "wǒ yǐ jīng hěn shǎo xiě xìn， yě hěn shǎo yòng bǐ xiě zì， yǐ jīng xí guàn yòng diàn nǎo lái xué xí hé gōng zuò le。",
+  "arabic": "أصبحت نادرًا ما أكتب الرسائل، ونادرًا ما أكتب بالقلم، وقد اعتدت استخدام الكمبيوتر في الدراسة والعمل.",
+  "type": "dialogue"
+ },
+ {
+  "id": 253,
+  "lesson": 11,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "哪一天突然没有了电脑，我们怎么办呢？",
+  "pinyin": "nǎ yī tiān tū rán méi yǒu le diàn nǎo， wǒ men zěn me bàn ne？",
+  "arabic": "فإذا اختفى الكمبيوتر فجأة ذات يوم، ماذا سنفعل؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 254,
   "lesson": 12,
   "dialogue": 1,
   "speaker": "小丽",
@@ -2500,7 +2540,7 @@
   "type": "dialogue"
  },
  {
-  "id": 251,
+  "id": 255,
   "lesson": 12,
   "dialogue": 1,
   "speaker": "小刚",
@@ -2510,7 +2550,7 @@
   "type": "dialogue"
  },
  {
-  "id": 252,
+  "id": 256,
   "lesson": 12,
   "dialogue": 1,
   "speaker": "小丽",
@@ -2520,7 +2560,7 @@
   "type": "dialogue"
  },
  {
-  "id": 253,
+  "id": 257,
   "lesson": 12,
   "dialogue": 1,
   "speaker": "小刚",
@@ -2530,7 +2570,7 @@
   "type": "dialogue"
  },
  {
-  "id": 254,
+  "id": 258,
   "lesson": 12,
   "dialogue": 1,
   "speaker": "小丽",
@@ -2540,7 +2580,7 @@
   "type": "dialogue"
  },
  {
-  "id": 255,
+  "id": 259,
   "lesson": 12,
   "dialogue": 1,
   "speaker": "小刚",
@@ -2550,7 +2590,7 @@
   "type": "dialogue"
  },
  {
-  "id": 256,
+  "id": 260,
   "lesson": 12,
   "dialogue": 2,
   "speaker": "小刚",
@@ -2560,7 +2600,7 @@
   "type": "dialogue"
  },
  {
-  "id": 257,
+  "id": 261,
   "lesson": 12,
   "dialogue": 2,
   "speaker": "小丽",
@@ -2570,7 +2610,7 @@
   "type": "dialogue"
  },
  {
-  "id": 258,
+  "id": 262,
   "lesson": 12,
   "dialogue": 2,
   "speaker": "小刚",
@@ -2580,7 +2620,7 @@
   "type": "dialogue"
  },
  {
-  "id": 259,
+  "id": 263,
   "lesson": 12,
   "dialogue": 2,
   "speaker": "小丽",
@@ -2590,7 +2630,7 @@
   "type": "dialogue"
  },
  {
-  "id": 260,
+  "id": 264,
   "lesson": 12,
   "dialogue": 2,
   "speaker": "小刚",
@@ -2600,7 +2640,7 @@
   "type": "dialogue"
  },
  {
-  "id": 261,
+  "id": 265,
   "lesson": 12,
   "dialogue": 2,
   "speaker": "小丽",
@@ -2610,7 +2650,7 @@
   "type": "dialogue"
  },
  {
-  "id": 262,
+  "id": 266,
   "lesson": 12,
   "dialogue": 3,
   "speaker": "周明",
@@ -2620,7 +2660,7 @@
   "type": "dialogue"
  },
  {
-  "id": 263,
+  "id": 267,
   "lesson": 12,
   "dialogue": 3,
   "speaker": "小刚",
@@ -2630,7 +2670,7 @@
   "type": "dialogue"
  },
  {
-  "id": 264,
+  "id": 268,
   "lesson": 12,
   "dialogue": 3,
   "speaker": "周明",
@@ -2640,7 +2680,7 @@
   "type": "dialogue"
  },
  {
-  "id": 265,
+  "id": 269,
   "lesson": 12,
   "dialogue": 3,
   "speaker": "小刚",
@@ -2650,7 +2690,7 @@
   "type": "dialogue"
  },
  {
-  "id": 266,
+  "id": 270,
   "lesson": 12,
   "dialogue": 3,
   "speaker": "周明",
@@ -2660,17 +2700,27 @@
   "type": "dialogue"
  },
  {
-  "id": 267,
+  "id": 271,
   "lesson": 12,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "我是一个中学老师，教学生画画儿。每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
-  "pinyin": "wǒ shì yī gè zhōng xué lǎo shī， jiāo xué sheng huà huà r。 měi cì xià kè qián， wǒ dōu huì bǎ xià cì xué sheng xū yào dài de dōng xi xiě zài hēi bǎn shàng， dàn shì měi cì shàng kè shí， zǒng huì yǒu xué sheng wàng le ná qiān bǐ， suǒ yǐ wǒ yǒu diǎn r shēng qì， bù shì yīn wèi tā men méi dài qiān bǐ， shì yīn wèi tā men méi yǒu hǎo de xué xí xí guàn。",
-  "arabic": "أنا معلّم في مدرسة متوسطة، أعلّم الطلاب الرسم. قبل انتهاء كل درس، أكتب على السبورة الأشياء التي يحتاج الطلاب إلى إحضارها في المرة القادمة، لكن في كل درس يوجد دائمًا طلاب نسوا إحضار قلم رصاص، لذلك أشعر بغضب قليل، ليس لأنهم لم يحضروا قلم الرصاص، بل لأنهم ليست لديهم عادات دراسية جيدة.",
+  "hanzi": "我是一个中学老师，教学生画画儿。",
+  "pinyin": "wǒ shì yī gè zhōng xué lǎo shī， jiāo xué sheng huà huà r。",
+  "arabic": "أنا معلّم في مدرسة متوسطة، أعلّم الطلاب الرسم.",
   "type": "dialogue"
  },
  {
-  "id": 268,
+  "id": 272,
+  "lesson": 12,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
+  "pinyin": "měi cì xià kè qián， wǒ dōu huì bǎ xià cì xué sheng xū yào dài de dōng xi xiě zài hēi bǎn shàng， dàn shì měi cì shàng kè shí， zǒng huì yǒu xué sheng wàng le ná qiān bǐ， suǒ yǐ wǒ yǒu diǎn r shēng qì， bù shì yīn wèi tā men méi dài qiān bǐ， shì yīn wèi tā men méi yǒu hǎo de xué xí xí guàn。",
+  "arabic": "قبل انتهاء كل درس، أكتب على السبورة الأشياء التي يحتاج الطلاب إلى إحضارها في المرة القادمة، لكن في كل درس يوجد دائمًا طلاب نسوا إحضار قلم رصاص، لذلك أشعر بغضب قليل، ليس لأنهم لم يحضروا قلم الرصاص، بل لأنهم ليست لديهم عادات دراسية جيدة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 273,
   "lesson": 13,
   "dialogue": 1,
   "speaker": "小丽",
@@ -2680,7 +2730,7 @@
   "type": "dialogue"
  },
  {
-  "id": 269,
+  "id": 274,
   "lesson": 13,
   "dialogue": 1,
   "speaker": "小刚",
@@ -2690,7 +2740,7 @@
   "type": "dialogue"
  },
  {
-  "id": 270,
+  "id": 275,
   "lesson": 13,
   "dialogue": 1,
   "speaker": "小丽",
@@ -2700,7 +2750,7 @@
   "type": "dialogue"
  },
  {
-  "id": 271,
+  "id": 276,
   "lesson": 13,
   "dialogue": 1,
   "speaker": "小刚",
@@ -2710,7 +2760,7 @@
   "type": "dialogue"
  },
  {
-  "id": 272,
+  "id": 277,
   "lesson": 13,
   "dialogue": 1,
   "speaker": "小丽",
@@ -2720,7 +2770,7 @@
   "type": "dialogue"
  },
  {
-  "id": 273,
+  "id": 278,
   "lesson": 13,
   "dialogue": 1,
   "speaker": "小刚",
@@ -2730,7 +2780,7 @@
   "type": "dialogue"
  },
  {
-  "id": 274,
+  "id": 279,
   "lesson": 13,
   "dialogue": 2,
   "speaker": "小丽",
@@ -2740,7 +2790,7 @@
   "type": "dialogue"
  },
  {
-  "id": 275,
+  "id": 280,
   "lesson": 13,
   "dialogue": 2,
   "speaker": "小刚",
@@ -2750,7 +2800,7 @@
   "type": "dialogue"
  },
  {
-  "id": 276,
+  "id": 281,
   "lesson": 13,
   "dialogue": 2,
   "speaker": "小丽",
@@ -2760,7 +2810,7 @@
   "type": "dialogue"
  },
  {
-  "id": 277,
+  "id": 282,
   "lesson": 13,
   "dialogue": 2,
   "speaker": "小刚",
@@ -2770,7 +2820,7 @@
   "type": "dialogue"
  },
  {
-  "id": 278,
+  "id": 283,
   "lesson": 13,
   "dialogue": 2,
   "speaker": "小丽",
@@ -2780,7 +2830,7 @@
   "type": "dialogue"
  },
  {
-  "id": 279,
+  "id": 284,
   "lesson": 13,
   "dialogue": 2,
   "speaker": "小刚",
@@ -2790,7 +2840,7 @@
   "type": "dialogue"
  },
  {
-  "id": 280,
+  "id": 285,
   "lesson": 13,
   "dialogue": 3,
   "speaker": "同事",
@@ -2800,7 +2850,7 @@
   "type": "dialogue"
  },
  {
-  "id": 281,
+  "id": 286,
   "lesson": 13,
   "dialogue": 3,
   "speaker": "小丽",
@@ -2810,7 +2860,7 @@
   "type": "dialogue"
  },
  {
-  "id": 282,
+  "id": 287,
   "lesson": 13,
   "dialogue": 3,
   "speaker": "同事",
@@ -2820,7 +2870,7 @@
   "type": "dialogue"
  },
  {
-  "id": 283,
+  "id": 288,
   "lesson": 13,
   "dialogue": 3,
   "speaker": "小丽",
@@ -2830,7 +2880,7 @@
   "type": "dialogue"
  },
  {
-  "id": 284,
+  "id": 289,
   "lesson": 13,
   "dialogue": 3,
   "speaker": "同事",
@@ -2840,7 +2890,7 @@
   "type": "dialogue"
  },
  {
-  "id": 285,
+  "id": 290,
   "lesson": 13,
   "dialogue": 3,
   "speaker": "小丽",
@@ -2850,17 +2900,47 @@
   "type": "dialogue"
  },
  {
-  "id": 286,
+  "id": 291,
   "lesson": 13,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "刚结婚的时候，我丈夫是中学老师，他喜欢每天早上起床后，一边吃早饭一边看报纸。十年过去了，现在他已经是校长了，因为太忙，每天早上我起床后都看不到他，晚上很晚他才回到家。我真怕他累坏了。希望能少一些会议，多一些休息，可以经常和我还有孩子在一起。",
-  "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ cháig hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。 shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ cháig hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。 wǒ zhēn pà tā lèi huài le。 xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ hái yǒu hái zi zài yī qǐ。",
-  "arabic": "عندما تزوجنا حديثًا، كان زوجي معلمًا في مدرسة متوسطة، وكان يحب كل صباح بعد الاستيقاظ أن يتناول الفطور ويقرأ الصحيفة في الوقت نفسه. مرت عشر سنوات، والآن أصبح مدير المدرسة، ولأنه مشغول جدًا، لا أراه كل صباح بعد أن أستيقظ، ولا يعود إلى البيت إلا متأخرًا في المساء. أخشى حقًا أن ينهكه التعب. آمل أن تقل الاجتماعات ويزيد وقت الراحة، وأن يستطيع البقاء معي ومع الطفل كثيرًا.",
+  "hanzi": "刚结婚的时候，我丈夫是中学老师，他喜欢每天早上起床后，一边吃早饭一边看报纸。",
+  "pinyin": "gāng jié hūn de shí hou， wǒ zhàng fu shì zhōng xué lǎo shī， tā xǐ huan měi tiān zǎo shang qǐ chuáng hòu， yī biān chī zǎo fàn yī biān kàn bào zhǐ。",
+  "arabic": "عندما تزوجنا حديثًا، كان زوجي معلمًا في مدرسة متوسطة، وكان يحب كل صباح بعد الاستيقاظ أن يتناول الفطور ويقرأ الصحيفة في الوقت نفسه.",
   "type": "dialogue"
  },
  {
-  "id": 287,
+  "id": 292,
+  "lesson": 13,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "十年过去了，现在他已经是校长了，因为太忙，每天早上我起床后都看不到他，晚上很晚他才回到家。",
+  "pinyin": "shí nián guò qù le， xiàn zài tā yǐ jīng shì xiào zhǎng le， yīn wèi tài máng， měi tiān zǎo shang wǒ qǐ chuáng hòu dōu kàn bù dào tā， wǎn shang hěn wǎn tā cái huí dào jiā。",
+  "arabic": "مرت عشر سنوات، والآن أصبح مدير المدرسة، ولأنه مشغول جدًا، لا أراه كل صباح بعد أن أستيقظ، ولا يعود إلى البيت إلا متأخرًا في المساء.",
+  "type": "dialogue"
+ },
+ {
+  "id": 293,
+  "lesson": 13,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "我真怕他累坏了。",
+  "pinyin": "wǒ zhēn pà tā lèi huài le。",
+  "arabic": "أخشى حقًا أن ينهكه التعب.",
+  "type": "dialogue"
+ },
+ {
+  "id": 294,
+  "lesson": 13,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "希望能少一些会议，多一些休息，可以经常和我还有孩子在一起。",
+  "pinyin": "xī wàng néng shǎo yī xiē huì yì， duō yī xiē xiū xi， kě yǐ jīng cháng hé wǒ hái yǒu hái zi zài yī qǐ。",
+  "arabic": "آمل أن تقل الاجتماعات ويزيد وقت الراحة، وأن يستطيع البقاء معي ومع الطفل كثيرًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 295,
   "lesson": 14,
   "dialogue": 1,
   "speaker": "周太太",
@@ -2870,7 +2950,7 @@
   "type": "dialogue"
  },
  {
-  "id": 288,
+  "id": 296,
   "lesson": 14,
   "dialogue": 1,
   "speaker": "周明",
@@ -2880,7 +2960,7 @@
   "type": "dialogue"
  },
  {
-  "id": 289,
+  "id": 297,
   "lesson": 14,
   "dialogue": 1,
   "speaker": "周太太",
@@ -2890,7 +2970,7 @@
   "type": "dialogue"
  },
  {
-  "id": 290,
+  "id": 298,
   "lesson": 14,
   "dialogue": 1,
   "speaker": "周明",
@@ -2900,7 +2980,7 @@
   "type": "dialogue"
  },
  {
-  "id": 291,
+  "id": 299,
   "lesson": 14,
   "dialogue": 1,
   "speaker": "周太太",
@@ -2910,7 +2990,7 @@
   "type": "dialogue"
  },
  {
-  "id": 292,
+  "id": 300,
   "lesson": 14,
   "dialogue": 1,
   "speaker": "周明",
@@ -2920,7 +3000,7 @@
   "type": "dialogue"
  },
  {
-  "id": 293,
+  "id": 301,
   "lesson": 14,
   "dialogue": 2,
   "speaker": "同事",
@@ -2930,7 +3010,7 @@
   "type": "dialogue"
  },
  {
-  "id": 294,
+  "id": 302,
   "lesson": 14,
   "dialogue": 2,
   "speaker": "小刚",
@@ -2940,7 +3020,7 @@
   "type": "dialogue"
  },
  {
-  "id": 295,
+  "id": 303,
   "lesson": 14,
   "dialogue": 2,
   "speaker": "同事",
@@ -2950,7 +3030,7 @@
   "type": "dialogue"
  },
  {
-  "id": 296,
+  "id": 304,
   "lesson": 14,
   "dialogue": 2,
   "speaker": "小刚",
@@ -2960,7 +3040,7 @@
   "type": "dialogue"
  },
  {
-  "id": 297,
+  "id": 305,
   "lesson": 14,
   "dialogue": 2,
   "speaker": "同事",
@@ -2970,7 +3050,7 @@
   "type": "dialogue"
  },
  {
-  "id": 298,
+  "id": 306,
   "lesson": 14,
   "dialogue": 3,
   "speaker": "同学",
@@ -2980,7 +3060,7 @@
   "type": "dialogue"
  },
  {
-  "id": 299,
+  "id": 307,
   "lesson": 14,
   "dialogue": 3,
   "speaker": "小明",
@@ -2990,7 +3070,7 @@
   "type": "dialogue"
  },
  {
-  "id": 300,
+  "id": 308,
   "lesson": 14,
   "dialogue": 3,
   "speaker": "同学",
@@ -3000,7 +3080,7 @@
   "type": "dialogue"
  },
  {
-  "id": 301,
+  "id": 309,
   "lesson": 14,
   "dialogue": 3,
   "speaker": "小明",
@@ -3010,7 +3090,7 @@
   "type": "dialogue"
  },
  {
-  "id": 302,
+  "id": 310,
   "lesson": 14,
   "dialogue": 3,
   "speaker": "同学",
@@ -3020,17 +3100,67 @@
   "type": "dialogue"
  },
  {
-  "id": 303,
+  "id": 311,
   "lesson": 14,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "你吃过水果饭吗？你在饭馆儿的菜单上见过水果饭吗？你想学着做水果饭吗？其实做水果饭很简单，先把米饭做好，然后再把一块块新鲜的水果放进去，水果饭就做好了。你可以做苹果饭、香蕉饭，要是你愿意，还可以做西瓜饭。多吃新鲜水果对身体好。",
-  "pinyin": "nǐ chī guò shuǐ guǒ fàn ma？ nǐ zài fàn guǎn r de cài dān shàng jiàn guò shuǐ guǒ fàn ma？ nǐ xiǎng xué zhe zuò shuǐ guǒ fàn ma？ qí shí zuò shuǐ guǒ fàn hěn jiǎn dān， xiān bǎ mǐ fàn zuò hǎo， rán hòu zài bǎ yī kuài kuài xīn xiān de shuǐ guǒ fàng jìn qù， shuǐ guǒ fàn jiù zuò hǎo le。 nǐ kě yǐ zuò píng guǒ fàn、 xiāng jiāo fàn， yào shì nǐ yuàn yì， huán kě yǐ zuò xī guā fàn。 duō chī xīn xiān shuǐ guǒ duì shēn tǐ hǎo。",
-  "arabic": "هل أكلت أرز الفاكهة من قبل؟ هل رأيت أرز الفاكهة في قائمة طعام مطعم؟ هل تريد أن تتعلم صنع أرز الفاكهة؟ في الحقيقة صنع أرز الفاكهة سهل جدًا: حضّر الأرز أولًا، ثم ضع فيه قطعًا من الفاكهة الطازجة، فيصبح أرز الفاكهة جاهزًا. يمكنك صنع أرز التفاح وأرز الموز، وإذا أردت يمكنك أيضًا صنع أرز البطيخ. تناول كثير من الفاكهة الطازجة مفيد للجسم.",
+  "hanzi": "你吃过水果饭吗？",
+  "pinyin": "nǐ chī guò shuǐ guǒ fàn ma？",
+  "arabic": "هل أكلت أرز الفاكهة من قبل؟",
   "type": "dialogue"
  },
  {
-  "id": 304,
+  "id": 312,
+  "lesson": 14,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "你在饭馆儿的菜单上见过水果饭吗？",
+  "pinyin": "nǐ zài fàn guǎn r de cài dān shàng jiàn guò shuǐ guǒ fàn ma？",
+  "arabic": "هل رأيت أرز الفاكهة في قائمة طعام مطعم؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 313,
+  "lesson": 14,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "你想学着做水果饭吗？",
+  "pinyin": "nǐ xiǎng xué zhe zuò shuǐ guǒ fàn ma？",
+  "arabic": "هل تريد أن تتعلم صنع أرز الفاكهة؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 314,
+  "lesson": 14,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "其实做水果饭很简单，先把米饭做好，然后再把一块块新鲜的水果放进去，水果饭就做好了。",
+  "pinyin": "qí shí zuò shuǐ guǒ fàn hěn jiǎn dān， xiān bǎ mǐ fàn zuò hǎo， rán hòu zài bǎ yī kuài kuài xīn xiān de shuǐ guǒ fàng jìn qù， shuǐ guǒ fàn jiù zuò hǎo le。",
+  "arabic": "في الحقيقة صنع أرز الفاكهة سهل جدًا: حضّر الأرز أولًا، ثم ضع فيه قطعًا من الفاكهة الطازجة، فيصبح أرز الفاكهة جاهزًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 315,
+  "lesson": 14,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "你可以做苹果饭、香蕉饭，要是你愿意，还可以做西瓜饭。",
+  "pinyin": "nǐ kě yǐ zuò píng guǒ fàn、 xiāng jiāo fàn， yào shì nǐ yuàn yì， huán kě yǐ zuò xī guā fàn。",
+  "arabic": "يمكنك صنع أرز التفاح وأرز الموز، وإذا أردت يمكنك أيضًا صنع أرز البطيخ.",
+  "type": "dialogue"
+ },
+ {
+  "id": 316,
+  "lesson": 14,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "多吃新鲜水果对身体好。",
+  "pinyin": "duō chī xīn xiān shuǐ guǒ duì shēn tǐ hǎo。",
+  "arabic": "تناول كثير من الفاكهة الطازجة مفيد للجسم.",
+  "type": "dialogue"
+ },
+ {
+  "id": 317,
   "lesson": 15,
   "dialogue": 1,
   "speaker": "大山",
@@ -3040,7 +3170,7 @@
   "type": "dialogue"
  },
  {
-  "id": 305,
+  "id": 318,
   "lesson": 15,
   "dialogue": 1,
   "speaker": "老师",
@@ -3050,7 +3180,7 @@
   "type": "dialogue"
  },
  {
-  "id": 306,
+  "id": 319,
   "lesson": 15,
   "dialogue": 1,
   "speaker": "大山",
@@ -3060,7 +3190,7 @@
   "type": "dialogue"
  },
  {
-  "id": 307,
+  "id": 320,
   "lesson": 15,
   "dialogue": 1,
   "speaker": "老师",
@@ -3070,7 +3200,7 @@
   "type": "dialogue"
  },
  {
-  "id": 308,
+  "id": 321,
   "lesson": 15,
   "dialogue": 1,
   "speaker": "大山",
@@ -3080,7 +3210,7 @@
   "type": "dialogue"
  },
  {
-  "id": 309,
+  "id": 322,
   "lesson": 15,
   "dialogue": 1,
   "speaker": "老师",
@@ -3090,7 +3220,7 @@
   "type": "dialogue"
  },
  {
-  "id": 310,
+  "id": 323,
   "lesson": 15,
   "dialogue": 2,
   "speaker": "学生",
@@ -3100,7 +3230,7 @@
   "type": "dialogue"
  },
  {
-  "id": 311,
+  "id": 324,
   "lesson": 15,
   "dialogue": 2,
   "speaker": "老师",
@@ -3110,7 +3240,7 @@
   "type": "dialogue"
  },
  {
-  "id": 312,
+  "id": 325,
   "lesson": 15,
   "dialogue": 2,
   "speaker": "学生",
@@ -3120,7 +3250,7 @@
   "type": "dialogue"
  },
  {
-  "id": 313,
+  "id": 326,
   "lesson": 15,
   "dialogue": 2,
   "speaker": "老师",
@@ -3130,7 +3260,7 @@
   "type": "dialogue"
  },
  {
-  "id": 314,
+  "id": 327,
   "lesson": 15,
   "dialogue": 2,
   "speaker": "学生",
@@ -3140,7 +3270,7 @@
   "type": "dialogue"
  },
  {
-  "id": 315,
+  "id": 328,
   "lesson": 15,
   "dialogue": 3,
   "speaker": "同事",
@@ -3150,7 +3280,7 @@
   "type": "dialogue"
  },
  {
-  "id": 316,
+  "id": 329,
   "lesson": 15,
   "dialogue": 3,
   "speaker": "小刚",
@@ -3160,7 +3290,7 @@
   "type": "dialogue"
  },
  {
-  "id": 317,
+  "id": 330,
   "lesson": 15,
   "dialogue": 3,
   "speaker": "同事",
@@ -3170,7 +3300,7 @@
   "type": "dialogue"
  },
  {
-  "id": 318,
+  "id": 331,
   "lesson": 15,
   "dialogue": 3,
   "speaker": "小刚",
@@ -3180,7 +3310,7 @@
   "type": "dialogue"
  },
  {
-  "id": 319,
+  "id": 332,
   "lesson": 15,
   "dialogue": 3,
   "speaker": "同事",
@@ -3190,7 +3320,7 @@
   "type": "dialogue"
  },
  {
-  "id": 320,
+  "id": 333,
   "lesson": 15,
   "dialogue": 3,
   "speaker": "小刚",
@@ -3200,17 +3330,67 @@
   "type": "dialogue"
  },
  {
-  "id": 321,
+  "id": 334,
   "lesson": 15,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
-  "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。 zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。 zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。 chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。 nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？ lái zhè li de pí jiǔ jié kàn kàn ba。",
-  "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا. يُقام مهرجان البيرة في هذا المكان مرة كل صيف. في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم. وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع. هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟ تعال وشاهد مهرجان البيرة هنا.",
+  "hanzi": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。",
+  "pinyin": "chú le chūn jié、 zhōng qiū jié yǐ wài， pí jiǔ jié yě shì zhè li hěn zhòng yào de yī gè jié rì。",
+  "arabic": "إلى جانب عيد الربيع وعيد منتصف الخريف، يُعد مهرجان البيرة أيضًا عيدًا مهمًا جدًا هنا.",
   "type": "dialogue"
  },
  {
-  "id": 322,
+  "id": 335,
+  "lesson": 15,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "这个地方每年夏天都要举行一次啤酒节。",
+  "pinyin": "zhè gè dì fang měi nián xià tiān dōu yào jǔ xíng yī cì pí jiǔ jié。",
+  "arabic": "يُقام مهرجان البيرة في هذا المكان مرة كل صيف.",
+  "type": "dialogue"
+ },
+ {
+  "id": 336,
+  "lesson": 15,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "在啤酒节上，你可以喝到世界上不同地方的啤酒。",
+  "pinyin": "zài pí jiǔ jié shàng， nǐ kě yǐ hē dào shì jiè shàng bù tóng dì fang de pí jiǔ。",
+  "arabic": "في مهرجان البيرة يمكنك شرب بيرة من أماكن مختلفة في العالم.",
+  "type": "dialogue"
+ },
+ {
+  "id": 337,
+  "lesson": 15,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。",
+  "pinyin": "chú le hē pí jiǔ， nǐ huán kě yǐ zài jiē dào liǎng biān kàn dào shì jiè shàng bù tóng dì fang de gē wǔ。",
+  "arabic": "وإلى جانب شرب البيرة، يمكنك أيضًا مشاهدة أغانٍ ورقصات من أماكن مختلفة في العالم على جانبي الشارع.",
+  "type": "dialogue"
+ },
+ {
+  "id": 338,
+  "lesson": 15,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "你想不想了解世界各个地方的啤酒文化？",
+  "pinyin": "nǐ xiǎng bù xiǎng liǎo jiě shì jiè gè gè dì fang de pí jiǔ wén huà？",
+  "arabic": "هل تريد التعرف على ثقافة البيرة في مختلف أماكن العالم؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 339,
+  "lesson": 15,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "来这里的啤酒节看看吧。",
+  "pinyin": "lái zhè li de pí jiǔ jié kàn kàn ba。",
+  "arabic": "تعال وشاهد مهرجان البيرة هنا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 340,
   "lesson": 16,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3220,7 +3400,7 @@
   "type": "dialogue"
  },
  {
-  "id": 323,
+  "id": 341,
   "lesson": 16,
   "dialogue": 1,
   "speaker": "周明",
@@ -3230,7 +3410,7 @@
   "type": "dialogue"
  },
  {
-  "id": 324,
+  "id": 342,
   "lesson": 16,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3240,7 +3420,7 @@
   "type": "dialogue"
  },
  {
-  "id": 325,
+  "id": 343,
   "lesson": 16,
   "dialogue": 1,
   "speaker": "周明",
@@ -3250,7 +3430,7 @@
   "type": "dialogue"
  },
  {
-  "id": 326,
+  "id": 344,
   "lesson": 16,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3260,7 +3440,7 @@
   "type": "dialogue"
  },
  {
-  "id": 327,
+  "id": 345,
   "lesson": 16,
   "dialogue": 1,
   "speaker": "周明",
@@ -3270,7 +3450,7 @@
   "type": "dialogue"
  },
  {
-  "id": 328,
+  "id": 346,
   "lesson": 16,
   "dialogue": 2,
   "speaker": "同事",
@@ -3280,7 +3460,7 @@
   "type": "dialogue"
  },
  {
-  "id": 329,
+  "id": 347,
   "lesson": 16,
   "dialogue": 2,
   "speaker": "小丽",
@@ -3290,7 +3470,7 @@
   "type": "dialogue"
  },
  {
-  "id": 330,
+  "id": 348,
   "lesson": 16,
   "dialogue": 2,
   "speaker": "同事",
@@ -3300,7 +3480,7 @@
   "type": "dialogue"
  },
  {
-  "id": 331,
+  "id": 349,
   "lesson": 16,
   "dialogue": 2,
   "speaker": "小丽",
@@ -3310,7 +3490,7 @@
   "type": "dialogue"
  },
  {
-  "id": 332,
+  "id": 350,
   "lesson": 16,
   "dialogue": 2,
   "speaker": "同事",
@@ -3320,7 +3500,7 @@
   "type": "dialogue"
  },
  {
-  "id": 333,
+  "id": 351,
   "lesson": 16,
   "dialogue": 3,
   "speaker": "小刚",
@@ -3330,7 +3510,7 @@
   "type": "dialogue"
  },
  {
-  "id": 334,
+  "id": 352,
   "lesson": 16,
   "dialogue": 3,
   "speaker": "同事",
@@ -3340,7 +3520,7 @@
   "type": "dialogue"
  },
  {
-  "id": 335,
+  "id": 353,
   "lesson": 16,
   "dialogue": 3,
   "speaker": "小刚",
@@ -3350,7 +3530,7 @@
   "type": "dialogue"
  },
  {
-  "id": 336,
+  "id": 354,
   "lesson": 16,
   "dialogue": 3,
   "speaker": "同事",
@@ -3360,7 +3540,7 @@
   "type": "dialogue"
  },
  {
-  "id": 337,
+  "id": 355,
   "lesson": 16,
   "dialogue": 3,
   "speaker": "小刚",
@@ -3370,17 +3550,27 @@
   "type": "dialogue"
  },
  {
-  "id": 338,
+  "id": 356,
   "lesson": 16,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "很多人都觉得现在人和人的关系冷冷的，这可能是因为工作太忙，忙得没时间跟别人见面，累得不愿意和别人多说话。其实，我们应该多对别人笑笑，说话时如果能多用一些“您好”“谢谢”这样的词语，和别人的关系就会变得更好。",
-  "pinyin": "hěn duō rén dōu jué de xiàn zài rén hé rén de guān xì lěng lěng de， zhè kě néng shì yīn wèi gōng zuò tài máng， máng de méi shí jiān gēn bié rén jiàn miàn， lèi de bù yuàn yì hé bié rén duō shuō huà。 qí shí， wǒ men yīng gāi duō duì bié rén xiào xiào， shuō huà shí rú guǒ néng duō yòng yī xiē “ nín hǎo ” “ xiè xie ” zhè yàng de cí yǔ， hé bié rén de guān xì jiù huì biàn de gèng hǎo。",
-  "arabic": "كثيرون يشعرون أن العلاقات بين الناس باردة الآن، وربما لأن العمل مشغول جدًا، مشغولون لدرجة لا وقت لديهم للقاء الآخرين، ومتعبون لدرجة لا يريدون التحدث كثيرًا مع الآخرين. في الحقيقة، يجب أن نبتسم للآخرين أكثر، وإذا استخدمنا عند التحدث كلمات مثل «مرحبًا» و«شكرًا» أكثر، ستصبح علاقتنا بالآخرين أفضل.",
+  "hanzi": "很多人都觉得现在人和人的关系冷冷的，这可能是因为工作太忙，忙得没时间跟别人见面，累得不愿意和别人多说话。",
+  "pinyin": "hěn duō rén dōu jué de xiàn zài rén hé rén de guān xì lěng lěng de， zhè kě néng shì yīn wèi gōng zuò tài máng， máng de méi shí jiān gēn bié rén jiàn miàn， lèi de bù yuàn yì hé bié rén duō shuō huà。",
+  "arabic": "كثيرون يشعرون أن العلاقات بين الناس باردة الآن، وربما لأن العمل مشغول جدًا، مشغولون لدرجة لا وقت لديهم للقاء الآخرين، ومتعبون لدرجة لا يريدون التحدث كثيرًا مع الآخرين.",
   "type": "dialogue"
  },
  {
-  "id": 339,
+  "id": 357,
+  "lesson": 16,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "其实，我们应该多对别人笑笑，说话时如果能多用一些“您好”“谢谢”这样的词语，和别人的关系就会变得更好。",
+  "pinyin": "qí shí， wǒ men yīng gāi duō duì bié rén xiào xiào， shuō huà shí rú guǒ néng duō yòng yī xiē “ nín hǎo ” “ xiè xie ” zhè yàng de cí yǔ， hé bié rén de guān xì jiù huì biàn de gèng hǎo。",
+  "arabic": "في الحقيقة، يجب أن نبتسم للآخرين أكثر، وإذا استخدمنا عند التحدث كلمات مثل «مرحبًا» و«شكرًا» أكثر، ستصبح علاقتنا بالآخرين أفضل.",
+  "type": "dialogue"
+ },
+ {
+  "id": 358,
   "lesson": 17,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3390,7 +3580,7 @@
   "type": "dialogue"
  },
  {
-  "id": 340,
+  "id": 359,
   "lesson": 17,
   "dialogue": 1,
   "speaker": "周明",
@@ -3400,7 +3590,7 @@
   "type": "dialogue"
  },
  {
-  "id": 341,
+  "id": 360,
   "lesson": 17,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3410,7 +3600,7 @@
   "type": "dialogue"
  },
  {
-  "id": 342,
+  "id": 361,
   "lesson": 17,
   "dialogue": 1,
   "speaker": "周明",
@@ -3420,7 +3610,7 @@
   "type": "dialogue"
  },
  {
-  "id": 343,
+  "id": 362,
   "lesson": 17,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3430,7 +3620,7 @@
   "type": "dialogue"
  },
  {
-  "id": 344,
+  "id": 363,
   "lesson": 17,
   "dialogue": 2,
   "speaker": "同事",
@@ -3440,7 +3630,7 @@
   "type": "dialogue"
  },
  {
-  "id": 345,
+  "id": 364,
   "lesson": 17,
   "dialogue": 2,
   "speaker": "小丽",
@@ -3450,7 +3640,7 @@
   "type": "dialogue"
  },
  {
-  "id": 346,
+  "id": 365,
   "lesson": 17,
   "dialogue": 2,
   "speaker": "同事",
@@ -3460,7 +3650,7 @@
   "type": "dialogue"
  },
  {
-  "id": 347,
+  "id": 366,
   "lesson": 17,
   "dialogue": 2,
   "speaker": "小丽",
@@ -3470,7 +3660,7 @@
   "type": "dialogue"
  },
  {
-  "id": 348,
+  "id": 367,
   "lesson": 17,
   "dialogue": 2,
   "speaker": "同事",
@@ -3480,7 +3670,7 @@
   "type": "dialogue"
  },
  {
-  "id": 349,
+  "id": 368,
   "lesson": 17,
   "dialogue": 2,
   "speaker": "小丽",
@@ -3490,7 +3680,7 @@
   "type": "dialogue"
  },
  {
-  "id": 350,
+  "id": 369,
   "lesson": 17,
   "dialogue": 3,
   "speaker": "周太太",
@@ -3500,7 +3690,7 @@
   "type": "dialogue"
  },
  {
-  "id": 351,
+  "id": 370,
   "lesson": 17,
   "dialogue": 3,
   "speaker": "周明",
@@ -3510,7 +3700,7 @@
   "type": "dialogue"
  },
  {
-  "id": 352,
+  "id": 371,
   "lesson": 17,
   "dialogue": 3,
   "speaker": "周太太",
@@ -3520,7 +3710,7 @@
   "type": "dialogue"
  },
  {
-  "id": 353,
+  "id": 372,
   "lesson": 17,
   "dialogue": 3,
   "speaker": "周明",
@@ -3530,7 +3720,7 @@
   "type": "dialogue"
  },
  {
-  "id": 354,
+  "id": 373,
   "lesson": 17,
   "dialogue": 3,
   "speaker": "周太太",
@@ -3540,17 +3730,87 @@
   "type": "dialogue"
  },
  {
-  "id": 355,
+  "id": 374,
   "lesson": 17,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？第一，要选择“对”的时间。一般来说，早上9 点是最好的时间，冬天要再晚一些。第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。第三，必须要根据自己的健康情况运动。如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。还要记得刚运动完口渴的时候，不要马上喝水。",
-  "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。 dàn shì nǐ zhī dào zěn me yùn dòng ma？ dì yī， yào xuǎn zé “ duì ” de shí jiān。 yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。 dì èr， yào xuǎn zé “ duì ” de de diǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。 dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。 rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。 huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
-  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع. لكن هل تعرف كيف تمارس الرياضة؟ أولًا، اختر الوقت «الصحيح». عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا. ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة. ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية. إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة. وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "hanzi": "“运动很重要”这句话谁都懂。",
+  "pinyin": "“ yùn dòng hěn zhòng yào ” zhè jù huà shéi dōu dǒng。",
+  "arabic": "«الرياضة مهمة جدًا» هذه الجملة يفهمها الجميع.",
   "type": "dialogue"
  },
  {
-  "id": 356,
+  "id": 375,
+  "lesson": 17,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "但是你知道怎么运动吗？",
+  "pinyin": "dàn shì nǐ zhī dào zěn me yùn dòng ma？",
+  "arabic": "لكن هل تعرف كيف تمارس الرياضة؟",
+  "type": "dialogue"
+ },
+ {
+  "id": 376,
+  "lesson": 17,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "第一，要选择“对”的时间。",
+  "pinyin": "dì yī， yào xuǎn zé “ duì ” de shí jiān。",
+  "arabic": "أولًا، اختر الوقت «الصحيح».",
+  "type": "dialogue"
+ },
+ {
+  "id": 377,
+  "lesson": 17,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "一般来说，早上9 点是最好的时间，冬天要再晚一些。",
+  "pinyin": "yī bān lái shuō， zǎo shang 9 diǎn shì zuì hǎo de shí jiān， dōng tiān yào zài wǎn yī xiē。",
+  "arabic": "عمومًا، الساعة 9 صباحًا هي أفضل وقت، وفي الشتاء يجب أن يكون متأخرًا قليلًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 378,
+  "lesson": 17,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。",
+  "pinyin": "dì èr， yào xuǎn zé “ duì ” de dìdiǎn， gōng yuán、 shān shàng、 yóu yǒng guǎn， zhè xiē dì fang dōu kě yǐ yùn dòng。",
+  "arabic": "ثانيًا، اختر المكان «الصحيح»؛ الحديقة، أو الجبل، أو المسبح، كل هذه الأماكن مناسبة للرياضة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 379,
+  "lesson": 17,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "第三，必须要根据自己的健康情况运动。",
+  "pinyin": "dì sān， bì xū yào gēn jù zì jǐ de jiàn kāng qíng kuàng yùn dòng。",
+  "arabic": "ثالثًا، يجب أن تمارس الرياضة وفقًا لحالتك الصحية.",
+  "type": "dialogue"
+ },
+ {
+  "id": 380,
+  "lesson": 17,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。",
+  "pinyin": "rú guǒ nǐ hěn jiǔ méi pá shān huò zhě yóu yǒng le， yùn dòng yī huìr jiù yī dìng yào xiū xi xiū xi。",
+  "arabic": "إذا لم تتسلق جبلًا أو تسبح منذ وقت طويل، فعليك حتمًا أن تستريح قليلًا بعد ممارسة الرياضة لفترة قصيرة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 381,
+  "lesson": 17,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "还要记得刚运动完口渴的时候，不要马上喝水。",
+  "pinyin": "huán yào jì de gāng yùn dòng wán kǒu kě de shí hou， bù yào mǎ shàng hē shuǐ。",
+  "arabic": "وتذكّر أيضًا أنه عندما تشعر بالعطش فور انتهائك من الرياضة، لا تشرب الماء مباشرة.",
+  "type": "dialogue"
+ },
+ {
+  "id": 382,
   "lesson": 18,
   "dialogue": 1,
   "speaker": "朋友",
@@ -3560,7 +3820,7 @@
   "type": "dialogue"
  },
  {
-  "id": 357,
+  "id": 383,
   "lesson": 18,
   "dialogue": 1,
   "speaker": "周明",
@@ -3570,7 +3830,7 @@
   "type": "dialogue"
  },
  {
-  "id": 358,
+  "id": 384,
   "lesson": 18,
   "dialogue": 1,
   "speaker": "朋友",
@@ -3580,7 +3840,7 @@
   "type": "dialogue"
  },
  {
-  "id": 359,
+  "id": 385,
   "lesson": 18,
   "dialogue": 1,
   "speaker": "周明",
@@ -3590,7 +3850,7 @@
   "type": "dialogue"
  },
  {
-  "id": 360,
+  "id": 386,
   "lesson": 18,
   "dialogue": 1,
   "speaker": "朋友",
@@ -3600,7 +3860,7 @@
   "type": "dialogue"
  },
  {
-  "id": 361,
+  "id": 387,
   "lesson": 18,
   "dialogue": 1,
   "speaker": "周明",
@@ -3610,7 +3870,7 @@
   "type": "dialogue"
  },
  {
-  "id": 362,
+  "id": 388,
   "lesson": 18,
   "dialogue": 2,
   "speaker": "小明",
@@ -3620,7 +3880,7 @@
   "type": "dialogue"
  },
  {
-  "id": 363,
+  "id": 389,
   "lesson": 18,
   "dialogue": 2,
   "speaker": "妈妈",
@@ -3630,7 +3890,7 @@
   "type": "dialogue"
  },
  {
-  "id": 364,
+  "id": 390,
   "lesson": 18,
   "dialogue": 2,
   "speaker": "小明",
@@ -3640,7 +3900,7 @@
   "type": "dialogue"
  },
  {
-  "id": 365,
+  "id": 391,
   "lesson": 18,
   "dialogue": 2,
   "speaker": "妈妈",
@@ -3650,7 +3910,7 @@
   "type": "dialogue"
  },
  {
-  "id": 366,
+  "id": 392,
   "lesson": 18,
   "dialogue": 2,
   "speaker": "小明",
@@ -3660,7 +3920,7 @@
   "type": "dialogue"
  },
  {
-  "id": 367,
+  "id": 393,
   "lesson": 18,
   "dialogue": 3,
   "speaker": "经理",
@@ -3670,7 +3930,7 @@
   "type": "dialogue"
  },
  {
-  "id": 368,
+  "id": 394,
   "lesson": 18,
   "dialogue": 3,
   "speaker": "学生",
@@ -3680,7 +3940,7 @@
   "type": "dialogue"
  },
  {
-  "id": 369,
+  "id": 395,
   "lesson": 18,
   "dialogue": 3,
   "speaker": "经理",
@@ -3690,7 +3950,7 @@
   "type": "dialogue"
  },
  {
-  "id": 370,
+  "id": 396,
   "lesson": 18,
   "dialogue": 3,
   "speaker": "学生",
@@ -3700,7 +3960,7 @@
   "type": "dialogue"
  },
  {
-  "id": 371,
+  "id": 397,
   "lesson": 18,
   "dialogue": 3,
   "speaker": "经理",
@@ -3710,7 +3970,7 @@
   "type": "dialogue"
  },
  {
-  "id": 372,
+  "id": 398,
   "lesson": 18,
   "dialogue": 3,
   "speaker": "学生",
@@ -3720,17 +3980,27 @@
   "type": "dialogue"
  },
  {
-  "id": 373,
+  "id": 399,
   "lesson": 18,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "不同的国家有不同的文化，每种文化都有自己的特点。到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点儿奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
-  "pinyin": "bù tóng de guó jiā yǒu bù tóng de wén huà， měi zhǒng wén huà dōu yǒu zì jǐ de tè diǎn。 dào le yī gè xīn huán jìng， nǐ huì jué de shén me dōu hěn xīn xiān， ér qiě huán huì jué de yǒu diǎn r qí guài： yǒu xiē guó jiā de rén míng xiě zài xìng qián miàn， yǒu xiē guó jiā de rén míng xiě zài xìng hòu miàn， dàn shì zhī yào jīng guò yī duàn shí jiān， jiù huì màn màn de xí guàn。",
-  "arabic": "لكل بلد ثقافة مختلفة، ولكل ثقافة خصائصها. عندما تصل إلى بيئة جديدة، ستشعر أن كل شيء جديد، بل قد تشعر أيضًا ببعض الغرابة: ففي بعض البلدان يُكتب اسم الشخص قبل اسم العائلة، وفي بلدان أخرى يُكتب بعد اسم العائلة، لكن ما إن يمر بعض الوقت حتى تعتاد تدريجيًا.",
+  "hanzi": "不同的国家有不同的文化，每种文化都有自己的特点。",
+  "pinyin": "bù tóng de guó jiā yǒu bù tóng de wén huà， měi zhǒng wén huà dōu yǒu zì jǐ de tè diǎn。",
+  "arabic": "لكل بلد ثقافة مختلفة، ولكل ثقافة خصائصها.",
   "type": "dialogue"
  },
  {
-  "id": 374,
+  "id": 400,
+  "lesson": 18,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点儿奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
+  "pinyin": "dào le yī gè xīn huán jìng， nǐ huì jué de shén me dōu hěn xīn xiān， ér qiě huán huì jué de yǒu diǎn r qí guài： yǒu xiē guó jiā de rén míng xiě zài xìng qián miàn， yǒu xiē guó jiā de rén míng xiě zài xìng hòu miàn， dàn shì zhī yào jīng guò yī duàn shí jiān， jiù huì màn màn de xí guàn。",
+  "arabic": "عندما تصل إلى بيئة جديدة، ستشعر أن كل شيء جديد، بل قد تشعر أيضًا ببعض الغرابة: ففي بعض البلدان يُكتب اسم الشخص قبل اسم العائلة، وفي بلدان أخرى يُكتب بعد اسم العائلة، لكن ما إن يمر بعض الوقت حتى تعتاد تدريجيًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 401,
   "lesson": 19,
   "dialogue": 1,
   "speaker": "爸爸",
@@ -3740,7 +4010,7 @@
   "type": "dialogue"
  },
  {
-  "id": 375,
+  "id": 402,
   "lesson": 19,
   "dialogue": 1,
   "speaker": "妈妈",
@@ -3750,7 +4020,7 @@
   "type": "dialogue"
  },
  {
-  "id": 376,
+  "id": 403,
   "lesson": 19,
   "dialogue": 1,
   "speaker": "爸爸",
@@ -3760,7 +4030,7 @@
   "type": "dialogue"
  },
  {
-  "id": 377,
+  "id": 404,
   "lesson": 19,
   "dialogue": 1,
   "speaker": "妈妈",
@@ -3770,7 +4040,7 @@
   "type": "dialogue"
  },
  {
-  "id": 378,
+  "id": 405,
   "lesson": 19,
   "dialogue": 1,
   "speaker": "爸爸",
@@ -3780,7 +4050,7 @@
   "type": "dialogue"
  },
  {
-  "id": 379,
+  "id": 406,
   "lesson": 19,
   "dialogue": 2,
   "speaker": "小丽",
@@ -3790,7 +4060,7 @@
   "type": "dialogue"
  },
  {
-  "id": 380,
+  "id": 407,
   "lesson": 19,
   "dialogue": 2,
   "speaker": "同事",
@@ -3800,7 +4070,7 @@
   "type": "dialogue"
  },
  {
-  "id": 381,
+  "id": 408,
   "lesson": 19,
   "dialogue": 2,
   "speaker": "小丽",
@@ -3810,7 +4080,7 @@
   "type": "dialogue"
  },
  {
-  "id": 382,
+  "id": 409,
   "lesson": 19,
   "dialogue": 2,
   "speaker": "同事",
@@ -3820,7 +4090,7 @@
   "type": "dialogue"
  },
  {
-  "id": 383,
+  "id": 410,
   "lesson": 19,
   "dialogue": 2,
   "speaker": "小丽",
@@ -3830,7 +4100,7 @@
   "type": "dialogue"
  },
  {
-  "id": 384,
+  "id": 411,
   "lesson": 19,
   "dialogue": 2,
   "speaker": "同事",
@@ -3840,7 +4110,7 @@
   "type": "dialogue"
  },
  {
-  "id": 385,
+  "id": 412,
   "lesson": 19,
   "dialogue": 3,
   "speaker": "朋友",
@@ -3850,7 +4120,7 @@
   "type": "dialogue"
  },
  {
-  "id": 386,
+  "id": 413,
   "lesson": 19,
   "dialogue": 3,
   "speaker": "小丽",
@@ -3860,7 +4130,7 @@
   "type": "dialogue"
  },
  {
-  "id": 387,
+  "id": 414,
   "lesson": 19,
   "dialogue": 3,
   "speaker": "朋友",
@@ -3870,7 +4140,7 @@
   "type": "dialogue"
  },
  {
-  "id": 388,
+  "id": 415,
   "lesson": 19,
   "dialogue": 3,
   "speaker": "小丽",
@@ -3880,7 +4150,7 @@
   "type": "dialogue"
  },
  {
-  "id": 389,
+  "id": 416,
   "lesson": 19,
   "dialogue": 3,
   "speaker": "朋友",
@@ -3890,7 +4160,7 @@
   "type": "dialogue"
  },
  {
-  "id": 390,
+  "id": 417,
   "lesson": 19,
   "dialogue": 3,
   "speaker": "小丽",
@@ -3900,17 +4170,57 @@
   "type": "dialogue"
  },
  {
-  "id": 391,
+  "id": 418,
   "lesson": 19,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "这次旅游，我去了不少地方，每个地方都让我非常难忘。我先去了黄河，黄河是中国有名的大河。我坐在船上，一边看一边照相。一路上经过了很多地方，每个地方都不一样。我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
-  "pinyin": "zhè cì lǚ yóu， wǒ qù le bù shǎo dì fang， měi gè dì fang dōu ràng wǒ fēi cháng nán wàng。 wǒ xiān qù le huáng hé， huáng hé shì zhōng guó yǒu míng de dà hé。 wǒ zuò zài chuán shàng， yī biān kàn yī biān zhào xiāng。 yī lù shàng jīng guò le hěn duō dì fang， měi gè dì fang dōu bù yī yàng。 wǒ xiǎng kuài diǎn r bǎ zhào piàn fā gěi dà jiā， jiào péng you men yě gāo xìng gāo xìng。",
-  "arabic": "في هذه الرحلة ذهبت إلى أماكن كثيرة، وكل مكان ترك لديّ ذكرى لا تُنسى. ذهبت أولًا إلى النهر الأصفر، وهو نهر كبير مشهور في الصين. جلست في القارب، أشاهد المناظر وألتقط الصور في الوقت نفسه. مررت في الطريق بأماكن كثيرة، وكان كل مكان مختلفًا. أريد أن أرسل الصور إلى الجميع بسرعة، لأجعل الأصدقاء سعداء أيضًا.",
+  "hanzi": "这次旅游，我去了不少地方，每个地方都让我非常难忘。",
+  "pinyin": "zhè cì lǚ yóu， wǒ qù le bù shǎo dì fang， měi gè dì fang dōu ràng wǒ fēi cháng nán wàng。",
+  "arabic": "في هذه الرحلة ذهبت إلى أماكن كثيرة، وكل مكان ترك لديّ ذكرى لا تُنسى.",
   "type": "dialogue"
  },
  {
-  "id": 392,
+  "id": 419,
+  "lesson": 19,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "我先去了黄河，黄河是中国有名的大河。",
+  "pinyin": "wǒ xiān qù le huáng hé， huáng hé shì zhōng guó yǒu míng de dà hé。",
+  "arabic": "ذهبت أولًا إلى النهر الأصفر، وهو نهر كبير مشهور في الصين.",
+  "type": "dialogue"
+ },
+ {
+  "id": 420,
+  "lesson": 19,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "我坐在船上，一边看一边照相。",
+  "pinyin": "wǒ zuò zài chuán shàng， yī biān kàn yī biān zhào xiāng。",
+  "arabic": "جلست في القارب، أشاهد المناظر وألتقط الصور في الوقت نفسه.",
+  "type": "dialogue"
+ },
+ {
+  "id": 421,
+  "lesson": 19,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "一路上经过了很多地方，每个地方都不一样。",
+  "pinyin": "yī lù shàng jīng guò le hěn duō dì fang， měi gè dì fang dōu bù yī yàng。",
+  "arabic": "مررت في الطريق بأماكن كثيرة، وكان كل مكان مختلفًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 422,
+  "lesson": 19,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
+  "pinyin": "wǒ xiǎng kuài diǎn r bǎ zhào piàn fā gěi dà jiā， jiào péng you men yě gāo xìng gāo xìng。",
+  "arabic": "أريد أن أرسل الصور إلى الجميع بسرعة، لأجعل الأصدقاء سعداء أيضًا.",
+  "type": "dialogue"
+ },
+ {
+  "id": 423,
   "lesson": 20,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3920,7 +4230,7 @@
   "type": "dialogue"
  },
  {
-  "id": 393,
+  "id": 424,
   "lesson": 20,
   "dialogue": 1,
   "speaker": "同事",
@@ -3930,7 +4240,7 @@
   "type": "dialogue"
  },
  {
-  "id": 394,
+  "id": 425,
   "lesson": 20,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3940,7 +4250,7 @@
   "type": "dialogue"
  },
  {
-  "id": 395,
+  "id": 426,
   "lesson": 20,
   "dialogue": 1,
   "speaker": "同事",
@@ -3950,7 +4260,7 @@
   "type": "dialogue"
  },
  {
-  "id": 396,
+  "id": 427,
   "lesson": 20,
   "dialogue": 1,
   "speaker": "小丽",
@@ -3960,7 +4270,7 @@
   "type": "dialogue"
  },
  {
-  "id": 397,
+  "id": 428,
   "lesson": 20,
   "dialogue": 2,
   "speaker": "小明",
@@ -3970,7 +4280,7 @@
   "type": "dialogue"
  },
  {
-  "id": 398,
+  "id": 429,
   "lesson": 20,
   "dialogue": 2,
   "speaker": "朋友",
@@ -3980,7 +4290,7 @@
   "type": "dialogue"
  },
  {
-  "id": 399,
+  "id": 430,
   "lesson": 20,
   "dialogue": 2,
   "speaker": "小明",
@@ -3990,7 +4300,7 @@
   "type": "dialogue"
  },
  {
-  "id": 400,
+  "id": 431,
   "lesson": 20,
   "dialogue": 2,
   "speaker": "朋友",
@@ -4000,7 +4310,7 @@
   "type": "dialogue"
  },
  {
-  "id": 401,
+  "id": 432,
   "lesson": 20,
   "dialogue": 2,
   "speaker": "小明",
@@ -4010,7 +4320,7 @@
   "type": "dialogue"
  },
  {
-  "id": 402,
+  "id": 433,
   "lesson": 20,
   "dialogue": 2,
   "speaker": "朋友",
@@ -4020,7 +4330,7 @@
   "type": "dialogue"
  },
  {
-  "id": 403,
+  "id": 434,
   "lesson": 20,
   "dialogue": 3,
   "speaker": "朋友",
@@ -4030,7 +4340,7 @@
   "type": "dialogue"
  },
  {
-  "id": 404,
+  "id": 435,
   "lesson": 20,
   "dialogue": 3,
   "speaker": "大卫",
@@ -4040,7 +4350,7 @@
   "type": "dialogue"
  },
  {
-  "id": 405,
+  "id": 436,
   "lesson": 20,
   "dialogue": 3,
   "speaker": "朋友",
@@ -4050,7 +4360,7 @@
   "type": "dialogue"
  },
  {
-  "id": 406,
+  "id": 437,
   "lesson": 20,
   "dialogue": 3,
   "speaker": "大卫",
@@ -4060,7 +4370,7 @@
   "type": "dialogue"
  },
  {
-  "id": 407,
+  "id": 438,
   "lesson": 20,
   "dialogue": 3,
   "speaker": "朋友",
@@ -4070,7 +4380,7 @@
   "type": "dialogue"
  },
  {
-  "id": 408,
+  "id": 439,
   "lesson": 20,
   "dialogue": 3,
   "speaker": "大卫",
@@ -4080,590 +4390,63 @@
   "type": "dialogue"
  },
  {
-  "id": 409,
+  "id": 440,
   "lesson": 20,
   "dialogue": 4,
   "speaker": "",
-  "hanzi": "年轻人遇到难题，常常很着急，不知道怎么办。其实，不同的问题有不同的解决办法。有些问题看上去很难，但是做起来非常简单，所以得试着做做。有些问题看上去虽然简单，但是解决起来难极了。所以只有真正做事情的时候，才能了解有多难。不过，我们一定要相信，多么难的问题，都会被解决的。",
-  "pinyin": "nián qīng rén yù dào nán tí， cháng cháng hěn zháo jí， bù zhī dào zěn me bàn。 qí shí， bù tóng de wèn tí yǒu bù tóng de jiě jué bàn fǎ。 yǒu xiē wèn tí kàn shàng qù hěn nán， dàn shì zuò qǐ lái fēi cháng jiǎn dān， suǒ yǐ de shì zhe zuò zuò。 yǒu xiē wèn tí kàn shàng qù suī rán jiǎn dān， dàn shì jiě jué qǐ lái nán jí le。 suǒ yǐ zhī yǒu zhēn zhèng zuò shì qing de shí hou， cái néng liǎo jiě yǒu duō nán。 bù guò， wǒ men yí dìng yào xiāng xìn， duō me nán de wèn tí， dōu huì bèi jiě jué de。",
-  "arabic": "عندما يواجه الشباب مشكلة صعبة، غالبًا ما يقلقون ولا يعرفون ماذا يفعلون. في الحقيقة، للمشكلات المختلفة حلول مختلفة. بعض المشكلات تبدو صعبة جدًا، لكن تنفيذها بسيط جدًا، لذا يجب تجربة حلّها. وبعض المشكلات تبدو بسيطة، لكن حلّها صعب للغاية. لذلك لا يمكن معرفة مدى صعوبتها إلا عند الشروع فعلًا في العمل. لكن يجب أن نؤمن أن المشكلة، مهما كانت صعبة، ستُحل.",
-  "type": "dialogue"
- },
- {
-  "id": 410,
-  "lesson": 20,
-  "dialogue": 4,
-  "speaker": "定要相信",
-  "hanzi": "多么的难的问题，都会被解决的。",
-  "pinyin": "duō me de nán de wèn tí， dōu huì bèi jiě jué de。",
-  "arabic": "مهما كانت المشكلة صعبة، ستُحل.",
-  "type": "dialogue"
- },
- {
-  "id": 411,
-  "lesson": 1,
-  "speaker": "A",
-  "hanzi": "阿姨，附近有银行吗？",
-  "pinyin": "āyí, fùjìn yǒu yínháng ma?",
-  "arabic": "يا خالة، هل يوجد بنك قريب؟",
-  "type": "dialogue"
- },
- {
-  "id": 412,
-  "lesson": 1,
-  "speaker": "B",
-  "hanzi": "有，就在办公室旁边。",
-  "pinyin": "yǒu, jiù zài bàngōngshì pángbiān.",
-  "arabic": "يوجد، بجوار المكتب تمامًا.",
-  "type": "dialogue"
- },
- {
-  "id": 413,
-  "lesson": 1,
-  "speaker": "A",
-  "hanzi": "太好了，我比较喜欢那家银行。",
-  "pinyin": "tài hǎo le, wǒ bǐjiào xǐhuan nà jiā yínháng.",
-  "arabic": "رائع جدًا، أنا أفضّل ذلك البنك أكثر.",
-  "type": "dialogue"
- },
- {
-  "id": 414,
-  "lesson": 1,
-  "speaker": "B",
-  "hanzi": "我带你去吧。",
-  "pinyin": "wǒ dài nǐ qù ba.",
-  "arabic": "سآخذك إلى هناك.",
-  "type": "dialogue"
- },
- {
-  "id": 415,
-  "lesson": 2,
-  "speaker": "A",
-  "hanzi": "你参加明天的比赛吗？",
-  "pinyin": "nǐ cānjiā míngtiān de bǐsài ma?",
-  "arabic": "هل ستشارك في مسابقة الغد؟",
-  "type": "dialogue"
- },
- {
-  "id": 416,
-  "lesson": 2,
-  "speaker": "B",
-  "hanzi": "必须参加，我准备好了。",
-  "pinyin": "bìxū cānjiā, wǒ zhǔnbèi hǎo le.",
-  "arabic": "يجب أن أشارك، أنا مستعد.",
-  "type": "dialogue"
- },
- {
-  "id": 417,
-  "lesson": 2,
-  "speaker": "A",
-  "hanzi": "你的成绩一定很好。",
-  "pinyin": "nǐ de chéngjì yídìng hěn hǎo.",
-  "arabic": "لا بد أن درجاتك جيدة جدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 418,
-  "lesson": 2,
-  "speaker": "B",
-  "hanzi": "谢谢，我会努力的。",
-  "pinyin": "xièxie, wǒ huì nǔlì de.",
-  "arabic": "شكرًا، سأبذل جهدي.",
-  "type": "dialogue"
- },
- {
-  "id": 419,
-  "lesson": 3,
-  "speaker": "A",
-  "hanzi": "我们打算去动物园，你去吗？",
-  "pinyin": "wǒmen dǎsuàn qù dòngwùyuán, nǐ qù ma?",
-  "arabic": "نخطط للذهاب إلى حديقة الحيوان، هل ستذهب؟",
-  "type": "dialogue"
- },
- {
-  "id": 420,
-  "lesson": 3,
-  "speaker": "B",
-  "hanzi": "当然去，坐地铁很方便。",
-  "pinyin": "dāngrán qù, zuò dìtiě hěn fāngbiàn.",
-  "arabic": "بالطبع سأذهب، ركوب المترو مريح جدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 421,
-  "lesson": 3,
-  "speaker": "A",
-  "hanzi": "别忘了带地图。",
-  "pinyin": "bié wàng le dài dìtú.",
-  "arabic": "لا تنسَ إحضار الخريطة.",
-  "type": "dialogue"
- },
- {
-  "id": 422,
-  "lesson": 3,
-  "speaker": "B",
-  "hanzi": "放心，我带了。",
-  "pinyin": "fàngxīn, wǒ dài le.",
-  "arabic": "اطمئن، أحضرته.",
-  "type": "dialogue"
- },
- {
-  "id": 423,
-  "lesson": 4,
-  "speaker": "A",
-  "hanzi": "你怎么了？脸色不好。",
-  "pinyin": "nǐ zěnme le? liǎnsè bù hǎo.",
-  "arabic": "ما بك؟ وجهك شاحب.",
-  "type": "dialogue"
- },
- {
-  "id": 424,
-  "lesson": 4,
-  "speaker": "B",
-  "hanzi": "我感冒了，有点儿发烧。",
-  "pinyin": "wǒ gǎnmào le, yǒudiǎnr fāshāo.",
-  "arabic": "أصبت بنزلة برد، ولديّ حمى خفيفة.",
-  "type": "dialogue"
- },
- {
-  "id": 425,
-  "lesson": 4,
-  "speaker": "A",
-  "hanzi": "你应该休息，多喝水。",
-  "pinyin": "nǐ yīnggāi xiūxi, duō hē shuǐ.",
-  "arabic": "يجب أن ترتاح وتشرب مزيدًا من الماء.",
-  "type": "dialogue"
- },
- {
-  "id": 426,
-  "lesson": 4,
-  "speaker": "B",
-  "hanzi": "好的，谢谢你关心我。",
-  "pinyin": "hǎo de, xièxie nǐ guānxīn wǒ.",
-  "arabic": "حسنًا، شكرًا لاهتمامك بي.",
-  "type": "dialogue"
- },
- {
-  "id": 427,
-  "lesson": 5,
-  "speaker": "A",
-  "hanzi": "你的护照带了吗？",
-  "pinyin": "nǐ de hùzhào dài le ma?",
-  "arabic": "هل أحضرت جواز سفرك؟",
-  "type": "dialogue"
- },
- {
-  "id": 428,
-  "lesson": 5,
-  "speaker": "B",
-  "hanzi": "带了，在包里。",
-  "pinyin": "dài le, zài bāo lǐ.",
-  "arabic": "أحضرته، إنه في الحقيبة.",
-  "type": "dialogue"
- },
- {
-  "id": 429,
-  "lesson": 5,
-  "speaker": "A",
-  "hanzi": "航班几点起飞？",
-  "pinyin": "hángbān jǐ diǎn qǐfēi?",
-  "arabic": "في أي ساعة تقلع الرحلة؟",
-  "type": "dialogue"
- },
- {
-  "id": 430,
-  "lesson": 5,
-  "speaker": "B",
-  "hanzi": "下午三点，我们早点儿去。",
-  "pinyin": "xiàwǔ sān diǎn, wǒmen zǎodiǎnr qù.",
-  "arabic": "الساعة الثالثة بعد الظهر، لنذهب مبكرًا قليلًا.",
-  "type": "dialogue"
- },
- {
-  "id": 431,
-  "lesson": 6,
-  "speaker": "A",
-  "hanzi": "公园里的花真漂亮。",
-  "pinyin": "gōngyuán lǐ de huā zhēn piàoliang.",
-  "arabic": "أزهار الحديقة جميلة حقًا.",
-  "type": "dialogue"
- },
- {
-  "id": 432,
-  "lesson": 6,
-  "speaker": "B",
-  "hanzi": "是啊，环境也很好。",
-  "pinyin": "shì a, huánjìng yě hěn hǎo.",
-  "arabic": "نعم، البيئة جيدة جدًا أيضًا.",
-  "type": "dialogue"
- },
- {
-  "id": 433,
-  "lesson": 6,
-  "speaker": "A",
-  "hanzi": "我们经常来这里吧。",
-  "pinyin": "wǒmen jīngcháng lái zhèlǐ ba.",
-  "arabic": "لنأتِ إلى هنا كثيرًا.",
-  "type": "dialogue"
- },
- {
-  "id": 434,
-  "lesson": 6,
-  "speaker": "B",
-  "hanzi": "好主意，我很喜欢这里。",
-  "pinyin": "hǎo zhǔyi, wǒ hěn xǐhuan zhèlǐ.",
-  "arabic": "فكرة جيدة، أحب هذا المكان كثيرًا.",
-  "type": "dialogue"
- },
- {
-  "id": 435,
-  "lesson": 7,
-  "speaker": "A",
-  "hanzi": "经理决定明天开会。",
-  "pinyin": "jīnglǐ juédìng míngtiān kāihuì.",
-  "arabic": "قرر المدير عقد اجتماع غدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 436,
-  "lesson": 7,
-  "speaker": "B",
-  "hanzi": "几点开始？",
-  "pinyin": "jǐ diǎn kāishǐ?",
-  "arabic": "في أي ساعة يبدأ؟",
-  "type": "dialogue"
- },
- {
-  "id": 437,
-  "lesson": 7,
-  "speaker": "A",
-  "hanzi": "九点，请不要迟到。",
-  "pinyin": "jiǔ diǎn, qǐng búyào chídào.",
-  "arabic": "الساعة التاسعة، من فضلك لا تتأخر.",
-  "type": "dialogue"
- },
- {
-  "id": 438,
-  "lesson": 7,
-  "speaker": "B",
-  "hanzi": "好的，我记得了。",
-  "pinyin": "hǎo de, wǒ jìde le.",
-  "arabic": "حسنًا، تذكرت.",
-  "type": "dialogue"
- },
- {
-  "id": 439,
-  "lesson": 8,
-  "speaker": "A",
-  "hanzi": "你渴吗？想喝什么？",
-  "pinyin": "nǐ kě ma? xiǎng hē shénme?",
-  "arabic": "هل أنت عطشان؟ ماذا تريد أن تشرب؟",
-  "type": "dialogue"
- },
- {
-  "id": 440,
-  "lesson": 8,
-  "speaker": "B",
-  "hanzi": "我想喝茶，谢谢。",
-  "pinyin": "wǒ xiǎng hē chá, xièxie.",
-  "arabic": "أريد شرب الشاي، شكرًا.",
+  "hanzi": "年轻人遇到难题，常常很着急，不知道怎么办。",
+  "pinyin": "nián qīng rén yù dào nán tí， cháng cháng hěn zháo jí， bù zhī dào zěn me bàn。",
+  "arabic": "عندما يواجه الشباب مشكلة صعبة، غالبًا ما يقلقون ولا يعرفون ماذا يفعلون.",
   "type": "dialogue"
  },
  {
   "id": 441,
-  "lesson": 8,
-  "speaker": "A",
-  "hanzi": "客人马上就到了。",
-  "pinyin": "kèrén mǎshàng jiù dào le.",
-  "arabic": "سيصل الضيوف قريبًا جدًا.",
+  "lesson": 20,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "其实，不同的问题有不同的解决办法。",
+  "pinyin": "qí shí， bù tóng de wèn tí yǒu bù tóng de jiě jué bàn fǎ。",
+  "arabic": "في الحقيقة، للمشكلات المختلفة حلول مختلفة.",
   "type": "dialogue"
  },
  {
   "id": 442,
-  "lesson": 8,
-  "speaker": "B",
-  "hanzi": "我去开空调。",
-  "pinyin": "wǒ qù kāi kōngtiáo.",
-  "arabic": "سأذهب لتشغيل المكيف.",
+  "lesson": 20,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "有些问题看上去很难，但是做起来非常简单，所以得试着做做。",
+  "pinyin": "yǒu xiē wèn tí kàn shàng qù hěn nán， dàn shì zuò qǐ lái fēi cháng jiǎn dān， suǒ yǐ de shì zhe zuò zuò。",
+  "arabic": "بعض المشكلات تبدو صعبة جدًا، لكن تنفيذها بسيط جدًا، لذا يجب تجربة حلّها.",
   "type": "dialogue"
  },
  {
   "id": 443,
-  "lesson": 9,
-  "speaker": "A",
-  "hanzi": "奶奶身体怎么样？",
-  "pinyin": "nǎinai shēntǐ zěnmeyàng?",
-  "arabic": "كيف حال جدتي الصحية؟",
+  "lesson": 20,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "有些问题看上去虽然简单，但是解决起来难极了。",
+  "pinyin": "yǒu xiē wèn tí kàn shàng qù suī rán jiǎn dān， dàn shì jiě jué qǐ lái nán jí le。",
+  "arabic": "وبعض المشكلات تبدو بسيطة، لكن حلّها صعب للغاية.",
   "type": "dialogue"
  },
  {
   "id": 444,
-  "lesson": 9,
-  "speaker": "B",
-  "hanzi": "很好，她每天爬山。",
-  "pinyin": "hěn hǎo, tā měitiān páshān.",
-  "arabic": "جيد جدًا، تتسلق الجبل كل يوم.",
+  "lesson": 20,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "所以只有真正做事情的时候，才能了解有多难。",
+  "pinyin": "suǒ yǐ zhī yǒu zhēn zhèng zuò shì qing de shí hou， cái néng liǎo jiě yǒu duō nán。",
+  "arabic": "لذلك لا يمكن معرفة مدى صعوبتها إلا عند الشروع فعلًا في العمل.",
   "type": "dialogue"
  },
  {
   "id": 445,
-  "lesson": 9,
-  "speaker": "A",
-  "hanzi": "真厉害，她很努力。",
-  "pinyin": "zhēn lìhai, tā hěn nǔlì.",
-  "arabic": "رائعة حقًا، إنها مجتهدة جدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 446,
-  "lesson": 9,
-  "speaker": "B",
-  "hanzi": "是啊，我们都很满意。",
-  "pinyin": "shì a, wǒmen dōu hěn mǎnyì.",
-  "arabic": "نعم، نحن جميعًا راضون جدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 447,
-  "lesson": 10,
-  "speaker": "A",
-  "hanzi": "如果明天不下雨，我们去公园。",
-  "pinyin": "rúguǒ míngtiān bú xià yǔ, wǒmen qù gōngyuán.",
-  "arabic": "إذا لم تمطر غدًا، سنذهب إلى الحديقة.",
-  "type": "dialogue"
- },
- {
-  "id": 448,
-  "lesson": 10,
-  "speaker": "B",
-  "hanzi": "好，我带伞，以防下雨。",
-  "pinyin": "hǎo, wǒ dài sǎn, yǐfáng xià yǔ.",
-  "arabic": "حسنًا، سآخذ مظلة احتياطًا من المطر.",
-  "type": "dialogue"
- },
- {
-  "id": 449,
-  "lesson": 10,
-  "speaker": "A",
-  "hanzi": "秋天的天气很舒服。",
-  "pinyin": "qiūtiān de tiānqì hěn shūfu.",
-  "arabic": "طقس الخريف مريح جدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 450,
-  "lesson": 10,
-  "speaker": "B",
-  "hanzi": "我最喜欢秋天。",
-  "pinyin": "wǒ zuì xǐhuan qiūtiān.",
-  "arabic": "أحب الخريف أكثر من غيره.",
-  "type": "dialogue"
- },
- {
-  "id": 451,
-  "lesson": 11,
-  "speaker": "A",
-  "hanzi": "你每天上网学中文吗？",
-  "pinyin": "nǐ měitiān shàngwǎng xué Zhōngwén ma?",
-  "arabic": "هل تتعلم الصينية عبر الإنترنت كل يوم؟",
-  "type": "dialogue"
- },
- {
-  "id": 452,
-  "lesson": 11,
-  "speaker": "B",
-  "hanzi": "是的，我想提高水平。",
-  "pinyin": "shì de, wǒ xiǎng tígāo shuǐpíng.",
-  "arabic": "نعم، أريد تحسين مستواي.",
-  "type": "dialogue"
- },
- {
-  "id": 453,
-  "lesson": 11,
-  "speaker": "A",
-  "hanzi": "你的声音很好听。",
-  "pinyin": "nǐ de shēngyīn hěn hǎotīng.",
-  "arabic": "صوتك جميل جدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 454,
-  "lesson": 11,
-  "speaker": "B",
-  "hanzi": "谢谢，我会继续练习。",
-  "pinyin": "xièxie, wǒ huì jìxù liànxí.",
-  "arabic": "شكرًا، سأواصل التدرب.",
-  "type": "dialogue"
- },
- {
-  "id": 455,
-  "lesson": 12,
-  "speaker": "A",
-  "hanzi": "同事同意我们的计划吗？",
-  "pinyin": "tóngshì tóngyì wǒmen de jìhuà ma?",
-  "arabic": "هل وافق الزملاء على خطتنا؟",
-  "type": "dialogue"
- },
- {
-  "id": 456,
-  "lesson": 12,
-  "speaker": "B",
-  "hanzi": "同意了，他们很热情。",
-  "pinyin": "tóngyì le, tāmen hěn rèqíng.",
-  "arabic": "وافقوا، إنهم ودودون جدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 457,
-  "lesson": 12,
-  "speaker": "A",
-  "hanzi": "那我们明天开始吧。",
-  "pinyin": "nà wǒmen míngtiān kāishǐ ba.",
-  "arabic": "إذن لنبدأ غدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 458,
-  "lesson": 12,
-  "speaker": "B",
-  "hanzi": "好，我先准备一下。",
-  "pinyin": "hǎo, wǒ xiān zhǔnbèi yíxià.",
-  "arabic": "حسنًا، سأستعد أولًا.",
-  "type": "dialogue"
- },
- {
-  "id": 459,
-  "lesson": 13,
-  "speaker": "A",
-  "hanzi": "请先洗手，然后吃饭。",
-  "pinyin": "qǐng xiān xǐ shǒu, ránhòu chīfàn.",
-  "arabic": "اغسل يديك أولًا، ثم كُل.",
-  "type": "dialogue"
- },
- {
-  "id": 460,
-  "lesson": 13,
-  "speaker": "B",
-  "hanzi": "好的，洗手间在哪儿？",
-  "pinyin": "hǎo de, xǐshǒujiān zài nǎr?",
-  "arabic": "حسنًا، أين الحمّام؟",
-  "type": "dialogue"
- },
- {
-  "id": 461,
-  "lesson": 13,
-  "speaker": "A",
-  "hanzi": "就在左边。",
-  "pinyin": "jiù zài zuǒbian.",
-  "arabic": "إنه على اليسار مباشرة.",
-  "type": "dialogue"
- },
- {
-  "id": 462,
-  "lesson": 13,
-  "speaker": "B",
-  "hanzi": "谢谢，我马上回来。",
-  "pinyin": "xièxie, wǒ mǎshàng huílái.",
-  "arabic": "شكرًا، سأعود فورًا.",
-  "type": "dialogue"
- },
- {
-  "id": 463,
-  "lesson": 14,
-  "speaker": "A",
-  "hanzi": "你相信他会来吗？",
-  "pinyin": "nǐ xiāngxìn tā huì lái ma?",
-  "arabic": "هل تصدق أنه سيأتي؟",
-  "type": "dialogue"
- },
- {
-  "id": 464,
-  "lesson": 14,
-  "speaker": "B",
-  "hanzi": "我相信，他一定来。",
-  "pinyin": "wǒ xiāngxìn, tā yídìng lái.",
-  "arabic": "أؤمن أنه سيأتي بالتأكيد.",
-  "type": "dialogue"
- },
- {
-  "id": 465,
-  "lesson": 14,
-  "speaker": "A",
-  "hanzi": "我们先看新闻吧。",
-  "pinyin": "wǒmen xiān kàn xīnwén ba.",
-  "arabic": "لنشاهد الأخبار أولًا.",
-  "type": "dialogue"
- },
- {
-  "id": 466,
-  "lesson": 14,
-  "speaker": "B",
-  "hanzi": "好，新闻很有意思。",
-  "pinyin": "hǎo, xīnwén hěn yǒuyìsi.",
-  "arabic": "حسنًا، الأخبار ممتعة جدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 467,
-  "lesson": 15,
-  "speaker": "A",
-  "hanzi": "你一边听音乐一边做作业？",
-  "pinyin": "nǐ yìbiān tīng yīnyuè yìbiān zuò zuòyè?",
-  "arabic": "هل تستمع إلى الموسيقى وتؤدي الواجبات في الوقت نفسه؟",
-  "type": "dialogue"
- },
- {
-  "id": 468,
-  "lesson": 15,
-  "speaker": "B",
-  "hanzi": "是的，这样我很放松。",
-  "pinyin": "shì de, zhèyàng wǒ hěn fàngsōng.",
-  "arabic": "نعم، بهذه الطريقة أشعر بالاسترخاء الشديد.",
-  "type": "dialogue"
- },
- {
-  "id": 469,
-  "lesson": 15,
-  "speaker": "A",
-  "hanzi": "月亮出来了，我们回家吧。",
-  "pinyin": "yuèliang chūlái le, wǒmen huí jiā ba.",
-  "arabic": "ظهر القمر، لنعد إلى البيت.",
-  "type": "dialogue"
- },
- {
-  "id": 470,
-  "lesson": 15,
-  "speaker": "B",
-  "hanzi": "好，明天见。",
-  "pinyin": "hǎo, míngtiān jiàn.",
-  "arabic": "حسنًا، أراك غدًا.",
-  "type": "dialogue"
- },
- {
-  "id": 471,
-  "lesson": 15,
-  "speaker": "B",
-  "hanzi": "我想照顾奶奶，陪她聊天。",
-  "pinyin": "wǒ xiǎng zhàogù nǎinai, péi tā liáotiān.",
-  "arabic": "أريد الاعتناء بجدتي ومرافقتها للدردشة.",
-  "type": "dialogue"
- },
- {
-  "id": 472,
-  "lesson": 15,
-  "speaker": "A",
-  "hanzi": "你总是这么认真。",
-  "pinyin": "nǐ zǒngshì zhème rènzhēn.",
-  "arabic": "أنت دائمًا جاد هكذا.",
-  "type": "dialogue"
- },
- {
-  "id": 473,
-  "lesson": 15,
-  "speaker": "B",
-  "hanzi": "家人最重要。",
-  "pinyin": "jiārén zuì zhòngyào.",
-  "arabic": "العائلة هي الأهم.",
+  "lesson": 20,
+  "dialogue": 4,
+  "speaker": "",
+  "hanzi": "不过，我们一定要相信，多么难的问题，都会被解决的。",
+  "pinyin": "bù guò， wǒ men yí dìng yào xiāng xìn， duō me nán de wèn tí， dōu huì bèi jiě jué de。",
+  "arabic": "لكن يجب أن نؤمن أن المشكلة، مهما كانت صعبة، ستُحل.",
   "type": "dialogue"
  }
 ]

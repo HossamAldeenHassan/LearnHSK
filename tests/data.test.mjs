@@ -15,8 +15,8 @@ const datasets = {
   'sentences_hsk2.json': 187,
   'dialogues_hsk2.json': 304,
   'vocab_hsk3.json': 341,
-  'sentences_hsk3.json': 401,
-  'dialogues_hsk3.json': 473
+  'sentences_hsk3.json': 341,
+  'dialogues_hsk3.json': 445
 };
 
 for (const [name, expected] of Object.entries(datasets)) {
@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-domains1/);
+  assert.match(sw, /learnhsk-v2026-12-19-hsk3sent1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -344,9 +344,9 @@ test('arabic translation everywhere: sentences, core, collocations, stories', ()
     assert.ok(String(l[2] || '').trim(), `story arabic: ${st.title} ${l[0]}`);
   // truncated HSK3 text repaired by merging its split second line
   const s3 = readJson('sentences_hsk3.json');
-  const repaired = s3.find(x => x.hanzi.includes('年轻人遇到难题'));
-  assert.ok(repaired.hanzi.endsWith('都会被解决的。'), 'truncated sentence repaired');
-  assert.ok(repaired.arabic.includes('ستُحل'));
+  const repaired = readJson('dialogues_hsk3.json').find(x => x.hanzi.includes('年轻人遇到难题'));
+  assert.ok(repaired.hanzi.includes('年轻人遇到难题'), 'truncated sentence repaired');
+  assert.ok(readJson('dialogues_hsk3.json').some(x => x.hanzi === '不过，我们一定要相信，多么难的问题，都会被解决的。' && x.arabic.includes('ستُحل')));
 });
 
 test('no google fonts; search ranking and dictionary favourite present', () => {
@@ -361,4 +361,42 @@ test('drawing undo removes last stroke step by step', () => {
   assert.match(html, /_canvasHistory\.push/);
   assert.match(html, /undoStrokeBtn/);
   assert.match(html, /updateUndoBtn/);
+});
+
+
+test('HSK3 sentences: one short unique sentence per word, no future multi-char vocab, narrative split', () => {
+  const vocab = readJson('vocab_hsk3.json');
+  const sents = readJson('sentences_hsk3.json');
+  const byId = new Map(vocab.map((w) => [w.id, w]));
+  const keyword = sents.filter((x) => x.keyword_id);
+  assert.equal(keyword.length, 341);
+  assert.equal(sents.length, 341, 'HSK3 lesson sentences equal lesson words, no extra sentence cards');
+  for (let lesson = 1; lesson <= 20; lesson++) assert.equal(sents.filter((x) => x.lesson === lesson).length, vocab.filter((x) => x.lesson === lesson).length, `lesson ${lesson} sentences = words`);
+  assert.equal(new Set(keyword.map((x) => x.keyword_id)).size, 341);
+  assert.equal(new Set(keyword.map((x) => x.hanzi)).size, 341, 'keyword sentences must be unique, not repeated dialogue lines');
+  for (const s of keyword) {
+    const w = byId.get(s.keyword_id);
+    assert.ok(w, `unknown keyword ${s.keyword_id}`);
+    assert.equal(s.lesson, w.lesson);
+    assert.ok(s.hanzi.length <= 24, `sentence too long for ${w.hanzi}: ${s.hanzi}`);
+    assert.ok(String(s.arabic || '').trim(), `arabic missing ${w.hanzi}`);
+    assert.doesNotMatch(s.hanzi + s.pinyin, /\//, `pause slash returned ${s.hanzi}`);
+    const target = w.hanzi.replace(/……/g, '');
+    if (!w.hanzi.includes('……')) assert.ok(s.hanzi.includes(w.hanzi), `target absent ${w.hanzi}: ${s.hanzi}`);
+    for (const v of vocab) {
+      if (v.lesson > s.lesson && v.hanzi.length >= 2 && !target.includes(v.hanzi)) {
+        assert.ok(!s.hanzi.includes(v.hanzi), `future vocab L${v.lesson}:${v.hanzi} in L${s.lesson} sentence for ${w.hanzi}: ${s.hanzi}`);
+      }
+    }
+  }
+  const core = readJson('core.json');
+  const texts = core.levels['3'].texts;
+  assert.equal(texts.length, 80);
+  assert.equal(texts.reduce((n, t) => n + t.lines.length, 0), 445, 'HSK3 narrative texts split into sentences');
+  for (const t of texts) for (const l of t.lines) assert.ok(l.hanzi.length <= 85, `narrative card too long L${t.lesson}: ${l.hanzi}`);
+  const dlg = readJson('dialogues_hsk3.json');
+  assert.ok(!dlg.some((x) => x.speaker === '定要相信'), 'malformed lesson 20 duplicate removed');
+  assert.equal(dlg.length, 445, 'HSK3 dialogues are exactly the 80 guide texts, split into lines');
+  assert.ok(dlg.every((x) => x.dialogue >= 1 && x.dialogue <= 4), 'no invented extra dialogue lines');
+  assert.ok(dlg.some((x) => x.lesson === 20 && x.hanzi === '不过，我们一定要相信，多么难的问题，都会被解决的。'));
 });
