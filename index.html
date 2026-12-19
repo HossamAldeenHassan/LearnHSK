@@ -1156,7 +1156,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  </div>
  <div class="canvas-actions">
  <button class="btn btn-secondary" onclick="checkCanvasShape()">فحص شكلي</button>
- <button class="btn btn-ghost" onclick="undoCanvasStroke()">تراجع</button>
+ <button class="btn btn-ghost" id="undoStrokeBtn" onclick="undoCanvasStroke()" disabled aria-disabled="true">تراجع</button>
  <button class="btn btn-ghost" onclick="toggleGhostGuide()">تبديل الشفافية</button>
  <button class="btn btn-ghost" onclick="clearCanvas()">مسح الرسم</button>
  </div>
@@ -2958,6 +2958,9 @@ function initCanvas() {
 
  function start(e) {
  e.preventDefault();
+ window._canvasHistory=window._canvasHistory||[];
+ try{window._canvasHistory.push(canvasCtx.getImageData(0,0,canvas.width,canvas.height));if(window._canvasHistory.length>30)window._canvasHistory.shift();}catch(err){}
+ if(window.updateUndoBtn)window.updateUndoBtn();
  canvasDrawing = true;
  const p = getPos(e);
  canvasCtx.beginPath();
@@ -2996,7 +2999,15 @@ function clearCanvas() {
  if (canvas && canvasCtx) {
  canvasCtx.clearRect(0, 0, canvas.width, canvas.height);
  }
+ window._canvasHistory=[];
+ if(window.updateUndoBtn)window.updateUndoBtn();
 }
+window.updateUndoBtn=function(){
+ var b=document.getElementById('undoStrokeBtn');if(!b)return;
+ var has=!!(window._canvasHistory&&window._canvasHistory.length);
+ b.disabled=!has;b.setAttribute('aria-disabled',String(!has));
+ b.style.opacity=has?'1':'0.45';
+};
 
 function toggleGhostGuide() {
  const ghost = document.getElementById('canvasGhost');
@@ -3640,7 +3651,7 @@ function renderDialoguePractice(){
    (d.picked?'<p role="status">'+(d.picked===d.answer.uid?'أحسنت، هذا هو الرد الصحيح.':'ليس هذا الرد. الصحيح: '+d.answer.hanzi+' — '+d.answer.arabic)+'</p><button type="button" class="btn btn-primary" onclick="startDialoguePractice()">حوار آخر</button>':'');
 }
 function pickDialogue(uid){if(!dlgState||dlgState.picked)return;dlgState.picked=uid; recordItemProgress(dlgState.answer,uid===dlgState.answer.uid); renderDialoguePractice();}
-function undoCanvasStroke(){const c=document.getElementById('strokeCanvas'); if(!c||!window._canvasHistory||!window._canvasHistory.length)return; c.getContext('2d').putImageData(window._canvasHistory.pop(),0,0);}
+function undoCanvasStroke(){const c=document.getElementById('strokeCanvas'); if(!c||!window._canvasHistory||!window._canvasHistory.length){if(window.updateUndoBtn)window.updateUndoBtn();return;} const prev=window._canvasHistory.pop(); const ctx=c.getContext('2d'); ctx.clearRect(0,0,c.width,c.height); ctx.putImageData(prev,0,0); if(window.updateUndoBtn)window.updateUndoBtn();}
 function checkCanvasShape(){
   const c=document.getElementById('strokeCanvas'),out=document.getElementById('canvasCheckResult'); if(!c||!out)return;
   const data=c.getContext('2d').getImageData(0,0,c.width,c.height).data; let ink=0;

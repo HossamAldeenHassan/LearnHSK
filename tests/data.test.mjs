@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-arabic1/);
+  assert.match(sw, /learnhsk-v2026-12-19-arabic2/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -298,4 +298,11 @@ test('dialogue pauses toggle saved and rendered', () => {
   assert.match(html, /learnhsk_pauses/);
   assert.match(html, /togglePauses/);
   assert.match(html, /إظهار الوقفات/);
+});
+
+test('drawing undo removes last stroke step by step', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /_canvasHistory\.push/);
+  assert.match(html, /undoStrokeBtn/);
+  assert.match(html, /updateUndoBtn/);
 });
