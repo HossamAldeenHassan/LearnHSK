@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-writing1/);
+  assert.match(sw, /learnhsk-v2026-12-19-offline1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -425,4 +425,24 @@ test('writing screen: independent, fixed board, real progress, fonts, check', ()
   for (const marker of ['writingScreen', 'openWritingScreen', 'wrCanvas', 'touch-action:none', 'صحّح رسمي', 'الرمز الصح', 'setWritingFont', 'writingUndo', 'writingNav', 'كلمة ']) {
     assert.ok(html.includes(marker), `writing marker missing: ${marker}`);
   }
+});
+
+
+test('bundled offline data: native asset loader, chat waits and syncs lesson, strokes precached', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  for (const marker of ['__learnhskLoadJson', 'LearnHSKNative', 'readAsset', '__learnhskDataReady', '__learnhskDataLoaded', 'curLesson=lesson', 'إعادة المحاولة']) {
+    assert.ok(html.includes(marker), `offline marker missing: ${marker}`);
+  }
+  assert.doesNotMatch(html, /اكتمال التحميل|أول مرة تحتاج اتصال|بعد أول تحميل ناجح/, 'no false loading message without a download path');
+  for (const lv of [1, 2, 3]) assert.ok(sw.includes(`./data/strokes${lv}.json`), `strokes${lv} precached for offline website use`);
+  // Conversation data exists for the exact reported cases.
+  const d1 = readJson('dialogues.json');
+  assert.ok(d1.filter((x) => x.lesson === 1).length >= 2, 'HSK1 lesson 1 chat lines');
+  assert.ok(d1.filter((x) => x.lesson === 3).length >= 2, 'HSK1 lesson 3 chat lines');
+  const d3 = readJson('dialogues_hsk3.json');
+  for (let n = 1; n <= 20; n++) assert.ok(d3.filter((x) => x.lesson === n).length >= 2, `HSK3 lesson ${n} chat lines`);
+  const strokes1 = readJson('strokes1.json');
+  assert.ok(strokes1['你'] && strokes1['你'].s.length >= 1, 'stroke data for 你 bundled');
+  assert.equal(strokes1['你'].s.length, strokes1['你'].m.length, '你 strokes/medians aligned');
 });

@@ -687,7 +687,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  <div class="home-hero">
  <h1 id="heroTitle">تعلّم الصينية خطوة بخطوة – المستوى HSK 2</h1>
  <p id="heroSubtitle">HSK2 – 174 كلمة أساسية و172 جملة تطبيقية مع الكتابة والشرح والدراسة</p>
- <span class="data-status" id="dataStatus" role="status">جارٍ تحميل المحتوى الكامل…</span>
+ <span class="data-status" id="dataStatus" role="status">جارٍ تجهيز المحتوى تلقائيًا…</span>
  </div>
 
  <!-- HSK LEVEL SELECTION CARD -->
@@ -1402,18 +1402,38 @@ function getStudyInfo(item) {
  return { radicals: radInfo, mnemonic: mnem, grammar: gram };
 }
 
-// Data fetching helper with timeout
+// Unified bundled-data loader.
+// In the Android APK the JSON files are packaged in assets, but fetch() from
+// file:///android_asset returns a non-ok (status 0) response in WebView, so
+// the native bridge reads the packaged asset directly. On the website the
+// same files are fetched same-origin and precached by the service worker.
+// Either way there is no user download step and no "finish loading" state.
+let resolveLearnhskDataReady;
+window.__learnhskDataLoaded = false;
+window.__learnhskDataReady = new Promise((resolve) => { resolveLearnhskDataReady = resolve; });
+async function loadJsonAsset(url) {
+ const path = String(url || '').replace(/^\.\//, '');
+ try {
+ const bridge = window.LearnHSKNative;
+ if (bridge && typeof bridge.readAsset === 'function') {
+ const text = bridge.readAsset(path);
+ if (text) return JSON.parse(text);
+ }
+ } catch (e) {}
+ const ctrl = new AbortController();
+ const timer = setTimeout(() => ctrl.abort(), 8000);
+ try {
+ const res = await fetch(url, { signal: ctrl.signal });
+ if (res && (res.ok || res.status === 0)) return await res.json();
+ throw new Error('http ' + (res && res.status));
+ } finally { clearTimeout(timer); }
+}
+window.__learnhskLoadJson = loadJsonAsset;
 async function fetchJsonWithFallback(urls, fallbackData) {
  for (const url of urls) {
  try {
- const ctrl = new AbortController();
- const timer = setTimeout(() => ctrl.abort(), 8000);
- const res = await fetch(url, { signal: ctrl.signal });
- clearTimeout(timer);
- if (res && res.ok) {
- const json = await res.json();
+ const json = await loadJsonAsset(url);
  if (Array.isArray(json) && json.length > 0) return json;
- }
  } catch (e) {}
  }
  return fallbackData;
@@ -1525,7 +1545,11 @@ async function init() {
  dataByLevel[3].vocab = normalizeItems(v3, 'word', 3);
  dataByLevel[3].sentences = normalizeItems(s3, 'sentence', 3);
  dataByLevel[3].dialogues = normalizeItems(d3, 'dialogue', 3);
- const ds=document.getElementById('dataStatus'); if(ds) ds.textContent = (dataByLevel[1].vocab.length + dataByLevel[2].vocab.length + dataByLevel[3].vocab.length < 300 ? 'وضع محدود دون اتصال: ' : 'المحتوى جاهز: ') + ` ${dataByLevel[1].vocab.length + dataByLevel[2].vocab.length + dataByLevel[3].vocab.length} كلمة · ${dataByLevel[1].sentences.length + dataByLevel[2].sentences.length + dataByLevel[3].sentences.length} جملة · ${dataByLevel[1].dialogues.length + dataByLevel[2].dialogues.length + dataByLevel[3].dialogues.length} سطر حوار`;
+ const totalWords=dataByLevel[1].vocab.length + dataByLevel[2].vocab.length + dataByLevel[3].vocab.length;
+ const ds=document.getElementById('dataStatus');
+ if(ds) ds.textContent = (totalWords < 300 ? 'المحتوى الكامل لم يصل بعد؛ اضغط إعادة المحاولة. المتاح الآن: ' : 'المحتوى جاهز بالكامل: ') + ` ${totalWords} كلمة · ${dataByLevel[1].sentences.length + dataByLevel[2].sentences.length + dataByLevel[3].sentences.length} جملة · ${dataByLevel[1].dialogues.length + dataByLevel[2].dialogues.length + dataByLevel[3].dialogues.length} سطر حوار`;
+ window.__learnhskDataLoaded = true;
+ if(resolveLearnhskDataReady) resolveLearnhskDataReady(true);
  updateLevelCountPills();
  // Preserve progress by hanzi after HSK3 restructure (ids changed meaning)
  try{
@@ -1537,7 +1561,7 @@ async function init() {
    });
    saveProgress();
  }catch(e){}
- if(!dataByLevel[3].vocab.length){const ds2=document.getElementById('dataStatus');if(ds2)ds2.textContent='تعذر تحميل HSK3 الآن؛ تحقق من الاتصال وحدّث الصفحة لإعادة المحاولة. HSK1 وHSK2 متاحان.';}
+ if(totalWords < 300 || !dataByLevel[3].vocab.length){const ds2=document.getElementById('dataStatus');if(ds2){const btn=document.createElement('button');btn.type='button';btn.className='btn btn-secondary btn-sm';btn.textContent='إعادة المحاولة';btn.onclick=()=>location.reload();ds2.appendChild(document.createTextNode(' '));ds2.appendChild(btn);}}
  selectHSKLevel(selectedHSKLevel);
 }
 
@@ -3670,11 +3694,12 @@ function renderExam(){
 function finishExam(){ if(!examState||examState.done)return; examState.done=true; stopExtraTimer();
   examState.qs.forEach(q=>recordItemProgress(q.item,q.answer===q.item.uid)); renderExam(); }
 let dlgState=null;
-function startDialoguePractice(){
+async function startDialoguePractice(){
+  if(!window.__learnhskDataLoaded&&window.__learnhskDataReady)await window.__learnhskDataReady;
   const lines=[...allDialogues];
   const pairs=[];
   for(let i=0;i<lines.length-1;i++){const a=lines[i],b=lines[i+1];if(a.hsk===b.hsk&&a.lesson===b.lesson&&(a.dialogue_id==null||b.dialogue_id==null||a.dialogue_id===b.dialogue_id))pairs.push([a,b]);}
-  if(pairs.length<2){showToast('لا توجد حوارات كافية بعد؛ جرّب بعد اكتمال التحميل');return;}
+  if(pairs.length<2){showToast('لا توجد حوارات كافية في بيانات هذا المستوى');return;}
   const pair=pairs[Math.floor(Math.random()*pairs.length)];
   const prompt=pair[0], answer=pair[1];
   const distract=shuffleArray(lines.filter(x=>x.uid!==answer.uid&&x.speaker===answer.speaker)).slice(0,2);
@@ -3825,7 +3850,7 @@ var ICONS={lessons:'M4 5h16M4 12h16M4 19h10',words:'M5 4h14v16H5z M9 9h6M9 13h6'
 function lvlData(l){return dataByLevel[l];}
 window.lessonCount=function(l){var d=dataByLevel[l];if(!d||!d.vocab.length)return l===3?20:15;return Math.max.apply(null,d.vocab.map(function(x){return x.lesson||1;}));};
 window.__CORE=null;
-fetch('data/core.json').then(function(r){return r.ok?r.json():null;}).then(function(j){window.__CORE=j;if(document.getElementById('lessonView').classList.contains('active'))renderLesson();}).catch(function(){});
+(window.__learnhskLoadJson?window.__learnhskLoadJson('data/core.json'):Promise.reject(new Error('loader unavailable'))).then(function(j){window.__CORE=j;if(document.getElementById('lessonView').classList.contains('active'))renderLesson();}).catch(function(){});
 function counts(l){var d=lvlData(l);return{v:d.vocab.length,s:d.sentences.length,d:d.dialogues.length};}
 function guideFor(l,n){return GRAMMAR_GUIDES.find(function(g){return g.level===l&&g.lesson===n;});}
 var main=document.getElementById('mainContent');
@@ -3992,11 +4017,18 @@ window.showTests=function(){
  showView('homeView');updateCount();window.scrollTo(0,0);
 };
 /* ---- Chat: turn-taking conversation from this level's dialogues ---- */
-window.startChat=function(lesson){
+window.startChat=async function(lesson){
  /* المحادثة مسؤولة عن درس واحد: الدرس المختار أو الحالي أو أول درس غير منجز — لا دروس مستقبلية عشوائية */
  if(!lesson)lesson=(typeof curLesson!=='undefined'&&curLesson)?curLesson:(typeof nextUnfinishedLesson==='function'?nextUnfinishedLesson(curLevel):1);
+ lesson=Math.max(1,Math.min(window.lessonCount(curLevel),parseInt(lesson,10)||1));
+ if(!window.__learnhskDataLoaded&&window.__learnhskDataReady)await window.__learnhskDataReady;
  var all=lvlData(curLevel).dialogues.filter(function(x){return x.lesson===lesson;});
- if(all.length<2){showToast('حوارات هذا الدرس غير كافية بعد؛ جرّب بعد اكتمال التحميل');return;}
+ if(all.length<2){
+   showToast('لا توجد حوارات كافية في بيانات الدرس '+lesson);
+   if(typeof chat!=='undefined'&&chat)renderChat(); /* يعيد اختيار الدرس لما هو معروض فعلًا */
+   return;
+ }
+ curLesson=lesson;
  var byDlg={};
  all.forEach(function(x){var k=x.dialogue_id||'all';(byDlg[k]=byDlg[k]||[]).push(x);});
  var buckets=Object.values(byDlg).filter(function(b){return b.length>=2;});
@@ -6021,9 +6053,8 @@ function loadStrokes(level){
     if(strokeCache[l])continue;
     if(!strokeLoading[l]){
       (function(lv){
-        strokeLoading[lv]=fetch('data/strokes'+lv+'.json').then(function(r){
-          if(!r.ok)throw new Error('http '+r.status);return r.json();
-        }).then(function(j){strokeCache[lv]=j;return j;})
+        strokeLoading[lv]=(window.__learnhskLoadJson?window.__learnhskLoadJson('data/strokes'+lv+'.json'):Promise.reject(new Error('loader unavailable')))
+        .then(function(j){strokeCache[lv]=j;return j;})
         .catch(function(err){delete strokeLoading[lv];throw err;});
       })(l);
     }
@@ -6053,7 +6084,7 @@ function strokeBox(){
    '<button type="button" class="btn btn-secondary" id="strokeAnimate">شاهد ترتيب الخطوات</button>'+
    '<button type="button" class="btn btn-primary" id="strokeQuiz">تدرّب خطوة بخطوة</button>'+
    '<button type="button" class="btn btn-ghost" id="strokeHint">تلميح الخطوة</button></div>'+
-   '<p class="honest">لوحة مفاتيح: اضغط H للتلميح وQ لبدء التدريب وA لمشاهدة الخطوات. بيانات الخطوات من Make Me a Hanzi عبر hanzi-writer-data بترخيص Arphic Public License (ملف ARPHICPL.txt في المشروع). تُحمَّل عند أول استخدام ثم تُحفظ على جهازك للعمل دون اتصال.</p>';
+   '<p class="honest">لوحة مفاتيح: اضغط H للتلميح وQ لبدء التدريب وA لمشاهدة الخطوات. بيانات الخطوات من Make Me a Hanzi عبر hanzi-writer-data بترخيص Arphic Public License (ملف ARPHICPL.txt في المشروع). مجمعة مع بيانات LearnHSK وتعمل دون اتصال بعد فتح الموقع مرة واحدة أو داخل التطبيق مباشرة.</p>';
   section.appendChild(host);
   host.querySelector('#strokeAnimate').onclick=animateStrokes;
   host.querySelector('#strokeQuiz').onclick=startStrokeQuiz;
@@ -6212,9 +6243,13 @@ openStudyModal=function(item){
   row.innerHTML=ST.chars.map(function(c,i){
     return '<button type="button" class="btn btn-secondary" aria-pressed="false" onclick="selectStrokeChar('+i+')">'+esc2(c)+'</button>';
   }).join('');
-  setStrokeStatus('جارٍ تحميل بيانات الخطوات…');
+  setStrokeStatus('جارٍ تجهيز خطوات الرمز من البيانات المجمعة…');
   loadStrokes(item.hsk||3).then(function(){selectStrokeChar(0);})
-   .catch(function(){setStrokeStatus('تعذر تحميل بيانات الخطوات الآن (أول مرة تحتاج اتصالًا). الفحص الشكلي فوق متاح، وستعمل الخطوات دون اتصال بعد أول تحميل ناجح.');});
+   .catch(function(){
+    setStrokeStatus('تعذر قراءة بيانات الخطوات من النسخة الحالية. الفحص الشكلي فوق متاح.');
+    var st=document.getElementById('strokeStatus');
+    if(st){var btn=document.createElement('button');btn.type='button';btn.className='btn btn-secondary btn-sm';btn.textContent='إعادة المحاولة';btn.onclick=function(){openStudyModal(item);};st.appendChild(document.createTextNode(' '));st.appendChild(btn);}
+   });
 };
 window.selectStrokeChar=selectStrokeChar;
 window.loadStrokeData=loadStrokes;

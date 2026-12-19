@@ -1,4 +1,4 @@
-const CACHE = 'learnhsk-v2026-12-19-writing1';
+const CACHE = 'learnhsk-v2026-12-19-offline1';
 const ASSETS = [
   './',
   './index.html',
@@ -13,7 +13,10 @@ const ASSETS = [
   './data/vocab_hsk3.json',
   './data/sentences_hsk3.json',
   './data/dialogues_hsk3.json',
-  './data/core.json'
+  './data/core.json',
+  './data/strokes1.json',
+  './data/strokes2.json',
+  './data/strokes3.json'
 ];
 
 self.addEventListener('install', (event) => {
