@@ -3798,23 +3798,25 @@ function itemRows(items,kind){
   var doneMap={};try{doneMap=JSON.parse(localStorage.getItem('learnhsk_dialogue_done')||'{}');}catch(e){}
   var doneCount=order.filter(function(g){return doneMap[curLevel+'-'+curLesson+'-'+g];}).length;
   var pauses=false;try{pauses=localStorage.getItem('learnhsk_pauses')==='1';}catch(e){}
-  var pauseBtn='<p class="honest">أنهيت '+doneCount+' من '+order.length+' حوارات في هذا الدرس. افتح كل حوار لوحده وعلّم عليه لما تخلّصه.</p><div class="tab-row"><button type="button" class="btn '+(pauses?'btn-primary':'btn-secondary')+'" aria-pressed="'+pauses+'" onclick="togglePauses()">'+(pauses?'إخفاء الوقفات':'إظهار الوقفات')+' ⏸</button></div>'+(pauses?'<p class="honest">علامة ⏸ تعني: قف هنا لحظة، انطق المقطع، ثم أكمل. الوقفات عند الفواصل ونهايات الجمل.</p>':'');
+  var pauseBtn='<p class="honest">أنهيت '+doneCount+' من '+order.length+' حوارات في هذا الدرس. افتح كل حوار لوحده وعلّم عليه لما تخلّصه.</p><div class="tab-row"><button type="button" class="btn '+(pauses?'btn-primary':'btn-secondary')+'" aria-pressed="'+pauses+'" onclick="togglePauses()">'+(pauses?'إخفاء الوقفات':'إظهار الوقفات')+' /</button></div>'+(pauses?'<p class="honest">الشرطة المائلة / تعني وقفة قصيرة: انطق المقطع، قف لحظة وخد نفسك، ثم أكمل. مثال: 昨天/北京的天气/怎么样？</p>':'');
   return pauseBtn+
    order.map(function(g,gi){
     var key=curLevel+'-'+curLesson+'-'+g, done=!!doneMap[key];
     return '<details class="dlg-group"'+(gi===0?' open':'')+'><summary><span>الحوار '+(gi+1)+'</span><small>'+groups[g].length+' جمل</small><label class="dlg-done" onclick="event.stopPropagation()"><input type="checkbox" '+(done?'checked':'')+' onchange="toggleDialogueDone(\''+key+'\',this.checked)"> أنهيته</label></summary><div class="dlg-body">'+
-     groups[g].map(function(x){return '<div class="item-row"><div class="grow"><span class="speaker">'+esc(x.speaker||'A')+'</span><div class="hz">'+esc(pauses?x.hanzi.replace(/([，。？！；、,.?!;])/g,'$1 ⏸ '):x.hanzi)+'</div><div class="py">'+esc(x.pinyin)+'</div><div class="ar">'+esc(x.arabic)+'</div></div><div class="actions"><button type="button" class="btn btn-secondary" aria-label="استمع" onclick="speakText('+JSON.stringify(x.hanzi).replace(/"/g,'&quot;')+')">استمع</button><button type="button" class="btn btn-ghost" onclick="explainSentence(\''+x.uid+'\')">شرح التركيب</button></div></div>';}).join('')+
+     groups[g].map(function(x){return '<div class="item-row"><div class="grow"><span class="speaker">'+esc(x.speaker||'A')+'</span><div class="hz">'+esc(pauses?(x.pauses||x.hanzi):x.hanzi)+'</div><div class="py">'+esc(pauses?(x.pauses_pinyin||x.pinyin):x.pinyin)+'</div><div class="ar">'+esc(x.arabic)+'</div></div><div class="actions"><button type="button" class="btn btn-secondary" aria-label="استمع" onclick="speakText('+JSON.stringify(x.hanzi).replace(/"/g,'&quot;')+')">استمع</button><button type="button" class="btn btn-ghost" onclick="explainSentence(\''+x.uid+'\')">شرح التركيب</button></div></div>';}).join('')+
      '</div></details>';
    }).join('');
  }
- return items.map(function(x,i){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(x.hanzi)+'</div><div class="py">'+esc(x.pinyin)+'</div><div class="ar">'+esc(x.arabic)+'</div></div>'+
+ var pausesS=false;try{pausesS=localStorage.getItem('learnhsk_pauses')==='1';}catch(e){}
+ var sentBtn=(kind==='sentence')?'<div class="tab-row"><button type="button" class="btn '+(pausesS?'btn-primary':'btn-secondary')+'" aria-pressed="'+pausesS+'" onclick="togglePauses(\'sentences\')">'+(pausesS?'إخفاء الوقفات':'إظهار الوقفات')+' /</button></div>'+(pausesS?'<p class="honest">الشرطة المائلة / وقفة قصيرة بين المقاطع: انطق، قف لحظة، ثم أكمل.</p>':''):'';
+ return sentBtn+items.map(function(x,i){return '<div class="item-row"><div class="grow"><div class="hz">'+esc(pausesS&&kind==='sentence'?(x.pauses||x.hanzi):x.hanzi)+'</div><div class="py">'+esc(pausesS&&kind==='sentence'?(x.pauses_pinyin||x.pinyin):x.pinyin)+'</div><div class="ar">'+esc(x.arabic)+'</div></div>'+
  '<div class="actions"><button type="button" class="btn btn-secondary" aria-label="استمع" onclick="speakText('+JSON.stringify(x.hanzi).replace(/"/g,'&quot;')+')">استمع</button>'+
  (kind==='word'
    ?'<button type="button" class="btn btn-ghost" onclick="openStudyModalByUid(\''+x.uid+'\')">شرح ورسم</button>'
    :'<button type="button" class="btn btn-ghost" onclick="explainSentence(\''+x.uid+'\')">شرح التركيب</button>')
  +'</div></div>';}).join('');
 }
-window.togglePauses=function(){var on=false;try{on=localStorage.getItem('learnhsk_pauses')==='1';localStorage.setItem('learnhsk_pauses',on?'0':'1');}catch(e){}renderLesson();setLessonTab('dialogues');};
+window.togglePauses=function(tab){var on=false;try{on=localStorage.getItem('learnhsk_pauses')==='1';localStorage.setItem('learnhsk_pauses',on?'0':'1');}catch(e){}renderLesson();setLessonTab(tab||'dialogues');};
 window.toggleDialogueDone=function(key,val){var m={};try{m=JSON.parse(localStorage.getItem('learnhsk_dialogue_done')||'{}');}catch(e){}if(val)m[key]=1;else delete m[key];try{localStorage.setItem('learnhsk_dialogue_done',JSON.stringify(m));}catch(e){}renderLesson();setLessonTab('dialogues');};
 window.openStudyModalByUid=function(uid){
  var all=[].concat(dataByLevel[1].vocab,dataByLevel[1].sentences,dataByLevel[1].dialogues,dataByLevel[2].vocab,dataByLevel[2].sentences,dataByLevel[2].dialogues,dataByLevel[3].vocab,dataByLevel[3].sentences,dataByLevel[3].dialogues);

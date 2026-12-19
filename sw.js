@@ -1,4 +1,4 @@
-const CACHE = 'learnhsk-v2026-12-19-arabic2';
+const CACHE = 'learnhsk-v2026-12-19-pauses1';
 const ASSETS = [
   './',
   './index.html',

@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-19-arabic2/);
+  assert.match(sw, /learnhsk-v2026-12-19-pauses1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -298,6 +298,29 @@ test('dialogue pauses toggle saved and rendered', () => {
   assert.match(html, /learnhsk_pauses/);
   assert.match(html, /togglePauses/);
   assert.match(html, /إظهار الوقفات/);
+  assert.ok(!html.includes('⏸'), 'big pause icon must not return');
+  assert.ok(html.includes('昨天/北京的天气/怎么样？'));
+});
+
+test('pause slashes inside sentences from source or linguistic chunks', () => {
+  const files = ['dialogues.json','sentences.json','dialogues_hsk2.json','sentences_hsk2.json','dialogues_hsk3.json','sentences_hsk3.json'];
+  let src = 0, ling = 0;
+  for (const name of files) {
+    for (const it of readJson(name)) {
+      assert.ok(typeof it.pauses === 'string' && it.pauses.length, `${name}:${it.id} pauses`);
+      assert.equal(it.pauses.replaceAll('/', ''), it.hanzi, `${name}:${it.id} pauses reconstruct hanzi`);
+      assert.ok(!it.pauses.endsWith('/'), `${name}:${it.id} no trailing slash`);
+      if (it.pauses_src) src++; else ling++;
+    }
+  }
+  assert.ok(src >= 800, `source pauses ${src}`);
+  assert.ok(ling > 0, 'linguistic pauses counted');
+  const d1 = readJson('dialogues.json');
+  const ex = d1.find(x => x.hanzi === '昨天北京的天气怎么样？');
+  assert.equal(ex.lesson, 12);
+  assert.equal(ex.pauses, '昨天/北京的天气/怎么样？');
+  assert.equal(ex.pauses_src, true);
+  assert.ok(ex.pauses_pinyin.includes('/'), 'pinyin pauses');
 });
 
 test('drawing undo removes last stroke step by step', () => {
