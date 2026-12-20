@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-20-mic1/);
+  assert.match(sw, /learnhsk-v2026-12-20-backup1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -203,7 +203,7 @@ test('lesson content integration: every lesson and every word has a sentence', (
 
 test('audit behaviour guards are present in code', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-  for (const marker of ['finalizePracticeAnswer','if (session.answered) return','window.hskkScore','__micError','__audioDiagnosis','hz-sentence','story-progress','version: 4.1','Preserve progress by hanzi']) {
+  for (const marker of ['finalizePracticeAnswer','if (session.answered) return','window.hskkScore','__micError','__audioDiagnosis','hz-sentence','story-progress','version: 4.2','Preserve progress by hanzi']) {
     assert.match(html, new RegExp(marker.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), marker);
   }
   assert.doesNotMatch(html, /raw\.githubusercontent\.com/);
@@ -453,7 +453,7 @@ test('general writing board page: pick word or free write, recognise, steps, att
   for (const marker of ['boardView', 'السبورة العامة', 'showBoard', 'boardSetMode', 'boardSetLevel', 'boardSetLesson', 'boardSetWord', 'boardUseFree', 'boardRecognize', 'boardCheck', 'boardSteps', 'boardUndo', 'boardClear', 'boardToggleGhost', 'learnhsk_board_attempts', 'learnhsk_board_state', "v==='boardView'", 'bdNavBtn', 'تعرّف شكلي تقريبي']) {
     assert.ok(html.includes(marker), `board marker missing: ${marker}`);
   }
-  assert.ok(sw.includes('mic1'), 'service worker cache bumped');
+  assert.ok(sw.includes('backup1'), 'service worker cache bumped');
 });
 
 test('responsive three screens: mobile tablet PC breakpoints and layouts', () => {
@@ -469,7 +469,7 @@ test('zh voice help: detection, platform steps, licensed recording fallback', ()
   for (const marker of ['learnhsk-zh-voice-help','__showZhVoiceHelp','__zhVoiceSteps','لا يوجد صوت صيني ظاهر على هذا الجهاز','إخراج تحويل النص إلى كلام','الصينية المبسطة','Microsoft Edge','المحتوى المنطوق','__playWiktionaryRecording','Wikimedia Commons','upload.wikimedia.org','اختبر الصوت الآن']) {
     assert.ok(html.includes(marker), `voice marker missing: ${marker}`);
   }
-  assert.ok(sw.includes('mic1'), 'service worker cache bumped for voice help');
+  assert.ok(sw.includes('backup1'), 'service worker cache bumped for voice help');
 });
 
 
@@ -488,5 +488,28 @@ test('mic recognition: shared starter, webview guidance, deduped chat choices', 
   const d1 = readJson('dialogues.json').filter((x) => x.lesson === 1);
   const norm = (x) => x.hanzi.replace(/[\s，。！？、,.!?]/g, '');
   assert.ok(d1.filter((x) => norm(x) === '你好').length >= 2, 'duplicate 你好 lines exist in lesson 1 data');
-  assert.ok(sw.includes('mic1'), 'service worker cache bumped for mic fix');
+  assert.ok(sw.includes('backup1'), 'service worker cache bumped for mic fix');
+});
+
+
+test('backup completeness: every stored key except transient route is exported', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  const listMatch = html.match(/const BACKUP_EXTRA_KEYS = \[([^\]]+)\]/);
+  assert.ok(listMatch, 'BACKUP_EXTRA_KEYS list present');
+  const backed = new Set([...listMatch[1].matchAll(/'(learnhsk_[a-z0-9_]+)'/g)].map((m) => m[1]));
+  for (const k of ['learnhsk_dialogue_done','learnhsk_train_setup','learnhsk_board_attempts','learnhsk_board_state']) {
+    assert.ok(backed.has(k), `backup missing new-feature key: ${k}`);
+  }
+  // Guard: any learnhsk_* localStorage key used in code must be backed up,
+  // except progress itself (exported separately), the transient route,
+  // and the lb_best_ prefix family (collected dynamically).
+  const used = new Set([...html.matchAll(/learnhsk_[a-z0-9_]+/g)].map((m) => m[0]));
+  const exempt = new Set(['learnhsk_progress_v3','learnhsk_route','learnhsk_lb_best_']);
+  for (const k of used) {
+    if (exempt.has(k)) continue;
+    assert.ok(backed.has(k), `stored key not in backup: ${k}`);
+  }
+  assert.ok(html.includes('version: 4.2'), 'backup format version bumped');
+  assert.ok(sw.includes('backup1'), 'service worker cache bumped for backup fix');
 });

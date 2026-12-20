@@ -3638,7 +3638,7 @@ function loadProgress() {
   } catch (e) { userProgress = { studied: {}, history: [] }; }
 }
 
-const BACKUP_EXTRA_KEYS = ['learnhsk_lessons','learnhsk_topics','learnhsk_favorites','learnhsk_notes','learnhsk_story_progress','learnhsk_sessions','learnhsk_minutes','learnhsk_pinyin','learnhsk_level','learnhsk_daily_goal','learnhsk_hide_learned','learnhsk_custom_topics','learnhsk_theme','learnhsk_reminder_on','learnhsk_reminder_time','learnhsk_reminder_last','learnhsk_hanzi_scale','learnhsk_hanzi_style','learnhsk_q_history'];
+const BACKUP_EXTRA_KEYS = ['learnhsk_lessons','learnhsk_topics','learnhsk_favorites','learnhsk_notes','learnhsk_story_progress','learnhsk_sessions','learnhsk_minutes','learnhsk_pinyin','learnhsk_level','learnhsk_daily_goal','learnhsk_hide_learned','learnhsk_custom_topics','learnhsk_theme','learnhsk_reminder_on','learnhsk_reminder_time','learnhsk_reminder_last','learnhsk_hanzi_scale','learnhsk_hanzi_style','learnhsk_q_history','learnhsk_dialogue_done','learnhsk_train_setup','learnhsk_board_attempts','learnhsk_board_state'];
 function backupKeys(){const ks=BACKUP_EXTRA_KEYS.slice();try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('learnhsk_lb_best_')===0)ks.push(k);}}catch(e){}return ks;}
 function hasBadKeysDeep(o, depth = 0) {
   if (!o || typeof o !== 'object' || depth > 8) return false;
@@ -3651,7 +3651,7 @@ function hasBadKeysDeep(o, depth = 0) {
 function exportProgress() {
   const extras = {};
   backupKeys().forEach(k => { try { const v = localStorage.getItem(k); if (v !== null) extras[k] = v; } catch (e) {} });
-  const payload = { app: 'LearnHSK', version: 4.1, exportedAt: new Date().toISOString(), progress: userProgress, extras };
+  const payload = { app: 'LearnHSK', version: 4.2, exportedAt: new Date().toISOString(), progress: userProgress, extras };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
