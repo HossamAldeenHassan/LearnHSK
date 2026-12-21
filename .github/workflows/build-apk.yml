@@ -139,31 +139,36 @@ jobs:
         run: |
           set -euo pipefail
           SIZE_MB="$(awk "BEGIN { printf \"%.2f\", $SIZE_BYTES / 1048576 }")"
+          NOTES_FILE="$RUNNER_TEMP/release-notes.md"
           if [ "$MODE" = "release" ]; then
             TAG="v$VERSION"
             TITLE="LearnHSK $TAG"
-            NOTES="إصدار Android رسمي موقّع بمفتاح ثابت من تطبيق LearnHSK ($VERSION).
-- الملف: \`$APK_NAME\` ($SIZE_MB MB / $SIZE_BYTES bytes)
-- SHA-256: \`$SHA256\`
-- يحتوي على محتوى HSK1 وHSK2 وHSK3 وملفات الخطوات مجمّعة للعمل دون اتصال.
-- يعتمد النطق والميكروفون على قدرات الجهاز؛ التقييم والكتابة مقارنات تقريبية."
+            printf '%s\n' \
+              "إصدار Android رسمي موقّع بمفتاح ثابت من تطبيق LearnHSK ($VERSION)." \
+              "- الملف: \`$APK_NAME\` ($SIZE_MB MB / $SIZE_BYTES bytes)" \
+              "- SHA-256: \`$SHA256\`" \
+              "- يحتوي على محتوى HSK1 وHSK2 وHSK3 وملفات الخطوات مجمّعة للعمل دون اتصال." \
+              "- يعتمد النطق والميكروفون على قدرات الجهاز؛ التقييم والكتابة مقارنات تقريبية." \
+              > "$NOTES_FILE"
             PRE_FLAG=""
           else
             TAG="v$VERSION-debug"
             TITLE="LearnHSK v$VERSION (نسخة تجريبية Debug)"
-            NOTES="> ⚠️ **تحذير:** نسخة تجريبية موقّعة بمفتاح **debug مؤقت متغير** وليست Release رسميًا موقّعًا.
-> قد يرفض Android تثبيتها فوق نسخة سابقة بتوقيع مختلف — **صدّر نسخة احتياطية JSON من صفحة «تقدمي» قبل حذف أي نسخة سابقة.**
-
-- الملف: \`$APK_NAME\` ($SIZE_MB MB / $SIZE_BYTES bytes)
-- SHA-256: \`$SHA256\`
-- الكوميت: \`${{ github.sha }}\`
-- لتحويل البناء إلى Release رسمي موقّع، أضف أسرار التوقيع الأربعة (\`KEYSTORE_BASE64\`, \`KEYSTORE_PASSWORD\`, \`KEY_ALIAS\`, \`KEY_PASSWORD\`) في إعدادات المستودع."
+            printf '%s\n' \
+              "> ⚠️ **تحذير:** نسخة تجريبية موقّعة بمفتاح **debug مؤقت متغير** وليست Release رسميًا موقّعًا." \
+              "> قد يرفض Android تثبيتها فوق نسخة سابقة بتوقيع مختلف — **صدّر نسخة احتياطية JSON من صفحة «تقدمي» قبل حذف أي نسخة سابقة.**" \
+              "" \
+              "- الملف: \`$APK_NAME\` ($SIZE_MB MB / $SIZE_BYTES bytes)" \
+              "- SHA-256: \`$SHA256\`" \
+              "- الكوميت: \`${{ github.sha }}\`" \
+              "- لتحويل البناء إلى Release رسمي موقّع، أضف أسرار التوقيع الأربعة (\`KEYSTORE_BASE64\`, \`KEYSTORE_PASSWORD\`, \`KEY_ALIAS\`, \`KEY_PASSWORD\`) في إعدادات المستودع." \
+              > "$NOTES_FILE"
             PRE_FLAG="--prerelease"
           fi
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "$APK" --clobber
-            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" $PRE_FLAG
+            gh release edit "$TAG" --title "$TITLE" --notes-file "$NOTES_FILE" $PRE_FLAG
           else
-            gh release create "$TAG" "$APK" --title "$TITLE" --notes "$NOTES" $PRE_FLAG
+            gh release create "$TAG" "$APK" --title "$TITLE" --notes-file "$NOTES_FILE" $PRE_FLAG
           fi
           echo "Published $TAG: https://github.com/HossamAldeenHassan/LearnHSK/releases/download/$TAG/$APK_NAME"
