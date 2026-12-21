@@ -88,9 +88,12 @@ public class MainActivity extends Activity {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
-                String scheme = uri.getScheme();
+                String scheme = uri.getScheme() == null ? "" : uri.getScheme().toLowerCase(Locale.ROOT);
                 if ("file".equals(scheme) || "data".equals(scheme) || "blob".equals(scheme)) {
                     return false;
+                }
+                if (!"http".equals(scheme) && !"https".equals(scheme)) {
+                    return true;
                 }
                 try {
                     startActivity(new Intent(Intent.ACTION_VIEW, uri));

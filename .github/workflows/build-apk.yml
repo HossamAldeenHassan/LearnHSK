@@ -1,0 +1,169 @@
+name: Build APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "sw.js"
+      - "manifest.webmanifest"
+      - "icon.svg"
+      - "ARPHICPL.txt"
+      - "data/**"
+      - "android/**"
+      - "scripts/build-apk.sh"
+      - "tests/**"
+      - ".github/workflows/build-apk.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: learnhsk-build-apk-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run data & UI tests
+        run: node --test tests/*.test.mjs
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Ensure Android SDK tools and zip
+        run: |
+          if [ -z "${ANDROID_HOME:-}" ] && [ -n "${ANDROID_SDK_ROOT:-}" ]; then
+            echo "ANDROID_HOME=$ANDROID_SDK_ROOT" >> "$GITHUB_ENV"
+            export ANDROID_HOME="$ANDROID_SDK_ROOT"
+          fi
+          command -v zip >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq zip)
+          ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1
+          ls "$ANDROID_HOME"/platforms/android-*/android.jar | sort -V | tail -1
+
+      - name: Decide signing mode
+        id: signing
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          missing=""
+          present=0
+          for name in KEYSTORE_BASE64 KEYSTORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do
+            if [ -n "${!name}" ]; then
+              present=$((present + 1))
+            else
+              missing="$missing $name"
+            fi
+          done
+          if [ "$present" -eq 4 ]; then
+            echo "mode=release" >> "$GITHUB_OUTPUT"
+            echo "All 4 signing secrets present — building signed release APK."
+          elif [ "$present" -eq 0 ]; then
+            echo "mode=debug" >> "$GITHUB_OUTPUT"
+            echo "::warning::No signing secrets found — building DEBUG prerelease APK."
+          else
+            echo "::error::Partial signing secrets — missing:$missing. Add all 4 or none."
+            exit 1
+          fi
+
+      - name: Build APK
+        id: build
+        env:
+          MODE: ${{ steps.signing.outputs.mode }}
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          chmod +x scripts/build-apk.sh
+          if [ "$MODE" = "release" ]; then
+            printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/learnhsk-release.keystore"
+            export KEYSTORE_PATH="$RUNNER_TEMP/learnhsk-release.keystore"
+            if ! keytool -list -keystore "$KEYSTORE_PATH" -storepass:env KEYSTORE_PASSWORD -alias "$KEY_ALIAS" >/dev/null; then
+              echo "::error::Keystore check failed — verify KEYSTORE_PASSWORD and KEY_ALIAS."
+              exit 1
+            fi
+          else
+            unset KEYSTORE_PATH KEYSTORE_PASSWORD KEY_ALIAS KEY_PASSWORD
+          fi
+          bash scripts/build-apk.sh | tee "$RUNNER_TEMP/build-apk.log"
+          VERSION="$(grep '^VERSION=' "$RUNNER_TEMP/build-apk.log" | tail -1 | cut -d= -f2)"
+          APK="$(grep '^APK=' "$RUNNER_TEMP/build-apk.log" | tail -1 | cut -d= -f2)"
+          if [ -z "$VERSION" ] || [ ! -f "$APK" ]; then
+            echo "::error::APK output not found."
+            exit 1
+          fi
+          SIZE_BYTES="$(wc -c < "$APK")"
+          SHA256="$(sha256sum "$APK" | awk '{print $1}')"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "apk=$APK" >> "$GITHUB_OUTPUT"
+          echo "apk_name=$(basename "$APK")" >> "$GITHUB_OUTPUT"
+          echo "size_bytes=$SIZE_BYTES" >> "$GITHUB_OUTPUT"
+          echo "sha256=$SHA256" >> "$GITHUB_OUTPUT"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: learnhsk-apk-${{ steps.build.outputs.version }}-${{ steps.signing.outputs.mode }}
+          path: ${{ steps.build.outputs.apk }}
+          if-no-files-found: error
+
+      - name: Publish GitHub Release or Prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ steps.signing.outputs.mode }}
+          VERSION: ${{ steps.build.outputs.version }}
+          APK: ${{ steps.build.outputs.apk }}
+          APK_NAME: ${{ steps.build.outputs.apk_name }}
+          SIZE_BYTES: ${{ steps.build.outputs.size_bytes }}
+          SHA256: ${{ steps.build.outputs.sha256 }}
+        run: |
+          set -euo pipefail
+          SIZE_MB="$(awk "BEGIN { printf \"%.2f\", $SIZE_BYTES / 1048576 }")"
+          if [ "$MODE" = "release" ]; then
+            TAG="v$VERSION"
+            TITLE="LearnHSK $TAG"
+            NOTES="إصدار Android رسمي موقّع بمفتاح ثابت من تطبيق LearnHSK ($VERSION).
+- الملف: \`$APK_NAME\` ($SIZE_MB MB / $SIZE_BYTES bytes)
+- SHA-256: \`$SHA256\`
+- يحتوي على محتوى HSK1 وHSK2 وHSK3 وملفات الخطوات مجمّعة للعمل دون اتصال.
+- يعتمد النطق والميكروفون على قدرات الجهاز؛ التقييم والكتابة مقارنات تقريبية."
+            PRE_FLAG=""
+          else
+            TAG="v$VERSION-debug"
+            TITLE="LearnHSK v$VERSION (نسخة تجريبية Debug)"
+            NOTES="> ⚠️ **تحذير:** نسخة تجريبية موقّعة بمفتاح **debug مؤقت متغير** وليست Release رسميًا موقّعًا.
+> قد يرفض Android تثبيتها فوق نسخة سابقة بتوقيع مختلف — **صدّر نسخة احتياطية JSON من صفحة «تقدمي» قبل حذف أي نسخة سابقة.**
+
+- الملف: \`$APK_NAME\` ($SIZE_MB MB / $SIZE_BYTES bytes)
+- SHA-256: \`$SHA256\`
+- الكوميت: \`${{ github.sha }}\`
+- لتحويل البناء إلى Release رسمي موقّع، أضف أسرار التوقيع الأربعة (\`KEYSTORE_BASE64\`, \`KEYSTORE_PASSWORD\`, \`KEY_ALIAS\`, \`KEY_PASSWORD\`) في إعدادات المستودع."
+            PRE_FLAG="--prerelease"
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK" --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" $PRE_FLAG
+          else
+            gh release create "$TAG" "$APK" --title "$TITLE" --notes "$NOTES" $PRE_FLAG
+          fi
+          echo "Published $TAG: https://github.com/HossamAldeenHassan/LearnHSK/releases/download/$TAG/$APK_NAME"

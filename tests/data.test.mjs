@@ -135,7 +135,7 @@ test('audit fixes: CSP, DOMParser stripHtml, real accuracy default, full backup,
   assert.match(html, /aria-label="استمع للنطق"/);
   assert.match(sw, /mode === 'navigate'/);
   assert.match(sw, /status: 504/);
-  assert.match(sw, /learnhsk-v2026-12-20-backup1/);
+  assert.match(sw, /learnhsk-v2026-12-21-backup1-rel1/);
 });
 
 test('redesign v2: 17 unique domain motifs, fused living UI shell, zero emoji icons', () => {
@@ -512,4 +512,16 @@ test('backup completeness: every stored key except transient route is exported',
   }
   assert.ok(html.includes('version: 4.2'), 'backup format version bumped');
   assert.ok(sw.includes('backup1'), 'service worker cache bumped for backup fix');
+});
+
+test('release workflow and Android URL scheme hardening', () => {
+  const wf = fs.readFileSync(path.join(root, '.github/workflows/build-apk.yml'), 'utf8');
+  assert.ok(wf.includes('contents: write'), 'workflow can publish GitHub releases');
+  assert.ok(wf.includes('--prerelease'), 'debug build publishes honest prerelease');
+  assert.ok(wf.includes('KEYSTORE_BASE64') && wf.includes('KEYSTORE_PASSWORD') && wf.includes('KEY_ALIAS') && wf.includes('KEY_PASSWORD'), 'all 4 signing secrets checked');
+  const mainJava = fs.readFileSync(path.join(root, 'android/src/io/github/hossamaldeenhassan/learnhsk/MainActivity.java'), 'utf8');
+  assert.ok(mainJava.includes('!"http".equals(scheme) && !"https".equals(scheme)'), 'external intents restricted to http/https');
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.ok(!html.includes('172 جملة تطبيقية'), 'outdated HSK2 172 subtitle removed');
+  assert.ok(!html.includes('من المستويين'), 'mixed-level label updated to 3 levels');
 });

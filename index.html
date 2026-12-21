@@ -696,7 +696,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-v
  <div class="view active" id="homeView">
  <div class="home-hero">
  <h1 id="heroTitle">تعلّم الصينية خطوة بخطوة – المستوى HSK 2</h1>
- <p id="heroSubtitle">HSK2 – 174 كلمة أساسية و172 جملة تطبيقية مع الكتابة والشرح والدراسة</p>
+ <p id="heroSubtitle">تعلّم الصينية HSK 1 وHSK 2 وHSK 3 — كلمات وجمل وحوارات وقواعد</p>
  <span class="data-status" id="dataStatus" role="status">جارٍ تجهيز المحتوى تلقائيًا…</span>
  </div>
 
@@ -1619,12 +1619,12 @@ function selectHSKLevel(level) {
  allVocab = [...dataByLevel[1].vocab, ...dataByLevel[2].vocab, ...dataByLevel[3].vocab];
  allSentences = [...dataByLevel[1].sentences, ...dataByLevel[2].sentences, ...dataByLevel[3].sentences];
  allDialogues = [...dataByLevel[1].dialogues, ...dataByLevel[2].dialogues, ...dataByLevel[3].dialogues];
- document.getElementById('heroTitle').textContent = 'تعلّم الصينية خطوة بخطوة – المستويان HSK 1 + HSK 2';
- document.getElementById('heroSubtitle').textContent = `مراجعة شاملة تضم ${allVocab.length} كلمة و${allSentences.length} جملة و${allDialogues.length} سطر حوار من المستويين`;
+ document.getElementById('heroTitle').textContent = 'تعلّم الصينية خطوة بخطوة – المستويات HSK 1–3';
+ document.getElementById('heroSubtitle').textContent = `مراجعة شاملة تضم ${allVocab.length} كلمة و${allSentences.length} جملة و${allDialogues.length} سطر حوار من المستويات الثلاثة`;
  document.getElementById('headerLogoTitle').textContent = 'LearnHSK';
  const tag = document.getElementById('activeLevelTag');
  tag.className = 'level-badge hskall';
- tag.textContent = 'المستوى الحالي: HSK 1 + 2';
+ tag.textContent = 'المستوى الحالي: HSK 1–3';
  }
 
  vocabMap.clear();
